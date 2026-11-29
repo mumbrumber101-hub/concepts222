@@ -1,0 +1,120 @@
+"use strict";
+const el = id => document.getElementById(id);
+const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url = value => /^https?:\/\//i.test(value || "") ? esc(value) : "#";
+const refs = o => [o, ...(o.parallels || [])];
+const families = {A:"Mythological motifs",B:"Animals",C:"Tabu",D:"Magic",E:"The dead",F:"Marvels",G:"Ogres",H:"Tests",J:"The wise and the foolish",K:"Deceptions",L:"Reversal of fortune",M:"Ordaining the future",N:"Chance and fate",P:"Society",Q:"Rewards and punishments",R:"Captives and fugitives",S:"Unnatural cruelty",T:"Sex",U:"The nature of life",V:"Religion",W:"Traits of character",X:"Humor",Z:"Miscellaneous groups of motifs"};
+const collator = new Intl.Collator("en",{numeric:true,sensitivity:"base"});
+const hashFor = (kind, id) => "#" + kind + "/" + encodeURIComponent(id);
+const compareSet = new Set();
+let stories = [], occurrences = [], work, byId, motifs = new Map(), words = new Map(), mode = "story", activeStory, activeMotif;
+
+function readRoute() {
+  const match = location.hash.match(/^#(story|motif|occurrence)\/(.+)$/);
+  if (!match) return null;
+  try {return {kind:match[1],id:decodeURIComponent(match[2])};} catch {return null;}
+}
+function resultEntries() {
+  const terms = el("search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  return occurrences.filter(o => terms.every(term => words.get(o.slug).includes(term)));
+}
+function sideLink(kind,id,label,count,selected) {
+  return '<a class="side-link" aria-current="'+selected+'" href="'+hashFor(kind,id)+'"><span>'+esc(label)+'</span><span class="count" aria-label="'+count+(count===1?' occurrence':' occurrences')+'">'+count+'</span></a>';
+}
+function compactRef(r) {
+  return '<a href="'+hashFor("motif",r.code)+'">'+esc(r.code)+' · '+esc(r.motif)+'</a>';
+}
+function citation(o, ref=o) {
+  return esc(work.get(o.story).title)+', '+esc(/^\d+$/.test(o.pages)?"p. ":"pp. ")+esc(o.pages)+' · Baughman, p. '+esc(ref.bp);
+}
+function card(o,highlight) {
+  const s=work.get(o.story);
+  const mainRef=(mode==="motif" && refs(o).find(r=>r.code===activeMotif)) || o;
+  const extras=refs(o).filter(r=>r!==mainRef).map(p=>'<div class="related">'+compactRef(p)+' <span class="source"> · '+esc(p.degree)+', Baughman, p. '+esc(p.bp)+'</span><br>'+esc(p.note)+'</div>').join("");
+  const storyLink=mode==="motif"?'<a href="'+hashFor("story",s.id)+'">'+esc(s.title)+'</a>':'';
+  return '<article class="entry'+(highlight?' chosen':'')+'" id="o-'+esc(o.slug)+'"><div class="entry-meta">'+storyLink+compactRef(mainRef)+'<span>'+esc(mainRef.degree)+'</span></div><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p class="interpretation">'+esc(mainRef.note)+'</p>'+extras+'<p class="citation">'+citation(o,mainRef)+'</p><div class="actions"><a href="'+hashFor("occurrence",o.slug)+'">Permalink</a><label><input type="checkbox" data-compare="'+esc(o.slug)+'"'+(compareSet.has(o.slug)?' checked':'')+'>Compare</label></div></article>';
+}
+function render(highlight="") {
+  const visible=resultEntries();
+  el("storyTab").setAttribute("aria-pressed",mode==="story"); el("motifTab").setAttribute("aria-pressed",mode==="motif");
+  let header="", rows=[], links="", groups=[];
+  if (mode==="story") {
+    groups=stories.map(s=>({id:s.id,title:s.title,rows:visible.filter(o=>o.story===s.id)})).filter(g=>g.rows.length);
+    const g=groups.find(g=>g.id===activeStory)||groups[0];
+    for(const group of groups) links+=sideLink("story",group.id,group.title,group.rows.length,group===g);
+    if(g){activeStory=g.id;rows=g.rows;const s=work.get(g.id);
+      const sourceLink=s.source?'<a href="'+url(s.source)+'">Read the story</a>':"";
+      const commentaryLink=s.commentary?'<a href="'+url(s.commentary)+'">Read the commentary</a>':"";
+      header='<h2>'+esc(s.title)+'</h2><div class="source">'+esc(s.edition)+'</div><div class="storylinks">'+sourceLink+commentaryLink+'</div>';}
+    el("side-title").textContent="Stories ("+groups.length+")";
+  } else {
+    groups=[...motifs.values()].map(m=>({id:m.code,title:m.motif,rows:visible.filter(o=>refs(o).some(p=>p.code===m.code))})).filter(g=>g.rows.length);
+    const g=groups.find(g=>g.id===activeMotif)||groups[0];let previous="";
+    for(const group of groups){const cls=group.id[0];if(cls!==previous){links+='<div class="family">'+esc(cls)+' · '+esc(families[cls])+'</div>';previous=cls;}links+=sideLink("motif",group.id,group.id+" · "+group.title,group.rows.length,group===g);}
+    if(g){activeMotif=g.id;rows=g.rows;const m=motifs.get(g.id);
+      header='<h2>'+esc(g.id)+' · '+esc(m.motif)+'</h2><div class="source">'+esc(families[g.id[0]])+' · Baughman, p. '+esc(m.bp)+'</div>';}
+    el("side-title").textContent="Motifs ("+groups.length+")";
+  }
+  el("list").innerHTML=links;
+  el("view").innerHTML=rows.length?header+rows.map(o=>card(o,o.slug===highlight)).join(""):'<h2>No matching entries</h2><p>Try a story title, an incident, a word such as “magic,” or a motif number.</p><button id="clear-search" type="button">Clear search</button>';
+  el("status").textContent=visible.length+(visible.length===1?" matching occurrence. ":" matching occurrences. ")+rows.length+" shown.";
+}
+let retainFilter = false;
+function follow(scroll=false) {
+  const route=readRoute();
+  if(!route){mode="story";render();return;}
+  if (!retainFilter) el("search").value="";
+  retainFilter=false;
+  const o=route.kind==="occurrence" ? byId.get(route.id) : null;
+  if(o){mode="story";activeStory=o.story;}
+  else if(route.kind==="story"&&work.has(route.id)){mode="story";activeStory=route.id;}
+  else if(route.kind==="motif"&&motifs.has(route.id)){mode="motif";activeMotif=route.id;}
+  else {render();return;}
+  render(o?.slug);
+  if(o){requestAnimationFrame(()=>document.getElementById("o-"+o.slug)?.scrollIntoView({block:"start"}));}
+  else if(scroll&&matchMedia("(max-width:720px)").matches){el("view").scrollIntoView({block:"start"});}
+}
+function selectMode(next) {
+  mode=next;render();
+  const id=mode==="story"?activeStory:activeMotif;
+  if(id) history.replaceState(null,"",hashFor(mode,id));
+}
+function showComparison(){
+  const rows=[...compareSet].map(x=>byId.get(x));
+  el("comparison").innerHTML=rows.map(o=>{
+    const s=work.get(o.story);
+    return '<section><small>'+esc(s.title)+'</small><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p>'+esc(o.note)+'</p>'+refs(o).map(r=>'<p class="source">'+esc(r.code)+' · '+esc(r.motif)+' · '+esc(r.degree)+' · p. '+esc(r.bp)+(r!==o?' · '+esc(r.note):'')+'</p>').join("")+'<p class="citation">'+esc(s.edition)+' Passage on '+(/^\d+$/.test(o.pages)?'p. ':'pp. ')+esc(o.pages)+'.'+'</p></section>';
+  }).join("");
+  el("dialog").showModal();
+}
+async function init(){
+  const response=await fetch("./catalog.json");
+  if(!response.ok) throw Error("Catalogue unavailable");
+  const data=await response.json();
+  stories=data.stories.slice().sort((a,b)=>collator.compare(a.title.replace(/^The /i,""),b.title.replace(/^The /i,"")));
+  work=new Map(stories.map(s=>[s.id,s]));
+  occurrences=data.occurrences.slice().sort((a,b)=>stories.indexOf(work.get(a.story))-stories.indexOf(work.get(b.story))||a.sequence-b.sequence);
+  byId=new Map(occurrences.map(o=>[o.slug,o]));
+  for(const o of occurrences){
+    const extra=refs(o).flatMap(r=>[r.code,r.motif,r.degree,r.note,families[r.code[0]]]);
+    words.set(o.slug,[work.get(o.story).title,o.title,o.incident,o.note,...extra].join(" ").toLowerCase());
+    for(const r of refs(o)){if(!motifs.has(r.code))motifs.set(r.code,r);}
+  }
+  motifs=new Map([...motifs].sort((a,b)=>collator.compare(a[0],b[0])));
+  el("storyTab").onclick=()=>selectMode("story");el("motifTab").onclick=()=>selectMode("motif");
+  el("search").addEventListener("input",()=>render());
+  el("view").addEventListener("change",e=>{
+    const key=e.target.dataset.compare;if(!byId.has(key))return;
+    if(e.target.checked)compareSet.add(key);else compareSet.delete(key);
+    el("compare").disabled=compareSet.size<2;el("compare").textContent="Compare ("+compareSet.size+")";
+  });
+  document.addEventListener("click",event=>{
+    if(event.target.id==="clear-search"){el("search").value="";render();el("search").focus();}
+    const link=event.target.closest('a[href^="#"]');
+    if(link) retainFilter=link.classList.contains("side-link");
+    if(link&&link.hash===location.hash){event.preventDefault();follow(true);}
+  });
+  el("compare").onclick=showComparison;el("close").onclick=()=>el("dialog").close();
+  window.addEventListener("hashchange",()=>follow(true));follow();
+}
+init().catch(()=>{el("view").innerHTML='<h2>The entries could not be loaded</h2><p><a href="">Reload the index</a> or <a href="catalog.json">open the catalogue data</a>.</p>';});

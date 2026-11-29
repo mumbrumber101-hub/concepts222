@@ -1,0 +1,159 @@
+{
+  "stories": [
+    {
+      "id": "narrow-valley",
+      "title": "Narrow Valley",
+      "year": 1966,
+      "edition": "The Magazine of Fantasy and Science Fiction 31, no. 3 (September 1966), 77–88.",
+      "commentary": "https://www.arriveateasterwine.com/post/narrow-valley-1966-1966",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v031n03_1966-09_PDF/page/n75/mode/1up"
+    },
+    {
+      "id": "one-at-a-time",
+      "title": "One at a Time",
+      "year": 1964,
+      "edition": "Orbit 4, edited by Damon Knight (Berkley Medallion, 1969), 149–62. An earlier version appeared in Debonair in November 1964.",
+      "commentary": "https://www.arriveateasterwine.com/post/one-at-a-time-1963-1968",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%204.pdf"
+    },
+    {
+      "id": "seven-day-terror",
+      "title": "Seven-Day Terror",
+      "year": 1962,
+      "edition": "Worlds of If 12, no. 1 (March 1962), 123–28.",
+      "commentary": "https://www.arriveateasterwine.com/post/seven-day-terror-1962-and-exposition",
+      "source": "https://archive.org/details/1962-03_IF_modified/page/n94/mode/1up"
+    },
+    {
+      "id": "thou-whited-wall",
+      "title": "Thou Whited Wall",
+      "year": 1977,
+      "edition": "The Magazine of Fantasy and Science Fiction 52, no. 1 (January 1977), 59–70.",
+      "commentary": "https://www.arriveateasterwine.com/post/thou-whited-wall-1974",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v052n01_1977-01"
+    },
+    {
+      "id": "the-transcendent-tigers",
+      "title": "The Transcendent Tigers",
+      "year": 1964,
+      "edition": "Worlds of Tomorrow 1, no. 6 (February 1964), 125–33.",
+      "commentary": "https://www.arriveateasterwine.com/post/the-transcendent-tigers-1962",
+      "source": "https://archive.org/details/Worlds_of_Tomorrow_v01n06_1964-02_LennyS-EXciter/page/n132/mode/1up"
+    }
+  ],
+  "occurrences": [
+    {
+      "slug": "big-saddles-fire",
+      "story": "narrow-valley",
+      "title": "The fire that protects the allotment",
+      "incident": "Clarence Big-Saddle burns cedar bark and jack-oak leaves and calls out a word he has improvised. Lightning answers. Years later his son and Willy McGilly renew the enchantment with another fire and another improvised word.",
+      "code": "D1787",
+      "motif": "Magic results from burning",
+      "bp": 113,
+      "pages": "77–78, 87–88",
+      "degree": "Close parallel",
+      "note": "Baughman identifies the means of working the spell. Both Clarences substitute materials and words. The spell still holds the land against an intruder.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-five-foot-valley",
+      "story": "narrow-valley",
+      "title": "Five feet across",
+      "incident": "The Rampart children run for minutes across a ditch five feet wide. When the family finally drives out, their camper is flat as paper and widens again on the road.",
+      "code": "X1521",
+      "motif": "Remarkably narrow valleys",
+      "bp": 547,
+      "pages": "82, 88",
+      "degree": "Close parallel",
+      "note": "West Virginia and Ozark tellers describe valleys so narrow that dogs wag their tails up and down. Lafferty gives the exaggeration a condition. The valley narrows to an intruder while its owner keeps his acreage.",
+      "sequence": 2
+    },
+    {
+      "slug": "mcskees-breakfast",
+      "story": "one-at-a-time",
+      "title": "McSkee eats at Barnaby’s Barn",
+      "incident": "Smokehouse counts two dozen eggs, twelve hamburgers and a fourth plate of spaghetti. Sour John measures McSkee against Big Bucket Bulg. Twelve years later McSkee wants another fifty years in the grave to work up an appetite.",
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "bp": 416,
+      "pages": "150, 161",
+      "degree": "Close parallel",
+      "note": "The tally lets the company judge McSkee against other prodigious eaters. McSkee counts his years in the grave by the time it takes to get hungry again.",
+      "sequence": 1
+    },
+    {
+      "slug": "clarissa-and-the-mayors-watch",
+      "story": "seven-day-terror",
+      "title": "Clarissa breaks the mayor’s watch",
+      "incident": "Clarissa times a hammer blow to the mayor’s gold watch so that the vanished cat reappears just as she strikes. She keeps the supplies she has obtained for the ceremony.",
+      "code": "K1970",
+      "motif": "Sham miracles",
+      "bp": 362,
+      "pages": "127–28",
+      "degree": "Close parallel",
+      "note": "Clarissa knows when the seven days will expire. A real disappearance makes her sham restoration convincing.",
+      "sequence": 1
+    },
+    {
+      "slug": "clarissa-predicts-the-returns",
+      "story": "seven-day-terror",
+      "title": "Clarissa predicts when the missing things will return",
+      "incident": "After the cat reappears, Clarissa announces that each missing person or object will return exactly seven days after it vanished. The missing things begin to come back.",
+      "code": "M300",
+      "motif": "Prophecies",
+      "bp": 367,
+      "pages": "128",
+      "degree": "Broad heading",
+      "note": "Clarissa can name the interval because she knows which kind of disappearer her brother made. She lets the mayor hear her prediction before explaining how she knew.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-rooky-dukes-writing-hand",
+      "story": "thou-whited-wall",
+      "title": "The Rooky Duke’s writing hand",
+      "incident": "The cameras barely catch the Rooky Duke’s hand as it signs a prime wall ahead of the human artists. The spectators can identify him by what he leaves on the wall.",
+      "code": "E422.1.11.3",
+      "motif": "Ghost as hand or hands",
+      "bp": 172,
+      "pages": "60",
+      "degree": "Analogue",
+      "note": "Baughman records the apparition of a hand in Cornwall. Lafferty calls the Duke’s hands electric or ectoplasmic. Their work goes out on camera and determines the order of the betting.",
+      "sequence": 1
+    },
+    {
+      "slug": "joe-snows-prophecy",
+      "story": "thou-whited-wall",
+      "title": "When Evangeline can read the message",
+      "incident": "Joe Snow tells Evangeline to keep his white inscription in mind. By evening her mind will have darkened enough to make it legible. At the sewage plant she can read the words.",
+      "code": "M300",
+      "motif": "Prophecies",
+      "bp": 367,
+      "pages": "68, 70",
+      "degree": "Broad heading",
+      "note": "Joe predicts a change in the reader. The writing can stay white because Evangeline herself will supply the contrast.",
+      "sequence": 2
+    },
+    {
+      "slug": "carnadines-needle",
+      "story": "the-transcendent-tigers",
+      "title": "Carnadine puts a needle through New Orleans",
+      "incident": "Carnadine drives a needle into New Orleans on a map. A gigantic shaft strikes the city itself.",
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "bp": 113,
+      "pages": "133",
+      "degree": "Close parallel",
+      "note": "The needle’s movement on the map is repeated at the scale of the city. How cleanly the shaft strikes depends on Carnadine’s rhyme.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "D2061.2.2.3(ba)",
+          "motif": "Wax image stuck with pins",
+          "bp": 123,
+          "degree": "Analogue",
+          "note": "In the Devon variant pins pierce a wax image of the victim. Carnadine’s map stands for a city."
+        }
+      ]
+    }
+  ]
+}
