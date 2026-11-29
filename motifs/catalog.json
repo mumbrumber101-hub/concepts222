@@ -1,6 +1,38 @@
 {
   "stories": [
     {
+      "id": "configuration-of-the-north-shore",
+      "title": "Configuration of the North Shore",
+      "year": 1969,
+      "edition": "Feast of Laughter: An Appreciation of R. A. Lafferty, vol. 3, edited by Kevin Cheek (Ktistec Press, 2015), 325–39.",
+      "commentary": "https://www.arriveateasterwine.com/post/configuration-of-the-north-shore-19671969-and-the-oceanic-novels",
+      "source": "https://drive.google.com/file/d/1QfQSiK102JKtMhoRsuefJumi7FEM2v8P/view"
+    },
+    {
+      "id": "ghost-in-the-corn-crib",
+      "title": "Ghost in the Corn Crib",
+      "year": 1973,
+      "edition": "The Haunt of Horror 1, no. 1 (June 1973), 110–15.",
+      "commentary": "https://www.arriveateasterwine.com/post/ghost-in-the-corn-crib-1959-1973",
+      "source": "https://archive.org/details/Haunt_Of_Horror_v01n01_1973-06"
+    },
+    {
+      "id": "groaning-hinges-of-the-world",
+      "title": "Groaning Hinges of the World",
+      "year": 1971,
+      "edition": "Does Anyone Else Have Something Further to Add? Stories About Secret Places and Mean Men (Charles Scribner’s Sons, 1974), 139–50. First published in The Ruins of Earth, edited by Thomas M. Disch (G. P. Putnam’s Sons, 1971).",
+      "commentary": "https://www.arriveateasterwine.com/post/groaning-hinges-of-the-world-1968-1971",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Does%20Anyone%20Else%20Have%20Something%20Further.pdf"
+    },
+    {
+      "id": "hog-belly-honey",
+      "title": "Hog-Belly Honey",
+      "year": 1965,
+      "edition": "The Magazine of Fantasy and Science Fiction 29, no. 3 (September 1965), 95–102.",
+      "commentary": "https://www.arriveateasterwine.com/post/hog-belly-honey-1961-1965",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v029n03_1965-09_PDF/page/n93/mode/1up"
+    },
+    {
       "id": "narrow-valley",
       "title": "Narrow Valley",
       "year": 1966,
@@ -25,6 +57,14 @@
       "source": "https://archive.org/details/1962-03_IF_modified/page/n94/mode/1up"
     },
     {
+      "id": "the-six-fingers-of-time",
+      "title": "The Six Fingers of Time",
+      "year": 1960,
+      "edition": "If 10, no. 4 (September 1960), 108–30.",
+      "commentary": "https://www.arriveateasterwine.com/post/the-six-fingers-of-time-1959-1960",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1960_09.pdf"
+    },
+    {
       "id": "thou-whited-wall",
       "title": "Thou Whited Wall",
       "year": 1977,
@@ -42,6 +82,149 @@
     }
   ],
   "occurrences": [
+    {
+      "slug": "miller-walks-the-water",
+      "story": "configuration-of-the-north-shore",
+      "title": "Miller walks beyond the edge of the world",
+      "incident": "In Miller’s dream the water runs over the edge of the world. His ship balances on a narrow wedge of water until the wedge can no longer carry it. Miller steps out and walks on a strip of water narrower than his boots. The ship drops away.",
+      "code": "D2125.1",
+      "motif": "Magic power to walk on water",
+      "bp": 130,
+      "pages": "331–32",
+      "degree": "Close parallel",
+      "note": "Miller says he always knew he could walk on water if he had to. Lafferty makes him do it over a visible abyss, and still he falls short of the shore.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-penguins-repairs",
+      "story": "configuration-of-the-north-shore",
+      "title": "The emperor penguin explains the delay",
+      "incident": "Miller reaches a break in the path. An emperor penguin calls to him from the land beyond. Its brothers have gone for more water to mend the path, and he must wait till tomorrow.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "bp": 82,
+      "pages": "332",
+      "degree": "Close parallel",
+      "note": "The penguin speaks to Miller as someone might address a traveler at a washed-out bridge. Its news keeps him outside just long enough for Rousse to glimpse the shape of the shore.",
+      "sequence": 2
+    },
+    {
+      "slug": "rousse-at-the-stele",
+      "story": "configuration-of-the-north-shore",
+      "title": "Rousse enters the North Shore",
+      "incident": "Rousse takes the dream voyage for himself. A monokeros warns that whoever passes it will die. Rousse passes, hears a moan, and learns of his own death. He reads the stele and enters the shore.",
+      "code": "F0",
+      "motif": "Journey to other world",
+      "bp": 203,
+      "pages": "337–39",
+      "degree": "Broad heading",
+      "note": "Baughman’s heading describes the journey. The price Rousse pays to finish it appears in the inscription on the last page. Anyone who reads the words gives up the return.",
+      "sequence": 3
+    },
+    {
+      "slug": "old-shep-smells-the-ghost",
+      "story": "ghost-in-the-corn-crib",
+      "title": "Old Shep smells the ghost",
+      "incident": "Jimmy Latterdale says Old Shep has seen the ghost. His visitor points out that the dog is lying in the shade of the very corn crib he is supposed to fear. The next morning Shep growls at Jimmy Johnston. He recognizes the ghost’s smell on the boy.",
+      "code": "B733",
+      "motif": "Animals can perceive spirits",
+      "bp": 85,
+      "pages": "110, 115",
+      "degree": "Close parallel",
+      "note": "The boys dispute what happened at midnight. The narrator gives the last word to the dog, who knows from the scent that Johnston had the dead man’s rope around his neck.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-unseen-rider-at-the-livery-stable",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The unseen rider at the livery stable",
+      "incident": "One of the boys recalls his father’s story about livery stables. A horse would be taken from its stall and ridden all night. Nobody saw who took it or brought it back. In the morning the horse was hot and lathered.",
+      "code": "F473.4.1",
+      "motif": "A spirit wears out horses or mules by riding them at night",
+      "bp": 229,
+      "pages": "111",
+      "degree": "Close parallel",
+      "note": "Baughman records the night ride in Mississippi. The boy contributes it after hearing about Johnny, a saddle pony found three days after the ghost supposedly frightened him. The exhausted stable horse belongs to the father’s separate story.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-dead-mans-rope",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The dead man brings his own rope",
+      "incident": "George says the ghost forced a harvest hand to hang himself. In Jimmy Johnston’s account of the midnight visit, the dead man gives him a rope and orders him to pull himself up. He takes the rope back on learning that the boy’s name is Johnston. He wants Johnson.",
+      "code": "E266.2",
+      "motif": "A ghost drives people to suicide",
+      "bp": 141,
+      "pages": "112, 114–15",
+      "degree": "Close parallel",
+      "note": "George claims the ghost has driven a dozen others to hang themselves, then reduces the count to three or four. Johnston’s story supplies the ghost’s instructions and the mistake that saves him.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-fishermans-head",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The fisherman’s head pilots the canoe",
+      "incident": "The Jilolos fasten the Obi fisherman’s severed head to their prow. It calls out the shoals, directs the canoe to the landing, and tells the people on shore to stack their weapons. Later it explains the turnover to its countrymen.",
+      "code": "V229.22",
+      "motif": "A saint’s severed head calls to the people searching for it",
+      "bp": 392,
+      "pages": "142–44",
+      "degree": "Analogue",
+      "note": "In the Suffolk tradition the searchers follow the head’s voice to find it. Lafferty’s fisherman is still alive. His captors exploit a voice his neighbors know and trust.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-jilolos-eat-their-neighbors",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The Jilolos eat their neighbors",
+      "incident": "The Jilolos carry off Obi men and eat their flesh. They wonder how they ever contented themselves with fish, pig and fruit.",
+      "code": "G10",
+      "motif": "Cannibalism",
+      "bp": 238,
+      "pages": "144–45",
+      "degree": "Broad heading",
+      "note": "The Obi fisherman remembers that the islanders once joked about tales of their ancestors eating one another. The turnover makes those old tales current again.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-sea-eagles-signal",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The sea-eagles give the signal",
+      "incident": "Two sea-eagles answer the Dutchman’s questions. One carries his instructions to Berebere. The next morning both birds dive at once, giving the distant crews the signal to turn the hinges.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "bp": 82,
+      "pages": "147–48",
+      "degree": "Close parallel",
+      "note": "The birds explain how high they must fly to see each other and the men below. Their conversation settles how crews beyond sight of one another can heave together.",
+      "sequence": 3
+    },
+    {
+      "slug": "joe-spade-races-the-computer",
+      "story": "hog-belly-honey",
+      "title": "Joe Spade races the town computer",
+      "incident": "Joe tells Maurice how he used to multiply twenty-place numbers against the best computer a town could offer. A gadget in his pocket jammed the relays long enough to give him a one-second start.",
+      "code": "K60",
+      "motif": "Absurd contest won by deception",
+      "bp": 340,
+      "pages": "97",
+      "degree": "Broad heading",
+      "note": "Joe really can do the arithmetic. What the carnival audience misses is his invention for slowing down his opponent.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-nullifier-at-the-trade-fair",
+      "story": "hog-belly-honey",
+      "title": "Seventeen people missing at the trade fair",
+      "incident": "The nullifier clears wrappers and unwanted belongings from the booth. Joe counts 9,358 visitors in, 9,297 out, and 44 still there. Its judgments about what to discard have disposed of seventeen people.",
+      "code": "X1025(ea)",
+      "motif": "A great engine draws in people who come too near",
+      "bp": 443,
+      "pages": "99–101",
+      "degree": "Analogue",
+      "note": "In the Texas Paul Bunyan story a steam engine sucks men into its injectors. Joe and Maurice’s machine also takes the bystanders at its demonstration, but it selects its victims by judging their usefulness.",
+      "sequence": 2
+    },
     {
       "slug": "big-saddles-fire",
       "story": "narrow-valley",
@@ -106,6 +289,54 @@
       "degree": "Broad heading",
       "note": "Clarissa can name the interval because she knows which kind of disappearer her brother made. She lets the mayor hear her prediction before explaining how she knew.",
       "sequence": 2
+    },
+    {
+      "slug": "the-cabdrivers-ghost",
+      "story": "the-six-fingers-of-time",
+      "title": "The cabdriver’s ghost",
+      "incident": "Vincent sets the brake in a moving taxi. The driver later reports a ghost of extraordinary swiftness. Dr. Mason suggests to Vincent that he has been sleepwalking, then cites the injured driver as a reason to doubt his own explanation.",
+      "code": "J1782.7",
+      "motif": "Sleepwalker mistaken for a ghost",
+      "bp": 314,
+      "pages": "111–12, 115–17",
+      "degree": "Analogue",
+      "note": "In Baughman a witness takes a sleepwalker for a ghost. In Lafferty the driver supplies the ghost and the physician suggests the sleepwalker. The driver’s account makes Mason doubt that Vincent dreamed the episode.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-wind-in-vincents-hair",
+      "story": "the-six-fingers-of-time",
+      "title": "Why Vincent is losing his hair",
+      "incident": "Already balding at thirty, Vincent considers whether walking at three hundred miles an hour has blown the hair off his head. He dismisses the thought because he feels ordinary air pressure in either state.",
+      "code": "X1796.2*(a)",
+      "motif": "A runner goes so fast that the wind peels his nose",
+      "bp": 595,
+      "pages": "127",
+      "degree": "Analogue",
+      "note": "The Texas runner’s speed raises a wind that injures his face. Vincent tries the same tall-tale reasoning on his own hair loss. The explanation he dismisses lets the reader see an early sign of his real age.",
+      "sequence": 2
+    },
+    {
+      "slug": "a-thirty-year-old-dies-at-ninety",
+      "story": "the-six-fingers-of-time",
+      "title": "A man of thirty dies of old age",
+      "incident": "When Milly Maltby and Vincent exchange written messages, her half second gives him half a minute to compose a reply. After he dies, Dr. Mason records that Vincent had the body of a man of ninety at the age of thirty.",
+      "code": "D1890",
+      "motif": "Magic aging",
+      "bp": 121,
+      "pages": "129–30",
+      "degree": "Broad heading",
+      "note": "Milly’s timing shows where the added years came from. Vincent’s body has lived through the intervals that hardly registered for her.",
+      "sequence": 3,
+      "parallels": [
+        {
+          "code": "F377(d)",
+          "motif": "A man held by fairy music for years returns home and crumbles to death",
+          "bp": 221,
+          "degree": "Analogue",
+          "note": "In the Welsh account the years pass at home while the man is enchanted. Lafferty reverses the direction of the discrepancy. The extra years belong to Vincent, who spends them in the same rooms as his contemporaries."
+        }
+      ]
     },
     {
       "slug": "the-rooky-dukes-writing-hand",
