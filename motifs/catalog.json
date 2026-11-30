@@ -1105,6 +1105,43 @@
       "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
     },
     {
+      "id": "maybe-jones-and-the-city",
+      "title": "Maybe Jones and the City",
+      "year": 1968,
+      "commentary": "https://www.arriveateasterwine.com/post/maybe-jones-and-the-city-964-1968",
+      "edition": "First published in The Third Foundation, no. 80 (1968). Reprinted in Does Anyone Else Have Something Further to Add? (1974).",
+      "source": "https://archive.org/details/bwb_S0-DQB-362"
+    },
+    {
+      "id": "mcgonigals-worm",
+      "title": "McGonigal's Worm",
+      "year": 1960,
+      "commentary": "https://www.arriveateasterwine.com/post/mcgonigal-s-worm-1959-1960",
+      "edition": "First published in If: Worlds of Science Fiction, vol. 10, no. 5 (November 1960).",
+      "source": "https://archive.org/details/1960-11_IF"
+    },
+    {
+      "id": "mcgruders-marvels",
+      "title": "McGruder's Marvels",
+      "year": 1968,
+      "commentary": "https://www.arriveateasterwine.com/post/mcgruder-s-marvels-1968",
+      "edition": "First published in Galaxy, vol. 26, no. 6 (July 1968).",
+      "source": "https://archive.org/details/Galaxy_v26n06_1968-07"
+    },
+    {
+      "id": "milly",
+      "title": "Milly",
+      "commentary": "https://www.arriveateasterwine.com/post/milly-1957",
+      "edition": ""
+    },
+    {
+      "id": "the-most-forgettable-story-in-the-world",
+      "title": "The Most Forgettable Story in the World",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/the-most-forgettable-story-in-the-world-1971-1974",
+      "edition": "First published in Long Night of Waiting by Andre Norton and Other Stories, edited by Roger Elwood (Aurora Publishers, 1974)."
+    },
+    {
       "id": "name-of-the-snake",
       "title": "Name of the Snake",
       "year": 1964,
@@ -14881,6 +14918,475 @@
       "sequence": 8,
       "code": "L160",
       "motif": "Success of the unpromising hero",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-01",
+      "story": "maybe-jones-and-the-city",
+      "title": "A day and a night in the Perfect Place",
+      "sequence": 1,
+      "code": "F111",
+      "motif": "Journey to an earthly paradise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-02",
+      "story": "maybe-jones-and-the-city",
+      "title": "The wallet that fills again",
+      "sequence": 2,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1450",
+          "motif": "A magic object supplies treasure",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "maybe-jones-and-the-city-03",
+      "story": "maybe-jones-and-the-city",
+      "title": "The city Jones cannot find again",
+      "sequence": 3,
+      "code": "H1300",
+      "motif": "A quest for something unique",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "N596.3*",
+          "motif": "The finder of a rich mine cannot locate it again",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "maybe-jones-and-the-city-04",
+      "story": "maybe-jones-and-the-city",
+      "title": "Directions for sale",
+      "sequence": 4,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-05",
+      "story": "maybe-jones-and-the-city",
+      "title": "The cure for mortality",
+      "sequence": 5,
+      "code": "D1500.1",
+      "motif": "A magic object heals disease",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-06",
+      "story": "maybe-jones-and-the-city",
+      "title": "The planners offer a choice of heavens",
+      "sequence": 6,
+      "code": "A661",
+      "motif": "A blissful upper world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-07",
+      "story": "maybe-jones-and-the-city",
+      "title": "Port Royal before the sea takes it",
+      "sequence": 7,
+      "code": "F944",
+      "motif": "A city sinks into the sea or a lake",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F944.1",
+          "motif": "A city sinks beneath the water as punishment",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "maybe-jones-and-the-city-08",
+      "story": "maybe-jones-and-the-city",
+      "title": "A night out in old Galveston",
+      "sequence": 8,
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-09",
+      "story": "maybe-jones-and-the-city",
+      "title": "What Jones says the sandwiches contained",
+      "sequence": 9,
+      "code": "G60",
+      "motif": "Human flesh eaten unwittingly",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-10",
+      "story": "maybe-jones-and-the-city",
+      "title": "A sky that can be taken off",
+      "sequence": 10,
+      "code": "J2489.1(a)",
+      "motif": "A drinker takes a ladder to the saloon to get high",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maybe-jones-and-the-city-11",
+      "story": "maybe-jones-and-the-city",
+      "title": "The two-mile bars",
+      "sequence": 11,
+      "code": "F770",
+      "motif": "Extraordinary buildings and furnishings",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mcgonigals-worm-conception-stops",
+      "story": "mcgonigals-worm",
+      "title": "New conceptions cease worldwide",
+      "sequence": 1,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mcgonigals-worm-last-birth-wager",
+      "story": "mcgonigals-worm",
+      "title": "Betting on the last birth",
+      "sequence": 2,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-unmatched-specimens",
+      "story": "mcgonigals-worm",
+      "title": "The institute tries the unmatched animals",
+      "sequence": 3,
+      "code": "J1900",
+      "motif": "Absurd disregard or ignorance of an animal’s nature or habits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-cecilias-retort",
+      "story": "mcgonigals-worm",
+      "title": "Cecilia answers the appeal to Eve",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-overboard",
+      "story": "mcgonigals-worm",
+      "title": "Musha dives out of sight",
+      "sequence": 5,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-flea-spectacles",
+      "story": "mcgonigals-worm",
+      "title": "Spectacles for the laboratory fleas",
+      "sequence": 6,
+      "code": "J1900",
+      "motif": "Absurd disregard or ignorance of an animal’s nature or habits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-new-disease",
+      "story": "mcgonigals-worm",
+      "title": "Pregnancy mistaken for a new disease",
+      "sequence": 7,
+      "code": "J1745",
+      "motif": "Absurd ignorance of sex",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgonigals-worm-older-doctor",
+      "story": "mcgonigals-worm",
+      "title": "The older doctor recognizes the condition",
+      "sequence": 8,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgonigals-worm-fertility-charm",
+      "story": "mcgonigals-worm",
+      "title": "The caged worm as a fertility charm",
+      "sequence": 9,
+      "code": "D1501",
+      "motif": "A magic object assists a woman in childbearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgonigals-worm-radiation",
+      "story": "mcgonigals-worm",
+      "title": "The official account of returning fertility",
+      "sequence": 10,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mcgruders-marvels-01",
+      "story": "mcgruders-marvels",
+      "title": "The two-week deadline",
+      "sequence": 1,
+      "code": "H1030",
+      "motif": "Other impossible tasks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-02",
+      "story": "mcgruders-marvels",
+      "title": "Three peanuts a day",
+      "sequence": 2,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgruders-marvels-03",
+      "story": "mcgruders-marvels",
+      "title": "The coachman and the harness",
+      "sequence": 3,
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-04",
+      "story": "mcgruders-marvels",
+      "title": "The passengers’ petticoats",
+      "sequence": 4,
+      "code": "X1285",
+      "motif": "Tall tales about fleas",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-05",
+      "story": "mcgruders-marvels",
+      "title": "The showman’s unit passes its test",
+      "sequence": 5,
+      "code": "L140",
+      "motif": "The unpromising surpasses the promising",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgruders-marvels-06",
+      "story": "mcgruders-marvels",
+      "title": "Work continues while McGruder sleeps",
+      "sequence": 6,
+      "code": "F346.1",
+      "motif": "Fairies make shoes for a shoemaker",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-07",
+      "story": "mcgruders-marvels",
+      "title": "Copying the plans",
+      "sequence": 7,
+      "code": "F346",
+      "motif": "A fairy helps a mortal with work",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-08",
+      "story": "mcgruders-marvels",
+      "title": "Seven sizes of associates",
+      "sequence": 8,
+      "code": "F530",
+      "motif": "An exceptionally large or small person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-09",
+      "story": "mcgruders-marvels",
+      "title": "Introduced by a flea",
+      "sequence": 9,
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgruders-marvels-10",
+      "story": "mcgruders-marvels",
+      "title": "A dozen at the same price",
+      "sequence": 10,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgruders-marvels-11",
+      "story": "mcgruders-marvels",
+      "title": "A different brand ends the covenant",
+      "sequence": 11,
+      "code": "F348",
+      "motif": "Taboos attached to fairy gifts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-12",
+      "story": "mcgruders-marvels",
+      "title": "The colonels lose their advantage",
+      "sequence": 12,
+      "code": "L400",
+      "motif": "Pride brought low",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mcgruders-marvels-13",
+      "story": "mcgruders-marvels",
+      "title": "Workers inside the stations",
+      "sequence": 13,
+      "code": "K1950",
+      "motif": "Sham prowess",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mcgruders-marvels-14",
+      "story": "mcgruders-marvels",
+      "title": "The man under the car hood",
+      "sequence": 14,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "milly-01",
+      "story": "milly",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "N610",
+      "motif": "Accidental discovery of a crime",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "milly-02",
+      "story": "milly",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "milly-03",
+      "story": "milly",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "J2214",
+      "motif": "An absurd generalization from a particular case",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "milly-04",
+      "story": "milly",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "milly-05",
+      "story": "milly",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "J1291",
+      "motif": "A question answered by an absurd counterquestion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "milly-06",
+      "story": "milly",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "J2450",
+      "motif": "The literal-minded fool",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "milly-07",
+      "story": "milly",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "N334",
+      "motif": "A game or joke ends in an accidental death",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "milly-08",
+      "story": "milly",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "milly-09",
+      "story": "milly",
+      "title": "Occurrence 9",
+      "sequence": 9,
+      "code": "N271",
+      "motif": "Murder will out",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-most-forgettable-story-in-the-world-01",
+      "story": "the-most-forgettable-story-in-the-world",
+      "title": "Something forgotten",
+      "sequence": 1,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-most-forgettable-story-in-the-world-02",
+      "story": "the-most-forgettable-story-in-the-world",
+      "title": "The machines debate the road",
+      "sequence": 2,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-most-forgettable-story-in-the-world-03",
+      "story": "the-most-forgettable-story-in-the-world",
+      "title": "What were hills",
+      "sequence": 3,
+      "code": "J1730",
+      "motif": "Absurd ignorance",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-most-forgettable-story-in-the-world-04",
+      "story": "the-most-forgettable-story-in-the-world",
+      "title": "Princes and frogs",
+      "sequence": 4,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D300",
+          "motif": "An animal changes into a person",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-most-forgettable-story-in-the-world-05",
+      "story": "the-most-forgettable-story-in-the-world",
+      "title": "The young man’s name and destination",
+      "sequence": 5,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
       "degree": "Close parallel"
     },
     {

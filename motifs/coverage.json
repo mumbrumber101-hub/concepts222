@@ -20751,6 +20751,593 @@
           "codes": []
         }
       ]
+    },
+    "maybe-jones-and-the-city": {
+      "scenes": [
+        {
+          "event": "An invitation and its benefactors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "His father’s name for him",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "One night in the Perfect Place",
+          "decision": "accepted",
+          "codes": [
+            "F111"
+          ]
+        },
+        {
+          "event": "The lost name and bearings",
+          "decision": "accepted",
+          "codes": [
+            "H1300",
+            "N596.3*"
+          ]
+        },
+        {
+          "event": "A wallet that stays full",
+          "decision": "accepted",
+          "codes": [
+            "D1652",
+            "D1450"
+          ]
+        },
+        {
+          "event": "Lifting the sky",
+          "decision": "accepted",
+          "codes": [
+            "J2489.1(a)"
+          ]
+        },
+        {
+          "event": "The route through Dobie’s Hole",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "A cure and its reception",
+          "decision": "accepted",
+          "codes": [
+            "D1500.1"
+          ]
+        },
+        {
+          "event": "Searching for the original planner",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Islands, fields and cities",
+          "decision": "accepted",
+          "codes": [
+            "A661"
+          ]
+        },
+        {
+          "event": "Margaret’s uncertain memory",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Sodom and Pompeii",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Lisbon and the earthquake warning",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Port Royal before the sinking",
+          "decision": "accepted",
+          "codes": [
+            "F944",
+            "F944.1"
+          ]
+        },
+        {
+          "event": "Chicago and San Francisco",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A long night in Galveston",
+          "decision": "accepted",
+          "codes": [
+            "X800"
+          ]
+        },
+        {
+          "event": "Jones’s account of the sandwiches",
+          "decision": "accepted",
+          "codes": [
+            "G60"
+          ]
+        },
+        {
+          "event": "The city returns to mind",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Specifications for the new bars",
+          "decision": "accepted",
+          "codes": [
+            "F770"
+          ]
+        },
+        {
+          "event": "The bureau asks for suggestions",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "mcgonigals-worm": {
+      "scenes": [
+        {
+          "event": "The interruption",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "Reports from the laboratories",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The wager on the last birth",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "The last children grow up",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Unmatched specimens",
+          "decision": "accepted",
+          "codes": [
+            "J1900"
+          ]
+        },
+        {
+          "event": "Two names on the register",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cecilia answers the diplomat",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The photograph at sea",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Schools and last survivors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An heir to human learning",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fleas in spectacles",
+          "decision": "accepted",
+          "codes": [
+            "J1900"
+          ]
+        },
+        {
+          "event": "Georgina meets the worms",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A new laboratory illness",
+          "decision": "accepted",
+          "codes": [
+            "J1745"
+          ]
+        },
+        {
+          "event": "The older doctor answers",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Worms in mesh cages",
+          "decision": "accepted",
+          "codes": [
+            "D1501",
+            "F960"
+          ]
+        }
+      ]
+    },
+    "mcgruders-marvels": {
+      "scenes": [
+        {
+          "event": "The unexpected fourth bid",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The two-week deadline",
+          "decision": "accepted",
+          "codes": [
+            "H1030"
+          ]
+        },
+        {
+          "event": "Three peanuts a day",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "The classified project",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The route down the alley",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The termites in the door",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The coachman and the harness",
+          "decision": "accepted",
+          "codes": [
+            "B292"
+          ]
+        },
+        {
+          "event": "The passengers’ petticoats",
+          "decision": "accepted",
+          "codes": [
+            "X1285"
+          ]
+        },
+        {
+          "event": "The tools and the flea hypothesis",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The showman’s unit passes its test",
+          "decision": "accepted",
+          "codes": [
+            "L140"
+          ]
+        },
+        {
+          "event": "Nine days left",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Thirty stations at work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Work continues while McGruder sleeps",
+          "decision": "accepted",
+          "codes": [
+            "F346.1"
+          ]
+        },
+        {
+          "event": "A rumor about the flea circus",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The last day’s supply",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Copying the plans",
+          "decision": "accepted",
+          "codes": [
+            "F346"
+          ]
+        },
+        {
+          "event": "Seven sizes of associates",
+          "decision": "accepted",
+          "codes": [
+            "F530"
+          ]
+        },
+        {
+          "event": "Introduced by a flea",
+          "decision": "accepted",
+          "codes": [
+            "B300"
+          ]
+        },
+        {
+          "event": "A dozen at the same price",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "The colonels imagine ruling the world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A different brand ends the covenant",
+          "decision": "accepted",
+          "codes": [
+            "F348"
+          ]
+        },
+        {
+          "event": "The colonels lose their advantage",
+          "decision": "accepted",
+          "codes": [
+            "L400"
+          ]
+        },
+        {
+          "event": "Workers inside the stations",
+          "decision": "accepted",
+          "codes": [
+            "K1950"
+          ]
+        },
+        {
+          "event": "Heat in the street",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The man under the car hood",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        }
+      ]
+    },
+    "milly": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "N610"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "J2214"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "J1291"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J2450"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "N334"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 17",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 18",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 19",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Scene 20",
+          "decision": "accepted",
+          "codes": [
+            "N271",
+            "K2150",
+            "N334"
+          ]
+        },
+        {
+          "event": "Scene 21",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "the-most-forgettable-story-in-the-world": {
+      "scenes": [
+        {
+          "event": "The forgotten author",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An open meeting on perfection",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Something forgotten",
+          "decision": "accepted",
+          "codes": [
+            "J2000"
+          ]
+        },
+        {
+          "event": "The machines debate the road",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The pit and the mountaintop",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Dissolution in a perfect world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "What were hills",
+          "decision": "accepted",
+          "codes": [
+            "J1730"
+          ]
+        },
+        {
+          "event": "Princes and frogs",
+          "decision": "accepted",
+          "codes": [
+            "D100",
+            "D300"
+          ]
+        },
+        {
+          "event": "A word for the end of a road",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The young man’s name and destination",
+          "decision": "accepted",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "The story humanity once knew",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
