@@ -1284,6 +1284,41 @@
       "source": "https://archive.org/details/orbit2100damo"
     },
     {
+      "id": "or-little-ducks-each-day",
+      "title": "Or Little Ducks Each Day",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/or-little-ducks-each-day-1973-1975",
+      "edition": "First published in Dystopian Visions, edited by Roger Elwood (Prentice-Hall, 1975). Collected in Iron Tears (Edgewood Press, 1992)."
+    },
+    {
+      "id": "other-kind-of-animal",
+      "title": "Other Kind of Animal",
+      "commentary": "https://www.arriveateasterwine.com/post/other-kind-of-animal-1960",
+      "edition": ""
+    },
+    {
+      "id": "the-other-side-of-the-moon",
+      "title": "The Other Side of the Moon",
+      "year": 1960,
+      "commentary": "https://www.arriveateasterwine.com/post/other-side-of-the-moon-1960",
+      "edition": "First published as “Other Side of the Moon” in The Husk (March 1960)."
+    },
+    {
+      "id": "pamponia",
+      "title": "Pamponia",
+      "year": 2019,
+      "commentary": "https://www.arriveateasterwine.com/post/pamponia-1958",
+      "edition": "First published in Russian translation by 2019 as Пампония, translated by M. A. Litvinova. The translation appears in Погребенное в периодике. Из архива писателя (Полдень XXII, June 2019) and Мелководье времени (Заря, issued in 2019)."
+    },
+    {
+      "id": "pani-planet",
+      "title": "Pani Planet",
+      "year": 1965,
+      "commentary": "https://www.arriveateasterwine.com/post/the-pani-planet-1963-1965",
+      "edition": "First published as “The Pani Planet” in Worlds of Tomorrow, vol. 2, no. 5 (January 1965).",
+      "source": "https://archive.org/details/Worlds_Of_Tomorrow_v02n05_1965-01_Gorgon776"
+    },
+    {
       "id": "polity-and-custom-of-the-camiroi",
       "title": "Polity and Custom of the Camiroi",
       "year": 1967,
@@ -17662,6 +17697,521 @@
       "code": "C920",
       "motif": "Death for breaking a taboo",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-01",
+      "story": "or-little-ducks-each-day",
+      "title": "Jim tells Cletus his death forecast stands",
+      "sequence": 1,
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-02",
+      "story": "or-little-ducks-each-day",
+      "title": "Jim foresees Angelo turning to crime",
+      "sequence": 2,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-03",
+      "story": "or-little-ducks-each-day",
+      "title": "Jim names a stranger and his employer",
+      "sequence": 3,
+      "code": "D1810",
+      "motif": "Magic knowledge",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "or-little-ducks-each-day-04",
+      "story": "or-little-ducks-each-day",
+      "title": "Godfrey questions Jim’s death forecast without speaking",
+      "sequence": 4,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M341.1",
+          "motif": "Prophecy: death at certain time",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "or-little-ducks-each-day-05",
+      "story": "or-little-ducks-each-day",
+      "title": "Teresa names the tavern in Jim’s thoughts",
+      "sequence": 5,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M340",
+          "motif": "Unfavorable prophecies",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "or-little-ducks-each-day-06",
+      "story": "or-little-ducks-each-day",
+      "title": "Jim turns Agnes’s Last Judgment argument against her",
+      "sequence": 6,
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-07",
+      "story": "or-little-ducks-each-day",
+      "title": "Jonah predicts Jim will die that night",
+      "sequence": 7,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1812",
+          "motif": "Magic power of prophecy",
+          "degree": "Analogue"
+        },
+        {
+          "code": "N130",
+          "motif": "A change of luck or fate",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "or-little-ducks-each-day-08",
+      "story": "or-little-ducks-each-day",
+      "title": "Jonah mimes removing Jim’s prophetic mantle",
+      "sequence": 8,
+      "code": "D1740",
+      "motif": "Loss of magic powers",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-09",
+      "story": "or-little-ducks-each-day",
+      "title": "George credits a clean mirror with confusing fate",
+      "sequence": 9,
+      "code": "K2371",
+      "motif": "Deceiving a higher power or fate",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "or-little-ducks-each-day-10",
+      "story": "or-little-ducks-each-day",
+      "title": "Jim mistakes the tavern’s shadows for dogs",
+      "sequence": 10,
+      "code": "J1790",
+      "motif": "An insubstantial image is mistaken for a real thing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-11",
+      "story": "or-little-ducks-each-day",
+      "title": "Buck splashes the diners with mock blood",
+      "sequence": 11,
+      "code": "K1875",
+      "motif": "Deception by sham blood",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "or-little-ducks-each-day-12",
+      "story": "or-little-ducks-each-day",
+      "title": "Three shadows suffer what the diners escape",
+      "sequence": 12,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "or-little-ducks-each-day-13",
+      "story": "or-little-ducks-each-day",
+      "title": "Godfrey stops Jim from enforcing his prediction",
+      "sequence": 13,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "or-little-ducks-each-day-14",
+      "story": "or-little-ducks-each-day",
+      "title": "George says the river weakened fate in Rhineland",
+      "sequence": 14,
+      "code": "N100",
+      "motif": "The nature of luck and fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "or-little-ducks-each-day-15",
+      "story": "or-little-ducks-each-day",
+      "title": "A board from a sacred grove mourns Jim",
+      "sequence": 15,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F970",
+          "motif": "Extraordinary behavior of trees and plants",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "or-little-ducks-each-day-16",
+      "story": "or-little-ducks-each-day",
+      "title": "Ducks greet Jim’s body as a new friend",
+      "sequence": 16,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "other-kind-of-animal-01",
+      "story": "other-kind-of-animal",
+      "title": "Joe asks Lizeta to tell him his name",
+      "sequence": 1,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-02",
+      "story": "other-kind-of-animal",
+      "title": "Joe finds his missing money in his shoe",
+      "sequence": 2,
+      "code": "N530",
+      "motif": "Discovery of treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "other-kind-of-animal-03",
+      "story": "other-kind-of-animal",
+      "title": "Dogs chase Joe when he tries to quiet a rooster",
+      "sequence": 3,
+      "code": "J2100",
+      "motif": "A remedy proves worse than the trouble it treats",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-04",
+      "story": "other-kind-of-animal",
+      "title": "Joe mistakes the animal in a painting for a lion",
+      "sequence": 4,
+      "code": "J1750",
+      "motif": "One animal is mistaken for another",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "other-kind-of-animal-05",
+      "story": "other-kind-of-animal",
+      "title": "Joe follows the man who is hunting him",
+      "sequence": 5,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-06",
+      "story": "other-kind-of-animal",
+      "title": "Lizeta offers to mail Joe the answers",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-07",
+      "story": "other-kind-of-animal",
+      "title": "Remembering Rosita brings back Joe’s own name",
+      "sequence": 7,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-08",
+      "story": "other-kind-of-animal",
+      "title": "Joe evades the man who threatened Rosita",
+      "sequence": 8,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-09",
+      "story": "other-kind-of-animal",
+      "title": "Rosita’s killer admits he tried to frame Joe",
+      "sequence": 9,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "other-kind-of-animal-10",
+      "story": "other-kind-of-animal",
+      "title": "Joe outlasts the man who killed Rosita",
+      "sequence": 10,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-01",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny rides past his own stop",
+      "sequence": 1,
+      "code": "W137",
+      "motif": "Curiosity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-02",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny inspects his house from the other side",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-03",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny jokes about going to sea",
+      "sequence": 3,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-04",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny promises to avoid the second club",
+      "sequence": 4,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-05",
+      "story": "the-other-side-of-the-moon",
+      "title": "The barmaid describes three afternoon dates",
+      "sequence": 5,
+      "code": "T400",
+      "motif": "Illicit sexual relations",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-06",
+      "story": "the-other-side-of-the-moon",
+      "title": "Sheila uses the bus to get home first",
+      "sequence": 6,
+      "code": "K1510",
+      "motif": "An unfaithful wife outwits her husband",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-other-side-of-the-moon-07",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny hears the barmaid name his wife",
+      "sequence": 7,
+      "code": "J10",
+      "motif": "Wisdom acquired from experience",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pamponia-01",
+      "story": "pamponia",
+      "title": "A girl leaves home and finds another household",
+      "sequence": 1,
+      "code": "L102",
+      "motif": "The unpromising heroine",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "L160",
+          "motif": "Success of the unpromising hero",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "pamponia-02",
+      "story": "pamponia",
+      "title": "The newcomer credits advice she ignored",
+      "sequence": 2,
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pamponia-03",
+      "story": "pamponia",
+      "title": "Changing signatures defeat Pamponia’s filing system",
+      "sequence": 3,
+      "code": "J2210",
+      "motif": "A faulty assumption leads to an absurd conclusion",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pamponia-04",
+      "story": "pamponia",
+      "title": "Harold borrows against money he invents",
+      "sequence": 4,
+      "code": "K200",
+      "motif": "Deception over payment of a debt",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pamponia-05",
+      "story": "pamponia",
+      "title": "Eustace gets his date to carry him",
+      "sequence": 5,
+      "code": "K170",
+      "motif": "Deception through a seemingly simple bargain",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pamponia-06",
+      "story": "pamponia",
+      "title": "Pamponia defends four disappointing suitors",
+      "sequence": 6,
+      "code": "J2233",
+      "motif": "Logically absurd defenses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pamponia-07",
+      "story": "pamponia",
+      "title": "A collision introduces the writer to the Newmans",
+      "sequence": 7,
+      "code": "N400",
+      "motif": "A lucky accident",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pamponia-08",
+      "story": "pamponia",
+      "title": "Pamponia returns her correspondent’s insult",
+      "sequence": 8,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-01",
+      "story": "pani-planet",
+      "title": "Ieska claims he cannot work as a mime",
+      "sequence": 1,
+      "code": "K1700",
+      "motif": "Deception by bluffing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pani-planet-02",
+      "story": "pani-planet",
+      "title": "The officers honor Raddle at the grave",
+      "sequence": 2,
+      "code": "V0",
+      "motif": "Religious services",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pani-planet-03",
+      "story": "pani-planet",
+      "title": "The guarded coffin is empty",
+      "sequence": 3,
+      "code": "K330",
+      "motif": "Deceiving the guardian or owner",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pani-planet-04",
+      "story": "pani-planet",
+      "title": "Reports of Raddle’s recovery reach camp",
+      "sequence": 4,
+      "code": "K1970",
+      "motif": "Sham miracles",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E1",
+          "motif": "A person comes to life",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "pani-planet-05",
+      "story": "pani-planet",
+      "title": "The apparent Raddle challenges his death certificate",
+      "sequence": 5,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-06",
+      "story": "pani-planet",
+      "title": "A Pani passes as the expedition’s commander",
+      "sequence": 6,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-07",
+      "story": "pani-planet",
+      "title": "Ieska says the tale has no season",
+      "sequence": 7,
+      "code": "C401",
+      "motif": "A prohibition on speaking at a particular time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-08",
+      "story": "pani-planet",
+      "title": "Zornig turns the Pani trap against them",
+      "sequence": 8,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-09",
+      "story": "pani-planet",
+      "title": "Stripping the impostor exposes the limits of his mimicry",
+      "sequence": 9,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-10",
+      "story": "pani-planet",
+      "title": "Zornig remembers the trade Ieska mentioned",
+      "sequence": 10,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pani-planet-11",
+      "story": "pani-planet",
+      "title": "Ieska asks about bookings for his exhibition",
+      "sequence": 11,
+      "code": "K580",
+      "motif": "A captive induces the captor to impose an illusory punishment",
+      "degree": "Analogue"
     },
     {
       "slug": "the-first-camiroi-hesitate",

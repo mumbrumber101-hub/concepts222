@@ -23382,6 +23382,570 @@
           "codes": []
         }
       ]
+    },
+    "or-little-ducks-each-day": {
+      "scenes": [
+        {
+          "event": "Cletus disputes the forecast",
+          "decision": "accepted",
+          "codes": [
+            "M341"
+          ]
+        },
+        {
+          "event": "Angelo’s turn to crime",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "A passerby’s name and trade",
+          "decision": "accepted",
+          "codes": [
+            "D1810"
+          ]
+        },
+        {
+          "event": "Godfrey’s unspoken challenge",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "A wink under the microscope",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The analyst’s rules of evidence",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Teresa supplies the destination",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "M340"
+          ]
+        },
+        {
+          "event": "Agnes invokes the Last Judgment",
+          "decision": "accepted",
+          "codes": [
+            "J1262"
+          ]
+        },
+        {
+          "event": "How the profession claims to read names",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The analysts exchange greetings",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jonah sets the night of Jim’s death",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "D1812"
+          ]
+        },
+        {
+          "event": "Jim asks whether judgment can wait",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Jonah mimes removing Jim’s prophetic mantle",
+          "decision": "accepted",
+          "codes": [
+            "D1740"
+          ]
+        },
+        {
+          "event": "George describes his mirror",
+          "decision": "accepted",
+          "codes": [
+            "K2371"
+          ]
+        },
+        {
+          "event": "Teresa reserves places for three",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The dogs that George removed",
+          "decision": "accepted",
+          "codes": [
+            "J1790"
+          ]
+        },
+        {
+          "event": "An offer to change employers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The diners judge Jim",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Buck’s red-sauce joke",
+          "decision": "accepted",
+          "codes": [
+            "K1875"
+          ]
+        },
+        {
+          "event": "What the shadows undergo",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Godfrey intervenes",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "The host explains Rhineland’s boundary",
+          "decision": "accepted",
+          "codes": [
+            "N100"
+          ]
+        },
+        {
+          "event": "Jim falls from the walkway",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "N130"
+          ]
+        },
+        {
+          "event": "The voice of a broken board",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F970"
+          ]
+        },
+        {
+          "event": "The ducks at daybreak",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        }
+      ]
+    },
+    "other-kind-of-animal": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "N530"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "J2100"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "J2010",
+            "J1750"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-other-side-of-the-moon": {
+      "scenes": [
+        {
+          "event": "The regulars on Johnny’s bus",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A passenger stays aboard at Scottsboro",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Johnny rides past his own stop",
+          "decision": "accepted",
+          "codes": [
+            "W137"
+          ]
+        },
+        {
+          "event": "Johnny inspects his house from the other side",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The neighbors report Johnny’s absence",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Johnny jokes about going to sea",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "Johnny promises to avoid the second club",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "Johnny lets another rider decide his stop",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Johnny follows the blonde passenger inside",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The barmaid describes three afternoon dates",
+          "decision": "accepted",
+          "codes": [
+            "T400"
+          ]
+        },
+        {
+          "event": "Sheila uses the bus to get home first",
+          "decision": "accepted",
+          "codes": [
+            "K1510"
+          ]
+        },
+        {
+          "event": "Johnny hears the barmaid name his wife",
+          "decision": "accepted",
+          "codes": [
+            "J10"
+          ]
+        },
+        {
+          "event": "The journey Johnny imagines",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "pamponia": {
+      "scenes": [
+        {
+          "event": "A schoolgirl asks for a job and lodgings",
+          "decision": "accepted",
+          "codes": [
+            "L102"
+          ]
+        },
+        {
+          "event": "The newcomer thanks Pamponia for the move",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "Four suitors fill the writer’s calendar",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Pamponia tries to identify her correspondent",
+          "decision": "accepted",
+          "codes": [
+            "J2210"
+          ]
+        },
+        {
+          "event": "Harold turns from one lender to the next",
+          "decision": "accepted",
+          "codes": [
+            "K200"
+          ]
+        },
+        {
+          "event": "Eustace crosses a puddle without getting wet",
+          "decision": "accepted",
+          "codes": [
+            "K170"
+          ]
+        },
+        {
+          "event": "Pamponia defends the men’s failings",
+          "decision": "accepted",
+          "codes": [
+            "J2233",
+            "J2210"
+          ]
+        },
+        {
+          "event": "The writer chooses Bertie",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Pamponia looks up an older pen name",
+          "decision": "accepted",
+          "codes": [
+            "J2210"
+          ]
+        },
+        {
+          "event": "A distressed writer asks for help",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Pamponia appeals to the public",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Nesbitt takes the writer home",
+          "decision": "accepted",
+          "codes": [
+            "N400",
+            "J21",
+            "L160"
+          ]
+        },
+        {
+          "event": "Schoenfelt asks for an introduction",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Pamponia replies to the invitation",
+          "decision": "accepted",
+          "codes": [
+            "J1350",
+            "J2210"
+          ]
+        }
+      ]
+    },
+    "pani-planet": {
+      "scenes": [
+        {
+          "event": "Ieska asks for the general’s body",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ieska claims he cannot work as a mime",
+          "decision": "accepted",
+          "codes": [
+            "K1700"
+          ]
+        },
+        {
+          "event": "Zornig remembers Raddle’s last moves",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ieska invokes a human zombie story",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The officers honor Raddle at the grave",
+          "decision": "accepted",
+          "codes": [
+            "V0"
+          ]
+        },
+        {
+          "event": "Zornig asks whether the Pani feel pain",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Pani photograph looks wrong",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The guarded coffin is empty",
+          "decision": "accepted",
+          "codes": [
+            "K330"
+          ]
+        },
+        {
+          "event": "Reports of Raddle’s recovery reach camp",
+          "decision": "accepted",
+          "codes": [
+            "K1970",
+            "E1"
+          ]
+        },
+        {
+          "event": "The apparent Raddle challenges his death certificate",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "A Pani passes as the expedition’s commander",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Two explanations for the earlier deaths",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The warning bell in Zornig’s head",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Zornig weighs Mobley’s and Fraker’s testimony",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ieska says the tale has no season",
+          "decision": "accepted",
+          "codes": [
+            "C401"
+          ]
+        },
+        {
+          "event": "Ieska admits the body decayed",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Zornig turns the Pani trap against them",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Stripping the impostor exposes the limits of his mimicry",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Zornig remembers the trade Ieska mentioned",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Ieska asks about bookings for his exhibition",
+          "decision": "accepted",
+          "codes": [
+            "K580"
+          ]
+        }
+      ]
     }
   }
 }
