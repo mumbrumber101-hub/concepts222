@@ -1446,6 +1446,43 @@
       "source": "https://archive.org/details/sim_playboy_1972-02_19_2"
     },
     {
+      "id": "red-headed-future",
+      "title": "Red-Headed Future",
+      "commentary": "https://www.arriveateasterwine.com/post/red-headed-future-1959",
+      "edition": ""
+    },
+    {
+      "id": "ride-a-tin-can",
+      "title": "Ride a Tin Can",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/ride-a-tin-can-1960-1970",
+      "edition": "First published in Worlds of If, vol. 20, no. 4 (April 1970).",
+      "source": "https://archive.org/details/1970-04_IF"
+    },
+    {
+      "id": "rivers-of-damascus",
+      "title": "Rivers of Damascus",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/rivers-of-damascus-1973-1974",
+      "edition": "First published in Galaxy, February 1974.",
+      "source": "https://archive.org/details/Galaxy_v34n05_1974-02"
+    },
+    {
+      "id": "the-rod-and-the-ring",
+      "title": "The Rod and the Ring",
+      "year": 2017,
+      "commentary": "https://www.arriveateasterwine.com/post/the-rod-and-the-ring-1980-2017",
+      "edition": "First published in Feast of Laughter: An Appreciation of R. A. Lafferty, volume 4, edited by Kevin Cheek (Ktistec Press, February 2017)."
+    },
+    {
+      "id": "royal-licorice",
+      "title": "Royal Licorice",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/royal-licorice-1973-1974",
+      "edition": "First published in Orbit 14, edited by Damon Knight (Harper & Row, 1974).",
+      "source": "https://archive.org/details/orbit1400knig"
+    },
+    {
       "id": "seven-day-terror",
       "title": "Seven-Day Terror",
       "year": 1962,
@@ -19907,6 +19944,577 @@
       "sequence": 6,
       "code": "F235.2",
       "motif": "Fairies are visible only at certain times",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "red-headed-future-01",
+      "story": "red-headed-future",
+      "title": "Junie turns a hiring promise into a marriage joke",
+      "sequence": 1,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "red-headed-future-02",
+      "story": "red-headed-future",
+      "title": "Didgeon defends office pilfering by invoking church doctrine",
+      "sequence": 2,
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1390",
+          "motif": "Retorts about theft",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "red-headed-future-03",
+      "story": "red-headed-future",
+      "title": "Hoadley tries to win a bid with misleading prices",
+      "sequence": 3,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "red-headed-future-04",
+      "story": "red-headed-future",
+      "title": "Jimmy forecasts more storms after King’s outburst",
+      "sequence": 4,
+      "code": "J1499.11*",
+      "motif": "Retorts about the weather",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "red-headed-future-05",
+      "story": "red-headed-future",
+      "title": "Junie answers Jimmy’s invitation with a mouse story",
+      "sequence": 5,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "red-headed-future-06",
+      "story": "red-headed-future",
+      "title": "Junie treats Jimmy’s romantic plans as misplaced paperwork",
+      "sequence": 6,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J1250",
+          "motif": "Clever verbal retorts",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "red-headed-future-07",
+      "story": "red-headed-future",
+      "title": "Jimmy tells King who wrote the letter he handed back",
+      "sequence": 7,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "red-headed-future-08",
+      "story": "red-headed-future",
+      "title": "Ravel hires Jimmy as an outsider to his old firm",
+      "sequence": 8,
+      "code": "J1161",
+      "motif": "A plea rests on the letter of the law",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N400",
+          "motif": "A lucky accident",
+          "degree": "Close parallel"
+        },
+        {
+          "code": "L160",
+          "motif": "Success of the unpromising hero",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ride-a-tin-can-shelni-den",
+      "story": "ride-a-tin-can",
+      "title": "Holly rhymes with the guard to enter the Shelni den",
+      "sequence": 1,
+      "code": "F370",
+      "motif": "Visit to fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-jug-flute-session",
+      "story": "ride-a-tin-can",
+      "title": "Holly and Vincent record an underground jug-flute performance",
+      "sequence": 2,
+      "code": "F262",
+      "motif": "Fairies make music",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-burial-tooth",
+      "story": "ride-a-tin-can",
+      "title": "A toothless Shelni searches in vain for a grave",
+      "sequence": 3,
+      "code": "E412.3",
+      "motif": "The dead cannot rest without proper funeral rites",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E415.4",
+          "motif": "The dead cannot rest until their debts are paid",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ride-a-tin-can-children-exchanged",
+      "story": "ride-a-tin-can",
+      "title": "A Sky Woman takes a Shelni child by mistake",
+      "sequence": 4,
+      "code": "F321.1",
+      "motif": "A fairy takes a child and leaves a substitute",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-sheltering-tree",
+      "story": "ride-a-tin-can",
+      "title": "A lost Shelni grows into the tree sheltering his kin",
+      "sequence": 5,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "A2600",
+          "motif": "The origin of plants",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ride-a-tin-can-planted-child",
+      "story": "ride-a-tin-can",
+      "title": "Holly recounts how a Shelni woman grows a child",
+      "sequence": 6,
+      "code": "T510",
+      "motif": "Miraculous conception",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-tine-music",
+      "story": "ride-a-tin-can",
+      "title": "Shelni musicians sound their wooden forks against tree roots",
+      "sequence": 7,
+      "code": "F262",
+      "motif": "Fairies make music",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-lost-wifes-voice",
+      "story": "ride-a-tin-can",
+      "title": "A Skokie searches a flutist for his missing wife",
+      "sequence": 8,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ride-a-tin-can-flutist-reassembled",
+      "story": "ride-a-tin-can",
+      "title": "A Skokie and a frog reassemble the flutist incorrectly",
+      "sequence": 9,
+      "code": "E33",
+      "motif": "Resuscitation with a missing member",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ride-a-tin-can-bell-wagon",
+      "story": "ride-a-tin-can",
+      "title": "The bell men lure the Shelni onto slaughter wagons",
+      "sequence": 10,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1427.1",
+          "motif": "A magic pipe compels someone to follow",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ride-a-tin-can-crying-woman",
+      "story": "ride-a-tin-can",
+      "title": "The Shelni sing of a woman who will protest",
+      "sequence": 11,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ride-a-tin-can-holly-on-wagon",
+      "story": "ride-a-tin-can",
+      "title": "A bell ringer says he mistook Holly for a Shelni",
+      "sequence": 12,
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M340",
+          "motif": "Unfavorable prophecies",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "rivers-of-damascus-01",
+      "story": "rivers-of-damascus",
+      "title": "Khalid trades on sympathy for his broken sword",
+      "sequence": 1,
+      "code": "K440",
+      "motif": "Other cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "rivers-of-damascus-02",
+      "story": "rivers-of-damascus",
+      "title": "Waterwitch brings the attackers’ swords into focus",
+      "sequence": 2,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rivers-of-damascus-03",
+      "story": "rivers-of-damascus",
+      "title": "The treasurer draws on bags that never empty",
+      "sequence": 3,
+      "code": "D1652.5",
+      "motif": "Inexhaustible vessel",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rivers-of-damascus-04",
+      "story": "rivers-of-damascus",
+      "title": "Waterwitch listens for signals from water and stone",
+      "sequence": 4,
+      "code": "D1922",
+      "motif": "Magic power of hearing",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1314.2.2",
+          "motif": "A divining rod locates underground water",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rivers-of-damascus-05",
+      "story": "rivers-of-damascus",
+      "title": "Abel makes fruit grow beside the alley",
+      "sequence": 5,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "rivers-of-damascus-06",
+      "story": "rivers-of-damascus",
+      "title": "Abel brings back the family from the burned house",
+      "sequence": 6,
+      "code": "E380",
+      "motif": "A ghost is summoned",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E531",
+          "motif": "Ghost-like buildings",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "rivers-of-damascus-07",
+      "story": "rivers-of-damascus",
+      "title": "Abel’s father dismisses the ghost household",
+      "sequence": 7,
+      "code": "E443",
+      "motif": "A ghost is exorcised and laid",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rivers-of-damascus-08",
+      "story": "rivers-of-damascus",
+      "title": "Khalid confronts the makers of his film",
+      "sequence": 8,
+      "code": "E380",
+      "motif": "A ghost is summoned",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rivers-of-damascus-09",
+      "story": "rivers-of-damascus",
+      "title": "Khalid extends his life beyond Roy’s coil",
+      "sequence": 9,
+      "code": "E765.3",
+      "motif": "A person’s life is bound to an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rivers-of-damascus-10",
+      "story": "rivers-of-damascus",
+      "title": "The researchers change how viewers see the broadcast",
+      "sequence": 10,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-01",
+      "story": "the-rod-and-the-ring",
+      "title": "Thirteen testers dine despite the bad omen",
+      "sequence": 1,
+      "code": "D1273.1.6.1*",
+      "motif": "Thirteen at dinner foretells the death of one diner",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-02",
+      "story": "the-rod-and-the-ring",
+      "title": "Apollonia changes the eye color in her role",
+      "sequence": 2,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-03",
+      "story": "the-rod-and-the-ring",
+      "title": "The game urges its players to destroy their world",
+      "sequence": 3,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-04",
+      "story": "the-rod-and-the-ring",
+      "title": "The broken scepter heralds a fragmenting Earth",
+      "sequence": 4,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-05",
+      "story": "the-rod-and-the-ring",
+      "title": "Fantome-Glaive shields himself with his moving sword",
+      "sequence": 5,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-06",
+      "story": "the-rod-and-the-ring",
+      "title": "The ring suspends an arrow during the duel",
+      "sequence": 6,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1520",
+          "motif": "A magic object affords miraculous transportation",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-rod-and-the-ring-07",
+      "story": "the-rod-and-the-ring",
+      "title": "The players hear one another across airless space",
+      "sequence": 7,
+      "code": "D1921",
+      "motif": "A voice carries by magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rod-and-the-ring-08",
+      "story": "the-rod-and-the-ring",
+      "title": "The eleven kill Bagley for preventing unanimity",
+      "sequence": 8,
+      "code": "Q582",
+      "motif": "A fitting death as punishment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "royal-licorice-01",
+      "story": "royal-licorice",
+      "title": "Black Red gallops back into colthood",
+      "sequence": 1,
+      "code": "D1338.1",
+      "motif": "A magic drink restores youth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-02",
+      "story": "royal-licorice",
+      "title": "Slocum remembers the giants who hit his pitches",
+      "sequence": 2,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "royal-licorice-03",
+      "story": "royal-licorice",
+      "title": "Slocum tests his restored arm on fence posts",
+      "sequence": 3,
+      "code": "D1338.1",
+      "motif": "A magic drink restores youth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-04",
+      "story": "royal-licorice",
+      "title": "Flambeau buys youth for herself and her car",
+      "sequence": 4,
+      "code": "D1338.1",
+      "motif": "A magic drink restores youth",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1338",
+          "motif": "A magic object restores youth",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "royal-licorice-05",
+      "story": "royal-licorice",
+      "title": "Johnson drinks until his campaign voice returns",
+      "sequence": 5,
+      "code": "D1338.1",
+      "motif": "A magic drink restores youth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-06",
+      "story": "royal-licorice",
+      "title": "Black Red races as his own son",
+      "sequence": 6,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1900",
+          "motif": "Impostures",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "royal-licorice-07",
+      "story": "royal-licorice",
+      "title": "Slocum tries out as his own grandson",
+      "sequence": 7,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-08",
+      "story": "royal-licorice",
+      "title": "Six baseballs clear the stands and return",
+      "sequence": 8,
+      "code": "X943(db)",
+      "motif": "A man throws a baseball a quarter of a mile",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "royal-licorice-09",
+      "story": "royal-licorice",
+      "title": "Johnson campaigns as his own great-nephew",
+      "sequence": 9,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-10",
+      "story": "royal-licorice",
+      "title": "Red Licorice interrupts the customers in human speech",
+      "sequence": 10,
+      "code": "B211.1.3",
+      "motif": "A speaking horse",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1300",
+          "motif": "A magic object gives extraordinary wisdom",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "royal-licorice-11",
+      "story": "royal-licorice",
+      "title": "Dusie thanks the peddler for the last jug",
+      "sequence": 11,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "royal-licorice-12",
+      "story": "royal-licorice",
+      "title": "The shield turns back stones and bullets",
+      "sequence": 12,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "royal-licorice-13",
+      "story": "royal-licorice",
+      "title": "The medicine wagon and Peegosh answer the angry colt",
+      "sequence": 13,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B211.1.3",
+          "motif": "A speaking horse",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "royal-licorice-14",
+      "story": "royal-licorice",
+      "title": "The peddler’s feet hover with wagon and horse",
+      "sequence": 14,
+      "code": "D2135.0.1",
+      "motif": "Levitation",
       "degree": "Analogue"
     },
     {
