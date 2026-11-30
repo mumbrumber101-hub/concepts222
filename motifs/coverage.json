@@ -9256,6 +9256,591 @@
           ]
         }
       ]
+    },
+    "euremas-dam": {
+      "scenes": [
+        {
+          "event": "Albert’s early difficulties",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A natural history of right and left",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The schoolroom devices",
+          "decision": "accepted",
+          "codes": [
+            "X1011(bc)"
+          ]
+        },
+        {
+          "event": "A machine without fear",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "Advice about Little Danny",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "J21"
+          ]
+        },
+        {
+          "event": "Alice chooses Little Danny",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "Albert’s investments",
+          "decision": "accepted",
+          "codes": [
+            "D1601"
+          ]
+        },
+        {
+          "event": "The inventors before Albert",
+          "decision": "accepted",
+          "codes": [
+            "X1011(a)",
+            "X1011(bb)"
+          ]
+        },
+        {
+          "event": "The air around Albert’s house",
+          "decision": "accepted",
+          "codes": [
+            "X1025"
+          ]
+        },
+        {
+          "event": "The terror in the neighborhood",
+          "decision": "open",
+          "codes": [
+            "V295.3*"
+          ]
+        },
+        {
+          "event": "Machines in office",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Poor Charles and his creation",
+          "decision": "accepted",
+          "codes": [
+            "X1011"
+          ]
+        },
+        {
+          "event": "Hunchy and the proposed election",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "The trophy and the unused speech",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first implement",
+          "decision": "accepted",
+          "codes": [
+            "X1011(a)"
+          ]
+        },
+        {
+          "event": "Cesare orders a census",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The clock and the proverbs",
+          "decision": "accepted",
+          "codes": [
+            "H508",
+            "J2259*(p)",
+            "J2470"
+          ]
+        },
+        {
+          "event": "The mother of invention",
+          "decision": "accepted",
+          "codes": [
+            "H508"
+          ]
+        },
+        {
+          "event": "The machine for having fun",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "The turn at the hideout",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "ewe-lamb": {
+      "scenes": [
+        {
+          "event": "The last sale at the wheel",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The cordon around the booth",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Brisco’s two examinations",
+          "decision": "accepted",
+          "codes": [
+            "H210"
+          ]
+        },
+        {
+          "event": "The other ticket buyers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Harroway and the starting lever",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Beth counts the steps",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Marion at the station",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A betting number or a Bible verse",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Olds and Ori describe the women",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Three neighboring booths",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "The pistol at Salt Water Sam’s",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Marion on the swivel stool",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Chester remembers another seller",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The captain’s Bible",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Ori as the one lamb",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "Chester names Beth",
+          "decision": "accepted",
+          "codes": [
+            "K1900",
+            "W181"
+          ]
+        },
+        {
+          "event": "The two women at the window",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The officer’s errand",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        }
+      ]
+    },
+    "faith-sufficient": {
+      "scenes": [
+        {
+          "event": "Prophets in the epigraph",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The pecan game",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "Gus and the laboratory mouse",
+          "decision": "accepted",
+          "codes": [
+            "D2161"
+          ]
+        },
+        {
+          "event": "Mus moves the nut",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The catcher falls first",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Salt’s public challenge",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The withered hand",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "The failed resurrection",
+          "decision": "accepted",
+          "codes": [
+            "K1860",
+            "K1970"
+          ]
+        },
+        {
+          "event": "Salt meets Mary at the bar",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "The proposed demonstration",
+          "decision": "accepted",
+          "codes": [
+            "H1020"
+          ]
+        },
+        {
+          "event": "The leaders on the slope",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "Before the first trial",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first ascent",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.2",
+            "H1020"
+          ]
+        },
+        {
+          "event": "Mary at the healing service",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "Dolphus’s telegram",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The missed repeat",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The private trial",
+          "decision": "accepted",
+          "codes": [
+            "N81",
+            "B300",
+            "D2135.0.2"
+          ]
+        },
+        {
+          "event": "A request for a cure",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "fall-of-pebble-stones": {
+      "scenes": [
+        {
+          "event": "Morning at the nineteenth-floor window",
+          "decision": "rejected",
+          "codes": [
+            "F473.1(a)"
+          ]
+        },
+        {
+          "event": "Etta Mae’s three explanations",
+          "decision": "open",
+          "codes": [
+            "A970"
+          ]
+        },
+        {
+          "event": "The milk on the eighteenth floor",
+          "decision": "accepted",
+          "codes": [
+            "F381.14*"
+          ]
+        },
+        {
+          "event": "Two questions for the book",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Two textbook answers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Seven houses after rain",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "A rescue party outside the apartment",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first night on watch",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "Cow-Path’s pitching lesson",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Thunder and its sound",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Susie answers the question about pebbles",
+          "decision": "accepted",
+          "codes": [
+            "V230",
+            "F480",
+            "J120"
+          ]
+        },
+        {
+          "event": "The two versions at the Wastrel’s Club",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sorel posts the manuscript",
+          "decision": "accepted",
+          "codes": [
+            "J120"
+          ]
+        },
+        {
+          "event": "Two men at the window",
+          "decision": "accepted",
+          "codes": [
+            "D1652.5",
+            "F960"
+          ]
+        }
+      ]
+    },
+    "fish-hooks-of-hesebon": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "D1242.1"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "D1242.1"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "G303.21.1"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "E421.1.0.3*"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "rejected",
+          "codes": [
+            "F420"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "E1"
+          ]
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "F473",
+            "F401.3"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "accepted",
+          "codes": [
+            "F440"
+          ]
+        }
+      ]
     }
   }
 }
