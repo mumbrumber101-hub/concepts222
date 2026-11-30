@@ -7,7 +7,8 @@ const families = {A:"Mythological motifs",B:"Animals",C:"Tabu",D:"Magic",E:"The 
 const collator = new Intl.Collator("en",{numeric:true,sensitivity:"base"});
 const hashFor = (kind, id) => "#" + kind + "/" + encodeURIComponent(id);
 const compareSet = new Set();
-let stories = [], occurrences = [], work, byId, motifs = new Map(), words = new Map(), mode = "story", activeStory, activeMotif;
+const defaultMode = "motif";
+let stories = [], occurrences = [], work, byId, motifs = new Map(), words = new Map(), mode = defaultMode, activeStory, activeMotif;
 
 function readRoute() {
   const match = location.hash.match(/^#(story|motif|occurrence)\/(.+)$/);
@@ -76,7 +77,7 @@ function render(highlight="") {
 let retainFilter = false;
 function follow(scroll=false) {
   const route=readRoute();
-  if(!route){mode="story";render();return;}
+  if(!route){mode=defaultMode;render();return;}
   if (!retainFilter) el("search").value="";
   retainFilter=false;
   const o=route.kind==="occurrence" ? byId.get(route.id) : null;
