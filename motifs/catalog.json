@@ -1739,6 +1739,20 @@
       "edition": ""
     },
     {
+      "id": "three-men-in-the-morning",
+      "title": "Three Men in the Morning",
+      "commentary": "https://www.arriveateasterwine.com/post/three-men-in-the-morning-1962",
+      "edition": ""
+    },
+    {
+      "id": "three-shadows-of-the-wolf",
+      "title": "Three Shadows of the Wolf",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/loup-garou-1960-and-three-shadows-of-the-wolf-1974-1975",
+      "edition": "First published in The Magazine of Fantasy and Science Fiction 48, no. 3 (March 1975).",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v048n03_1975-03"
+    },
+    {
       "id": "through-other-eyes",
       "title": "Through Other Eyes",
       "year": 1960,
@@ -1753,6 +1767,13 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy 25, no. 3 (February 1967)."
     },
     {
+      "id": "tongues-of-the-matagorda",
+      "title": "Tongues of the Matagorda",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/tales-of-the-matagorda-1979-1982",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
       "id": "the-transcendent-tigers",
       "title": "The Transcendent Tigers",
       "year": 1964,
@@ -1761,11 +1782,62 @@
       "source": "https://archive.org/details/Worlds_of_Tomorrow_v01n06_1964-02_LennyS-EXciter"
     },
     {
+      "id": "try-to-remember",
+      "title": "Try To Remember",
+      "year": 1960,
+      "commentary": "https://www.arriveateasterwine.com/post/try-to-remember-1959-1960",
+      "edition": "First published in Collage 1, no. 2 (December 1960–January 1961). Reprinted in Chrysalis 6, edited by Roy Torgeson (Zebra Books, 1980).",
+      "source": "https://archive.org/details/chrysalis60000royt"
+    },
+    {
+      "id": "two-for-four-ninety-nine",
+      "title": "Two for Four Ninety-Nine",
+      "commentary": "https://www.arriveateasterwine.com/post/two-for-four-ninety-nine-1975-1984",
+      "edition": ""
+    },
+    {
+      "id": "the-two-headed-lion-of-cris-benedetti",
+      "title": "The Two-Headed Lion of Cris Benedetti",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973",
+      "edition": "First published as part of “Four Sides of Infinity” in The New Mind, edited by Roger Elwood (Macmillan, 1973). Collected in Through Elegant Eyes (Corroboree Press, 1983).",
+      "source": "https://archive.org/details/newmind0000unse"
+    },
+    {
       "id": "the-ugly-sea",
       "title": "The Ugly Sea",
       "year": 1961,
       "commentary": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961",
       "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in The Literary Review 5, no. 1 (autumn 1961)."
+    },
+    {
+      "id": "the-ultimate-creature",
+      "title": "The Ultimate Creature",
+      "year": 1967,
+      "commentary": "https://www.arriveateasterwine.com/post/teresa-1961-and-the-ultimate-creature-1966-1967",
+      "edition": "First published in Magazine of Horror 3, no. 6 (November 1967). The text in Does Anyone Else Have Something Further to Add? (Charles Scribner’s Sons, 1974) adds details of Teresa’s regained beauty.",
+      "source": "https://archive.org/details/MagazineOfHorror18V03n06196711"
+    },
+    {
+      "id": "the-ungodly-mice-of-doctor-drakos",
+      "title": "The Ungodly Mice of Doctor Drakos",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973",
+      "edition": "First published as part of “Four Sides of Infinity” in The New Mind, edited by Roger Elwood (Macmillan, 1973). Collected in Through Elegant Eyes (Corroboree Press, 1983).",
+      "source": "https://archive.org/details/newmind0000unse"
+    },
+    {
+      "id": "unique-adventure-gone",
+      "title": "Unique Adventure Gone",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/unique-adventure-gone-1979-1983",
+      "edition": "First published in Snake in His Bosom and Other Stories, Drumm Booklet no. 13 (Chris Drumm, November 1983)."
+    },
+    {
+      "id": "the-vanquished",
+      "title": "The Vanquished",
+      "commentary": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril",
+      "edition": ""
     },
     {
       "id": "whats-the-name-of-that-town",
@@ -23826,6 +23898,168 @@
       "degree": "Broad heading"
     },
     {
+      "slug": "three-men-in-the-morning-01",
+      "story": "three-men-in-the-morning",
+      "title": "Rosa charges the men for her silence",
+      "sequence": 1,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "three-men-in-the-morning-02",
+      "story": "three-men-in-the-morning",
+      "title": "Rosa asks money for a future child",
+      "sequence": 2,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "three-men-in-the-morning-03",
+      "story": "three-men-in-the-morning",
+      "title": "Rosa gives Bishop three identifying signs",
+      "sequence": 3,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "three-men-in-the-morning-04",
+      "story": "three-men-in-the-morning",
+      "title": "The returning water brings Rosa within reach",
+      "sequence": 4,
+      "code": "N400",
+      "motif": "A lucky accident",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "three-men-in-the-morning-05",
+      "story": "three-men-in-the-morning",
+      "title": "Bishop expects the guilty man to survive",
+      "sequence": 5,
+      "code": "N100",
+      "motif": "The nature of luck and fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "little-harry-takes-pidgeon-to-the-road",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Little Harry leads Pidgeon over the rocks",
+      "sequence": 1,
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ribaul-makes-wolf-and-human-tracks-meet",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Ribaul makes wolf and human tracks meet",
+      "sequence": 2,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jules-answers-the-question-about-his-mutton",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Jules accounts for the mutton on his table",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "corbey-describes-a-werewolfs-ankles-and-tail",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Corbey describes the making of a wolf",
+      "sequence": 4,
+      "code": "D113.1.1",
+      "motif": "A man periodically takes wolf form",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-men-at-the-store-look-for-a-tail",
+      "story": "three-shadows-of-the-wolf",
+      "title": "The men at the store look for a tail",
+      "sequence": 5,
+      "code": "H210",
+      "motif": "Test of guilt or innocence",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "madelon-tells-how-a-paw-became-a-hand",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Madelon reports a paw turning into a hand",
+      "sequence": 6,
+      "code": "D300",
+      "motif": "An animal changes into a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "clela-shows-the-marks-of-the-dream-wolf",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Clela shows Pidgeon the bites from her dream",
+      "sequence": 7,
+      "code": "F1068.2",
+      "motif": "A wound received in a dream",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pidgeon-stakes-the-wolf-after-it-is-shot",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Pidgeon stakes the dead wolf",
+      "sequence": 8,
+      "code": "E442",
+      "motif": "A stake driven into a grave lays a ghost",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jules-seems-to-have-received-the-wolfs-wounds",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Jules appears to have received the wolf’s wounds",
+      "sequence": 9,
+      "code": "D2061.2.2",
+      "motif": "Killing a person by injuring an animal or object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "madelon-names-the-sheriff-as-juless-killer",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Madelon accuses the sheriff of killing Jules",
+      "sequence": 10,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ribaul-gives-the-tame-wolf-juless-blaze",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Ribaul gives the tame wolf Jules’s white blaze",
+      "sequence": 11,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ragley-explains-the-wounds-on-clela",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Ragley explains Clela’s wounds",
+      "sequence": 12,
+      "code": "F473.3(f)",
+      "motif": "A spirit pinches a person it dislikes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "juless-three-brothers-change-beside-the-sheriff",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Jules’s brothers change beside the sheriff",
+      "sequence": 13,
+      "code": "D113.1.1",
+      "motif": "A man periodically takes wolf form",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "cogsworth-sees-mr-dottle-through-smirnovs-eyes",
       "story": "through-other-eyes",
       "title": "Cogsworth sees Mr. Dottle through Smirnov’s eyes",
@@ -23869,6 +24103,132 @@
       "degree": "Analogue"
     },
     {
+      "slug": "tongues-of-the-matagorda-the-captors-cut-tongues-for-speaking-spanish",
+      "story": "tongues-of-the-matagorda",
+      "title": "The captors cut tongues for speaking Spanish",
+      "sequence": 1,
+      "code": "C900",
+      "motif": "Punishment for breaking a taboo",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-eight-jinn-promise-gifts-to-the-young-prince",
+      "story": "tongues-of-the-matagorda",
+      "title": "Eight jinn promise gifts to the young prince",
+      "sequence": 2,
+      "code": "F340",
+      "motif": "Gifts from fairies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-esteban-trades-bodies-with-his-opponent",
+      "story": "tongues-of-the-matagorda",
+      "title": "Esteban trades bodies with his opponent",
+      "sequence": 3,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-a-drink-makes-esteban-a-boy-again",
+      "story": "tongues-of-the-matagorda",
+      "title": "A drink makes Esteban a boy again",
+      "sequence": 4,
+      "code": "D1338.1.1",
+      "motif": "Fountain of youth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-jube-rolls-a-number-glaukos-cannot-match",
+      "story": "tongues-of-the-matagorda",
+      "title": "Jube rolls a number Glaukos cannot match",
+      "sequence": 5,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-glaukos-marries-the-devils-sister",
+      "story": "tongues-of-the-matagorda",
+      "title": "Glaukos marries the devil’s sister",
+      "sequence": 6,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-dorantes-pays-the-dragon-in-florentine-gold",
+      "story": "tongues-of-the-matagorda",
+      "title": "Dorantes pays the dragon in Florentine gold",
+      "sequence": 7,
+      "code": "B11.6.2",
+      "motif": "A dragon guards treasure",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-esteban-misses-ninety-nine-days-in-florence",
+      "story": "tongues-of-the-matagorda",
+      "title": "Esteban misses ninety-nine days in Florence",
+      "sequence": 8,
+      "code": "D2011",
+      "motif": "Years thought days",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-melas-changes-between-wolf-and-mountain-lion",
+      "story": "tongues-of-the-matagorda",
+      "title": "Melas changes between wolf and mountain lion",
+      "sequence": 9,
+      "code": "D113.1",
+      "motif": "A man takes the form of a wolf",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-the-young-people-run-as-deer",
+      "story": "tongues-of-the-matagorda",
+      "title": "The young people run as deer",
+      "sequence": 10,
+      "code": "D110",
+      "motif": "A person changes into a wild mammal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits",
+      "story": "tongues-of-the-matagorda",
+      "title": "Melas uncovers his children in the deer pits",
+      "sequence": 11,
+      "code": "D300",
+      "motif": "An animal changes into a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-five-men-turn-the-cloud-toward-the-bay",
+      "story": "tongues-of-the-matagorda",
+      "title": "Five men turn the cloud toward the bay",
+      "sequence": 12,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-melas-reads-the-gulls-as-good-luck",
+      "story": "tongues-of-the-matagorda",
+      "title": "Melas reads the gulls as good luck",
+      "sequence": 13,
+      "code": "B147",
+      "motif": "Animals furnish omens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "tongues-of-the-matagorda-the-armadillos-salute-the-men-who-helped-them",
+      "story": "tongues-of-the-matagorda",
+      "title": "The armadillos salute the men who helped them",
+      "sequence": 14,
+      "code": "B390",
+      "motif": "Animals grateful for other kind acts",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "carnadines-needle",
       "story": "the-transcendent-tigers",
       "title": "Carnadine puts a needle through New Orleans",
@@ -23883,6 +24243,186 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "try-to-remember-cromwell-takes-dillers-notebook-as-his-own",
+      "story": "try-to-remember",
+      "title": "Cromwell takes Diller’s notebook as his own",
+      "sequence": 1,
+      "code": "J2013",
+      "motif": "Man made to believe that he is someone else",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "try-to-remember-a-colleague-asks-for-evidence-about-emily",
+      "story": "try-to-remember",
+      "title": "A colleague asks for evidence about Emily",
+      "sequence": 2,
+      "code": "X370",
+      "motif": "Jokes on scholars",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "try-to-remember-cromwell-lectures-on-dillers-subject",
+      "story": "try-to-remember",
+      "title": "Cromwell lectures on Diller’s subject",
+      "sequence": 3,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "try-to-remember-neither-pocket-identifies-the-missing-drink-counter",
+      "story": "try-to-remember",
+      "title": "Neither pocket identifies the missing drink-counter",
+      "sequence": 4,
+      "code": "J2020",
+      "motif": "Inability to find one’s own bodily members",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "try-to-remember-cromwell-goes-home-and-kisses-emily",
+      "story": "try-to-remember",
+      "title": "Cromwell goes home and kisses Emily",
+      "sequence": 5,
+      "code": "J1485",
+      "motif": "A kiss turns on mistaken identity",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "try-to-remember-the-real-diller-comes-in",
+      "story": "try-to-remember",
+      "title": "The real Diller comes in",
+      "sequence": 6,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-01",
+      "story": "two-for-four-ninety-nine",
+      "title": "Gravel supplants the amethysts",
+      "sequence": 1,
+      "code": "K476",
+      "motif": "A cheat substitutes worthless goods for valuable ones",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-02",
+      "story": "two-for-four-ninety-nine",
+      "title": "Dusty diverts Artless at the window",
+      "sequence": 2,
+      "code": "K341",
+      "motif": "Goods are stolen while the owner’s attention is elsewhere",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-03",
+      "story": "two-for-four-ninety-nine",
+      "title": "Selene points the police toward the sleeping Alice",
+      "sequence": 3,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-04",
+      "story": "two-for-four-ninety-nine",
+      "title": "Mary survives the death of Violet Lonsdale",
+      "sequence": 4,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-05",
+      "story": "two-for-four-ninety-nine",
+      "title": "Mary supplies the detectives with questions",
+      "sequence": 5,
+      "code": "E363",
+      "motif": "A ghost returns to help the living",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-06",
+      "story": "two-for-four-ninety-nine",
+      "title": "Austro finds the chimney soot on Rusty",
+      "sequence": 6,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-07",
+      "story": "two-for-four-ninety-nine",
+      "title": "Rusty retains a detective with a ruby",
+      "sequence": 7,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "two-for-four-ninety-nine-08",
+      "story": "two-for-four-ninety-nine",
+      "title": "Rattigan jails the grackle with the detectives",
+      "sequence": 8,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "cris-builds-a-reputation-for-goldbeater",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Cris builds a reputation for Goldbeater",
+      "sequence": 1,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "barnaby-defends-the-condition-of-his-house",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Barnaby defends the condition of his house",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "goldbeater-answers-cris-about-who-made-him",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Goldbeater answers Cris about who made him",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-second-goldbeater-digs-up-his-fare",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "The second Goldbeater digs up his fare",
+      "sequence": 4,
+      "code": "N511.1.8",
+      "motif": "Treasure buried in a chest, cask, kettle or cannon barrel",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "clement-t-takes-austro-s-face-for-irish",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Clement T. takes Austro’s face for Irish",
+      "sequence": 5,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "cris-steps-between-the-cousins-and-gets-a-beating",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Cris steps between the cousins and gets a beating",
+      "sequence": 6,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
     },
     {
       "slug": "bonny-predicts-polycarps-death",
@@ -23900,6 +24440,330 @@
       "sequence": 2,
       "code": "B211",
       "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "fish-tailed-women-on-the-galaxy-maps",
+      "story": "the-ultimate-creature",
+      "title": "Fish-tailed women appear on old star charts",
+      "sequence": 1,
+      "code": "B81",
+      "motif": "Mermaid",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "floating-justice-promises-the-weakest-a-treasure",
+      "story": "the-ultimate-creature",
+      "title": "Floating Justice promises the weakest man a treasure",
+      "sequence": 2,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "peter-reaches-grolls-planet",
+      "story": "the-ultimate-creature",
+      "title": "Peter reaches his worst sales territory",
+      "sequence": 3,
+      "code": "L100",
+      "motif": "The unpromising hero",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "teresa-rolls-peters-cigar-again",
+      "story": "the-ultimate-creature",
+      "title": "Teresa uses her three-curved tongue to roll the cigar",
+      "sequence": 4,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "peter-hears-the-net-drawn-in",
+      "story": "the-ultimate-creature",
+      "title": "Peter hears the fisherman’s net drawn in",
+      "sequence": 5,
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-host-takes-back-his-only-fork",
+      "story": "the-ultimate-creature",
+      "title": "The host takes Peter’s fork for another customer",
+      "sequence": 6,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "peter-marries-the-fishermans-daughter",
+      "story": "the-ultimate-creature",
+      "title": "Peter marries the fisherman’s daughter on Groll’s Planet",
+      "sequence": 7,
+      "code": "B81.2",
+      "motif": "A mermaid marries a man",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "peter-and-teresa-prosper-after-marriage",
+      "story": "the-ultimate-creature",
+      "title": "Peter and Teresa prosper after their marriage",
+      "sequence": 8,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-children-live-on-land-and-in-the-ocean",
+      "story": "the-ultimate-creature",
+      "title": "The children play on the rocks and in the sea",
+      "sequence": 9,
+      "code": "T550",
+      "motif": "Extraordinary or monstrous births",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "peter-prepares-four-of-his-children-for-the-pan",
+      "story": "the-ultimate-creature",
+      "title": "Peter prepares four of his fish children for dinner",
+      "sequence": 10,
+      "code": "G61",
+      "motif": "A relative’s flesh is eaten unwittingly",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "drakos-presents-his-made-mice",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Drakos presents the mice he has made",
+      "sequence": 1,
+      "code": "A1700",
+      "motif": "Creation of animals",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-pocket-mouse-answers-in-harrys-voice",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "A mouse answers in Harry’s voice",
+      "sequence": 2,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "austro-draws-the-coming-storm",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Austro draws lightning before the storm",
+      "sequence": 3,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "loretta-reports-what-house-mice-do",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Loretta complains of mice gnawing her stuffing",
+      "sequence": 4,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mary-mondo-finds-the-mice-spooky",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Mary Mondo finds the mice too spooky",
+      "sequence": 5,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "drakos-recoils-at-the-destruction-of-a-mouse",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Drakos reels when Austro’s mouse disappears",
+      "sequence": 6,
+      "code": "G275.12",
+      "motif": "Injury to an animal also injures a witch in its form",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-mouse-knocks-like-loretta",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "A mouse copies Loretta’s spirit knocks",
+      "sequence": 7,
+      "code": "E402.1.5",
+      "motif": "An invisible ghost makes a rapping or knocking noise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "harrys-blow-to-the-mouse-hurts-drakos",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Harry crushes a mouse and Drakos groans",
+      "sequence": 8,
+      "code": "D2063.1.1",
+      "motif": "Torment through sympathetic magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "lightning-balls-devour-the-glowing-mice",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Balls of lightning devour the glowing mice",
+      "sequence": 9,
+      "code": "F491.6(b)",
+      "motif": "A will-o’-the-wisp attacks a light other than its own",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "barnaby-names-the-life-in-the-mice",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "Barnaby identifies the life in the mice",
+      "sequence": 10,
+      "code": "E730",
+      "motif": "The soul takes animal form",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-last-lightning-licks-marys-hands",
+      "story": "the-ungodly-mice-of-doctor-drakos",
+      "title": "The last lightning licks Mary Mondo’s hands",
+      "sequence": 11,
+      "code": "G225",
+      "motif": "A witch has a familiar spirit",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-forbidden-phrase",
+      "story": "unique-adventure-gone",
+      "title": "An alarm sounds when Dominic admits divided thoughts",
+      "sequence": 1,
+      "code": "C400",
+      "motif": "A prohibition on speaking",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "unique-adventure-gone-sleeping-designer",
+      "story": "unique-adventure-gone",
+      "title": "Albert says a sleeping designer can plan a skyscraper",
+      "sequence": 2,
+      "code": "D1810.8.4",
+      "motif": "A solution to a problem is discovered in a dream",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-second-thoughts",
+      "story": "unique-adventure-gone",
+      "title": "The guards locate Albert by his buzzer",
+      "sequence": 3,
+      "code": "C400",
+      "motif": "A prohibition on speaking",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "unique-adventure-gone-computer-combo",
+      "story": "unique-adventure-gone",
+      "title": "Three computers sing to other computers",
+      "sequence": 4,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-split-people",
+      "story": "unique-adventure-gone",
+      "title": "Jim dreams of people with only one side",
+      "sequence": 5,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "unique-adventure-gone-swift-builders",
+      "story": "unique-adventure-gone",
+      "title": "Singletree credits the builders of two one-horned monuments",
+      "sequence": 6,
+      "code": "F531.6.6.5",
+      "motif": "A giant and his wife build a road with extraordinary speed",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-blank-eyes",
+      "story": "unique-adventure-gone",
+      "title": "Singletree loses the pupils of his eyes",
+      "sequence": 7,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-jim-forgets",
+      "story": "unique-adventure-gone",
+      "title": "Jim loses the words for his own farewell",
+      "sequence": 8,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "unique-adventure-gone-conscious-pieces",
+      "story": "unique-adventure-gone",
+      "title": "Jonquil remains conscious in the pieces the dogs tear apart",
+      "sequence": 9,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-vanquished-01",
+      "story": "the-vanquished",
+      "title": "Clarence asks his parents which side the vanquished were on",
+      "sequence": 1,
+      "code": "J1730",
+      "motif": "Absurd ignorance",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-vanquished-02",
+      "story": "the-vanquished",
+      "title": "Clarissa makes her father’s departure prove her definition",
+      "sequence": 2,
+      "code": "J2259*(p)",
+      "motif": "A fool acts on a pun",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-vanquished-03",
+      "story": "the-vanquished",
+      "title": "The Duke answers Tom’s criticism of his looks",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-vanquished-04",
+      "story": "the-vanquished",
+      "title": "The Duke gives up after Tom keeps getting up",
+      "sequence": 4,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-vanquished-05",
+      "story": "the-vanquished",
+      "title": "Tom brings Clarence a definition he has earned",
+      "sequence": 5,
+      "code": "J10",
+      "motif": "Wisdom acquired from experience",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-vanquished-06",
+      "story": "the-vanquished",
+      "title": "Clarence poses a second question from his reader",
+      "sequence": 6,
+      "code": "Z10",
+      "motif": "A formula frames the telling of a tale",
       "degree": "Close parallel"
     },
     {

@@ -29502,6 +29502,1069 @@
           "codes": []
         }
       ]
+    },
+    "three-men-in-the-morning": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "N400"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "N100"
+          ]
+        }
+      ]
+    },
+    "three-shadows-of-the-wolf": {
+      "scenes": [
+        {
+          "event": "Stories of four wolves",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The storekeeper asks for a badge",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Little Harry follows the trail",
+          "decision": "accepted",
+          "codes": [
+            "B300"
+          ]
+        },
+        {
+          "event": "Evidence at the next sheepfolds",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ribaul takes up the scent",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Human prints follow the paw prints",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Breakfast with the Lamottes",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Madelon contradicts her husband",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Corbey tells how a man changes",
+          "decision": "accepted",
+          "codes": [
+            "D113.1.1"
+          ]
+        },
+        {
+          "event": "The neighbors submit to inspection",
+          "decision": "accepted",
+          "codes": [
+            "H210"
+          ]
+        },
+        {
+          "event": "Clela waits on the road",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Madelon describes the pantry wolf",
+          "decision": "accepted",
+          "codes": [
+            "D300"
+          ]
+        },
+        {
+          "event": "Clela shows her shoulder",
+          "decision": "accepted",
+          "codes": [
+            "F1068.2"
+          ]
+        },
+        {
+          "event": "The four hunters set out",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The shot wolf remains a wolf",
+          "decision": "accepted",
+          "codes": [
+            "E442"
+          ]
+        },
+        {
+          "event": "Matching injuries in the pantry",
+          "decision": "accepted",
+          "codes": [
+            "D2061.2.2"
+          ]
+        },
+        {
+          "event": "The accusation and the marked shot",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "The buzzards and the coroner",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Bartholdy hears the story",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The arrests and the stolen sheep",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "How the two killings were made to match",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "D2061.2.2"
+          ]
+        },
+        {
+          "event": "Clela and her father leave a question open",
+          "decision": "accepted",
+          "codes": [
+            "F473.3(f)"
+          ]
+        },
+        {
+          "event": "Three men arrive after the burial",
+          "decision": "accepted",
+          "codes": [
+            "D113.1.1"
+          ]
+        },
+        {
+          "event": "The sheriff cannot turn aside",
+          "decision": "accepted",
+          "codes": [
+            "D113.1.1"
+          ]
+        }
+      ]
+    },
+    "tongues-of-the-matagorda": {
+      "scenes": [
+        {
+          "event": "The price of a Spanish word",
+          "decision": "accepted",
+          "codes": [
+            "C900"
+          ]
+        },
+        {
+          "event": "The emperor’s son sets out",
+          "decision": "accepted",
+          "codes": [
+            "F340"
+          ]
+        },
+        {
+          "event": "A stronger swordsman at Timbucktoo",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The eighth jinn answers",
+          "decision": "accepted",
+          "codes": [
+            "D400"
+          ]
+        },
+        {
+          "event": "Dorantes questions the chronology",
+          "decision": "accepted",
+          "codes": [
+            "D1338.1.1"
+          ]
+        },
+        {
+          "event": "Five hungry men by the bay",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jube rolls his extra number",
+          "decision": "accepted",
+          "codes": [
+            "K264"
+          ]
+        },
+        {
+          "event": "The bargain for the bay",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "Dorantes takes Esteban to the pawnshop",
+          "decision": "accepted",
+          "codes": [
+            "D2011"
+          ]
+        },
+        {
+          "event": "Two lots of a hundred ducats",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The guard in the lowest cellar",
+          "decision": "accepted",
+          "codes": [
+            "B11.6.2"
+          ]
+        },
+        {
+          "event": "Esteban receives the falcon",
+          "decision": "accepted",
+          "codes": [
+            "D2011"
+          ]
+        },
+        {
+          "event": "The hunter changes his gait",
+          "decision": "accepted",
+          "codes": [
+            "D113.1"
+          ]
+        },
+        {
+          "event": "Young people run in deer form",
+          "decision": "accepted",
+          "codes": [
+            "D110"
+          ]
+        },
+        {
+          "event": "Human bodies in the burial pits",
+          "decision": "accepted",
+          "codes": [
+            "D300"
+          ]
+        },
+        {
+          "event": "Castillo describes his water adventures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Shelter for the fire and a water hole",
+          "decision": "accepted",
+          "codes": [
+            "B390"
+          ]
+        },
+        {
+          "event": "The cloud turns back",
+          "decision": "accepted",
+          "codes": [
+            "D2143.1"
+          ]
+        },
+        {
+          "event": "The company opens the deer mound",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The gulls replace the buzzards",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "Castillo foresees better days",
+          "decision": "accepted",
+          "codes": [
+            "B390"
+          ]
+        }
+      ]
+    },
+    "try-to-remember": {
+      "scenes": [
+        {
+          "event": "The professor consults the black book",
+          "decision": "accepted",
+          "codes": [
+            "J2013"
+          ]
+        },
+        {
+          "event": "Emily’s directions for the day",
+          "decision": "accepted",
+          "codes": [
+            "J2020"
+          ]
+        },
+        {
+          "event": "The question of women and satire",
+          "decision": "accepted",
+          "codes": [
+            "X370"
+          ]
+        },
+        {
+          "event": "An hour of Middle Mayan archaeology",
+          "decision": "accepted",
+          "codes": [
+            "J2000"
+          ]
+        },
+        {
+          "event": "The bartender keeps count",
+          "decision": "accepted",
+          "codes": [
+            "J2020"
+          ]
+        },
+        {
+          "event": "A taxi to the address in the book",
+          "decision": "accepted",
+          "codes": [
+            "J1485"
+          ]
+        },
+        {
+          "event": "The origin of kissing",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Catherine brings the other professor",
+          "decision": "accepted",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "The notebooks change hands again",
+          "decision": "accepted",
+          "codes": [
+            "J2013"
+          ]
+        },
+        {
+          "event": "Catherine describes Diller’s return",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "two-for-four-ninety-nine": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K476"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "K341"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K476"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "E363"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "the-two-headed-lion-of-cris-benedetti": {
+      "scenes": [
+        {
+          "event": "Two heads in the heraldic verse",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Two telegrams promise two arrivals",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cris builds a reputation for Goldbeater",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Austro draws a writer he has never seen",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Barnaby defends the condition of his house",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The first cousin recognizes an Irish lad",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Clement notices the two ghostly girls",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Goldbeater answers Cris about who made him",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Cris explains the books on his shelf",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The second Goldbeater digs up his fare",
+          "decision": "accepted",
+          "codes": [
+            "N511.1.8"
+          ]
+        },
+        {
+          "event": "Clement takes Austro’s face for Irish",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The two namesakes claim their own columns",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cris steps between the cousins and gets a beating",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Roy gets the drawings for the next issue",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-ultimate-creature": {
+      "scenes": [
+        {
+          "event": "Figures on the star charts",
+          "decision": "accepted",
+          "codes": [
+            "B81"
+          ]
+        },
+        {
+          "event": "The promise of Floating Justice",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Peter counts six beauties",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The least promising territory",
+          "decision": "accepted",
+          "codes": [
+            "L100",
+            "D1355"
+          ]
+        },
+        {
+          "event": "The first meal on the sand",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A second cigar falls apart",
+          "decision": "accepted",
+          "codes": [
+            "F540"
+          ]
+        },
+        {
+          "event": "Teresa recalls her parents and her work",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The only fork changes hands",
+          "decision": "accepted",
+          "codes": [
+            "U60"
+          ]
+        },
+        {
+          "event": "Peter asks Teresa to come with him",
+          "decision": "accepted",
+          "codes": [
+            "D1355"
+          ]
+        },
+        {
+          "event": "The couple marries and leaves",
+          "decision": "accepted",
+          "codes": [
+            "B81.2",
+            "M300"
+          ]
+        },
+        {
+          "event": "An enduring marriage",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "The children come to the marina",
+          "decision": "accepted",
+          "codes": [
+            "T550"
+          ]
+        },
+        {
+          "event": "The four called in for dinner",
+          "decision": "accepted",
+          "codes": [
+            "G61"
+          ]
+        }
+      ]
+    },
+    "the-ungodly-mice-of-doctor-drakos": {
+      "scenes": [
+        {
+          "event": "The mouse in George’s pocket",
+          "decision": "accepted",
+          "codes": [
+            "A1700",
+            "B211"
+          ]
+        },
+        {
+          "event": "Oliver ignores the mice",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Drakos and the sheet-iron roof",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro draws the consequences",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "What mice are for",
+          "decision": "accepted",
+          "codes": [
+            "A1700"
+          ]
+        },
+        {
+          "event": "Loretta and Mary compare fears",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "E545"
+          ]
+        },
+        {
+          "event": "The meeting in the road",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Austro tests the mouse",
+          "decision": "accepted",
+          "codes": [
+            "G275.12"
+          ]
+        },
+        {
+          "event": "The seven in the study",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mary interprets a drawing",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "The mouse that imitates Loretta",
+          "decision": "accepted",
+          "codes": [
+            "E402.1.5"
+          ]
+        },
+        {
+          "event": "Barnaby tells a story about thunder",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The old mimicry gives George away",
+          "decision": "accepted",
+          "codes": [
+            "E730"
+          ]
+        },
+        {
+          "event": "Harry stamps out his double",
+          "decision": "accepted",
+          "codes": [
+            "D2063.1.1",
+            "G275.12"
+          ]
+        },
+        {
+          "event": "Lightning consumes the others",
+          "decision": "accepted",
+          "codes": [
+            "F491.6(b)",
+            "G275.12"
+          ]
+        },
+        {
+          "event": "Whose life was in the mice",
+          "decision": "accepted",
+          "codes": [
+            "E730"
+          ]
+        },
+        {
+          "event": "Mary and the last lightning",
+          "decision": "accepted",
+          "codes": [
+            "G225"
+          ]
+        }
+      ]
+    },
+    "unique-adventure-gone": {
+      "scenes": [
+        {
+          "event": "The computers’ first report",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Lunch at O’Brian’s",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Dominic’s arrest",
+          "decision": "accepted",
+          "codes": [
+            "C400",
+            "H50"
+          ]
+        },
+        {
+          "event": "The published maxims",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The second lunch group",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The sleeping designer",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8.4"
+          ]
+        },
+        {
+          "event": "The guards choose a speaker",
+          "decision": "accepted",
+          "codes": [
+            "C400"
+          ]
+        },
+        {
+          "event": "A musical interlude",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Three remain",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jim’s nightmares",
+          "decision": "accepted",
+          "codes": [
+            "F540"
+          ]
+        },
+        {
+          "event": "Charley’s figures for longevity",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The new buildings",
+          "decision": "accepted",
+          "codes": [
+            "F531.6.6.5"
+          ]
+        },
+        {
+          "event": "Charley leaves",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Jim and Jonquil outside",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jim’s farewell",
+          "decision": "accepted",
+          "codes": [
+            "D2000",
+            "H50",
+            "C400"
+          ]
+        },
+        {
+          "event": "The dogs reach Jonquil",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "The report reconsidered",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        }
+      ]
+    },
+    "the-vanquished": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "J1730",
+            "Z10"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "J2259*(p)"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "J1730"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J10"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "Z10",
+            "J1730"
+          ]
+        }
+      ]
     }
   }
 }
