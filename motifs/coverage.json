@@ -445,7 +445,8 @@
     {
       "id": "give-it-back",
       "title": "Give It Back",
-      "url": "https://www.arriveateasterwine.com/post/golden-gate-1958-1982"
+      "url": "https://www.arriveateasterwine.com/post/how-they-gave-it-back-1968",
+      "sameAs": "how-they-gave-it-back"
     },
     {
       "id": "golden-gate",
@@ -630,7 +631,7 @@
     {
       "id": "interglossia-to-the-devil-is-dead",
       "title": "Interglossia to The Devil Is Dead",
-      "url": "https://www.arriveateasterwine.com/argo-cycle"
+      "url": "https://www.arriveateasterwine.com/post/apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island"
     },
     {
       "id": "interurban-queen",
@@ -28818,6 +28819,7 @@
           "codes": []
         }
       ],
+      "scopeNote": "Lafferty marked the story complete in 1961. The available copy breaks off in section two as Teresa begins to explain her earlier appearance.",
       "partial": true
     },
     "therell-always-be-another-me": {
@@ -31671,6 +31673,353 @@
           "event": "Retreat",
           "decision": "rejected",
           "codes": []
+        }
+      ]
+    },
+    "interglossia-to-the-devil-is-dead": {
+      "scenes": [
+        {
+          "event": "Lafferty offers one account from five",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The doctor’s letter arrives with Finnegan",
+          "decision": "open",
+          "codes": [
+            "K527"
+          ]
+        },
+        {
+          "event": "X counts eight bodies at Naxos",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The killings at sea and at Tangiers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stein weighs Doll’s account",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        },
+        {
+          "event": "Finnegan describes an inside and an outside world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "X remembers a voyage for two generations",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The critics offer Finnegan several identities",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stein watches the dinner on the Grand Canary",
+          "decision": "accepted",
+          "codes": [
+            "E721"
+          ]
+        },
+        {
+          "event": "Mary names a legend for the writer",
+          "decision": "accepted",
+          "codes": [
+            "Q502.1"
+          ]
+        }
+      ]
+    },
+    "thou-whited-wall": {
+      "scenes": [
+        {
+          "event": "The washers blank the wall",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The first hand reaches the wall",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.3",
+            "N0"
+          ]
+        },
+        {
+          "event": "The third prophet",
+          "decision": "accepted",
+          "codes": [
+            "M341",
+            "N0"
+          ]
+        },
+        {
+          "event": "Who gets to be a prophet",
+          "decision": "accepted",
+          "codes": [
+            "E600"
+          ]
+        },
+        {
+          "event": "The Spanish Fly hits in person",
+          "decision": "accepted",
+          "codes": [
+            "V225"
+          ]
+        },
+        {
+          "event": "Two prophets for Evangeline",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A rose garden and a dismissal",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Four boys and one prophet",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Eating with the devil",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.1",
+            "D1030",
+            "B200"
+          ]
+        },
+        {
+          "event": "A consultation about the burial",
+          "decision": "accepted",
+          "codes": [
+            "G303.22"
+          ]
+        },
+        {
+          "event": "The Atlanta wall and Joe in person",
+          "decision": "accepted",
+          "codes": [
+            "D1311",
+            "M300"
+          ]
+        },
+        {
+          "event": "Rhubarb and a demand for pay",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "At the sewage-plant wall",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        }
+      ]
+    },
+    "the-transcendent-tigers": {
+      "scenes": [
+        {
+          "event": "A birthday and four presents",
+          "decision": "accepted",
+          "codes": [
+            "D1717",
+            "D1067.2"
+          ]
+        },
+        {
+          "event": "The wire puzzle",
+          "decision": "accepted",
+          "codes": [
+            "H1023"
+          ]
+        },
+        {
+          "event": "Red inside, white outside",
+          "decision": "accepted",
+          "codes": [
+            "X1611.1.15.2*(c)",
+            "D1067.2"
+          ]
+        },
+        {
+          "event": "The Bengal Tigers",
+          "decision": "accepted",
+          "codes": [
+            "D1717"
+          ]
+        },
+        {
+          "event": "Chardin’s prediction",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "The Nebraska crater",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "The farmer’s distances",
+          "decision": "accepted",
+          "codes": [
+            "X938"
+          ]
+        },
+        {
+          "event": "Fresh disasters crowd out the old",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "Winkers’s deductions",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "Reading the news",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Acu’s search",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "The investiture",
+          "decision": "accepted",
+          "codes": [
+            "D1067.2",
+            "D1717"
+          ]
+        },
+        {
+          "event": "New Orleans on the map",
+          "decision": "accepted",
+          "codes": [
+            "D1782.1",
+            "D2061.2.2.3(ba)",
+            "D1273"
+          ]
+        },
+        {
+          "event": "Two other Tigers try",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "D1717"
+          ]
+        },
+        {
+          "event": "The unfinished city",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "Z13.3*"
+          ]
+        }
+      ]
+    },
+    "the-ugly-sea": {
+      "scenes": [
+        {
+          "event": "Sour John opens his tale",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The piano at the Blue Fish",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Moysha signs on as a wiper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bonny follows Moysha through the port",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Moysha’s years at sea",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A wedding present and the first widowhood",
+          "decision": "accepted",
+          "codes": [
+            "N250"
+          ]
+        },
+        {
+          "event": "Bonny tells Moysha when to come back",
+          "decision": "accepted",
+          "codes": [
+            "M341",
+            "N250"
+          ]
+        },
+        {
+          "event": "Moysha consults his bird",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Three years uptown",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "The bird stands by its companions",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "A berth for an engineer",
+          "decision": "rejected",
+          "codes": [
+            "C782"
+          ]
+        },
+        {
+          "event": "Bonny measures the distance from the sea",
+          "decision": "accepted",
+          "codes": [
+            "N250"
+          ]
         }
       ]
     }

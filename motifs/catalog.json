@@ -827,7 +827,13 @@
       "year": 1968,
       "commentary": "https://www.arriveateasterwine.com/post/how-they-gave-it-back-1968",
       "edition": "First published in Galaxy 26, no. 3 (February 1968). An earlier title was “Give It Back.”",
-      "source": "https://archive.org/details/Galaxy_v26n03_1968-02_modified"
+      "source": "https://archive.org/details/Galaxy_v26n03_1968-02_modified",
+      "variants": [
+        {
+          "id": "give-it-back",
+          "title": "Give It Back"
+        }
+      ]
     },
     {
       "id": "i-dont-care-who-keeps-the-cows",
@@ -902,6 +908,14 @@
       "commentary": "https://www.arriveateasterwine.com/post/encased-in-ancient-rind-1971",
       "edition": "First published in Quark/3, edited by Samuel R. Delany and Marilyn Hacker (Paperback Library, 1971), and reviewed at the time as “Encased in Ancient Rind.”",
       "source": "https://archive.org/details/quark30000samu"
+    },
+    {
+      "id": "interglossia-to-the-devil-is-dead",
+      "title": "Interglossia to The Devil Is Dead",
+      "year": 1972,
+      "commentary": "https://www.arriveateasterwine.com/post/apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "edition": "First published in Is, no. 5 (1972). Stein’s letter was reprinted in How Many Miles to Babylon (United Mythologies Press, 1989).",
+      "source": "https://fanac.org/fanzines/is/is_5_collins_tom_1972_saps_100_us.pdf"
     },
     {
       "id": "interurban-queen",
@@ -1808,7 +1822,8 @@
       "title": "The Ugly Sea",
       "year": 1961,
       "commentary": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961",
-      "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in The Literary Review 5, no. 1 (autumn 1961)."
+      "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in The Literary Review 5, no. 1 (autumn 1961).",
+      "source": "https://archive.org/details/sim_literary-review_autumn-1961_5_1"
     },
     {
       "id": "the-ultimate-creature",
@@ -12145,6 +12160,33 @@
       "code": "X900",
       "motif": "Exaggeration in tall tales",
       "degree": "Broad heading"
+    },
+    {
+      "slug": "interglossia-to-the-devil-is-dead-stein-weighs-the-stories-of-finnegans-deaths",
+      "story": "interglossia-to-the-devil-is-dead",
+      "title": "Stein weighs the stories of Finnegan’s deaths",
+      "sequence": 1,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "interglossia-to-the-devil-is-dead-stein-watches-a-dinner-he-cannot-reach",
+      "story": "interglossia-to-the-devil-is-dead",
+      "title": "Stein watches a dinner he cannot reach",
+      "sequence": 2,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "interglossia-to-the-devil-is-dead-mary-schaeffer-likens-stein-to-the-wandering-jew",
+      "story": "interglossia-to-the-devil-is-dead",
+      "title": "Mary Schaeffer likens Stein to the Wandering Jew",
+      "sequence": 3,
+      "code": "Q502.1",
+      "motif": "The Wandering Jew",
+      "degree": "Analogue"
     },
     {
       "slug": "three-men-recommend-the-interurban",
@@ -23828,19 +23870,109 @@
       "degree": "Broad heading"
     },
     {
+      "slug": "the-drawings-fight-through-fresh-paint",
+      "story": "thou-whited-wall",
+      "title": "Yesterday’s drawings fight through the whitewash",
+      "sequence": 1,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "the-rooky-dukes-writing-hand",
       "story": "thou-whited-wall",
       "title": "The Rooky Duke’s writing hand",
-      "sequence": 1,
+      "sequence": 2,
       "code": "E422.1.11.3",
       "motif": "Ghost as hand or hands",
       "degree": "Analogue"
     },
     {
+      "slug": "mudge-stakes-his-life-on-the-third-artist",
+      "story": "thou-whited-wall",
+      "title": "Mudge plays the betting pool for twelve dollars",
+      "sequence": 3,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mudge-acts-on-the-gloaty-throats-message",
+      "story": "thou-whited-wall",
+      "title": "Mudge acts on the Gloaty Throat’s message",
+      "sequence": 4,
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-twelve-prophets-have-returned",
+      "story": "thou-whited-wall",
+      "title": "The twelve prophets return as artists",
+      "sequence": 5,
+      "code": "E600",
+      "motif": "Reincarnation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "three-artists-write-in-several-places",
+      "story": "thou-whited-wall",
+      "title": "Three artists can mark several walls at once",
+      "sequence": 6,
+      "code": "V225",
+      "motif": "Saints in several places at once",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-demogorgon-eats-at-the-terminal",
+      "story": "thou-whited-wall",
+      "title": "The Demogorgon takes his meal at a terminal café",
+      "sequence": 7,
+      "code": "G303.3.1",
+      "motif": "The Devil in human form",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "squid-brains-on-the-prophets-menu",
+      "story": "thou-whited-wall",
+      "title": "Squid brains are prized on the wall artists’ diet",
+      "sequence": 8,
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "squid-write-on-submerged-walls",
+      "story": "thou-whited-wall",
+      "title": "Squid send whole messages onto submarine walls",
+      "sequence": 9,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-devil-suggests-a-burial-place",
+      "story": "thou-whited-wall",
+      "title": "The devil suggests bushes for Mudge’s burial",
+      "sequence": 10,
+      "code": "G303.22",
+      "motif": "The devil helps people",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "analysts-read-the-great-north-wall",
+      "story": "thou-whited-wall",
+      "title": "Analysts work out what the Atlanta wall foretells",
+      "sequence": 11,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "joe-snows-prophecy",
       "story": "thou-whited-wall",
       "title": "When Evangeline can read the message",
-      "sequence": 2,
+      "sequence": 12,
       "code": "M300",
       "motif": "Prophecies",
       "degree": "Broad heading"
@@ -24303,10 +24435,73 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "the-transcendent-tigers-seventh-birthday",
+      "story": "the-transcendent-tigers",
+      "title": "Carnadine comes into her powers at seven",
+      "sequence": 1,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-transcendent-tigers-red-cap",
+      "story": "the-transcendent-tigers",
+      "title": "An unknown giver sends Carnadine a red cap",
+      "sequence": 2,
+      "code": "D1067.2",
+      "motif": "A magic cap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-transcendent-tigers-wire-puzzle",
+      "story": "the-transcendent-tigers",
+      "title": "Carnadine works the impossible wire puzzle",
+      "sequence": 3,
+      "code": "H1023",
+      "motif": "A task contrary to the nature of the objects involved",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-transcendent-tigers-inside-out-ball",
+      "story": "the-transcendent-tigers",
+      "title": "Carnadine turns a rubber ball inside out",
+      "sequence": 4,
+      "code": "X1611.1.15.2*(c)",
+      "motif": "A wind turns a kettle inside out without cracking it",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-transcendent-tigers-kearney-crater",
+      "story": "the-transcendent-tigers",
+      "title": "A shaft opens a crater near Kearney",
+      "sequence": 5,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-transcendent-tigers-farmer-estimate",
+      "story": "the-transcendent-tigers",
+      "title": "A farmer sizes up the shaft in an instant",
+      "sequence": 6,
+      "code": "X938",
+      "motif": "A person of remarkable sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-transcendent-tigers-recipient-search",
+      "story": "the-transcendent-tigers",
+      "title": "Acu searches Earth for one perfectly assured person",
+      "sequence": 7,
+      "code": "H1300",
+      "motif": "A quest for something unique",
+      "degree": "Analogue"
+    },
+    {
       "slug": "carnadines-needle",
       "story": "the-transcendent-tigers",
       "title": "Carnadine puts a needle through New Orleans",
-      "sequence": 1,
+      "sequence": 8,
       "code": "D1782.1",
       "motif": "Magic by imitating the desired action",
       "degree": "Close parallel",
@@ -24317,6 +24512,24 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "the-transcendent-tigers-bad-rhymes",
+      "story": "the-transcendent-tigers",
+      "title": "Eustace and Peewee stumble over their city rhymes",
+      "sequence": 9,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-transcendent-tigers-unfinished-rhyme",
+      "story": "the-transcendent-tigers",
+      "title": "Carnadine leaves the last city for the reader to name",
+      "sequence": 10,
+      "code": "Z13.3*",
+      "motif": "The teller leaves the last word for the listener",
+      "degree": "Analogue"
     },
     {
       "slug": "try-to-remember-cromwell-takes-dillers-notebook-as-his-own",
@@ -24515,6 +24728,24 @@
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "bonny-takes-moysha-away-from-the-waterfront",
+      "story": "the-ugly-sea",
+      "title": "Bonny moves uptown with Moysha",
+      "sequence": 3,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "bonny-loses-her-third-husband",
+      "story": "the-ugly-sea",
+      "title": "Bonny loses her third husband",
+      "sequence": 4,
+      "code": "N250",
+      "motif": "Persistent bad luck",
+      "degree": "Broad heading"
     },
     {
       "slug": "fish-tailed-women-on-the-galaxy-maps",

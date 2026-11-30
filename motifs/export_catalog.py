@@ -16,7 +16,11 @@ import argparse
 import json
 import re
 import sys
+from pathlib import Path
 from urllib.parse import urlsplit
+
+
+TITLE_VARIANTS = json.loads(Path(__file__).with_name("title-variants.json").read_text(encoding="utf-8"))
 
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -133,8 +137,10 @@ def public_edition(value):
 
 
 def edition_link(url):
-    """Link to an Archive catalog record without a scan location or access token."""
+    """Return a verified public edition link without page locators or access tokens."""
     parts = urlsplit(url or "")
+    if (parts.scheme, parts.netloc, parts.path) == ("https", "fanac.org", "/fanzines/is/is_5_collins_tom_1972_saps_100_us.pdf"):
+        return "https://fanac.org" + parts.path
     if parts.scheme == "https" and parts.hostname == "archive.org":
         match = re.match(r"^/details/([A-Za-z0-9_.%-]+)(?:/|$)", parts.path)
         if match:
@@ -196,6 +202,10 @@ def public_catalog(catalog):
                 raise ValueError(f"{row['slug']} needs a short publicOccurrenceHeading describing the event")
             entry["title"] = heading.strip()
         entries.append(entry)
+    for variant in TITLE_VARIANTS:
+        for story in stories:
+            if story["id"] == variant["story"]:
+                story.setdefault("variants", []).append(pick(variant, ("id", "title")))
     return checked_public({"stories": stories, "occurrences": entries})
 
 
@@ -203,6 +213,14 @@ def public_coverage(register):
     """Publish short scene headings, decision categories, and validated motif codes."""
     result = pick(register, ("inventorySource", "inventoryAsOf"))
     result["inventory"] = [pick(item, ("id", "title", "url")) for item in register["inventory"]]
+    by_id = {item["id"]: item for item in result["inventory"]}
+    for variant in TITLE_VARIANTS:
+        item = by_id.get(variant["id"])
+        if item is not None:
+            target = by_id[variant["story"]]
+            if item["id"] in register["reviews"] or item["title"] != variant["title"]:
+                raise ValueError("working title conflicts with the reading register")
+            item.update(sameAs=target["id"], url=target.get("url", ""))
     collection = register["collection"]
     result["collection"] = {"title": collection["title"], "edition": public_edition(collection["edition"]),
                             "queue": [pick(item, ("id", "title")) for item in collection["queue"]]}
@@ -229,6 +247,10 @@ def public_coverage(register):
                 raise ValueError("invalid public motif code")
             scenes.append({"event": event, "decision": row["decision"], "codes": codes})
         result["reviews"][slug] = {"scenes": scenes}
+        if original.get("publicScopeNote"):
+            if not original.get("partial") or len(original["publicScopeNote"]) > 300:
+                raise ValueError("scope note requires a partial reading and a short public explanation")
+            result["reviews"][slug]["scopeNote"] = original["publicScopeNote"]
         # A register rebuilt from the nine-column scene CSV carries its scope in the reading note.
         if original.get("partial", original.get("secondRead", "").startswith("Partial reading. ")) is True:
             result["reviews"][slug]["partial"] = True

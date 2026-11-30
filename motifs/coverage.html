@@ -9,7 +9,7 @@
 <style>
 :root{--ink:#231f1a;--green:#284a3f;--wine:#77382e;--paper:#fcfbf7;--panel:#f2f1e9;--line:#cdc9bc;--muted:#605e53;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--serif)}a{color:var(--green);text-underline-offset:.17em}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a4542e;outline-offset:3px}header{border-bottom:1px solid var(--line)}main,.bar{max-width:1160px;margin:auto;padding-inline:clamp(18px,4.4vw,64px)}.bar{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:21px;color:var(--ink);text-decoration:none}.bar nav,.small,footer,.source,.filter{font:14px/1.55 var(--sans)}.skip{position:absolute;left:-150vw}.skip:focus{left:12px;top:6px;padding:8px;background:var(--paper)}
-.intro{padding:clamp(28px,5vw,62px) 0 20px}.intro h1{font:normal clamp(35px,5.1vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.intro p{max-width:760px;color:var(--muted);font-size:18px;margin:0}.summary-counts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0;padding-block:18px;gap:18px}.summary-counts dd{font:normal clamp(28px,3.5vw,42px)/1.1 var(--serif);margin:0 0 3px}.summary-counts dt{color:var(--muted);font:13px/1.45 var(--sans)}.summary-counts>div{display:flex;flex-direction:column-reverse}.scope{margin:12px 0 26px;color:var(--muted)}h2{font:normal clamp(25px,3.2vw,36px)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 10px}p{margin:7px 0 11px}details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding-block:11px;overflow-wrap:anywhere}summary::marker{color:var(--green)}section{margin:28px 0}.method{margin:15px 0 30px;color:var(--muted)}.method summary{font:600 15px/1.5 var(--sans);color:var(--ink)}.method p{max-width:850px}.method[open]{padding-bottom:8px}.review summary,.group>summary{font-size:20px}.review:target{border-top:2px solid var(--green)}.review summary .small{color:var(--muted);margin-left:.65em}.review-body{margin:0 0 21px clamp(0px,2.5vw,27px)}.source{color:var(--muted);margin:3px 0 9px}.links{display:flex;gap:8px 20px;flex-wrap:wrap}.scenes{padding-left:1.6em;margin:12px 0}.scenes li{padding:9px 0;border-top:1px solid var(--line)}.scenes li::marker{color:var(--muted);font:13px var(--sans)}.decision{font-weight:650;color:var(--green)}.decision.rejected{color:var(--wine)}.decision.open{color:var(--ink)}.event{margin:2px 0}.reason{color:var(--muted)}.group{padding-bottom:0}.group[open]{padding-bottom:15px}.group>summary{font-weight:normal}.group-list{margin:10px 0;padding-left:2.2em}.group-list li{padding:4px 0}.item{display:flex;justify-content:space-between;align-items:baseline;gap:8px 22px}.item .small{color:var(--muted);text-align:right;flex-shrink:0}.inventory{list-style:none;margin:12px 0;padding:0}.inventory li{border-top:1px solid var(--line);padding:8px 0}.inventory .small{font-size:13px}.filter{display:flex;gap:10px 22px;align-items:flex-end;flex-wrap:wrap}.filter label{display:grid;gap:4px}.filter input,.filter select{background:#fff;color:var(--ink);border:1px solid #8e8a7c;border-radius:3px;padding:8px 10px;min-height:42px;font:15px var(--sans);max-width:100%}.filter input{width:clamp(190px,43vw,350px)}footer{margin:30px 0 24px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
+.intro{padding:clamp(28px,5vw,62px) 0 20px}.intro h1{font:normal clamp(35px,5.1vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.intro p{max-width:760px;color:var(--muted);font-size:18px;margin:0}.summary-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0;padding-block:18px;gap:18px}.summary-counts dd{font:normal clamp(28px,3.5vw,42px)/1.1 var(--serif);margin:0 0 3px}.summary-counts dt{color:var(--muted);font:13px/1.45 var(--sans)}.summary-counts>div{display:flex;flex-direction:column-reverse}.scope{margin:12px 0 26px;color:var(--muted)}h2{font:normal clamp(25px,3.2vw,36px)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 10px}p{margin:7px 0 11px}details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding-block:11px;overflow-wrap:anywhere}summary::marker{color:var(--green)}section{margin:28px 0}.method{margin:15px 0 30px;color:var(--muted)}.method summary{font:600 15px/1.5 var(--sans);color:var(--ink)}.method p{max-width:850px}.method[open]{padding-bottom:8px}.review summary,.group>summary{font-size:20px}.review:target{border-top:2px solid var(--green)}.review summary .small{color:var(--muted);margin-left:.65em}.review-body{margin:0 0 21px clamp(0px,2.5vw,27px)}.source{color:var(--muted);margin:3px 0 9px}.links{display:flex;gap:8px 20px;flex-wrap:wrap}.scenes{padding-left:1.6em;margin:12px 0}.scenes li{padding:9px 0;border-top:1px solid var(--line)}.scenes li::marker{color:var(--muted);font:13px var(--sans)}.decision{font-weight:650;color:var(--green)}.decision.rejected{color:var(--wine)}.decision.open{color:var(--ink)}.event{margin:2px 0}.reason{color:var(--muted)}.group{padding-bottom:0}.group[open]{padding-bottom:15px}.group>summary{font-weight:normal}.group-list{margin:10px 0;padding-left:2.2em}.group-list li{padding:4px 0}.item{display:flex;justify-content:space-between;align-items:baseline;gap:8px 22px}.item .small{color:var(--muted);text-align:right;flex-shrink:0}.inventory{list-style:none;margin:12px 0;padding:0}.inventory li{border-top:1px solid var(--line);padding:8px 0}.inventory .small{font-size:13px}.filter{display:flex;gap:10px 22px;align-items:flex-end;flex-wrap:wrap}.filter label{display:grid;gap:4px}.filter input,.filter select{background:#fff;color:var(--ink);border:1px solid #8e8a7c;border-radius:3px;padding:8px 10px;min-height:42px;font:15px var(--sans);max-width:100%}.filter input{width:clamp(190px,43vw,350px)}footer{margin:30px 0 24px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
 @media(max-width:600px){.brand{font-size:19px}.bar nav{font-size:13px}.summary-counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.intro p{font-size:16px}.item{display:block}.item .small{display:block;text-align:left}.review summary .small{display:block;margin:.18em 0 0 1.2em}.filter label{width:100%}.filter input,.filter select{width:100%}}
 </style>
 </head>
@@ -32,7 +32,7 @@
 <details class="group" id="collection"><summary id="queueLabel">Collection reading order</summary><div id="collectionInfo"></div><ol class="group-list" id="queue"></ol></details>
 <details class="group" id="inventory"><summary id="inventoryLabel">Master Works inventory</summary>
 <div class="filter"><label for="filter">Find a story<input id="filter" type="search" placeholder="Story title"></label>
-<label for="state">Review status<select id="state"><option value="">All statuses</option><option value="whole">Whole-story reading</option><option value="partial">Partial reading</option><option value="entries">Entries only</option><option value="awaiting">Awaiting review</option></select></label></div>
+<label for="state">Review status<select id="state"><option value="">All statuses</option><option value="whole">Whole-story reading</option><option value="partial">Partial reading</option><option value="variant">Working title</option><option value="entries">Entries only</option><option value="awaiting">Awaiting review</option></select></label></div>
 <p id="matches" class="small" role="status"></p><ul class="inventory" id="works"></ul></details></section>
 </div><footer><a href="./">Return to the folklore motif index</a></footer>
 </main>
@@ -97,25 +97,27 @@ function render(data, catalog) {
   const inventoryById = new Map(inventory.map(s => [s.id, s]));
   const catalogById = new Map(catalog.stories.map(s => [s.id,s]));
   function stateOf(id) {
+    if (inventoryById.get(id)?.sameAs) return "variant";
     if (reviews[id]?.partial) return "partial";
     if (Object.hasOwn(reviews,id)) return "whole";
     return counts.has(id) ? "entries" : "awaiting";
   }
   function stateText(id) {
     const state = stateOf(id);
+    if (state === "variant") return "Working title";
     if (state === "partial") return "Partial reading";
     if (state === "entries") return "Entries only";
     if (state === "awaiting") return "Awaiting review";
     if (counts.has(id)) return "Whole-story reading";
     return reviews[id].scenes.some(s => s.decision === "open") ? "Read · open question" : "Read · no match recorded";
   }
-  const totals = {whole:0,partial:0,entries:0,awaiting:0};
+  const totals = {whole:0,partial:0,entries:0,awaiting:0,variant:0};
   inventory.forEach(s => totals[stateOf(s.id)]++);
-  for (const [text, value] of [["Titles listed",inventory.length],["Whole-story readings",totals.whole],["Partial readings",totals.partial],["Entries only",totals.entries],["Awaiting review",totals.awaiting]]) {
+  for (const [text, value] of [["Titles listed",inventory.length],["Whole-story readings",totals.whole],["Partial readings",totals.partial],["Entries only",totals.entries],["Awaiting review",totals.awaiting],["Working titles",totals.variant]]) {
     const group = node("div");
     group.append(node("dt",text),node("dd",String(value))); el("counts").append(group);
   }
-  el("scope").append("Coverage follows the ", link("Works short-story list", data.inventorySource), data.inventoryAsOf ? " as of " + data.inventoryAsOf + ". " : ". ", "“Entries only” marks a published comparison without a whole-story scene record.");
+  el("scope").append("Coverage follows the ", link("Works short-story list", data.inventorySource), data.inventoryAsOf ? " as of " + data.inventoryAsOf + ". " : ". ", "Working titles refer to the reading under the published title.");
   const reviewIds = [...new Set([...collection.queue.map(s=>s.id), ...inventory.map(s=>s.id), ...Object.keys(reviews)])].filter(id=>Object.hasOwn(reviews,id));
   for (const id of reviewIds) {
     const review = reviews[id], inventoryItem = inventoryById.get(id);
@@ -129,6 +131,7 @@ function render(data, catalog) {
     if (!total) countLabel += review.scenes.some(s=>s.decision==="open") ? " · open question" : " · no match recorded";
     summary.append(node("span",countLabel,"small"));
     const body = node("div",undefined,"review-body");
+    if (review.scopeNote) body.append(node("p",review.scopeNote,"scope"));
     if (publication?.edition) body.append(node("p",publication.edition,"source"));
     const links = node("p",undefined,"links small");
     links.append(link("Link to this reading",reviewLink(id)));
@@ -162,6 +165,12 @@ function render(data, catalog) {
   if (!reviewIds.length) el("readings").append(node("p","Whole-story readings will appear here as they are completed."));
   function storyLine(story) {
     const row=node("div",undefined,"item"), li=node("li"), state=stateOf(story.id);
+    const variantTarget = inventoryById.get(inventoryById.get(story.id)?.sameAs);
+    if (variantTarget) {
+      row.append(node("span",story.title),node("span","Working title","small"));
+      li.append(row,"See ",link(variantTarget.title,reviewLink(variantTarget.id)),".");
+      return li;
+    }
     const dest=Object.hasOwn(reviews,story.id)?reviewLink(story.id):state==="entries"?entryLink(story.id):inventoryById.get(story.id)?.url;
     row.append(dest?link(story.title,dest):node("span",story.title),node("span",stateText(story.id),"small"));
     li.append(row);return li;

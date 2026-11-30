@@ -8,7 +8,7 @@ const collator = new Intl.Collator("en",{numeric:true,sensitivity:"base"});
 const hashFor = (kind, id) => "#" + kind + "/" + encodeURIComponent(id);
 const compareSet = new Set();
 const defaultMode = "motif";
-let stories = [], occurrences = [], work, byId, motifs = new Map(), words = new Map(), mode = defaultMode, activeStory, activeMotif;
+let stories = [], occurrences = [], work, byId, variantIds = new Map(), variantTitles = new Map(), motifs = new Map(), words = new Map(), mode = defaultMode, activeStory, activeMotif;
 
 function readRoute() {
   const match = location.hash.match(/^#(story|motif|occurrence)\/(.+)$/);
@@ -16,7 +16,10 @@ function readRoute() {
   try {return {kind:match[1],id:decodeURIComponent(match[2])};} catch {return null;}
 }
 function resultEntries() {
-  const terms = el("search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const query = el("search").value.toLowerCase().trim().replace(/\s+/g," ");
+  const variantStory = variantTitles.get(query);
+  if (variantStory) return occurrences.filter(o => o.story === variantStory);
+  const terms = query.split(/\s+/).filter(Boolean);
   return occurrences.filter(o => terms.every(term => words.get(o.slug).includes(term)));
 }
 function sideLink(kind,id,label,count,selected) {
@@ -68,7 +71,9 @@ function render(highlight="") {
     for(const group of groups) links+=sideLink("story",group.id,group.title,group.rows.length,group===g);
     if(g){activeStory=g.id;rows=g.rows;const s=work.get(g.id);
       const essay=commentary(s);
-      header='<h2>'+esc(s.title)+'</h2>'+publication(s)+(essay?'<div class="storylinks">'+essay+'</div>':'');}
+      const variantText = (s.variants || []).map(v=>esc(v.title)).join(", ");
+      const variantLabel = variantText && !s.edition.includes(variantText) ? '<p class="source">Working title: '+variantText+'</p>' : '';
+      header='<h2>'+esc(s.title)+'</h2>'+variantLabel+publication(s)+(essay?'<div class="storylinks">'+essay+'</div>':'');}
     el("side-title").textContent="Stories ("+groups.length+")";
   } else {
     groups=[...motifs.values()].map(m=>({id:m.code,title:m.motif,rows:visible.filter(o=>refs(o).some(p=>p.code===m.code))})).filter(g=>g.rows.length);
@@ -90,7 +95,7 @@ function follow(scroll=false) {
   retainFilter=false;
   const o=route.kind==="occurrence" ? byId.get(route.id) : null;
   if(o){mode="story";activeStory=o.story;}
-  else if(route.kind==="story"&&work.has(route.id)){mode="story";activeStory=route.id;}
+  else if(route.kind==="story"&&(work.has(route.id)||variantIds.has(route.id))){mode="story";activeStory=variantIds.get(route.id)||route.id;}
   else if(route.kind==="motif"&&motifs.has(route.id)){mode="motif";activeMotif=route.id;}
   else {render();return;}
   render(o?.slug);
@@ -117,12 +122,18 @@ async function init(){
   for (const s of data.stories) s.edition=readerEdition(s.edition);
   stories=data.stories.slice().sort((a,b)=>collator.compare(a.title.replace(/^The /i,""),b.title.replace(/^The /i,"")));
   work=new Map(stories.map(s=>[s.id,s]));
+  for (const story of stories) {
+    for (const variant of story.variants || []) {
+      variantIds.set(variant.id,story.id);
+      variantTitles.set(variant.title.toLowerCase(),story.id);
+    }
+  }
   occurrences=data.occurrences.slice().sort((a,b)=>stories.indexOf(work.get(a.story))-stories.indexOf(work.get(b.story))||a.sequence-b.sequence);
   byId=new Map(occurrences.map(o=>[o.slug,o]));
   for(const o of occurrences){
     const s=work.get(o.story);
     const extra=refs(o).flatMap(r=>[r.code,r.motif,r.degree,families[r.code[0]]]);
-    words.set(o.slug,[s.title,s.edition,s.year,o.title,...extra].join(" ").toLowerCase());
+    words.set(o.slug,[s.title,...(s.variants || []).map(v=>v.title),s.edition,s.year,o.title,...extra].join(" ").toLowerCase());
     for(const r of refs(o)){if(!motifs.has(r.code))motifs.set(r.code,r);}
   }
   motifs=new Map([...motifs].sort((a,b)=>collator.compare(a[0],b[0])));
