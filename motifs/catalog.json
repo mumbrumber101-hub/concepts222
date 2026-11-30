@@ -57,12 +57,36 @@
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v029n03_1965-09_PDF/page/n93/mode/1up"
     },
     {
+      "id": "the-hole-on-the-corner",
+      "title": "The Hole on the Corner",
+      "year": 1967,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Orbit 2, edited by Damon Knight (G. P. Putnam’s Sons, 1967).",
+      "commentary": "https://www.arriveateasterwine.com/post/the-hole-on-the-corner-1965-1967",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=256"
+    },
+    {
+      "id": "in-our-block",
+      "title": "In Our Block",
+      "year": 1965,
+      "edition": "Nine Hundred Grandmothers (Ace Books, 1982). First published in If 15, no. 7 (July 1965).",
+      "commentary": "https://www.arriveateasterwine.com/post/in-our-block-1965",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=230"
+    },
+    {
       "id": "land-of-the-great-horses",
       "title": "Land of the Great Horses",
       "year": 1967,
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Dangerous Visions (1967).",
       "commentary": "https://www.arriveateasterwine.com/post/lafferty-and-magic-realism",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=22"
+    },
+    {
+      "id": "name-of-the-snake",
+      "title": "Name of the Snake",
+      "year": 1964,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Worlds of Tomorrow (April 1964).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=187",
+      "commentary": "https://www.arriveateasterwine.com/post/name-of-the-snake-1962-1964"
     },
     {
       "id": "narrow-valley",
@@ -87,6 +111,14 @@
       "edition": "Orbit 4, edited by Damon Knight (Berkley Medallion, 1969). An earlier version appeared in Debonair in November 1964.",
       "commentary": "https://www.arriveateasterwine.com/post/one-at-a-time-1963-1968",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%204.pdf"
+    },
+    {
+      "id": "polity-and-custom-of-the-camiroi",
+      "title": "Polity and Custom of the Camiroi",
+      "year": 1967,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine, June 1967.",
+      "commentary": "https://www.arriveateasterwine.com/post/the-camiroi",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=214"
     },
     {
       "id": "primary-education-of-the-camiroi",
@@ -159,6 +191,14 @@
       "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in The Literary Review 5, no. 1 (autumn 1961).",
       "commentary": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Strange%20Doings.pdf#page=251"
+    },
+    {
+      "id": "whats-the-name-of-that-town",
+      "title": "What’s the Name of That Town?",
+      "year": 1964,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 23, no. 1 (October 1964).",
+      "commentary": "https://www.arriveateasterwine.com/post/what-s-the-name-of-that-town-1964",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=271"
     }
   ],
   "occurrences": [
@@ -399,6 +439,83 @@
       "sequence": 2
     },
     {
+      "slug": "homer-finds-himself-already-home",
+      "story": "the-hole-on-the-corner",
+      "title": "Homer comes home to find Homer already there",
+      "incident": "Robert tells his father that a monster who looks like him is eating Mama. Homer pulls the creature off Regina. The two Homers stare at each other, and each thinks the other is the intruder. The children recognize both as Papa.",
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue",
+      "note": "A living man meets his double. Baughman’s wraith ordinarily reproduces the person’s appearance. One Homer has green skin and tentacles, yet even the other Homer begins to see the likeness. Diogenes says that each has a body and a life of his own.",
+      "sequence": 1
+    },
+    {
+      "slug": "diogenes-calls-in-another-diogenes",
+      "story": "the-hole-on-the-corner",
+      "title": "Diogenes calls in the next lecturer",
+      "incident": "In the middle of an explanation of gravity, Diogenes starts naming things he remembers. Regina notices his change of clothes. After a second string of memories, Homer sees feathers on his hands. Three different Diogeneses have delivered the lecture.",
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel",
+      "note": "The listeners try to follow the phrases as part of the argument. Diogenes calls them an incantation. Each speaker uses remembered sights, smells and textures to let a colleague from another world take his place.",
+      "sequence": 2
+    },
+    {
+      "slug": "homer-takes-the-corner-home-again",
+      "story": "the-hole-on-the-corner",
+      "title": "Homer goes round the corner to come home again",
+      "incident": "Three Homers are fighting in the living room. One goes back to the corner to try his homecoming over again. This time the house is quiet. Regina assures him that he has been her only visitor, and he takes her at her word until he sees her clearly.",
+      "code": "F110",
+      "motif": "A journey to an earthly otherworld",
+      "degree": "Broad heading",
+      "note": "Homer reaches another earth by retracing an ordinary walk. Diogenes has installed the crossing beside the bus stop, where the people on his block pass it on their way home.",
+      "sequence": 3
+    },
+    {
+      "slug": "regina-the-giant-spider-eats-homer",
+      "story": "the-hole-on-the-corner",
+      "title": "Regina would like coriander with her husband",
+      "incident": "Homer recognizes his wife as a giant spider. Regina breaks his limbs and eats him while Fregona reminds her of the doctor’s advice. At Papa’s age it is getting harder to grow new limbs. Regina’s own regret is that Homer has come home without the seasoning.",
+      "code": "X1293*(a)",
+      "motif": "A giant spider",
+      "degree": "Analogue",
+      "note": "Baughman puts the oversized spider among tall tales. Regina can pick up a grown man. The joke depends on how well the family knows her appetite. Fregona has seen Papa eaten before.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-stenographer-sends-her-customers-outside",
+      "story": "in-our-block",
+      "title": "The stenographer sends her customers outside",
+      "incident": "Art dictates a business letter in a shop with no typewriter. The stenographer listens while filing her nails, then pushes both visitors outside. She says she cannot write while they watch. When she opens the door, she hands Art three perfectly typed pages.",
+      "code": "F348.8",
+      "motif": "The person for whom a fairy works must not watch the fairy at work",
+      "degree": "Analogue",
+      "note": "Lafferty gives the old rule to a professional stenographer. Art can dictate in her presence. Only the making of the letter requires him to step outside, and the story leaves her origins open.",
+      "sequence": 1
+    },
+    {
+      "slug": "cold-beer-in-the-empty-bar",
+      "story": "in-our-block",
+      "title": "Cold beer in the empty bar",
+      "incident": "The woman behind the bar produces two cold beers on request. When Art asks to watch where she gets the next round, she calls out that there are snakes behind him. By the time the men turn back, she has two more beers and the bar is as bare as ever.",
+      "code": "G296*",
+      "motif": "Witch produces food or drink by magic means",
+      "degree": "Analogue",
+      "note": "Baughman assigns the feat to a witch. The woman calls it making, a skill shared with her neighbors. Even the lettering on the bottles is her work. When Art spots a misspelling, she passes her hand over the label to fix it.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-stenographers-other-tongue",
+      "story": "in-our-block",
+      "title": "The stenographer’s other tongue",
+      "incident": "On the way back up the block, Art gets the stenographer to say how she typed his letter. She made the marks with her tongue. Jim calls back to ask how she makes the carbon copies, and she credits her other tongue.",
+      "code": "X1006*(d)",
+      "motif": "A bookkeeper’s split pencil makes two entries and charges a customer twice",
+      "degree": "Analogue",
+      "note": "Both office jokes give the writer two points with which to write. Baughman’s lumber-camp bookkeeper doubles the men’s bills. The stenographer’s second tongue supplies the carbon copy included in her price.",
+      "sequence": 3
+    },
+    {
       "slug": "the-carnival-worker-smells-that-the-land-has-returned",
       "story": "land-of-the-great-horses",
       "title": "A Nebraska carnival worker smells the return of a plateau in India",
@@ -429,6 +546,39 @@
       "motif": "Tornado carries town thirty miles away",
       "degree": "Analogue",
       "note": "A Nevada tall tale moves an entire town as one object. Lafferty gives that action to the Visitors, who take the city as their next specimen. Its residents have already left.",
+      "sequence": 3
+    },
+    {
+      "slug": "landmaster-calls-the-killing-of-children-selection",
+      "story": "name-of-the-snake",
+      "title": "Landmaster calls the killing of children selection",
+      "incident": "Barnaby has heard that children who fail probation disappear. When he accuses the Analoi of murdering children who fall short of their standard, Landmaster answers with the official term, “Judicious Selection.”",
+      "code": "J1499.12*",
+      "motif": "Euphemisms about murder",
+      "degree": "Close parallel",
+      "note": "Baughman’s collected retorts let a killer tell his story without saying he killed anyone. Landmaster performs the same verbal maneuver on behalf of an institution. The narrower J1499.12.1* concerns killings of Indigenous people.",
+      "sequence": 1
+    },
+    {
+      "slug": "landmaster-tells-a-joke-about-the-chiefs-wife",
+      "story": "name-of-the-snake",
+      "title": "Landmaster tells a joke about a cannibal chief’s wife",
+      "incident": "While Barnaby is in the kettle, Landmaster quotes a joke in which a chief compliments the soup his wife makes. His next words reveal that she was the ingredient.",
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Broad heading",
+      "note": "This act belongs to the joke Landmaster tells. The chief knows what became of his wife, which rules out G61, eating a relative’s flesh unwittingly.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-analoi-boil-and-eat-their-missionary-guest",
+      "story": "name-of-the-snake",
+      "title": "The Analoi boil and eat their missionary guest",
+      "incident": "The Analoi light a wood fire under their old kettle. They put Barnaby in with his shoes on, test him with a fork and eat him. The missionary once drew cartoons about exactly this fate.",
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Analogue",
+      "note": "The Analoi deliberately reenact the missionary-in-the-pot cartoon. They are extraterrestrials eating a human guest, and the narrator leaves their own humanity in question. G10 identifies the cartoon they enact.",
       "sequence": 3
     },
     {
@@ -485,6 +635,36 @@
       "degree": "Close parallel",
       "note": "The tally lets the company judge McSkee against other prodigious eaters. McSkee counts his years in the grave by the time it takes to get hungry again.",
       "sequence": 1
+    },
+    {
+      "slug": "the-first-camiroi-hesitate",
+      "story": "polity-and-custom-of-the-camiroi",
+      "title": "The first Camiroi hesitate",
+      "incident": "Chosky asks how Camiroi religion compares with Earth’s. An informant answers with a legend. At their first trial the peoples of some worlds persevered in grace and those of others fell. The first Camiroi stopped to think. They have been thinking it over ever since, hungry for heights and depths they have never known.",
+      "code": "F251.11",
+      "motif": "Fairies occupy a middle condition between heaven and hell",
+      "degree": "Analogue",
+      "note": "Baughman records Welsh and Cornish accounts of fairies whose place between heaven and hell explains their origin. The Camiroi legend attributes its people’s condition to an act of hesitation.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "Q580",
+          "motif": "The punishment fits the offense",
+          "degree": "Close parallel",
+          "note": "The first Camiroi take too long to decide. The sentence makes that first delay permanent. Their descendants must think everything over."
+        }
+      ]
+    },
+    {
+      "slug": "the-proverb-machine-talks-back",
+      "story": "polity-and-custom-of-the-camiroi",
+      "title": "The proverb machine talks back",
+      "incident": "Holm’s party sets an archive machine to Earth English. When it gives the familiar proverb about a bird in the hand, Holm objects that it is an Earth saying. The translator tells her to let it finish. The Camiroi version ends with the bird flying off and its former holder wiping his hand. After one more proverb about dry eyes at parting, the visitors leave.",
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue",
+      "note": "At the Sky-Port, the post’s voice belongs to Miss Diayggeia. The archive scene attributes the replies to the translator itself. The machine takes offense, corrects its listeners and appears to tell them when to leave.",
+      "sequence": 2
     },
     {
       "slug": "four-words-in-thirty-pages",
@@ -696,6 +876,39 @@
       "degree": "Close parallel",
       "note": "Sour John can translate the bird’s word. What he cannot tell is whether the bird thinks the superstition is rubbish or thinks marrying Bonny is a foolish way to die.",
       "sequence": 2
+    },
+    {
+      "slug": "chicago-beneath-the-blue-island-swamp",
+      "story": "whats-the-name-of-that-town",
+      "title": "A swamp occupies the site of Chicago",
+      "incident": "One of Epikt’s first clues is a swamp whose age puzzles geologists. He eventually identifies the Great Blue Island Swamp as the site of a city of seven million, destroyed in less than seven seconds.",
+      "code": "F944.1(e)",
+      "motif": "A city disappears into a marsh after a dance",
+      "degree": "Analogue",
+      "note": "The Herefordshire legend explains how the marsh came to occupy the site of a city. In Lafferty the marsh is physical evidence that survives the suppression of the city’s history. Epikt calls the disaster unnatural and leaves its cause unknown.",
+      "sequence": 1
+    },
+    {
+      "slug": "smirnov-erases-his-own-memory",
+      "story": "whats-the-name-of-that-town",
+      "title": "Smirnov forgets that he arranged the forgetting",
+      "incident": "Broadcast hypnosis effaces the city from human memory. Relatives grieve without knowing whom they have lost. Smirnov, who directed the operation, puts himself under hypnosis last. He later investigates his own work and forgets the discovery as soon as Epikt explains it.",
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue",
+      "note": "Hypnosis takes the place of enchantment and suppresses even the memory of having forgotten. A deaf man escapes its full effect and writes the name on a wall. The people who see his writing can make nothing of it.",
+      "sequence": 2
+    },
+    {
+      "slug": "shiplap-asks-the-name-of-the-town",
+      "story": "whats-the-name-of-that-town",
+      "title": "Shiplap asks the question in the title",
+      "incident": "Epikt gives the date, the population and the present site of the lost city. At last Shiplap demands its name. Epikt answers ‘Chicago,’ and the room breaks into laughter. The listeners congratulate him on inventing so ridiculous a name.",
+      "code": "Z13",
+      "motif": "A catch tale prompts the listener to ask the question that will draw a ridiculous answer",
+      "degree": "Close parallel",
+      "note": "Shiplap supplies Epikt with the question a catch-tale teller needs from his audience. The answer sounds absurd to everyone in the room because the hypnosis has worked. The reader recognizes the name.",
+      "sequence": 3
     }
   ]
 }
