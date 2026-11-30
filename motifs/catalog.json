@@ -1840,11 +1840,85 @@
       "edition": ""
     },
     {
+      "id": "vestige",
+      "title": "Vestige",
+      "commentary": "https://www.arriveateasterwine.com/post/vestige-1963",
+      "edition": ""
+    },
+    {
+      "id": "the-wagons",
+      "title": "The Wagons",
+      "year": 1959,
+      "commentary": "https://www.arriveateasterwine.com/post/the-wagons-1959",
+      "edition": "First published in New Mexico Quarterly 29, no. 1 (Spring 1959). Reprinted in The Early Lafferty (United Mythologies Press, 1988).",
+      "source": "https://archive.org/details/sim_new-mexico-quarterly_spring-1959_29_1"
+    },
+    {
+      "id": "the-weirdest-world",
+      "title": "The Weirdest World",
+      "year": 1961,
+      "commentary": "https://www.arriveateasterwine.com/post/the-weirdest-world-1958-1961",
+      "edition": "First published in Galaxy 19, no. 5 (June 1961).",
+      "source": "https://archive.org/details/Galaxy_v19n05_1961-06_modified"
+    },
+    {
+      "id": "what-big-tears-the-dinosaurs",
+      "title": "What Big Tears the Dinosaur's",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/what-big-tears-the-dinosaur-s-1983",
+      "edition": "First published in Through Elegant Eyes (Corroboree Press, 1983). Lafferty’s work card begins the title with “And,” which the book drops."
+    },
+    {
       "id": "whats-the-name-of-that-town",
       "title": "What’s the Name of That Town?",
       "year": 1964,
       "commentary": "https://www.arriveateasterwine.com/post/what-s-the-name-of-that-town-1964",
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 23, no. 1 (October 1964)."
+    },
+    {
+      "id": "when-all-the-lands-pour-out-again",
+      "title": "When All the Lands Pour Out Again",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/when-all-the-lands-pour-out-again-1969-1971",
+      "edition": "First published in Orbit 9, edited by Damon Knight (G. P. Putnam’s Sons, 1971). The 1972 Berkley paperback ends with the three wise men. Lafferty in Orbit (Broken Mirrors Press, 1991) continues with the mammoth and the bowman whose barbs become birds."
+    },
+    {
+      "id": "whittle-come-back",
+      "title": "Whittle Come Back",
+      "commentary": "https://www.arriveateasterwine.com/post/whittle-come-back-1961",
+      "edition": ""
+    },
+    {
+      "id": "the-wooly-world-of-barnaby-sheen",
+      "title": "The Wooly World of Barnaby Sheen",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973",
+      "edition": "First published as part of “Four Sides of Infinity” in The New Mind, edited by Roger Elwood (Macmillan, 1973). Collected in Through Elegant Eyes (Corroboree Press, 1983).",
+      "source": "https://archive.org/details/newmind0000unse"
+    },
+    {
+      "id": "world-abounding",
+      "title": "World Abounding",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/world-abounding-1970-1971",
+      "edition": "First published in The Magazine of Fantasy and Science Fiction 41, no. 6 (December 1971). Collected in Strange Doings (Charles Scribner’s Sons, 1972).",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v041n06_1971-12_PDF"
+    },
+    {
+      "id": "the-world-as-will-and-wallpaper",
+      "title": "The World as Will and Wallpaper",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/the-world-as-will-and-wallpaper-1973",
+      "edition": "First published in Future City, edited by Roger Elwood (Trident Press, 1973). Collected in Iron Tears (Edgewood Press, 1992).",
+      "source": "https://archive.org/details/futurecity0000elwo"
+    },
+    {
+      "id": "you-cant-go-back",
+      "title": "You Can't Go Back",
+      "year": 1981,
+      "commentary": "https://www.arriveateasterwine.com/post/you-can-t-go-back-1981",
+      "edition": "First published in Isaac Asimov’s Science Fiction Magazine 5, no. 10 (September 28, 1981).",
+      "source": "https://archive.org/details/Asimovs_v05n10_1981-09-28"
     }
   ],
   "occurrences": [
@@ -24767,6 +24841,267 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "vestige-01",
+      "story": "vestige",
+      "title": "John and Francine exchange prescribed jokes",
+      "sequence": 1,
+      "code": "C495",
+      "motif": "A speaker must use one prescribed phrase",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "vestige-02",
+      "story": "vestige",
+      "title": "Hawkshaw questions each resident",
+      "sequence": 2,
+      "code": "H210",
+      "motif": "Test of guilt or innocence",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "vestige-03",
+      "story": "vestige",
+      "title": "The town executes John after his dream",
+      "sequence": 3,
+      "code": "C920",
+      "motif": "Death for breaking a taboo",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "prairie-dogs-pay-their-predators",
+      "story": "the-wagons",
+      "title": "Prairie dogs buy their safety with gold",
+      "sequence": 1,
+      "code": "X1225*",
+      "motif": "Tall tales about prairie dogs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mrs-munyos-describes-the-bears-trades",
+      "story": "the-wagons",
+      "title": "Mrs Munyos describes the bears’ trades",
+      "sequence": 2,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mrs-munyos-accounts-for-the-bears-decline",
+      "story": "the-wagons",
+      "title": "Mrs Munyos accounts for the bears’ lost arts",
+      "sequence": 3,
+      "code": "A2230",
+      "motif": "Animal characteristics explained as punishment",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "jimmy-describes-how-his-father-stuffs-mattresses",
+      "story": "the-wagons",
+      "title": "Jimmy claims his father stuffs two mattresses",
+      "sequence": 4,
+      "code": "X916(ee)",
+      "motif": "Men’s cut beards supply a mattress factory",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-birds-turn-sideways-in-the-canyon",
+      "story": "the-wagons",
+      "title": "The canyon makes birds fly sideways",
+      "sequence": 5,
+      "code": "X1521(a)",
+      "motif": "A narrow valley forces dogs to wag their tails vertically",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jimmy-dates-the-first-campfire",
+      "story": "the-wagons",
+      "title": "Jimmy dates the first campfire",
+      "sequence": 6,
+      "code": "X1711*",
+      "motif": "Illogical use of numbers and time",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "jimmy-distinguishes-coyotes-by-their-voices",
+      "story": "the-wagons",
+      "title": "Jimmy distinguishes coyotes by their voices",
+      "sequence": 7,
+      "code": "X936",
+      "motif": "A person claims remarkable hearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jimmy-counts-the-bull-bats",
+      "story": "the-wagons",
+      "title": "Jimmy counts the bull-bats",
+      "sequence": 8,
+      "code": "X1710",
+      "motif": "Tall tales about numbers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-weirdest-world-the-visitor-takes-the-floridians-for-grubs",
+      "story": "the-weirdest-world",
+      "title": "The visitor takes the Floridians for grubs",
+      "sequence": 1,
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-weirdest-world-billy-moves-his-exhibit-into-the-snake-house",
+      "story": "the-weirdest-world",
+      "title": "Billy moves his exhibit into the snake house",
+      "sequence": 2,
+      "code": "R0",
+      "motif": "Captivity",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-weirdest-world-two-birds-defend-the-design-of-their-nest",
+      "story": "the-weirdest-world",
+      "title": "Two birds defend the design of their nest",
+      "sequence": 3,
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-weirdest-world-pete-remembers-how-snakes-lost-their-legs",
+      "story": "the-weirdest-world",
+      "title": "Pete remembers how snakes lost their legs",
+      "sequence": 4,
+      "code": "A2210",
+      "motif": "An ancestral change explains an animal characteristic",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-weirdest-world-the-singer-supplies-his-own-orchestra",
+      "story": "the-weirdest-world",
+      "title": "The singer supplies his own orchestra",
+      "sequence": 5,
+      "code": "X937",
+      "motif": "A person with a remarkable voice",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-weirdest-world-the-visitor-breaks-the-casino-games",
+      "story": "the-weirdest-world",
+      "title": "The visitor breaks the casino games",
+      "sequence": 6,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-weirdest-world-the-poker-player-sees-both-card-faces",
+      "story": "the-weirdest-world",
+      "title": "The poker player sees both card faces",
+      "sequence": 7,
+      "code": "X938",
+      "motif": "A person of remarkable sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-weirdest-world-the-court-strips-the-visitor-of-his-fortune",
+      "story": "the-weirdest-world",
+      "title": "The court strips the visitor of his fortune",
+      "sequence": 8,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-weirdest-world-his-friends-leave-when-his-money-is-gone",
+      "story": "the-weirdest-world",
+      "title": "His friends leave when his money is gone",
+      "sequence": 9,
+      "code": "H1558.7.2",
+      "motif": "Friends desert a man who reports losing his money",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-weirdest-world-eustace-and-pete-turn-their-gifts-against-their-friend",
+      "story": "the-weirdest-world",
+      "title": "Eustace and Pete turn their gifts against their friend",
+      "sequence": 10,
+      "code": "W154",
+      "motif": "Ingratitude",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-barnaby-credits-austro-with-prodigious-hearing",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "Barnaby credits Austro with prodigious hearing",
+      "sequence": 1,
+      "code": "X936",
+      "motif": "A person claims remarkable hearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-arkansas-witnesses-report-a-hundred-foot-reptile",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "Arkansas witnesses report a hundred-foot reptile",
+      "sequence": 2,
+      "code": "B875",
+      "motif": "Giant reptiles",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-austro-keeps-in-touch-with-his-approaching-dog",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "Austro keeps in touch with his approaching dog",
+      "sequence": 3,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-the-dog-swims-the-ocean-to-austro",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "The dog swims the ocean to Austro",
+      "sequence": 4,
+      "code": "X1215.2(g)",
+      "motif": "A great dog swims Lake Michigan towing Paul Bunyan",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-the-quarry-outruns-the-news-of-its-movements",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "The quarry outruns the news of its movements",
+      "sequence": 5,
+      "code": "X1215.7",
+      "motif": "A tall tale about a fast dog",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-austro-vouches-for-his-dogs-bite",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "Austro vouches for his dog’s bite",
+      "sequence": 6,
+      "code": "X1215.6",
+      "motif": "A tall tale about a ferocious dog",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-the-pet-in-the-drawing-fills-the-house",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "The pet in the drawing fills the house",
+      "sequence": 7,
+      "code": "X1215.2",
+      "motif": "A dog of extraordinary size",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "what-big-tears-the-dinosaurs-the-disappointed-dog-answers-in-austros-words",
+      "story": "what-big-tears-the-dinosaurs",
+      "title": "The disappointed dog answers in Austro’s words",
+      "sequence": 8,
+      "code": "B211.1.7",
+      "motif": "Speaking dog",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "chicago-beneath-the-blue-island-swamp",
       "story": "whats-the-name-of-that-town",
       "title": "A swamp occupies the site of Chicago",
@@ -24792,6 +25127,591 @@
       "code": "Z13",
       "motif": "A catch tale prompts the listener to ask the question that will draw a ridiculous answer",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "ruil-dates-the-old-prophecy-to-this-very-day",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Ruil dates the old prophecy to this very day",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "gray-squirrels-pack-for-the-arrival-of-the-reds",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Gray squirrels pack for the arrival of the reds",
+      "sequence": 2,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-visitors-explain-why-they-left-the-little-sky",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The visitors explain why they left the Little Sky",
+      "sequence": 3,
+      "code": "A660",
+      "motif": "Nature of the upper world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-sand-covering-the-arabian-kingdoms-is-lifted",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The sand covering the Arabian kingdoms is lifted",
+      "sequence": 4,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-people-in-the-covered-valleys-wake",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The people in the covered valleys wake",
+      "sequence": 5,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-sleepers-emerge-through-nine-openings",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The sleepers emerge through nine openings",
+      "sequence": 6,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-cats-expect-their-king",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The cats expect their king",
+      "sequence": 7,
+      "code": "B241.2.3",
+      "motif": "The king of the cats",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-disciple-finds-walnuts-on-an-apple-tree",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "A disciple finds walnuts on an apple tree",
+      "sequence": 8,
+      "code": "X1472",
+      "motif": "A tree bears unusual fruit",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "cachiporro-makes-the-waves-stand-still",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Cachiporro makes the waves stand still",
+      "sequence": 9,
+      "code": "D2151",
+      "motif": "Magical control of water",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "koster-stops-the-rumor-in-people-s-mouths",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Koster stops the rumor in people’s mouths",
+      "sequence": 10,
+      "code": "D2072.0.5.4*",
+      "motif": "A person is rendered speechless",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "trumait-holds-the-migrating-birds-in-midair",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Trumait holds the migrating birds in midair",
+      "sequence": 11,
+      "code": "D2072.0.2.2",
+      "motif": "A bird is paralyzed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "cachiporro-catches-travelers-in-midstride",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "Cachiporro catches travelers in midstride",
+      "sequence": 12,
+      "code": "D2072.0.5",
+      "motif": "A person is paralyzed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-three-men-order-a-halt-to-the-earthquakes",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The three men order a halt to the earthquakes",
+      "sequence": 13,
+      "code": "D2140",
+      "motif": "Magical control of the elements",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-three-leaders-dwindle-and-break-apart",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The three leaders dwindle and break apart",
+      "sequence": 14,
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-president-s-pilot-lands-on-the-drowned-city",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The president’s pilot lands on the drowned city",
+      "sequence": 15,
+      "code": "F944",
+      "motif": "A city sinks into the sea or a lake",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-archer-s-barbs-fly-away-as-birds",
+      "story": "when-all-the-lands-pour-out-again",
+      "title": "The archer’s barbs fly away as birds",
+      "sequence": 16,
+      "code": "D440",
+      "motif": "An object changes into an animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "whittle-come-back-01",
+      "story": "whittle-come-back",
+      "title": "Snowball visits the town’s fathers with a borrowed baby",
+      "sequence": 1,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "whittle-come-back-02",
+      "story": "whittle-come-back",
+      "title": "Snowball offers to improve the skunk’s manners",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "whittle-come-back-03",
+      "story": "whittle-come-back",
+      "title": "Whittle promises Snowball a return visit",
+      "sequence": 3,
+      "code": "M250",
+      "motif": "Promises connected with death",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "whittle-come-back-04",
+      "story": "whittle-come-back",
+      "title": "The dead Whittle makes his long-postponed calls",
+      "sequence": 4,
+      "code": "E354*",
+      "motif": "The dead return to finish a task",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "whittle-come-back-05",
+      "story": "whittle-come-back",
+      "title": "The doctor faces his patient a second time",
+      "sequence": 5,
+      "code": "E233*(a)",
+      "motif": "A ghost frightens its murderer with the memory of the crime",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "whittle-come-back-06",
+      "story": "whittle-come-back",
+      "title": "Mrs Whitcomb sends a message with the dead man",
+      "sequence": 6,
+      "code": "J1769.2",
+      "motif": "A dead person is thought to be alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "whittle-come-back-07",
+      "story": "whittle-come-back",
+      "title": "Keegan gets Whittle’s usual nod",
+      "sequence": 7,
+      "code": "J1769.2",
+      "motif": "A dead person is thought to be alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "whittle-come-back-08",
+      "story": "whittle-come-back",
+      "title": "Whittle’s arrival brings out the confession",
+      "sequence": 8,
+      "code": "E231.5",
+      "motif": "A ghost returns and makes the murderer confess",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "whittle-come-back-09",
+      "story": "whittle-come-back",
+      "title": "Snowball asks the captain to produce the statute",
+      "sequence": 9,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mary-proposes-a-hoax",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Mary lets Austro in on the joke",
+      "sequence": 1,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "loretta-breathes-and-laughs",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Loretta breathes during the card game",
+      "sequence": 2,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-falls-inside-the-dome",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Mary calls up rain under the dome",
+      "sequence": 3,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "lightning-over-the-model",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Lightning flashes over the card table’s miniature world",
+      "sequence": 4,
+      "code": "D2149.1.1",
+      "motif": "A witch produces lightning",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mammoth-and-buildings-under-glass",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Austro’s carvings turn up inside a sealed model",
+      "sequence": 5,
+      "code": "F473.2.2",
+      "motif": "A spirit hides articles in strange places",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mary-calls-for-an-earthquake",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Mary orders an earthquake in Barnaby’s study",
+      "sequence": 6,
+      "code": "D2140",
+      "motif": "Magical control of the elements",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mary-remembers-volcano",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Mary breaks off her spell to find the word for volcano",
+      "sequence": 7,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-volcano-breaks-the-glass",
+      "story": "the-wooly-world-of-barnaby-sheen",
+      "title": "Stones thrown up by the eruption break the glass",
+      "sequence": 8,
+      "code": "F473.1(f)",
+      "motif": "Objects thrown by a spirit break windows",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "grass-can-be-heard-growing",
+      "story": "world-abounding",
+      "title": "The expedition hears grass grow",
+      "sequence": 1,
+      "code": "F815.1",
+      "motif": "Plants reach maturity with extraordinary speed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-rocks-promise-fairbridge-a-partner",
+      "story": "world-abounding",
+      "title": "The rocks sing a promise to Judy",
+      "sequence": 2,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "judy-points-out-the-buried-people",
+      "story": "world-abounding",
+      "title": "Judy tells the excavators where to dig",
+      "sequence": 3,
+      "code": "D1810",
+      "motif": "Magic knowledge",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hilary-cuts-judys-hair",
+      "story": "world-abounding",
+      "title": "Hilary tries to keep pace with Judy’s hair",
+      "sequence": 4,
+      "code": "F555.3",
+      "motif": "Very long hair",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "least-lass-learns-to-talk-before-birth",
+      "story": "world-abounding",
+      "title": "Least Lass explains how she learned to talk",
+      "sequence": 5,
+      "code": "T550.2",
+      "motif": "A child born in unusual circumstances has extraordinary powers",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "children-name-the-buried-families",
+      "story": "world-abounding",
+      "title": "The children identify the families under the terraces",
+      "sequence": 6,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "least-lass-cries-into-a-crystal-cup",
+      "story": "world-abounding",
+      "title": "Least Lass fills a blue crystal cup with tears",
+      "sequence": 7,
+      "code": "F1051.1",
+      "motif": "A penitent fills a barrel with tears",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "chara-foretells-the-last-birth",
+      "story": "world-abounding",
+      "title": "Newborn Chara counts an entire generation",
+      "sequence": 8,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heros-plays-what-his-father-thinks",
+      "story": "world-abounding",
+      "title": "Heros plays the tune his father thinks",
+      "sequence": 9,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-string-boxes-join-the-animals",
+      "story": "world-abounding",
+      "title": "Stringed boxes accompany the whistling coneys",
+      "sequence": 10,
+      "code": "D1601.18",
+      "motif": "Self-playing musical instruments",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "fairbridge-gives-the-volcano-the-signal",
+      "story": "world-abounding",
+      "title": "Fairbridge tells the volcano it is time",
+      "sequence": 11,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ash-buries-the-terrace-banquet",
+      "story": "world-abounding",
+      "title": "Ash covers the people at their final banquet",
+      "sequence": 12,
+      "code": "F948.5",
+      "motif": "A city is buried under sand",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "fairbridges-mind-remains-with-his-wife",
+      "story": "world-abounding",
+      "title": "Fairbridge’s mind stays at his wife’s feet",
+      "sequence": 13,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-unique-wood",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "William goes west to find the Wood Beyond the World",
+      "sequence": 1,
+      "code": "H1300",
+      "motif": "A quest for something unique",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-floating-city",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "The World City floats on a single ocean",
+      "sequence": 2,
+      "code": "F700",
+      "motif": "Extraordinary places",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-marriage-supper",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "William and Kandy eat a wedding supper of human flesh",
+      "sequence": 3,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-ocean-leviathan",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "Leviathan rolls beneath the streets",
+      "sequence": 4,
+      "code": "B61",
+      "motif": "The leviathan, a giant fish",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-carnival-meat",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "The Chopper House supplies the carnival burgers",
+      "sequence": 5,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-forbidden-look",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "Fairhair warns William against looking back",
+      "sequence": 6,
+      "code": "C310",
+      "motif": "A taboo on looking at a certain person or thing",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-stencil",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "William starts the same journey one stencil farther west",
+      "sequence": 7,
+      "code": "Z17",
+      "motif": "A tale begins over and repeats",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-wallpaper-answer",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "The second Monitor gives William the wallpaper answer",
+      "sequence": 8,
+      "code": "H600",
+      "motif": "Symbolic interpretations",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-world-as-will-and-wallpaper-candy-at-work",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "Candy delivers William to the Chopper House",
+      "sequence": 9,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-summoning-whistle",
+      "story": "you-cant-go-back",
+      "title": "Helen calls White Cow Rock down with the Moon Whistle",
+      "sequence": 1,
+      "code": "D1420",
+      "motif": "A magic object draws a person or thing to it",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "you-cant-go-back-climb-to-town",
+      "story": "you-cant-go-back",
+      "title": "The children climb a shaft into a sky settlement",
+      "sequence": 2,
+      "code": "F50",
+      "motif": "Access to the upper world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "you-cant-go-back-cave-family",
+      "story": "you-cant-go-back",
+      "title": "A family occupies the cave at the moon’s center",
+      "sequence": 3,
+      "code": "F450",
+      "motif": "Underground spirits",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-town-in-the-sky",
+      "story": "you-cant-go-back",
+      "title": "Children find an enchanted town in the low sky",
+      "sequence": 4,
+      "code": "F215.1",
+      "motif": "Fairyland in the sky",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-giveaway",
+      "story": "you-cant-go-back",
+      "title": "The moon children win by yielding in a tug-of-war",
+      "sequence": 5,
+      "code": "K70",
+      "motif": "A contest of strength won by deception",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "you-cant-go-back-rain-clouds",
+      "story": "you-cant-go-back",
+      "title": "Young clouds agree when to start a shower",
+      "sequence": 6,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-ghost-light-roost",
+      "story": "you-cant-go-back",
+      "title": "The neighborhood ghost lights nest on White Cow Moon",
+      "sequence": 7,
+      "code": "E530.1",
+      "motif": "Ghost-like lights",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "you-cant-go-back-moon-follows",
+      "story": "you-cant-go-back",
+      "title": "White Cow Rock follows the Osage south",
+      "sequence": 8,
+      "code": "D1641.2",
+      "motif": "Stones move of their own accord",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-local-moon",
+      "story": "you-cant-go-back",
+      "title": "Grandfather identifies the smaller of Earth’s two moons",
+      "sequence": 9,
+      "code": "J2271.1",
+      "motif": "A local moon",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "you-cant-go-back-cave-specimens",
+      "story": "you-cant-go-back",
+      "title": "Two boys take bones and stones from the trolls’ cave",
+      "sequence": 10,
+      "code": "F350",
+      "motif": "Theft from fairies",
+      "degree": "Analogue"
     }
   ]
 }

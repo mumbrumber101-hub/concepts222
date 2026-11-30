@@ -30565,6 +30565,1114 @@
           ]
         }
       ]
+    },
+    "vestige": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": [
+            "D1817"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "C495"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "H210"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "rejected",
+          "codes": [
+            "D1810.8"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "C920"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-wagons": {
+      "scenes": [
+        {
+          "event": "Wagons on the ridge",
+          "decision": "rejected",
+          "codes": [
+            "E535.2"
+          ]
+        },
+        {
+          "event": "Names and noises at Cielito",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The prairie dogs and their gold",
+          "decision": "accepted",
+          "codes": [
+            "X1225*"
+          ]
+        },
+        {
+          "event": "Songs by the fire",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The abandoned wagon",
+          "decision": "rejected",
+          "codes": [
+            "E535.2"
+          ]
+        },
+        {
+          "event": "The bears and their customers",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Pride and silence in the hills",
+          "decision": "accepted",
+          "codes": [
+            "A2230"
+          ]
+        },
+        {
+          "event": "Jimmy explains the legend",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two mattresses for camp",
+          "decision": "accepted",
+          "codes": [
+            "X916(ee)"
+          ]
+        },
+        {
+          "event": "The road to Villaoso",
+          "decision": "accepted",
+          "codes": [
+            "X1521(a)"
+          ]
+        },
+        {
+          "event": "The bears at their caves",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The age of the first camp",
+          "decision": "accepted",
+          "codes": [
+            "X1711*"
+          ]
+        },
+        {
+          "event": "Coyotes calling across the cliffs",
+          "decision": "accepted",
+          "codes": [
+            "X936"
+          ]
+        },
+        {
+          "event": "One wagon through the pass",
+          "decision": "accepted",
+          "codes": [
+            "X936"
+          ]
+        },
+        {
+          "event": "Birds above the cliffs",
+          "decision": "accepted",
+          "codes": [
+            "X1710"
+          ]
+        }
+      ]
+    },
+    "the-weirdest-world": {
+      "scenes": [
+        {
+          "event": "The crew leaves its captain behind",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The birds describe upright grubs",
+          "decision": "accepted",
+          "codes": [
+            "J1760"
+          ]
+        },
+        {
+          "event": "The boys debate which end is the head",
+          "decision": "accepted",
+          "codes": [
+            "J1760"
+          ]
+        },
+        {
+          "event": "The visitor follows the boys to Billy",
+          "decision": "accepted",
+          "codes": [
+            "R0"
+          ]
+        },
+        {
+          "event": "Eustace gives the visitor a name",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The turtles name the world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two birds finish the architectural discussion",
+          "decision": "accepted",
+          "codes": [
+            "B210"
+          ]
+        },
+        {
+          "event": "Billy closes the top of the cage",
+          "decision": "accepted",
+          "codes": [
+            "R0"
+          ]
+        },
+        {
+          "event": "Pete explains his two afflictions",
+          "decision": "accepted",
+          "codes": [
+            "A2210"
+          ]
+        },
+        {
+          "event": "Blackjack hears the proposal for an act",
+          "decision": "accepted",
+          "codes": [
+            "X937"
+          ]
+        },
+        {
+          "event": "The exhibit negotiates his own fee",
+          "decision": "accepted",
+          "codes": [
+            "R0"
+          ]
+        },
+        {
+          "event": "The new attraction takes the stage",
+          "decision": "accepted",
+          "codes": [
+            "X937"
+          ]
+        },
+        {
+          "event": "Margaret sings for her supper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The ball has a predictable destination",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Blackjack switches to poker",
+          "decision": "accepted",
+          "codes": [
+            "X938"
+          ]
+        },
+        {
+          "event": "Golden days for his friends",
+          "decision": "accepted",
+          "codes": [
+            "W154"
+          ]
+        },
+        {
+          "event": "Margaret plans the wedding",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The court decides what a blob may own",
+          "decision": "accepted",
+          "codes": [
+            "U60"
+          ]
+        },
+        {
+          "event": "Margaret sends the visitor away",
+          "decision": "accepted",
+          "codes": [
+            "H1558.7.2"
+          ]
+        },
+        {
+          "event": "The benefactor is turned away",
+          "decision": "accepted",
+          "codes": [
+            "W154",
+            "H1558.7.2"
+          ]
+        },
+        {
+          "event": "The traveler returns to the woods",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "what-big-tears-the-dinosaurs": {
+      "scenes": [
+        {
+          "event": "Barnaby calls for a boy already in the room",
+          "decision": "accepted",
+          "codes": [
+            "X936"
+          ]
+        },
+        {
+          "event": "The boy and his dog want to join",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Witnesses track the tyrannosaurus",
+          "decision": "accepted",
+          "codes": [
+            "B875"
+          ]
+        },
+        {
+          "event": "Barnaby dreams of an animal bigger still",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro offers to bring the quarry to bay",
+          "decision": "accepted",
+          "codes": [
+            "X1215.6"
+          ]
+        },
+        {
+          "event": "The dog finds its own way across the ocean",
+          "decision": "accepted",
+          "codes": [
+            "X1215.2(g)",
+            "D1785"
+          ]
+        },
+        {
+          "event": "The dinosaur crosses into Oklahoma",
+          "decision": "accepted",
+          "codes": [
+            "X1215.7"
+          ]
+        },
+        {
+          "event": "The group gets ready for the morning",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Austro draws the dog again",
+          "decision": "accepted",
+          "codes": [
+            "X1215.6"
+          ]
+        },
+        {
+          "event": "A midnight meal of eggs",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The experts debate a hidden valley",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Drakos names the animal before bed",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "At dawn a head appears upstairs",
+          "decision": "accepted",
+          "codes": [
+            "X1215.2",
+            "B875"
+          ]
+        },
+        {
+          "event": "The animal lost its coat at sea",
+          "decision": "accepted",
+          "codes": [
+            "X1215.2(g)"
+          ]
+        },
+        {
+          "event": "Austro explains the proportions of his drawing",
+          "decision": "accepted",
+          "codes": [
+            "X1215.2"
+          ]
+        },
+        {
+          "event": "The dog cannot hunt itself",
+          "decision": "accepted",
+          "codes": [
+            "B211.1.7"
+          ]
+        },
+        {
+          "event": "Three hunters weep together",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "when-all-the-lands-pour-out-again": {
+      "scenes": [
+        {
+          "event": "Ruil dates the old prophecy to this very day",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Gray squirrels pack for the arrival of the reds",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The astronomers hear a change in the sky",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The fishing boats set out for America",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The president takes the congresses along",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The visitors explain why they left the Little Sky",
+          "decision": "accepted",
+          "codes": [
+            "A660"
+          ]
+        },
+        {
+          "event": "The sand covering the Arabian kingdoms is lifted",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The people in the covered valleys wake",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "The goldfish head for the street",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The sleepers emerge through nine openings",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "A mother asks after the missing twins",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The cats expect their king",
+          "decision": "accepted",
+          "codes": [
+            "B241.2.3"
+          ]
+        },
+        {
+          "event": "The snakes cross dry ground to Ireland",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A disciple finds walnuts on an apple tree",
+          "decision": "accepted",
+          "codes": [
+            "X1472"
+          ]
+        },
+        {
+          "event": "Cachiporro makes the waves stand still",
+          "decision": "accepted",
+          "codes": [
+            "D2151"
+          ]
+        },
+        {
+          "event": "Koster stops the rumor in people’s mouths",
+          "decision": "accepted",
+          "codes": [
+            "D2072.0.5.4*"
+          ]
+        },
+        {
+          "event": "Trumait holds the migrating birds in midair",
+          "decision": "accepted",
+          "codes": [
+            "D2072.0.2.2"
+          ]
+        },
+        {
+          "event": "Cachiporro catches travelers in midstride",
+          "decision": "accepted",
+          "codes": [
+            "D2072.0.5"
+          ]
+        },
+        {
+          "event": "The three men order a halt to the earthquakes",
+          "decision": "accepted",
+          "codes": [
+            "D2140"
+          ]
+        },
+        {
+          "event": "The three leaders dwindle and break apart",
+          "decision": "accepted",
+          "codes": [
+            "X1739.4*"
+          ]
+        },
+        {
+          "event": "The continents choose where to drift",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The president’s pilot lands on the drowned city",
+          "decision": "accepted",
+          "codes": [
+            "F944"
+          ]
+        },
+        {
+          "event": "The wise men walk under new names",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "The archer’s barbs fly away as birds",
+          "decision": "accepted",
+          "codes": [
+            "D440"
+          ]
+        },
+        {
+          "event": "The couple run on with the woolly mammoth",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "whittle-come-back": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "M250"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "E354*"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "E233*(a)"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "J1769.2"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "J1769.2"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "E231.5"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "J1769.2",
+            "E231.5"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        }
+      ]
+    },
+    "the-wooly-world-of-barnaby-sheen": {
+      "scenes": [
+        {
+          "event": "A geological model",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Mary recruits Austro",
+          "decision": "accepted",
+          "codes": [
+            "E545"
+          ]
+        },
+        {
+          "event": "Wax, fossils and the first buildings",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "F473.2.2"
+          ]
+        },
+        {
+          "event": "The first storm",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "D2149.1.1",
+            "D2143.1"
+          ]
+        },
+        {
+          "event": "A city under full-sized raindrops",
+          "decision": "accepted",
+          "codes": [
+            "E545"
+          ]
+        },
+        {
+          "event": "A mammoth in the rock",
+          "decision": "accepted",
+          "codes": [
+            "F473.2.2"
+          ]
+        },
+        {
+          "event": "An order shakes the city",
+          "decision": "accepted",
+          "codes": [
+            "D2140"
+          ]
+        },
+        {
+          "event": "The broken dome",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "F473.1(f)"
+          ]
+        }
+      ]
+    },
+    "world-abounding": {
+      "scenes": [
+        {
+          "event": "A warning in five reports",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The sound of growth",
+          "decision": "accepted",
+          "codes": [
+            "F815.1",
+            "F555.3"
+          ]
+        },
+        {
+          "event": "The stones make a promise",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The first excavation",
+          "decision": "accepted",
+          "codes": [
+            "D1810",
+            "F815.1",
+            "F555.3"
+          ]
+        },
+        {
+          "event": "A history in layers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Five days in the womb",
+          "decision": "accepted",
+          "codes": [
+            "T550.2"
+          ]
+        },
+        {
+          "event": "Names and messages from below",
+          "decision": "accepted",
+          "codes": [
+            "E545",
+            "D1785"
+          ]
+        },
+        {
+          "event": "A wedding at twenty-two days",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fairbridge and Least Lass",
+          "decision": "accepted",
+          "codes": [
+            "F1051.1",
+            "D1610",
+            "F990"
+          ]
+        },
+        {
+          "event": "The last births",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "Dreaming in two places",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Music and sculpture",
+          "decision": "accepted",
+          "codes": [
+            "D1601.18",
+            "D1785"
+          ]
+        },
+        {
+          "event": "The last supper on the terraces",
+          "decision": "accepted",
+          "codes": [
+            "F948.5",
+            "E545"
+          ]
+        },
+        {
+          "event": "The signal and the eruption",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "F948.5"
+          ]
+        },
+        {
+          "event": "What the survivors carry away",
+          "decision": "accepted",
+          "codes": [
+            "F948.5",
+            "E721"
+          ]
+        }
+      ]
+    },
+    "the-world-as-will-and-wallpaper": {
+      "scenes": [
+        {
+          "event": "The old dictionary",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "At the Permit Office",
+          "decision": "accepted",
+          "codes": [
+            "Z17"
+          ]
+        },
+        {
+          "event": "A world afloat",
+          "decision": "accepted",
+          "codes": [
+            "F700"
+          ]
+        },
+        {
+          "event": "Rejected clamshell cloth",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Cards at the exhibit hall",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fabricated cliff dwellings",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first Monitor",
+          "decision": "accepted",
+          "codes": [
+            "H600"
+          ]
+        },
+        {
+          "event": "The West Side Show",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A wedding at the Mingle-Mangle",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "The Club and the ancients",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "Fairhair takes Kandy’s place",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "The ocean and the strips",
+          "decision": "accepted",
+          "codes": [
+            "B61",
+            "H600"
+          ]
+        },
+        {
+          "event": "An hour at the Chopper House",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "Surfeit on the strip",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "Figures in the Wood",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Fairhair’s farewell",
+          "decision": "accepted",
+          "codes": [
+            "C310",
+            "Z17"
+          ]
+        },
+        {
+          "event": "The second stencil",
+          "decision": "accepted",
+          "codes": [
+            "Z17"
+          ]
+        },
+        {
+          "event": "The answer",
+          "decision": "accepted",
+          "codes": [
+            "H600"
+          ]
+        },
+        {
+          "event": "Candy’s shift",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        }
+      ]
+    },
+    "you-cant-go-back": {
+      "scenes": [
+        {
+          "event": "Mementos in the card room",
+          "decision": "accepted",
+          "codes": [
+            "D1420",
+            "F350"
+          ]
+        },
+        {
+          "event": "The whistle on the ranch wall",
+          "decision": "accepted",
+          "codes": [
+            "D1420"
+          ]
+        },
+        {
+          "event": "Goats underneath the rock",
+          "decision": "accepted",
+          "codes": [
+            "D1420",
+            "F50"
+          ]
+        },
+        {
+          "event": "The narrow climb",
+          "decision": "accepted",
+          "codes": [
+            "F50",
+            "F450"
+          ]
+        },
+        {
+          "event": "A town above the ranch",
+          "decision": "accepted",
+          "codes": [
+            "F215.1"
+          ]
+        },
+        {
+          "event": "Gravity and the sheriff",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The game called give-away",
+          "decision": "accepted",
+          "codes": [
+            "K70"
+          ]
+        },
+        {
+          "event": "Helen considers staying",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The nesting ground",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "E530.1"
+          ]
+        },
+        {
+          "event": "The first descent",
+          "decision": "accepted",
+          "codes": [
+            "D1420"
+          ]
+        },
+        {
+          "event": "Grandfather’s account",
+          "decision": "accepted",
+          "codes": [
+            "D1641.2",
+            "J2271.1"
+          ]
+        },
+        {
+          "event": "The fourth childhood visit",
+          "decision": "accepted",
+          "codes": [
+            "F350"
+          ]
+        },
+        {
+          "event": "The authenticity dispute",
+          "decision": "accepted",
+          "codes": [
+            "J2271.1"
+          ]
+        },
+        {
+          "event": "Helen refuses",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Catherine’s whistle",
+          "decision": "accepted",
+          "codes": [
+            "D1420",
+            "J2271.1"
+          ]
+        },
+        {
+          "event": "The dingy town",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The cave revisited",
+          "decision": "accepted",
+          "codes": [
+            "F450"
+          ]
+        },
+        {
+          "event": "Retreat",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
     }
   }
 }
