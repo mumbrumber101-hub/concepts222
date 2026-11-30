@@ -1202,6 +1202,44 @@
       "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, September 1984)."
     },
     {
+      "id": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Oh Happy Double-Jointed Tongues! by Maj. Audifax O'Hanlon (Unretired)",
+      "year": 1990,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-who-more-than-talled-tales",
+      "edition": "First published in Son of GPIC (Oklahoma Science Fiction Writers, April 1990). Reprinted in Boomer Flats Gazette, no. 2 (United Mythologies Press, 1993)."
+    },
+    {
+      "id": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Oh Tell Me Will It Freeze Tonight",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/oh-tell-me-will-it-freeze-tonight-1974-1976",
+      "edition": "First published in Frights: New Stories of Suspense and Supernatural Terror, edited by Kirby McCauley (St. Martin’s Press, 1976).",
+      "source": "https://archive.org/details/frightsnewstorie00mcca"
+    },
+    {
+      "id": "oh-those-trepidatious-eyes",
+      "title": "Oh Those Trepidatious Eyes!",
+      "year": 1977,
+      "commentary": "https://www.arriveateasterwine.com/post/oh-those-trepidatious-eyes-1975-1977",
+      "edition": "First published as “Oh, Those Trepidatious Eyes!” in Algol, no. 28, vol. 14, no. 2 (Spring 1977).",
+      "source": "https://archive.org/details/Algol_28v14n02_1977-Spring_MadMaxAU"
+    },
+    {
+      "id": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Oh Whatta You Do When the Well Runs Dry?",
+      "year": 1979,
+      "commentary": "https://www.arriveateasterwine.com/post/oh-whatta-you-do-when-the-well-runs-dry-1974-1984-fall-of-pebble-stones-1977",
+      "edition": "First published as “O wat te doen als de bron opdroogt?”, translated by Mark Carpentier Alting, in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984).",
+      "source": "https://archive.org/details/dagenvangrasdage0000laff"
+    },
+    {
+      "id": "old-foot-forgot",
+      "title": "Old Foot Forgot",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/old-foot-forgot-1968-1970",
+      "edition": "First published in Orbit 7, edited by Damon Knight (G. P. Putnam’s Sons, 1970)."
+    },
+    {
       "id": "one-at-a-time",
       "title": "One at a Time",
       "year": 1964,
@@ -16305,6 +16343,612 @@
         {
           "code": "X913(c)",
           "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-01",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Sharpening the soldiers’ tongues",
+      "sequence": 1,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X916",
+          "motif": "Tall tales of people with remarkable bodily parts",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-02",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Roxie brings word up the mountain",
+      "sequence": 2,
+      "code": "X1252(b)",
+      "motif": "An intelligent crow in a tall tale",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-03",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "The band that survived the flood",
+      "sequence": 3,
+      "code": "J2460",
+      "motif": "Literal obedience",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-04",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Aunt Emma in the Louisiana thickets",
+      "sequence": 4,
+      "code": "X1370",
+      "motif": "Tall tales about imaginary animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-05",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Aunt Emma looks after the children",
+      "sequence": 5,
+      "code": "B535",
+      "motif": "An animal nurses an abandoned child",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-06",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Aunt Emma writes home",
+      "sequence": 6,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-07",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "The handwriting expert’s verdict",
+      "sequence": 7,
+      "code": "X907.1",
+      "motif": "A second liar corroborates the first liar’s tale",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-08",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Correspondence across the Tennessee ravine",
+      "sequence": 8,
+      "code": "X981*",
+      "motif": "A skillful marksman in a tall tale",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X938",
+          "motif": "A person of remarkable sight",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-09",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "The newspaper rash",
+      "sequence": 9,
+      "code": "D2064",
+      "motif": "Magic sickness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-10",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "The date on the newspaper",
+      "sequence": 10,
+      "code": "D1825.1",
+      "motif": "Second sight reveals future events",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-11",
+      "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "The Major runs out of listeners",
+      "sequence": 11,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-vanishing-storms",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The storms that turn to cold",
+      "sequence": 1,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1606.2",
+          "motif": "Tall tales about a quick change from warm weather to cold",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-red-fruit",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The fruit that never ripens",
+      "sequence": 2,
+      "code": "F810",
+      "motif": "Extraordinary trees, plants and fruit",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-cattle-crow",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "A crow that takes grown cattle",
+      "sequence": 3,
+      "code": "X1252(a)",
+      "motif": "Tall tales about large crows",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-required-frost",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Wrong-Rain calls for another frost",
+      "sequence": 4,
+      "code": "D2143.5",
+      "motif": "Frost produced by magic",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-clouded-sun",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The sun goes in for the story",
+      "sequence": 5,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-carried-mountains",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The bird carries the mountains into place",
+      "sequence": 6,
+      "code": "A960",
+      "motif": "Creation of mountains",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1785",
+          "motif": "Telepathy",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-forgetful-dust",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Bloom dust erases the visit",
+      "sequence": 7,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D950",
+          "motif": "A magic tree",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-between-its-eyes",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The distance between the bird’s eyes",
+      "sequence": 8,
+      "code": "X1252(a)",
+      "motif": "Tall tales about large crows",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1301.4*(a)",
+          "motif": "A giant fish measured between the eyes",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-request-to-forecaster",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The forecaster is asked to help make frost",
+      "sequence": 9,
+      "code": "D2143.5",
+      "motif": "Frost produced by magic",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "C480",
+          "motif": "A taboo on vocal expressions",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-laughter-on-air",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Voiles breaks into laughter",
+      "sequence": 10,
+      "code": "C480",
+      "motif": "A taboo on vocal expressions",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-bird-from-fruit",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The bird bursts from the tree",
+      "sequence": 11,
+      "code": "F810",
+      "motif": "Extraordinary trees, plants and fruit",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B870",
+          "motif": "Giant animals",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-south-fortys-card",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Three men draw for the bird’s victim",
+      "sequence": 12,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1723.1(b)",
+          "motif": "Victims chosen by lot to appease a giant fish",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-studio-window",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The bird fills the studio window",
+      "sequence": 13,
+      "code": "B870",
+      "motif": "Giant animals",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1252(a)",
+          "motif": "Tall tales about large crows",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-tell-me-will-it-freeze-tonight-widepictures-card",
+      "story": "oh-tell-me-will-it-freeze-tonight",
+      "title": "The bird waits for the lowest card",
+      "sequence": 14,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1723.1(b)",
+          "motif": "Victims chosen by lot to appease a giant fish",
+          "degree": "Analogue"
+        },
+        {
+          "code": "F910",
+          "motif": "Extraordinary swallowings",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-01",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The old penalty for a failed dinner",
+      "sequence": 1,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-02",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The cook meets the monthly challenge",
+      "sequence": 2,
+      "code": "X1005(a)",
+      "motif": "Tall tales about a skillful cook",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-03",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "Dragons identified at dinner",
+      "sequence": 3,
+      "code": "B11",
+      "motif": "Dragon",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-04",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "Three dragons sold as ordinary lizards",
+      "sequence": 4,
+      "code": "N400",
+      "motif": "A lucky accident",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-05",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "A continuing supply of tails",
+      "sequence": 5,
+      "code": "X1266*(b)",
+      "motif": "A roadrunner keeps lizards growing tails for it",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-06",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "A bath that restores the dragons",
+      "sequence": 6,
+      "code": "B11.12.1.2",
+      "motif": "A dragon heals a wound by dipping it in a holy well",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-07",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The dragons join the kitchen staff",
+      "sequence": 7,
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-08",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The dragons applaud",
+      "sequence": 8,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-09",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The cook falls into the saw",
+      "sequence": 9,
+      "code": "X1005(db)",
+      "motif": "An exploding sourdough barrel costs a cook an arm and a leg",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-10",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "The dragons try their own remedy",
+      "sequence": 10,
+      "code": "J2401",
+      "motif": "Fatal imitation",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N320",
+          "motif": "A person is killed unwittingly",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "oh-those-trepidatious-eyes-11",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "Three portions for the three guests",
+      "sequence": 11,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-01",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "The Idea Well stops flowing",
+      "sequence": 1,
+      "code": "D1242.1",
+      "motif": "Magic water",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1300",
+          "motif": "A magic object gives extraordinary wisdom",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-02",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Carlos proposes treating a dry well",
+      "sequence": 2,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-03",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Losing the way home",
+      "sequence": 3,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-04",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Rationing the ideas",
+      "sequence": 4,
+      "code": "J2259*",
+      "motif": "Absurd lack of logic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-05",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "The cavern above the Earth",
+      "sequence": 5,
+      "code": "A660",
+      "motif": "Nature of the upper world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-06",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "The depleted compartment refills",
+      "sequence": 6,
+      "code": "D2151",
+      "motif": "Magical control of water",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1242.1",
+          "motif": "Magic water",
+          "degree": "Analogue"
+        },
+        {
+          "code": "D1300",
+          "motif": "A magic object gives extraordinary wisdom",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-07",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "The stronger draught",
+      "sequence": 7,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oh-whatta-you-do-when-the-well-runs-dry-08",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "An earlier era’s common inheritance",
+      "sequence": 8,
+      "code": "A1300",
+      "motif": "The ordering of human life",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "old-foot-forgot-01",
+      "story": "old-foot-forgot",
+      "title": "The foot that still cries",
+      "sequence": 1,
+      "code": "E547",
+      "motif": "The dead wail",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-foot-forgot-02",
+      "story": "old-foot-forgot",
+      "title": "The salve of the sphairikoi",
+      "sequence": 2,
+      "code": "D1500.1.19",
+      "motif": "Magic healing salve",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-foot-forgot-03",
+      "story": "old-foot-forgot",
+      "title": "The toothless patient’s teeth",
+      "sequence": 3,
+      "code": "X372",
+      "motif": "Jokes on doctors",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-foot-forgot-04",
+      "story": "old-foot-forgot",
+      "title": "The nervous patient’s accident",
+      "sequence": 4,
+      "code": "X372",
+      "motif": "Jokes on doctors",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-foot-forgot-05",
+      "story": "old-foot-forgot",
+      "title": "The burning and the bitter ash",
+      "sequence": 5,
+      "code": "V0",
+      "motif": "Religious services",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "V130",
+          "motif": "Sacred objects used in worship",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "old-foot-forgot-06",
+      "story": "old-foot-forgot",
+      "title": "Krug weaves the new clinic",
+      "sequence": 6,
+      "code": "X916(g)",
+      "motif": "Remarkable arms and hands",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-foot-forgot-07",
+      "story": "old-foot-forgot",
+      "title": "Krug names Torchy Twelve",
+      "sequence": 7,
+      "code": "D1244",
+      "motif": "Magic salve or ointment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-foot-forgot-08",
+      "story": "old-foot-forgot",
+      "title": "The priest takes an insult literally",
+      "sequence": 8,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-foot-forgot-09",
+      "story": "old-foot-forgot",
+      "title": "The doctor asks Torchy for help",
+      "sequence": 9,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1244",
+          "motif": "Magic salve or ointment",
           "degree": "Analogue"
         }
       ]

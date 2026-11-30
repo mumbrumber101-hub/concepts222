@@ -22124,6 +22124,618 @@
           ]
         }
       ]
+    },
+    "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired": {
+      "scenes": [
+        {
+          "event": "What the Major remembers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Sharpening a tongue",
+          "decision": "accepted",
+          "codes": [
+            "J2470",
+            "X916"
+          ]
+        },
+        {
+          "event": "A crow for the homecoming",
+          "decision": "accepted",
+          "codes": [
+            "X1252(b)",
+            "B211"
+          ]
+        },
+        {
+          "event": "Eleven instruments in the flood",
+          "decision": "accepted",
+          "codes": [
+            "J2460"
+          ]
+        },
+        {
+          "event": "Twelve townspeople and eleven instruments",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The surviving elephant",
+          "decision": "accepted",
+          "codes": [
+            "X1370"
+          ]
+        },
+        {
+          "event": "Who minds the children",
+          "decision": "accepted",
+          "codes": [
+            "B535"
+          ]
+        },
+        {
+          "event": "Who wrote the letter",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The analyst and the letter",
+          "decision": "accepted",
+          "codes": [
+            "X907.1"
+          ]
+        },
+        {
+          "event": "The community across the ravine",
+          "decision": "accepted",
+          "codes": [
+            "X981*",
+            "X938"
+          ]
+        },
+        {
+          "event": "A summer courtship",
+          "decision": "accepted",
+          "codes": [
+            "X981*"
+          ]
+        },
+        {
+          "event": "The rash after eating ramps",
+          "decision": "accepted",
+          "codes": [
+            "D2064"
+          ]
+        },
+        {
+          "event": "News several years ahead",
+          "decision": "accepted",
+          "codes": [
+            "D1825.1"
+          ]
+        },
+        {
+          "event": "The unsuccessful cure",
+          "decision": "accepted",
+          "codes": [
+            "D2064"
+          ]
+        },
+        {
+          "event": "Boudreau guesses how War and Peace will end",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The notebook closes",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        }
+      ]
+    },
+    "oh-tell-me-will-it-freeze-tonight": {
+      "scenes": [
+        {
+          "event": "Three hunters and a fourth",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Storms that leave cold behind",
+          "decision": "accepted",
+          "codes": [
+            "F960",
+            "X1606.2"
+          ]
+        },
+        {
+          "event": "The red fruit and the crow",
+          "decision": "accepted",
+          "codes": [
+            "F810",
+            "X1252(a)"
+          ]
+        },
+        {
+          "event": "A turkey for six",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The forecast and the required freeze",
+          "decision": "accepted",
+          "codes": [
+            "D2143.5"
+          ]
+        },
+        {
+          "event": "Clouds answer the telling",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "The bird brings the mountains",
+          "decision": "accepted",
+          "codes": [
+            "A960",
+            "D1785"
+          ]
+        },
+        {
+          "event": "The tree sheds its dust",
+          "decision": "accepted",
+          "codes": [
+            "D2000",
+            "D950"
+          ]
+        },
+        {
+          "event": "How to measure a storm-cock",
+          "decision": "accepted",
+          "codes": [
+            "X1252(a)",
+            "X1301.4*(a)"
+          ]
+        },
+        {
+          "event": "A promise over the turkey",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The telephone warning",
+          "decision": "accepted",
+          "codes": [
+            "D2143.5",
+            "C480"
+          ]
+        },
+        {
+          "event": "Voiles laughs on air",
+          "decision": "accepted",
+          "codes": [
+            "C480"
+          ]
+        },
+        {
+          "event": "The storm strikes",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The bird breaks out",
+          "decision": "accepted",
+          "codes": [
+            "F810",
+            "B870"
+          ]
+        },
+        {
+          "event": "South-Forty draws the low card",
+          "decision": "accepted",
+          "codes": [
+            "S260",
+            "X1723.1(b)"
+          ]
+        },
+        {
+          "event": "Tests of reality",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bird enters the studio",
+          "decision": "accepted",
+          "codes": [
+            "B870",
+            "X1252(a)"
+          ]
+        },
+        {
+          "event": "The final draw",
+          "decision": "accepted",
+          "codes": [
+            "S260",
+            "X1723.1(b)",
+            "F910"
+          ]
+        }
+      ]
+    },
+    "oh-those-trepidatious-eyes": {
+      "scenes": [
+        {
+          "event": "A private table for the Epicures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The old penalty for a failed dinner",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "The cook meets the monthly challenge",
+          "decision": "accepted",
+          "codes": [
+            "X1005(a)"
+          ]
+        },
+        {
+          "event": "Dragons identified at dinner",
+          "decision": "accepted",
+          "codes": [
+            "B11"
+          ]
+        },
+        {
+          "event": "Three dragons sold as ordinary lizards",
+          "decision": "accepted",
+          "codes": [
+            "N400"
+          ]
+        },
+        {
+          "event": "A continuing supply of tails",
+          "decision": "accepted",
+          "codes": [
+            "X1266*(b)"
+          ]
+        },
+        {
+          "event": "A bath that restores the dragons",
+          "decision": "accepted",
+          "codes": [
+            "B11.12.1.2"
+          ]
+        },
+        {
+          "event": "The dragons join the kitchen staff",
+          "decision": "accepted",
+          "codes": [
+            "B292"
+          ]
+        },
+        {
+          "event": "Herman’s diminishing effect",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A week without a scare",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The last attempt to frighten them",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The dragons applaud",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The cook falls into the saw",
+          "decision": "accepted",
+          "codes": [
+            "X1005(db)"
+          ]
+        },
+        {
+          "event": "The dragons try their own remedy",
+          "decision": "accepted",
+          "codes": [
+            "J2401",
+            "N320"
+          ]
+        },
+        {
+          "event": "Three portions for the three guests",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "Clothes and a shoe on the plates",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The verdict still to come",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "oh-whatta-you-do-when-the-well-runs-dry": {
+      "scenes": [
+        {
+          "event": "Phosphor wakes in the pink pagoda",
+          "decision": "accepted",
+          "codes": [
+            "D1242.1",
+            "D1300"
+          ]
+        },
+        {
+          "event": "Pockets of still water",
+          "decision": "accepted",
+          "codes": [
+            "D1242.1",
+            "D1300"
+          ]
+        },
+        {
+          "event": "The seven give the well a name",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Carlos proposes well repairs",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Births and deaths lose their distinction",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Improvisation and social wit disappear",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "Homes and spouses go unrecognized",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The proposed thought ration",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "Disputed contributors",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "What the common pool contains",
+          "decision": "accepted",
+          "codes": [
+            "D1242.1",
+            "D1300"
+          ]
+        },
+        {
+          "event": "The reckoning of supply and demand",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Phosphor offers an introduction",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The visitors meet the seven",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Great Horn Spoon",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cloudhopper locates the source",
+          "decision": "accepted",
+          "codes": [
+            "A660"
+          ]
+        },
+        {
+          "event": "The compartment refills",
+          "decision": "accepted",
+          "codes": [
+            "D2151",
+            "D1242.1",
+            "D1300"
+          ]
+        },
+        {
+          "event": "The changed character of the water",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "Irene and the refusers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The date of the sky note",
+          "decision": "accepted",
+          "codes": [
+            "A1300",
+            "D1350"
+          ]
+        }
+      ]
+    },
+    "old-foot-forgot": {
+      "scenes": [
+        {
+          "event": "An unfamiliar patient",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The foot that still cries",
+          "decision": "accepted",
+          "codes": [
+            "E547"
+          ]
+        },
+        {
+          "event": "The salve of the sphairikoi",
+          "decision": "accepted",
+          "codes": [
+            "D1500.1.19"
+          ]
+        },
+        {
+          "event": "An appointment for tomorrow",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The toothless patient’s teeth",
+          "decision": "accepted",
+          "codes": [
+            "X372"
+          ]
+        },
+        {
+          "event": "The nervous patient’s accident",
+          "decision": "accepted",
+          "codes": [
+            "X372"
+          ]
+        },
+        {
+          "event": "The jokes left untold",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Seven days in a woven house",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The burning and the bitter ash",
+          "decision": "accepted",
+          "codes": [
+            "V0",
+            "V130"
+          ]
+        },
+        {
+          "event": "The last buildings",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Krug weaves the new clinic",
+          "decision": "accepted",
+          "codes": [
+            "X916(g)"
+          ]
+        },
+        {
+          "event": "Which part resembles the doctor",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Krug names Torchy Twelve",
+          "decision": "accepted",
+          "codes": [
+            "D1244"
+          ]
+        },
+        {
+          "event": "The doctor’s last week",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The drop and the ocean",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The priest takes an insult literally",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "The last burning",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A sign against forgetting",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Migma’s final analogy",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The last hut on the hill",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The doctor asks Torchy for help",
+          "decision": "accepted",
+          "codes": [
+            "D1960",
+            "D1244"
+          ]
+        }
+      ]
     }
   }
 }
