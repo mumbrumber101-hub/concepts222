@@ -18397,6 +18397,819 @@
           "codes": []
         }
       ]
+    },
+    "long-teeth": {
+      "scenes": [
+        {
+          "event": "Carla opens with a proverb",
+          "decision": "accepted",
+          "codes": [
+            "W196"
+          ]
+        },
+        {
+          "event": "The heir as an investment",
+          "decision": "accepted",
+          "codes": [
+            "W196"
+          ]
+        },
+        {
+          "event": "Death cannot choose",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The houses on the hill",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A bite at the picnic",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The snake in the cabinet",
+          "decision": "accepted",
+          "codes": [
+            "J140"
+          ]
+        },
+        {
+          "event": "Nicholas considers his friends",
+          "decision": "accepted",
+          "codes": [
+            "J1499.12*"
+          ]
+        },
+        {
+          "event": "The wire on the stairs",
+          "decision": "accepted",
+          "codes": [
+            "K910"
+          ]
+        },
+        {
+          "event": "The grandfather clock",
+          "decision": "accepted",
+          "codes": [
+            "K910"
+          ]
+        },
+        {
+          "event": "The lightning rod",
+          "decision": "accepted",
+          "codes": [
+            "J1499.12*"
+          ]
+        },
+        {
+          "event": "The inspection of the extinguishers",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The succession of black cats",
+          "decision": "accepted",
+          "codes": [
+            "B330",
+            "B520"
+          ]
+        },
+        {
+          "event": "The years of waiting",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Walter brings his family home",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The crash",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The orphaned nephew",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Carla sets a deadline",
+          "decision": "accepted",
+          "codes": [
+            "W196"
+          ]
+        },
+        {
+          "event": "The fire and the fall",
+          "decision": "accepted",
+          "codes": [
+            "Q582"
+          ]
+        },
+        {
+          "event": "Clinton receives the estate",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Walter marries Charlotte",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Charlotte’s proverb",
+          "decision": "accepted",
+          "codes": [
+            "W196"
+          ]
+        },
+        {
+          "event": "Walter’s protest",
+          "decision": "accepted",
+          "codes": [
+            "J10"
+          ]
+        }
+      ]
+    },
+    "lord-torpedo-lord-gyroscope": {
+      "scenes": [
+        {
+          "event": "The torpedo makers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An error at the chemist",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two admissions to the institution",
+          "decision": "accepted",
+          "codes": [
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "Meals at six",
+          "decision": "accepted",
+          "codes": [
+            "X931(e)",
+            "X1796.4*"
+          ]
+        },
+        {
+          "event": "The wrangler compares pupils",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The range of Karl’s skills",
+          "decision": "accepted",
+          "codes": [
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "Hoxie and the fleece",
+          "decision": "accepted",
+          "codes": [
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "Games in adjoining fields",
+          "decision": "accepted",
+          "codes": [
+            "X1796.2.1*",
+            "X1796.4*"
+          ]
+        },
+        {
+          "event": "The name Lord Torpedo",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Two apples in the race",
+          "decision": "accepted",
+          "codes": [
+            "K11"
+          ]
+        },
+        {
+          "event": "The third apple",
+          "decision": "accepted",
+          "codes": [
+            "K11"
+          ]
+        },
+        {
+          "event": "Gyroscopic predictions",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A plan for two",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Coming of age",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The matured annuities",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Emily measures heaven",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Music compressed into morsels",
+          "decision": "accepted",
+          "codes": [
+            "X1623.2.1(a)"
+          ]
+        },
+        {
+          "event": "Recruiting the residents",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Turnover at Pleasant Meadows",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "A difference of ten seconds",
+          "decision": "accepted",
+          "codes": [
+            "X1796.6*"
+          ]
+        },
+        {
+          "event": "Karl’s eight dream cycles",
+          "decision": "accepted",
+          "codes": [
+            "X1796.6*"
+          ]
+        },
+        {
+          "event": "A visitor climbs the hill",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "The chairman compares households",
+          "decision": "accepted",
+          "codes": [
+            "X939"
+          ]
+        },
+        {
+          "event": "The source of the energy",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "The whistle across the room",
+          "decision": "accepted",
+          "codes": [
+            "D1601.18",
+            "K1870",
+            "K500"
+          ]
+        },
+        {
+          "event": "Blood or ichor",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3"
+          ]
+        },
+        {
+          "event": "The promised report",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The scent of sweet clover",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3"
+          ]
+        }
+      ]
+    },
+    "love-affair-with-ten-thousand-springs": {
+      "scenes": [
+        {
+          "event": "Crescentia at the spring",
+          "decision": "accepted",
+          "codes": [
+            "F420.1.2"
+          ]
+        },
+        {
+          "event": "The ledge and the deep pool",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fifty years of spring lovers",
+          "decision": "accepted",
+          "codes": [
+            "F420.6.1"
+          ]
+        },
+        {
+          "event": "Two channels in the hill",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Carp in isolated pools",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Riding the water colt",
+          "decision": "accepted",
+          "codes": [
+            "F420.1.3.3"
+          ]
+        },
+        {
+          "event": "Older alloys and guest folders",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The rival at the second spring",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "A ticking throat",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The question about a spring name",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "Water enough for the vessels",
+          "decision": "accepted",
+          "codes": [
+            "D1766.1.1"
+          ]
+        },
+        {
+          "event": "Graystone’s building instructions",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Waves and slow rocks",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Making chaos habitable",
+          "decision": "accepted",
+          "codes": [
+            "A1410"
+          ]
+        },
+        {
+          "event": "Crescentia sent to bed",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The poured stones",
+          "decision": "accepted",
+          "codes": [
+            "A970"
+          ]
+        },
+        {
+          "event": "The robot comparison",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The stitched world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bridling the nightmare",
+          "decision": "accepted",
+          "codes": [
+            "F471",
+            "F420.1.4"
+          ]
+        },
+        {
+          "event": "Who watched the dream",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An invitation into deep water",
+          "decision": "accepted",
+          "codes": [
+            "F420.5.2.1.1"
+          ]
+        },
+        {
+          "event": "Answers from beneath the surface",
+          "decision": "accepted",
+          "codes": [
+            "F420.5"
+          ]
+        },
+        {
+          "event": "Water breaks its bonds",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An electronic conscience",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The children sought for the spring",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "The iron pipe in the spring",
+          "decision": "accepted",
+          "codes": [
+            "A910"
+          ]
+        },
+        {
+          "event": "The cars at the lodge",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The children Crescentia drowned",
+          "decision": "accepted",
+          "codes": [
+            "F420.5.2.1.5"
+          ]
+        },
+        {
+          "event": "Cliveden’s admission",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "The last pegeid rises",
+          "decision": "accepted",
+          "codes": [
+            "F420.6.1"
+          ]
+        }
+      ]
+    },
+    "mad-man": {
+      "scenes": [
+        {
+          "event": "The puppy at the wall",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The woman on crutches",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Missing supplies",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Experiments with the additive",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "What the Programmed seek",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Peredacha asks about her donor",
+          "decision": "accepted",
+          "codes": [
+            "P230"
+          ]
+        },
+        {
+          "event": "George’s living conditions",
+          "decision": "accepted",
+          "codes": [
+            "W183*"
+          ]
+        },
+        {
+          "event": "The substitute tools",
+          "decision": "accepted",
+          "codes": [
+            "H1023"
+          ]
+        },
+        {
+          "event": "Drawing the additive",
+          "decision": "accepted",
+          "codes": [
+            "W183*"
+          ]
+        },
+        {
+          "event": "Calling Wut uncle",
+          "decision": "accepted",
+          "codes": [
+            "W183*"
+          ]
+        },
+        {
+          "event": "The staged greeting",
+          "decision": "accepted",
+          "codes": [
+            "P230"
+          ]
+        },
+        {
+          "event": "The puppy repeats its part",
+          "decision": "accepted",
+          "codes": [
+            "D1600"
+          ]
+        },
+        {
+          "event": "George greets Margaret",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The hour at the workbench",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Institute tests George",
+          "decision": "accepted",
+          "codes": [
+            "H1550"
+          ]
+        },
+        {
+          "event": "The notes to Peredacha",
+          "decision": "accepted",
+          "codes": [
+            "P230"
+          ]
+        },
+        {
+          "event": "An unfinished invitation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cotrel loses his temper",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Cotrel’s new pay",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "K172"
+          ]
+        }
+      ]
+    },
+    "magazine-section": {
+      "scenes": [
+        {
+          "event": "The flight from Muskogee",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Five flyers in the intake",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The flock leader speaks",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Other sightings of the flock",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Angela identifies the drawing",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Angela’s warning shot",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "One wife in each state",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A feature writer on the road",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Kites on Big Wind Ridge",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Kansas flyers land in Illinois",
+          "decision": "accepted",
+          "codes": [
+            "X1611.1.5.1*(e)"
+          ]
+        },
+        {
+          "event": "The cloud above Kansas City",
+          "decision": "accepted",
+          "codes": [
+            "A661"
+          ]
+        },
+        {
+          "event": "The Kansas City editor is replaced",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The faces missing from the statues",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The good giant of Stone County",
+          "decision": "accepted",
+          "codes": [
+            "F531.5.1"
+          ]
+        },
+        {
+          "event": "The giant’s deep pockets",
+          "decision": "accepted",
+          "codes": [
+            "D1450",
+            "D1652"
+          ]
+        },
+        {
+          "event": "Nine tenths from the mill",
+          "decision": "accepted",
+          "codes": [
+            "D1652.5.3"
+          ]
+        },
+        {
+          "event": "Payment at the roadside inn",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A wolverine calls the others together",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "A proposed face for the saint",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A dream locates the bones",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8",
+            "V222"
+          ]
+        },
+        {
+          "event": "Relics from the giant’s bones",
+          "decision": "accepted",
+          "codes": [
+            "V130"
+          ]
+        },
+        {
+          "event": "The retiring editor’s last purchase",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Nine paychecks at the mill",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "The Friday bus to Pike County",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Scranton editor stops reading",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The contents of the big suitcase",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two possible lines of work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "One small suitcase becomes three",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Three men at the highway junction",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        }
+      ]
     }
   }
 }
