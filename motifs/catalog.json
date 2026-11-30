@@ -1319,6 +1319,44 @@
       "source": "https://archive.org/details/Worlds_Of_Tomorrow_v02n05_1965-01_Gorgon776"
     },
     {
+      "id": "panic-flight",
+      "title": "Panic Flight",
+      "year": 2007,
+      "commentary": "https://www.arriveateasterwine.com/post/panic-flight-1958",
+      "edition": "First published in Russian translation as Паническое бегство, translated by Niyaz Abdullin, in Космические саги, compiled by A. A. Lotarev (Заря, 2007)."
+    },
+    {
+      "id": "parthen",
+      "title": "Parthen",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/parthen-1962-1973",
+      "edition": "First published in Galaxy, vol. 33, no. 6 (May–June 1973).",
+      "source": "https://archive.org/details/Galaxy_v33n06_1973-05"
+    },
+    {
+      "id": "phoenic",
+      "title": "Phoenic'",
+      "year": 1980,
+      "commentary": "https://www.arriveateasterwine.com/post/phoenic-1960-1980",
+      "edition": "First published as “Phoenic’” in The Anthology of Speculative Poetry, no. 4 (1980)."
+    },
+    {
+      "id": "pig-in-a-pokey",
+      "title": "Pig in a Pokey",
+      "year": 1964,
+      "commentary": "https://www.arriveateasterwine.com/post/pig-in-a-pokey",
+      "edition": "First published in Worlds of If, vol. 14, no. 7 (December 1964).",
+      "source": "https://archive.org/details/1964-12_IF"
+    },
+    {
+      "id": "pine-castle",
+      "title": "Pine Castle",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/pine-castle-1983",
+      "edition": "First published in Amazing Science Fiction Stories, vol. 57, no. 3 (September 1983).",
+      "source": "https://archive.org/details/Amazing_Stories_v57n03_1983-09_EXciter-dtsg0318"
+    },
+    {
       "id": "polity-and-custom-of-the-camiroi",
       "title": "Polity and Custom of the Camiroi",
       "year": 1967,
@@ -18212,6 +18250,372 @@
       "code": "K580",
       "motif": "A captive induces the captor to impose an illusory punishment",
       "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-01",
+      "story": "panic-flight",
+      "title": "John explains why rover families received the travel impulse",
+      "sequence": 1,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-02",
+      "story": "panic-flight",
+      "title": "Peter counts how little his treatments still help",
+      "sequence": 2,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-03",
+      "story": "panic-flight",
+      "title": "A laboratory joke drives Peter from Earth",
+      "sequence": 3,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-04",
+      "story": "panic-flight",
+      "title": "Young swimmers fly through the club’s gas pool",
+      "sequence": 4,
+      "code": "F770",
+      "motif": "Extraordinary buildings and furnishings",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "panic-flight-05",
+      "story": "panic-flight",
+      "title": "Peter flees Procyon after hearing his own rhyme",
+      "sequence": 5,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-06",
+      "story": "panic-flight",
+      "title": "Three stock phrases cost Peter his harvest",
+      "sequence": 6,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-07",
+      "story": "panic-flight",
+      "title": "Peter says fear of tomorrow replaced his conscience",
+      "sequence": 7,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "panic-flight-08",
+      "story": "panic-flight",
+      "title": "Disguised sayings spoil two more homes for Peter",
+      "sequence": 8,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-09",
+      "story": "panic-flight",
+      "title": "Peter hears that his new planet has few clichés",
+      "sequence": 9,
+      "code": "F708",
+      "motif": "Countries with a conspicuous lack",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "panic-flight-10",
+      "story": "panic-flight",
+      "title": "John’s remark sends Peter to the midnight express",
+      "sequence": 10,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "parthen-eva",
+      "story": "parthen",
+      "title": "Roy and his friends fall under Eva’s influence",
+      "sequence": 1,
+      "code": "D1900",
+      "motif": "Love induced by magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "parthen-peggys-wish",
+      "story": "parthen",
+      "title": "Peggy hopes the invaders seize the newcomers",
+      "sequence": 2,
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "parthen-untouched",
+      "story": "parthen",
+      "title": "Jeannie’s admirers refrain from touching her",
+      "sequence": 3,
+      "code": "D1900",
+      "motif": "Love induced by magic",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "T300",
+          "motif": "Chastity and celibacy",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "parthen-new-owners",
+      "story": "parthen",
+      "title": "Roy asks for food money while his former company thrives",
+      "sequence": 4,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "parthen-rejected-hand",
+      "story": "parthen",
+      "title": "A husband leaves after his wife touches his hand",
+      "sequence": 5,
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "T300",
+          "motif": "Chastity and celibacy",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "parthen-search-for-food",
+      "story": "parthen",
+      "title": "Roy and Sam search the rubbish for food",
+      "sequence": 6,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J2130",
+          "motif": "Foolish disregard of personal danger",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "parthen-welcoming-snow",
+      "story": "parthen",
+      "title": "Sam welcomes deep snow as the men die off",
+      "sequence": 7,
+      "code": "J2130",
+      "motif": "Foolish disregard of personal danger",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "phoenic-01",
+      "story": "phoenic",
+      "title": "Wiedervogel tells Counts when he will die",
+      "sequence": 1,
+      "code": "D1812.0.1",
+      "motif": "Foreknowledge of hour of death",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "phoenic-02",
+      "story": "phoenic",
+      "title": "Counts sails through a ghost ship",
+      "sequence": 2,
+      "code": "E535.3",
+      "motif": "Ghost ship",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "phoenic-03",
+      "story": "phoenic",
+      "title": "The drowned passenger buys another crossing",
+      "sequence": 3,
+      "code": "E337",
+      "motif": "A ghost re-enacts a scene from its lifetime",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "phoenic-04",
+      "story": "phoenic",
+      "title": "Counts compares two mermaids",
+      "sequence": 4,
+      "code": "B81",
+      "motif": "Mermaid",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B81.9",
+          "motif": "Appearance of a mermaid",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "phoenic-05",
+      "story": "phoenic",
+      "title": "A young man gathers the ashes",
+      "sequence": 5,
+      "code": "E1",
+      "motif": "A person comes to life",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "phoenic-06",
+      "story": "phoenic",
+      "title": "Wiedervogel’s clothes change how others treat the wearer",
+      "sequence": 6,
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1350",
+          "motif": "A magic object changes a person’s disposition",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "phoenic-07",
+      "story": "phoenic",
+      "title": "The outfit gives its wearer a different face",
+      "sequence": 7,
+      "code": "D1050",
+      "motif": "Magic clothes",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pig-in-a-pokey-01",
+      "story": "pig-in-a-pokey",
+      "title": "Porcellus expects humans to know when they will die",
+      "sequence": 1,
+      "code": "D1812.0.1",
+      "motif": "Foreknowledge of hour of death",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pig-in-a-pokey-02",
+      "story": "pig-in-a-pokey",
+      "title": "A many-headed visitor gives Porcellus a head",
+      "sequence": 2,
+      "code": "B15.1.2",
+      "motif": "An animal has several heads",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pig-in-a-pokey-03",
+      "story": "pig-in-a-pokey",
+      "title": "Porcellus warns Netter away from the dome",
+      "sequence": 3,
+      "code": "K710",
+      "motif": "A victim is enticed into captivity or helplessness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pig-in-a-pokey-04",
+      "story": "pig-in-a-pokey",
+      "title": "The dome keeps Netter at its summit",
+      "sequence": 4,
+      "code": "D1413",
+      "motif": "A magic object holds a person fast",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pig-in-a-pokey-05",
+      "story": "pig-in-a-pokey",
+      "title": "Netter reconstructs the captain’s last hours",
+      "sequence": 5,
+      "code": "N384",
+      "motif": "Death from fright",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pig-in-a-pokey-06",
+      "story": "pig-in-a-pokey",
+      "title": "A visitor divides himself to escape the dome",
+      "sequence": 6,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pig-in-a-pokey-07",
+      "story": "pig-in-a-pokey",
+      "title": "Netter draws Porcellus close enough to escape",
+      "sequence": 7,
+      "code": "K620",
+      "motif": "A prisoner escapes by deceiving the guard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pig-in-a-pokey-08",
+      "story": "pig-in-a-pokey",
+      "title": "Netter puts Porcellus on his own dome",
+      "sequence": 8,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pine-castle-01",
+      "story": "pine-castle",
+      "title": "Stephen takes a coffin for a dark tavern",
+      "sequence": 1,
+      "code": "J1772",
+      "motif": "One object is mistaken for another",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pine-castle-02",
+      "story": "pine-castle",
+      "title": "Nick reports hearing from friends in hell",
+      "sequence": 2,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pine-castle-03",
+      "story": "pine-castle",
+      "title": "Stephen recognizes Johnny before he wakes",
+      "sequence": 3,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pine-castle-04",
+      "story": "pine-castle",
+      "title": "Stephen’s six enemies bury him with the rattler",
+      "sequence": 4,
+      "code": "K730",
+      "motif": "The victim is trapped",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K910",
+          "motif": "Murder by strategy",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "the-first-camiroi-hesitate",

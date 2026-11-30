@@ -23946,6 +23946,429 @@
           ]
         }
       ]
+    },
+    "panic-flight": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "F770"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "D1350",
+            "M340"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "F708"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        }
+      ]
+    },
+    "parthen": {
+      "scenes": [
+        {
+          "event": "The declaration and the cold spring",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Eva’s admirers",
+          "decision": "accepted",
+          "codes": [
+            "D1900"
+          ]
+        },
+        {
+          "event": "Willy’s last twenty dollars",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Peggy traces the changes",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "Admiration without touch",
+          "decision": "accepted",
+          "codes": [
+            "D1900",
+            "T300"
+          ]
+        },
+        {
+          "event": "The new owners",
+          "decision": "accepted",
+          "codes": [
+            "U60"
+          ]
+        },
+        {
+          "event": "Reports from other cities",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A wife reaches for her husband",
+          "decision": "accepted",
+          "codes": [
+            "T70",
+            "T300"
+          ]
+        },
+        {
+          "event": "Life on the streets",
+          "decision": "accepted",
+          "codes": [
+            "U60",
+            "J2130"
+          ]
+        },
+        {
+          "event": "The torn newspaper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mothers, daughters and the first snow",
+          "decision": "accepted",
+          "codes": [
+            "J2130"
+          ]
+        }
+      ]
+    },
+    "phoenic": {
+      "scenes": [
+        {
+          "event": "A Pittsburgh tailor returns to his ancestral coast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Wiedervogel tells Counts when he will die",
+          "decision": "accepted",
+          "codes": [
+            "D1812.0.1"
+          ]
+        },
+        {
+          "event": "Wiedervogel voices a suspicion about Otto",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Counts sails through a ghost ship",
+          "decision": "accepted",
+          "codes": [
+            "E535.3"
+          ]
+        },
+        {
+          "event": "The drowned passenger buys another crossing",
+          "decision": "accepted",
+          "codes": [
+            "E337"
+          ]
+        },
+        {
+          "event": "Counts compares two mermaids",
+          "decision": "accepted",
+          "codes": [
+            "B81",
+            "B81.9"
+          ]
+        },
+        {
+          "event": "The boy guides Wiedervogel inland",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A young man gathers the ashes",
+          "decision": "accepted",
+          "codes": [
+            "E1"
+          ]
+        },
+        {
+          "event": "The young man arranges to forward the ashes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Pittsburgh firm introduces new styles",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Wiedervogel’s clothes change how others treat the wearer",
+          "decision": "accepted",
+          "codes": [
+            "D1355",
+            "D1350"
+          ]
+        },
+        {
+          "event": "The outfit gives its wearer a different face",
+          "decision": "accepted",
+          "codes": [
+            "D1050"
+          ]
+        }
+      ]
+    },
+    "pig-in-a-pokey": {
+      "scenes": [
+        {
+          "event": "Netter recognizes the captain’s head",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Porcellus puzzles over the captain’s death",
+          "decision": "accepted",
+          "codes": [
+            "D1812.0.1"
+          ]
+        },
+        {
+          "event": "Netter eats the meal Porcellus offers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Porcellus accounts for two donated trophies",
+          "decision": "accepted",
+          "codes": [
+            "B15.1.2"
+          ]
+        },
+        {
+          "event": "Netter and Porcellus dispute the station",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Porcellus asks about Netter’s braiding",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Netter weighs his host’s warning",
+          "decision": "accepted",
+          "codes": [
+            "K710",
+            "D1812.0.1"
+          ]
+        },
+        {
+          "event": "The dome frustrates every attempt to leave",
+          "decision": "accepted",
+          "codes": [
+            "D1413",
+            "K710"
+          ]
+        },
+        {
+          "event": "Netter works out how Kalbfleish died",
+          "decision": "accepted",
+          "codes": [
+            "N384",
+            "D1413"
+          ]
+        },
+        {
+          "event": "Porcellus describes the visitor who got away",
+          "decision": "accepted",
+          "codes": [
+            "R200",
+            "D1413"
+          ]
+        },
+        {
+          "event": "Netter uses his captor to get free",
+          "decision": "accepted",
+          "codes": [
+            "K620"
+          ]
+        },
+        {
+          "event": "Porcellus is caught by his own trap",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "D1413"
+          ]
+        },
+        {
+          "event": "Netter prepares the collector’s head for display",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        }
+      ]
+    },
+    "pine-castle": {
+      "scenes": [
+        {
+          "event": "Stephen takes a coffin for a dark tavern",
+          "decision": "accepted",
+          "codes": [
+            "J1772"
+          ]
+        },
+        {
+          "event": "Molly names the danger of her trade",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Jude describes his most dangerous snake",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Four deaths follow the wrestler",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stephen recognizes six people he wronged",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gregory names the walking dead",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Nick reports hearing from friends in hell",
+          "decision": "accepted",
+          "codes": [
+            "E545"
+          ]
+        },
+        {
+          "event": "The moneylender makes his box a desk",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Molly asks Stephen for the seventh fear",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stephen recognizes Johnny before he wakes",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Gregory identifies the voices as a dream",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stephen’s six enemies bury him with the rattler",
+          "decision": "accepted",
+          "codes": [
+            "K730",
+            "K910"
+          ]
+        },
+        {
+          "event": "Man and rattler wake together",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
