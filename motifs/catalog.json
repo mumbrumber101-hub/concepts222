@@ -1483,12 +1483,49 @@
       "source": "https://archive.org/details/orbit1400knig"
     },
     {
+      "id": "saturday-you-die",
+      "title": "Saturday You Die",
+      "year": 1960,
+      "commentary": "https://www.arriveateasterwine.com/post/saturday-you-die-1959-1960",
+      "edition": "First published in Artesian Magazine (spring 1960)."
+    },
+    {
+      "id": "the-saving-grace",
+      "title": "The Saving Grace",
+      "commentary": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril",
+      "edition": ""
+    },
+    {
+      "id": "scorners-seat",
+      "title": "Scorner's Seat",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/scorners-seat-1971-1973",
+      "edition": "First published in Saving Worlds, edited by Roger Elwood and Virginia Kidd (Doubleday, 1973).",
+      "source": "https://archive.org/details/savingworldscoll0000elwo"
+    },
+    {
+      "id": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Selenium Ghosts of the Eighteen Seventies",
+      "year": 1978,
+      "commentary": "https://www.arriveateasterwine.com/post/selenium-ghosts-of-the-eighteen-seventies-1978-i",
+      "edition": "First published in Universe 8, edited by Terry Carr (Doubleday, 1978). Collected in Iron Tears (Edgewood Press, 1992).",
+      "source": "https://archive.org/details/universe80000unse"
+    },
+    {
       "id": "seven-day-terror",
       "title": "Seven-Day Terror",
       "year": 1962,
       "commentary": "https://www.arriveateasterwine.com/post/seven-day-terror-1962-and-exposition",
       "edition": "Worlds of If 12, no. 1 (March 1962).",
       "source": "https://archive.org/details/1962-03_IF_modified"
+    },
+    {
+      "id": "seven-story-dream",
+      "title": "Seven-Story Dream",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/seven-story-dream",
+      "edition": "First published as “Seven Story Dream” in Alfred Hitchcock’s Mystery Magazine, vol. 18, no. 7 (July 1973). Collected in Does Anyone Else Have Something Further to Add? (Scribner, 1974).",
+      "source": "https://archive.org/details/bwb_S0-DQB-362"
     },
     {
       "id": "the-six-fingers-of-time",
@@ -20518,6 +20555,432 @@
       "degree": "Analogue"
     },
     {
+      "slug": "saturday-you-die-01",
+      "story": "saturday-you-die",
+      "title": "Howard warns Henry to keep the boys’ secrets",
+      "sequence": 1,
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "saturday-you-die-02",
+      "story": "saturday-you-die",
+      "title": "Clifford threatens Henry with death on Saturday",
+      "sequence": 2,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "saturday-you-die-03",
+      "story": "saturday-you-die",
+      "title": "Stanely puts a pirate harbor beneath the cave",
+      "sequence": 3,
+      "code": "F721",
+      "motif": "A subterranean world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "saturday-you-die-04",
+      "story": "saturday-you-die",
+      "title": "Henry recalls a country behind a door in a tree",
+      "sequence": 4,
+      "code": "F110",
+      "motif": "A journey to an earthly otherworld",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "saturday-you-die-05",
+      "story": "saturday-you-die",
+      "title": "Stanely withholds the pirate king’s name",
+      "sequence": 5,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "saturday-you-die-06",
+      "story": "saturday-you-die",
+      "title": "Stanely claims his captive grinds scrap into gold",
+      "sequence": 6,
+      "code": "D1450",
+      "motif": "A magic object supplies treasure",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "saturday-you-die-07",
+      "story": "saturday-you-die",
+      "title": "Stanely casts the boys’ eyes as pirate lookouts",
+      "sequence": 7,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "saturday-you-die-08",
+      "story": "saturday-you-die",
+      "title": "The boys’ tale implicates the sausage shop",
+      "sequence": 8,
+      "code": "G60",
+      "motif": "Human flesh eaten unwittingly",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "saturday-you-die-09",
+      "story": "saturday-you-die",
+      "title": "Henry tries words on the missing cave door",
+      "sequence": 9,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "saturday-you-die-10",
+      "story": "saturday-you-die",
+      "title": "Henry imagines his eyes traveling apart",
+      "sequence": 10,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1825.2",
+          "motif": "The power to see distant objects",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "saturday-you-die-11",
+      "story": "saturday-you-die",
+      "title": "Baxter’s arrival costs Henry his imagined voyage",
+      "sequence": 11,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-saving-grace-01",
+      "story": "the-saving-grace",
+      "title": "Clarence retaliates by breaking the grocer’s window",
+      "sequence": 1,
+      "code": "W183*",
+      "motif": "Anger",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-02",
+      "story": "the-saving-grace",
+      "title": "The grocer inflates the cost of Clarence’s damage",
+      "sequence": 2,
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-saving-grace-03",
+      "story": "the-saving-grace",
+      "title": "Jimmy throws dust at a neighbor’s clean sheets",
+      "sequence": 3,
+      "code": "W183*",
+      "motif": "Anger",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-04",
+      "story": "the-saving-grace",
+      "title": "Tom and Myra quarrel over the hardened concrete",
+      "sequence": 4,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-05",
+      "story": "the-saving-grace",
+      "title": "Myra sends Clementine to warn Tom away from Conchita",
+      "sequence": 5,
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-06",
+      "story": "the-saving-grace",
+      "title": "Conchita sends Myra an insult in return",
+      "sequence": 6,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-07",
+      "story": "the-saving-grace",
+      "title": "A pickpocket burns the money he overlooked",
+      "sequence": 7,
+      "code": "K420",
+      "motif": "A thief loses the stolen goods or is detected",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-08",
+      "story": "the-saving-grace",
+      "title": "Tom answers Myra’s ultimatum through Corine",
+      "sequence": 8,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saving-grace-09",
+      "story": "the-saving-grace",
+      "title": "Tom points out that neither spouse knows a lawyer",
+      "sequence": 9,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-01",
+      "story": "scorners-seat",
+      "title": "Roger tells Circle the four heirs’ predicted fates",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-02",
+      "story": "scorners-seat",
+      "title": "The sewer ghosts welcome Twicechild",
+      "sequence": 2,
+      "code": "E421.3",
+      "motif": "Luminous ghosts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-03",
+      "story": "scorners-seat",
+      "title": "The ghosts feed the fire that cooks the fish",
+      "sequence": 3,
+      "code": "E363.6",
+      "motif": "A ghost gives other aid to the living",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-04",
+      "story": "scorners-seat",
+      "title": "The eight friends promise a fair contest",
+      "sequence": 4,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-05",
+      "story": "scorners-seat",
+      "title": "The town forbids anyone but its pilgrim to cross",
+      "sequence": 5,
+      "code": "C920",
+      "motif": "Death for breaking a taboo",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "scorners-seat-06",
+      "story": "scorners-seat",
+      "title": "Charley supplies the Scorner with news from bees",
+      "sequence": 6,
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "scorners-seat-07",
+      "story": "scorners-seat",
+      "title": "John tells his heirs how he chose them",
+      "sequence": 7,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-08",
+      "story": "scorners-seat",
+      "title": "John gives his blessing to all four couples",
+      "sequence": 8,
+      "code": "T510",
+      "motif": "Miraculous conception",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "scorners-seat-09",
+      "story": "scorners-seat",
+      "title": "The Scorner’s dying cry renews the river",
+      "sequence": 9,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "scorners-seat-10",
+      "story": "scorners-seat",
+      "title": "Grendel swallows Jaspers in the renewed water",
+      "sequence": 10,
+      "code": "F910",
+      "motif": "Extraordinary swallowings",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "scorners-seat-11",
+      "story": "scorners-seat",
+      "title": "The townspeople divide the Scorner’s body",
+      "sequence": 11,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "scorners-seat-12",
+      "story": "scorners-seat",
+      "title": "The lightning splits the stones and spares Circle",
+      "sequence": 12,
+      "code": "X1617*",
+      "motif": "Remarkable lightning",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-01",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Bentley’s receiver keeps changing its own recordings",
+      "sequence": 1,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-02",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Patience escapes the pursuers closing in on her",
+      "sequence": 2,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-03",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Clarinda rides under a mask and bets under another name",
+      "sequence": 3,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "N81",
+          "motif": "Wagers won by trickery",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-04",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Clarinda leads an army as a colonel’s double",
+      "sequence": 4,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-05",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The receiver discloses thoughts the cast never spoke",
+      "sequence": 5,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-06",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Roxana pursues her father’s killers on the express",
+      "sequence": 6,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-07",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Conchita lures soldiers into fatal meetings",
+      "sequence": 7,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-08",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Bentley foresees being stabbed",
+      "sequence": 8,
+      "code": "D1812.4",
+      "motif": "The future is revealed by presentiment",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-09",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "A coach diverts three travelers to Castle Beden",
+      "sequence": 9,
+      "code": "E535.1(d)",
+      "motif": "A phantom coach carries someone away",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-10",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The vampire counts draw real blood from Clarinda",
+      "sequence": 10,
+      "code": "E251.3.3",
+      "motif": "A vampire sucks blood",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-11",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The dying Bentley bows at the opera",
+      "sequence": 11,
+      "code": "E422",
+      "motif": "The living corpse",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-12",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Clarinda makes the dead Bentley repeat his promises",
+      "sequence": 12,
+      "code": "E337",
+      "motif": "A ghost re-enacts a scene from its lifetime",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1310",
+          "motif": "An object gives supernatural information",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "selenium-ghosts-of-the-eighteen-seventies-13",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The projected hay wagon startles the claimants",
+      "sequence": 13,
+      "code": "J1790",
+      "motif": "An insubstantial image is mistaken for a real thing",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "clarence-makes-the-neighbors-cat-disappear",
       "story": "seven-day-terror",
       "title": "Clarence makes the neighbor’s cat disappear",
@@ -20579,6 +21042,69 @@
       "code": "M300",
       "motif": "Prophecies",
       "degree": "Broad heading"
+    },
+    {
+      "slug": "seven-story-dream-01",
+      "story": "seven-story-dream",
+      "title": "Dillahunty claims he foresaw Minnie Jo’s death",
+      "sequence": 1,
+      "code": "D1825.1",
+      "motif": "Second sight reveals future events",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "seven-story-dream-02",
+      "story": "seven-story-dream",
+      "title": "The dew narrows the detectives’ search",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "seven-story-dream-03",
+      "story": "seven-story-dream",
+      "title": "Handle dreams of a wake and walnut shells",
+      "sequence": 3,
+      "code": "V60",
+      "motif": "Funeral rites",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "seven-story-dream-04",
+      "story": "seven-story-dream",
+      "title": "Handle confesses when Gold asks about the killer",
+      "sequence": 4,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "seven-story-dream-05",
+      "story": "seven-story-dream",
+      "title": "Handle’s repeated answer sends the captains to his room",
+      "sequence": 5,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "seven-story-dream-06",
+      "story": "seven-story-dream",
+      "title": "Gadberry gives up the recording to avoid a long playback",
+      "sequence": 6,
+      "code": "J1141",
+      "motif": "A confession is obtained by a ruse",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "seven-story-dream-07",
+      "story": "seven-story-dream",
+      "title": "Gadberry’s voice tells Handle how to answer",
+      "sequence": 7,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
     },
     {
       "slug": "the-cabdrivers-ghost",

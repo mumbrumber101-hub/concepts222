@@ -26189,6 +26189,579 @@
           "codes": []
         }
       ]
+    },
+    "saturday-you-die": {
+      "scenes": [
+        {
+          "event": "Howard warns the newcomer",
+          "decision": "accepted",
+          "codes": [
+            "C420"
+          ]
+        },
+        {
+          "event": "The first account of the cave",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Henry puts the rocks back",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Clifford makes Saturday conditional",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Henry lists his travels",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The underground trading place",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "The country inside the tree",
+          "decision": "accepted",
+          "codes": [
+            "F110"
+          ]
+        },
+        {
+          "event": "The name nobody may tell",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The grinder in the attic",
+          "decision": "accepted",
+          "codes": [
+            "D1450"
+          ]
+        },
+        {
+          "event": "Lookouts for the pirate ships",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "What the butcher allegedly sells",
+          "decision": "accepted",
+          "codes": [
+            "G60"
+          ]
+        },
+        {
+          "event": "The doorway Henry cannot find",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "Henry imagines himself at sea",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "D1825.2"
+          ]
+        },
+        {
+          "event": "The newly occupied house",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Henry meets the boy from Kansas",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "Baxter’s mother tries to explain the tears",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-saving-grace": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "W183*",
+            "K2300"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "W183*"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "W181",
+            "J1350"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K420"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "scorners-seat": {
+      "scenes": [
+        {
+          "event": "The investigators ask how the waters change",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Grendel inherits the mark of the man he killed",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Roger tells Circle the four heirs’ predicted fates",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "The town keeps its population constant",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The sewer ghosts welcome Twicechild",
+          "decision": "accepted",
+          "codes": [
+            "E421.3"
+          ]
+        },
+        {
+          "event": "The ghosts feed the fire that cooks the fish",
+          "decision": "accepted",
+          "codes": [
+            "E363.6"
+          ]
+        },
+        {
+          "event": "The eight friends promise a fair contest",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "Circle takes her spear into the water",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The town forbids anyone but its pilgrim to cross",
+          "decision": "accepted",
+          "codes": [
+            "C920"
+          ]
+        },
+        {
+          "event": "The companions watch the city at work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Charley supplies the Scorner with news from bees",
+          "decision": "accepted",
+          "codes": [
+            "B300"
+          ]
+        },
+        {
+          "event": "The friends find John’s hidden house",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "John tells his heirs how he chose them",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "John gives his blessing to all four couples",
+          "decision": "accepted",
+          "codes": [
+            "T510"
+          ]
+        },
+        {
+          "event": "The Scorner’s dying cry renews the river",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "Grendel swallows Jaspers in the renewed water",
+          "decision": "accepted",
+          "codes": [
+            "F910"
+          ]
+        },
+        {
+          "event": "The townspeople divide the Scorner’s body",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "The town chooses Harker and Roger",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Circle gives away two birth blessings",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The lightning splits the stones and spares Circle",
+          "decision": "accepted",
+          "codes": [
+            "X1617*"
+          ]
+        }
+      ]
+    },
+    "selenium-ghosts-of-the-eighteen-seventies": {
+      "scenes": [
+        {
+          "event": "The collector reconstructs Bentley’s television venture",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The receiver keeps the plays after transmission",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Patience gets away from the trains and the castle",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Blood obscures the detective play’s libretto",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Voices and smells emerge at the bicycle race",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Clarinda conceals two roles from the producer",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "N81"
+          ]
+        },
+        {
+          "event": "The masked alternate finishes second",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "N81"
+          ]
+        },
+        {
+          "event": "Bentley promises Clarinda an island",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Crimean play reveals roles and private thoughts",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "D1310",
+            "F990"
+          ]
+        },
+        {
+          "event": "Bentley imagines a breathable Mars",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Roxana tracks down the killers of her father",
+          "decision": "accepted",
+          "codes": [
+            "R200",
+            "D1310"
+          ]
+        },
+        {
+          "event": "Conchita spares eight officers she dislikes",
+          "decision": "accepted",
+          "codes": [
+            "K810"
+          ]
+        },
+        {
+          "event": "Clarinda takes the casino’s least desirable jobs",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bentley tells Clarinda about his premonition",
+          "decision": "accepted",
+          "codes": [
+            "D1812.4",
+            "D1310"
+          ]
+        },
+        {
+          "event": "Three travelers arrive at the wrong castle",
+          "decision": "accepted",
+          "codes": [
+            "E535.1(d)",
+            "E251.3.3"
+          ]
+        },
+        {
+          "event": "The walls witness Bentley’s promise",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3",
+            "D1310"
+          ]
+        },
+        {
+          "event": "Two actresses share the opera role",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bentley dies before the opera audience",
+          "decision": "accepted",
+          "codes": [
+            "D1812.4",
+            "E422"
+          ]
+        },
+        {
+          "event": "The Newport drama remains on paper",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Clarinda calls the den itself as her witness",
+          "decision": "accepted",
+          "codes": [
+            "E337",
+            "D1310"
+          ]
+        },
+        {
+          "event": "Adeline cuts off Bentley’s recorded appearance",
+          "decision": "accepted",
+          "codes": [
+            "E337",
+            "D1310"
+          ]
+        },
+        {
+          "event": "The wagon returns and Clarinda wins a dollar",
+          "decision": "accepted",
+          "codes": [
+            "J1790"
+          ]
+        },
+        {
+          "event": "The collector appeals for the unpaid balance",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "seven-story-dream": {
+      "scenes": [
+        {
+          "event": "Gadberry destroys the flower beside Minnie Jo’s body",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Raffel believes her prayer was answered",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gadberry describes Minnie Jo and Handle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Izzard explains his gifts to Minnie Jo",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Nazworthy keeps changing the sounds he heard",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Dillahunty claims he foresaw Minnie Jo’s death",
+          "decision": "accepted",
+          "codes": [
+            "D1825.1"
+          ]
+        },
+        {
+          "event": "The dew narrows the detectives’ search",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Dillahunty weighs the lodgers’ characters",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Handle explains his lessons under the pillow",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Handle dreams of a wake and walnut shells",
+          "decision": "accepted",
+          "codes": [
+            "V60"
+          ]
+        },
+        {
+          "event": "Handle confesses when Gold asks about the killer",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "The captains trace Minnie Jo’s acquaintances",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Handle’s repeated answer sends the captains to his room",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Gadberry gives up the recording to avoid a long playback",
+          "decision": "accepted",
+          "codes": [
+            "J1141"
+          ]
+        },
+        {
+          "event": "Gadberry’s voice tells Handle how to answer",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        }
+      ]
     }
   }
 }
