@@ -8595,6 +8595,667 @@
           ]
         }
       ]
+    },
+    "end-of-the-line": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "G265.4.1.5*"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "G263.4.1"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "G265.8.1.1*",
+            "G265.8.1.1*(c)"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 12",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "H1400"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "Z510*"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "endangered-species": {
+      "scenes": [
+        {
+          "event": "The conservation assignment",
+          "decision": "open",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Lambert plays the recording",
+          "decision": "accepted",
+          "codes": [
+            "E402.1.1.7*"
+          ]
+        },
+        {
+          "event": "Funds and first guesses",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The medium follows the Scampos",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The ornithologist",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A name Agata never gave",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "G263"
+          ]
+        },
+        {
+          "event": "Sandy Sue and the entomologist",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Hexe gives an address",
+          "decision": "accepted",
+          "codes": [
+            "G263"
+          ]
+        },
+        {
+          "event": "The cat on the way to East Hodges",
+          "decision": "open",
+          "codes": [
+            "E521.3"
+          ]
+        },
+        {
+          "event": "The residents of East Hodges",
+          "decision": "accepted",
+          "codes": [
+            "E281",
+            "E402.1.1.7*"
+          ]
+        },
+        {
+          "event": "The second male and the female",
+          "decision": "accepted",
+          "codes": [
+            "E402.1.1.7*",
+            "G263.7"
+          ]
+        },
+        {
+          "event": "A fourth voice in the house",
+          "decision": "accepted",
+          "codes": [
+            "G263.7",
+            "E411.10"
+          ]
+        },
+        {
+          "event": "Laughter at the trial",
+          "decision": "accepted",
+          "codes": [
+            "E221",
+            "E231.5(ca)"
+          ]
+        },
+        {
+          "event": "Lambert disowns the assignment",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Conrad requests the mallet",
+          "decision": "accepted",
+          "codes": [
+            "E411.10"
+          ]
+        },
+        {
+          "event": "The blow and the two voices",
+          "decision": "accepted",
+          "codes": [
+            "G262",
+            "E402.1.1.8*"
+          ]
+        },
+        {
+          "event": "The proposed ruling and the calling card",
+          "decision": "accepted",
+          "codes": [
+            "G263"
+          ]
+        }
+      ]
+    },
+    "enfants-terribles": {
+      "scenes": [
+        {
+          "event": "Carnadine sends for Eustace",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Eustace returns the knife",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Keil calls the five households together",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Frost accounts for the night’s noise",
+          "decision": "accepted",
+          "codes": [
+            "J2000"
+          ]
+        },
+        {
+          "event": "Carnadine reports her expulsion",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Tyburn claims the vacant lot",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The neighbours view the body",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The captains inspect Coke’s papers",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "J2000"
+          ]
+        },
+        {
+          "event": "Gold interviews the neighbours again",
+          "decision": "rejected",
+          "codes": [
+            "J1141"
+          ]
+        },
+        {
+          "event": "The supposed judge offers a statement",
+          "decision": "accepted",
+          "codes": [
+            "K2150",
+            "K1900"
+          ]
+        },
+        {
+          "event": "The captains accept self-defense",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Carnadine asks for another example",
+          "decision": "accepted",
+          "codes": [
+            "J120",
+            "J1140",
+            "H50"
+          ]
+        },
+        {
+          "event": "McCarty reopens the identification",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Coke explains the exchange",
+          "decision": "accepted",
+          "codes": [
+            "K1900",
+            "K1810"
+          ]
+        },
+        {
+          "event": "The captains’ Number Nine",
+          "decision": "accepted",
+          "codes": [
+            "J120"
+          ]
+        }
+      ]
+    },
+    "entire-and-perfect-chrysolite": {
+      "scenes": [
+        {
+          "event": "O’Hanlon’s world-island",
+          "decision": "rejected",
+          "codes": [
+            "F110"
+          ]
+        },
+        {
+          "event": "The voyage off Libya",
+          "decision": "open",
+          "codes": [
+            "E380"
+          ]
+        },
+        {
+          "event": "Mud in clear water",
+          "decision": "accepted",
+          "codes": [
+            "F110"
+          ]
+        },
+        {
+          "event": "Two landscapes at once",
+          "decision": "accepted",
+          "codes": [
+            "F110"
+          ]
+        },
+        {
+          "event": "The first animal summons",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "The zebra and the snake",
+          "decision": "accepted",
+          "codes": [
+            "X1370",
+            "X1321.1.1"
+          ]
+        },
+        {
+          "event": "The rest of the roll call",
+          "decision": "accepted",
+          "codes": [
+            "X1370",
+            "F110"
+          ]
+        },
+        {
+          "event": "The cry from the crocodile",
+          "decision": "accepted",
+          "codes": [
+            "F910"
+          ]
+        },
+        {
+          "event": "Islands on the old chart",
+          "decision": "open",
+          "codes": [
+            "F700",
+            "F944(a)"
+          ]
+        },
+        {
+          "event": "Justina’s previous disappearance",
+          "decision": "open",
+          "codes": [
+            "F0"
+          ]
+        },
+        {
+          "event": "A warning in French",
+          "decision": "rejected",
+          "codes": [
+            "E30"
+          ]
+        },
+        {
+          "event": "The test with the bottle",
+          "decision": "rejected",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The man at the watering place",
+          "decision": "rejected",
+          "codes": [
+            "D2061"
+          ]
+        },
+        {
+          "event": "The return chant",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "Justina beside the yacht",
+          "decision": "accepted",
+          "codes": [
+            "J1769.2"
+          ]
+        }
+      ]
+    },
+    "episodes-of-the-argo": {
+      "scenes": [
+        {
+          "event": "The ice ledge",
+          "decision": "accepted",
+          "codes": [
+            "D1380"
+          ]
+        },
+        {
+          "event": "Birds above the frozen ship",
+          "decision": "accepted",
+          "codes": [
+            "X1622.2*"
+          ]
+        },
+        {
+          "event": "Eva in the ice pillar",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "Eva’s first words",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The ship and its wheel",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "D1612"
+          ]
+        },
+        {
+          "event": "Brannagan waits in Biloxi",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Eva’s down payment",
+          "decision": "accepted",
+          "codes": [
+            "D1454"
+          ]
+        },
+        {
+          "event": "Breakfast at the floating café",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A register of the Argo’s prizes",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Dimbeaus draw the sword",
+          "decision": "accepted",
+          "codes": [
+            "D1960",
+            "D1960.2.2*"
+          ]
+        },
+        {
+          "event": "The bathysphere crew forgets",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The stranger at Gdansk",
+          "decision": "accepted",
+          "codes": [
+            "B15.1.2",
+            "D1612"
+          ]
+        },
+        {
+          "event": "The passage booked for Judas",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rolfe’s slips of paper",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8"
+          ]
+        },
+        {
+          "event": "The fourth scrap",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The speaker at Weinsburg",
+          "decision": "accepted",
+          "codes": [
+            "D2161",
+            "D1273"
+          ]
+        },
+        {
+          "event": "Mr X turns his coin",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Prince of Tartary",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The disappearing town",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The pilot’s coffin",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.4",
+            "E545"
+          ]
+        },
+        {
+          "event": "The face beside Duffey",
+          "decision": "accepted",
+          "codes": [
+            "E723.1"
+          ]
+        },
+        {
+          "event": "The years accessible by sea",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Margaret’s promise",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The escort of horn players",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "The two sets of skin markings",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The paintings on the bulkheads",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Finnegan’s warning",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Detectives on the Argo",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bulldog comes aboard",
+          "decision": "accepted",
+          "codes": [
+            "B576"
+          ]
+        },
+        {
+          "event": "The changed sea",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The broken mirrors",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The passenger at Megiddo",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Gunboat joins the argument",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "The boy king remembers",
+          "decision": "accepted",
+          "codes": [
+            "D1717"
+          ]
+        },
+        {
+          "event": "The angel at the riverbank",
+          "decision": "accepted",
+          "codes": [
+            "E723.1"
+          ]
+        }
+      ]
     }
   }
 }

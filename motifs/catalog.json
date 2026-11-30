@@ -472,6 +472,42 @@
       "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983)."
     },
     {
+      "id": "end-of-the-line",
+      "title": "End of the Line",
+      "commentary": "https://www.arriveateasterwine.com/post/end-of-the-line-1961",
+      "edition": ""
+    },
+    {
+      "id": "endangered-species",
+      "title": "Endangered Species",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/endangered-species-1973-1974",
+      "edition": "First published in Galaxy, vol. 35, no. 5 (May 1974).",
+      "source": "https://archive.org/details/Galaxy_v35n05_1974-05"
+    },
+    {
+      "id": "enfants-terribles",
+      "title": "Enfants Terribles",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/enfants-terrible-1959-1971",
+      "edition": "First published in Ellery Queen’s Mystery Magazine, vol. 57, no. 6 (June 1971)."
+    },
+    {
+      "id": "entire-and-perfect-chrysolite",
+      "title": "Entire and Perfect Chrysolite",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/entire-and-perfect-chrysolite-1968-1970",
+      "edition": "First published in Orbit 6, edited by Damon Knight (G. P. Putnam’s Sons, 1970).",
+      "source": "https://archive.org/details/orbit60000damo"
+    },
+    {
+      "id": "episodes-of-the-argo",
+      "title": "Episodes of the Argo",
+      "year": 1990,
+      "commentary": "https://www.arriveateasterwine.com/argo-cycle",
+      "edition": "First published as the title novelette in Episodes of the Argo (United Mythologies Press, 1990)."
+    },
+    {
       "id": "frog-on-the-mountain",
       "title": "Frog on the Mountain",
       "year": 1970,
@@ -4851,6 +4887,499 @@
       "code": "A570",
       "motif": "The culture hero still lives",
       "degree": "Analogue"
+    },
+    {
+      "slug": "end-of-the-line-01",
+      "story": "end-of-the-line",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "G265.4.1.5*",
+      "motif": "A witch causes the death of chickens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "end-of-the-line-02",
+      "story": "end-of-the-line",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "G263.4.1",
+      "motif": "A witch causes toothache",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "end-of-the-line-03",
+      "story": "end-of-the-line",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "G265.8.1.1*",
+      "motif": "A witch bewitches food in the house",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "G265.8.1.1*(c)",
+          "motif": "A witch makes cheese wormy",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "end-of-the-line-04",
+      "story": "end-of-the-line",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "H1400",
+      "motif": "A test of fear",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "end-of-the-line-05",
+      "story": "end-of-the-line",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "Z510*",
+      "motif": "The fatal fraternity initiation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "lamberts-recording-of-the-spokelspuk",
+      "story": "endangered-species",
+      "title": "Lambert plays the Spokelspuk recording",
+      "sequence": 1,
+      "code": "E402.1.1.7*",
+      "motif": "A ghost laughs",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hexe-knows-the-name-of-the-quarry",
+      "story": "endangered-species",
+      "title": "Hexe knows what the Scampos are looking for",
+      "sequence": 2,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "conrad-and-the-judge-echo-hexe",
+      "story": "endangered-species",
+      "title": "Conrad and the judge echo Madam Hexe",
+      "sequence": 3,
+      "code": "G263",
+      "motif": "A witch enchants, injures or transforms",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-three-ghosts-at-east-hodges",
+      "story": "endangered-species",
+      "title": "Three ghosts answer at the house on East Hodges",
+      "sequence": 4,
+      "code": "E281",
+      "motif": "Ghosts haunt a house",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hexe-works-agata-into-a-fury",
+      "story": "endangered-species",
+      "title": "Hexe works Agata into a fury",
+      "sequence": 5,
+      "code": "G263.7",
+      "motif": "A witch causes insanity",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "agata-joins-the-laughing-ghosts",
+      "story": "endangered-species",
+      "title": "Agata joins the ghosts in the house",
+      "sequence": 6,
+      "code": "E411.10",
+      "motif": "Those who die violent or accidental deaths cannot rest",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "agata-heckles-conrad-at-his-trial",
+      "story": "endangered-species",
+      "title": "Agata heckles Conrad at his trial",
+      "sequence": 7,
+      "code": "E221",
+      "motif": "A dead spouse returns with hostile intent",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E231.5(ca)",
+          "motif": "A murderer hears the voice of the victim",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "hexe-kills-conrad-in-the-courtroom",
+      "story": "endangered-species",
+      "title": "Hexe kills Conrad in the courtroom",
+      "sequence": 8,
+      "code": "G262",
+      "motif": "A murderous witch",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-scampos-quarrel-after-death",
+      "story": "endangered-species",
+      "title": "The Scampos quarrel after death",
+      "sequence": 9,
+      "code": "E402.1.1.8*",
+      "motif": "The sound of ghosts quarreling",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "eustace-means-to-wash-his-hands",
+      "story": "enfants-terribles",
+      "title": "Eustace means to wash his hands",
+      "sequence": 1,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "fred-frost-tries-to-remember-his-night",
+      "story": "enfants-terribles",
+      "title": "Fred Frost tries to remember his night",
+      "sequence": 2,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-supposed-judge-accuses-the-dead-man",
+      "story": "enfants-terribles",
+      "title": "The supposed judge accuses the dead man",
+      "sequence": 3,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "carnadine-questions-mccarty-about-judges",
+      "story": "enfants-terribles",
+      "title": "Carnadine questions McCarty about judges",
+      "sequence": 4,
+      "code": "J120",
+      "motif": "Wisdom learned from children",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J1140",
+          "motif": "Cleverness in discovering the truth",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "H50",
+          "motif": "Recognition by bodily marks or physical attributes",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "coke-assumes-the-judges-identity",
+      "story": "enfants-terribles",
+      "title": "Coke assumes the judge’s identity",
+      "sequence": 5,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K1810",
+          "motif": "Deception by disguise",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "swimmers-find-the-african-swamp",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "The swimmers find the African swamp",
+      "sequence": 1,
+      "code": "F110",
+      "motif": "A journey to an earthly otherworld",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "shackleton-calls-the-animals-by-name",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "Shackleton calls the animals by name",
+      "sequence": 2,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-travelers-comic-bestiary",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "The travelers describe a comic bestiary",
+      "sequence": 3,
+      "code": "X1370",
+      "motif": "Tall tales about imaginary animals",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-snake-above-shackletons-head",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "The snake above Shackleton’s head",
+      "sequence": 4,
+      "code": "X1321.1.1",
+      "motif": "A remarkably long snake",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "justinas-voice-inside-the-crocodile",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "Justina’s voice inside the crocodile",
+      "sequence": 5,
+      "code": "F910",
+      "motif": "Extraordinary swallowings",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-travelers-chant-the-yacht-back",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "The travelers chant the yacht back",
+      "sequence": 6,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "shackleton-scolds-his-dead-wife",
+      "story": "entire-and-perfect-chrysolite",
+      "title": "Shackleton scolds his dead wife",
+      "sequence": 7,
+      "code": "J1769.2",
+      "motif": "A dead person is thought to be alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "fleece-suspends-duffey-over-the-abyss",
+      "story": "episodes-of-the-argo",
+      "title": "Fleece over the precipice",
+      "sequence": 1,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "birds-freeze-above-the-argo",
+      "story": "episodes-of-the-argo",
+      "title": "Birds frozen in flight",
+      "sequence": 2,
+      "code": "X1622.2*",
+      "motif": "Cold weather affects animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "eva-chooses-a-long-sleep-in-the-ice",
+      "story": "episodes-of-the-argo",
+      "title": "Eva wakes in the ice",
+      "sequence": 3,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "eva-speaks-before-she-knows-the-words",
+      "story": "episodes-of-the-argo",
+      "title": "Eva speaks across languages",
+      "sequence": 4,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oak-in-the-argos-wheel",
+      "story": "episodes-of-the-argo",
+      "title": "The oak in the wheel",
+      "sequence": 5,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1612",
+          "motif": "Tell-tale magic objects",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "gold-and-banknotes-for-eva",
+      "story": "episodes-of-the-argo",
+      "title": "Money for Eva’s bar",
+      "sequence": 6,
+      "code": "D1454",
+      "motif": "Parts of the human body furnish treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "saint-secaires-sword-puts-the-crew-to-sleep",
+      "story": "episodes-of-the-argo",
+      "title": "An inch of Saint Sécaire’s sword",
+      "sequence": 7,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1960.2.2*",
+          "motif": "Partly drawing a sword wakes the sleepers in a cavern",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "brannagan-makes-the-divers-forget",
+      "story": "episodes-of-the-argo",
+      "title": "The divers forget the sword",
+      "sequence": 8,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "two-headed-eagle-identifies-casey",
+      "story": "episodes-of-the-argo",
+      "title": "Casey’s two-headed eagle",
+      "sequence": 9,
+      "code": "B15.1.2",
+      "motif": "An animal has several heads",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rolfes-logic-comes-in-his-sleep",
+      "story": "episodes-of-the-argo",
+      "title": "Rolfe’s recurring dream",
+      "sequence": 10,
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "duffey-speaks-and-the-stutter-ceases",
+      "story": "episodes-of-the-argo",
+      "title": "The unwanted cure",
+      "sequence": 11,
+      "code": "D2161",
+      "motif": "Magic healing power",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "laughing-princes-desert-and-spring",
+      "story": "episodes-of-the-argo",
+      "title": "The Laughing Prince’s spring",
+      "sequence": 12,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "duffeys-bones-resume-the-helm",
+      "story": "episodes-of-the-argo",
+      "title": "Duffey’s bones take the helm",
+      "sequence": 13,
+      "code": "E422.1.11.4",
+      "motif": "A revenant appears as a skeleton",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E545",
+          "motif": "The dead speak",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "duffey-speaks-to-his-own-likeness",
+      "story": "episodes-of-the-argo",
+      "title": "The angel with Duffey’s face",
+      "sequence": 14,
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-argo-returns-between-adventures",
+      "story": "episodes-of-the-argo",
+      "title": "The Argo’s voyages between working days",
+      "sequence": 15,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "fish-salute-the-argos-passengers",
+      "story": "episodes-of-the-argo",
+      "title": "Shell horns salute the passengers",
+      "sequence": 16,
+      "code": "B147",
+      "motif": "Animals furnish omens",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "marks-on-the-cardinals-skin",
+      "story": "episodes-of-the-argo",
+      "title": "The marks on the cardinal’s skin",
+      "sequence": 17,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gunboat-smith-guards-the-argo",
+      "story": "episodes-of-the-argo",
+      "title": "Gunboat guards the Argo",
+      "sequence": 18,
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "argos-fractured-mirrors-change-the-view",
+      "story": "episodes-of-the-argo",
+      "title": "The Argo’s shattered mirrors",
+      "sequence": 19,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "finnegans-warning-at-megiddo",
+      "story": "episodes-of-the-argo",
+      "title": "Finnegan’s warning at Megiddo",
+      "sequence": 20,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gunboat-smith-argues-with-the-masters",
+      "story": "episodes-of-the-argo",
+      "title": "Gunboat speaks his mind",
+      "sequence": 21,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-boy-king-makes-clay-birds-fly",
+      "story": "episodes-of-the-argo",
+      "title": "The boy king’s clay birds",
+      "sequence": 22,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel"
     },
     {
       "slug": "allyn-names-ocras",
