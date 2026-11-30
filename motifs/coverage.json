@@ -11999,6 +11999,668 @@
           ]
         }
       ]
+    },
+    "gray-ghost-a-reminiscence": {
+      "scenes": [
+        {
+          "event": "The last night at Electric Park",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The story of the lost boy",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The club’s handshake",
+          "decision": "accepted",
+          "codes": [
+            "H1400"
+          ]
+        },
+        {
+          "event": "Hector calls into the tunnel",
+          "decision": "accepted",
+          "codes": [
+            "H1400"
+          ]
+        },
+        {
+          "event": "The caretaker’s invitation",
+          "decision": "accepted",
+          "codes": [
+            "E587.2"
+          ]
+        },
+        {
+          "event": "The drink in the grave",
+          "decision": "accepted",
+          "codes": [
+            "E556.1",
+            "E380"
+          ]
+        },
+        {
+          "event": "The handshakes and Laff’s answer",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The hands of a surgeon and a seaman",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The captain’s wartime decoy",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bets and a runner in the grave",
+          "decision": "accepted",
+          "codes": [
+            "N0",
+            "E521.2",
+            "E521.1.3"
+          ]
+        },
+        {
+          "event": "Supplies for the rising",
+          "decision": "accepted",
+          "codes": [
+            "E556.1"
+          ]
+        },
+        {
+          "event": "The caretaker pours cider",
+          "decision": "accepted",
+          "codes": [
+            "X1410"
+          ]
+        },
+        {
+          "event": "Dice made in the grave",
+          "decision": "accepted",
+          "codes": [
+            "D1278",
+            "N0"
+          ]
+        },
+        {
+          "event": "A disputed throw and a Confederate dollar",
+          "decision": "accepted",
+          "codes": [
+            "N0",
+            "H1433"
+          ]
+        },
+        {
+          "event": "Dirty Dugan’s debt",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The fifth race",
+          "decision": "accepted",
+          "codes": [
+            "E521.2",
+            "E521.1.3"
+          ]
+        },
+        {
+          "event": "How Amos finds the winners",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        },
+        {
+          "event": "The army Diehard imagines",
+          "decision": "accepted",
+          "codes": [
+            "E502"
+          ]
+        },
+        {
+          "event": "A flash over Electric Park",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The winner comes home",
+          "decision": "accepted",
+          "codes": [
+            "E572",
+            "E521.2",
+            "E521.1.3"
+          ]
+        },
+        {
+          "event": "The dictionary and the cider",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The source of the music",
+          "decision": "accepted",
+          "codes": [
+            "E554",
+            "E402.1.3"
+          ]
+        }
+      ]
+    },
+    "great-day-in-the-morning": {
+      "scenes": [
+        {
+          "event": "Mike and the men with the hammer",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The insurance tower clock",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Charlotte pours the coffee",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "A newspaper without a name",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The broken sign and the crossing",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Kits for the cars",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The walls come down",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "Laughter at the Pelican Press",
+          "decision": "accepted",
+          "codes": [
+            "C480",
+            "D2137"
+          ]
+        },
+        {
+          "event": "Finnegan’s picture",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.2",
+            "D2137"
+          ]
+        },
+        {
+          "event": "Duffy’s article in The Bark",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The falling wall and Stein’s arrival",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Stein’s cigar",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "Zabotski and the soup kitchen",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Duffy tests the sunrise",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "Michael in the entrance to the church",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F990"
+          ]
+        },
+        {
+          "event": "The three figures at the altar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Duffy at the oyster bar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An experiment with the remaining walls",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The people roll together",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Morpheus and the evangelists",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Duffy wrestles Morpheus",
+          "decision": "accepted",
+          "codes": [
+            "H1562"
+          ]
+        },
+        {
+          "event": "The back issue and the remaining verses",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        }
+      ]
+    },
+    "great-green-goat": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "J2000"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K1500"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K1500"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "X700"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J1713"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "great-tom-fool": {
+      "scenes": [
+        {
+          "event": "Dude’s detachable tail",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The three machines and their storage brains",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The publishers join the inquiry",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An argument from Shakespeare’s vocabulary and rhymes",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The first witness appears",
+          "decision": "accepted",
+          "codes": [
+            "E380"
+          ]
+        },
+        {
+          "event": "Two coffers at Calais",
+          "decision": "accepted",
+          "codes": [
+            "N525",
+            "N517"
+          ]
+        },
+        {
+          "event": "Separate lives for Tom’s doubles",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Shakespeare’s last recollection",
+          "decision": "accepted",
+          "codes": [
+            "N525",
+            "E380"
+          ]
+        },
+        {
+          "event": "Cranmer’s two masterworks",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Cromwell’s rise and his carpenter’s chest",
+          "decision": "open",
+          "codes": [
+            "N525"
+          ]
+        },
+        {
+          "event": "Cromwell’s profession on the scaffold",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "More’s obscure years and private plays",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A youthful inquiry at the globe",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3"
+          ]
+        },
+        {
+          "event": "The witness who stays to hear the price",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The larger chest and the publisher’s requirements",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Wolsey catches the prompt",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Wolsey recognizes the scheme",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two glimpses of the portraits",
+          "decision": "accepted",
+          "codes": [
+            "J2460"
+          ]
+        },
+        {
+          "event": "Gopherwood’s part in the auction",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "The publishers bid for prestige",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "The keyhole and the locked lounge",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "groaning-hinges-of-the-world": {
+      "scenes": [
+        {
+          "event": "Three accounts of the hinges",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "The western Moluccan hinges",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The knot in the net",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "The familiar men in the canoes",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "The pilot on the prow",
+          "decision": "accepted",
+          "codes": [
+            "V229.22"
+          ]
+        },
+        {
+          "event": "Weapons at the landing",
+          "decision": "accepted",
+          "codes": [
+            "K810"
+          ]
+        },
+        {
+          "event": "Twenty captives",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "The fisherman’s testimony",
+          "decision": "accepted",
+          "codes": [
+            "V229.22",
+            "F721"
+          ]
+        },
+        {
+          "event": "The brother’s drum",
+          "decision": "rejected",
+          "codes": [
+            "E630"
+          ]
+        },
+        {
+          "event": "Flesh taken in the raids",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "Nine for each missing leader",
+          "decision": "open",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "The burning groves",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Sacks for the souls",
+          "decision": "open",
+          "codes": [
+            "E722"
+          ]
+        },
+        {
+          "event": "The Dutchman’s two homecomings",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The price set on the Dutchman",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two crews and one signal",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The sea-eagles answer",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "The two dives",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "The crews force the turn",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "The test on Jilolo",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "Whom the boats bring home",
+          "decision": "accepted",
+          "codes": [
+            "R100",
+            "F721"
+          ]
+        },
+        {
+          "event": "The Armenian hinges",
+          "decision": "accepted",
+          "codes": [
+            "X691*"
+          ]
+        },
+        {
+          "event": "Rust in the Germanies",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The hinges in the Pyrenees",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }

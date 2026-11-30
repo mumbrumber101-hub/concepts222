@@ -663,6 +663,35 @@
       "source": "https://archive.org/details/crank-n-07-1996-summer"
     },
     {
+      "id": "gray-ghost-a-reminiscence",
+      "title": "Gray Ghost: A Reminiscence",
+      "year": 1987,
+      "commentary": "https://www.arriveateasterwine.com/post/gray-ghost-a-reminisce-1988",
+      "edition": "First published in the signed special edition of Serpent’s Egg (Morrigan Publications, 1987)."
+    },
+    {
+      "id": "great-day-in-the-morning",
+      "title": "Great Day in the Morning",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/great-day-in-the-morning-1974-1975",
+      "edition": "First published in Orbit 17, edited by Damon Knight (Harper & Row, 1975).",
+      "source": "https://archive.org/details/orbit1700harp"
+    },
+    {
+      "id": "great-green-goat",
+      "title": "Great Green Goat",
+      "commentary": "https://www.arriveateasterwine.com/post/great-green-goat-1958",
+      "edition": ""
+    },
+    {
+      "id": "great-tom-fool",
+      "title": "Great Tom Fool",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes",
+      "edition": "First published as “Great Tom Fool or The Conundrum of the Calais Customhouse Coffers” in Speculations, edited by Isaac Asimov and Alice Laurance (Houghton Mifflin, 1982).",
+      "source": "https://archive.org/details/speculations00asim"
+    },
+    {
       "id": "groaning-hinges-of-the-world",
       "title": "Groaning Hinges of the World",
       "year": 1971,
@@ -7451,6 +7480,404 @@
       ]
     },
     {
+      "slug": "gray-ghost-a-reminiscence-01",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The club’s handshake",
+      "sequence": 1,
+      "code": "H1400",
+      "motif": "A test of fear",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-02",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The annual visit to Captain Diehard",
+      "sequence": 2,
+      "code": "E587.2",
+      "motif": "Ghosts walk on Halloween",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-03",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Brandy lowered to the grave",
+      "sequence": 3,
+      "code": "E556.1",
+      "motif": "A ghost drinks an alcoholic beverage",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E380",
+          "motif": "A ghost is summoned",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-04",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Laff answers the captain",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-05",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Bets on the six races",
+      "sequence": 5,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-06",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The captain’s racing dog",
+      "sequence": 6,
+      "code": "E521.2",
+      "motif": "The ghost of a dog",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E521.1.3",
+          "motif": "A ghost racehorse defeats living horses",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-07",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The apples in the graveyard",
+      "sequence": 7,
+      "code": "X1410",
+      "motif": "Tall tales about remarkable fruit",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-08",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard’s ankle-bone dice",
+      "sequence": 8,
+      "code": "D1278",
+      "motif": "A charm made from part of a corpse or something associated with it",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-09",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Prime Seven on the gravestone",
+      "sequence": 9,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "H1433",
+          "motif": "A game with a reassembled dead man tests a person’s courage",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-10",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The captain’s bones pick the winners",
+      "sequence": 10,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-11",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard’s plan for the Confederate dead",
+      "sequence": 11,
+      "code": "E502",
+      "motif": "The sleeping army of the dead",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-12",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Gray Ghost passes through the stone",
+      "sequence": 12,
+      "code": "E572",
+      "motif": "A ghost walks through solid matter",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-13",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Reveille heard from town",
+      "sequence": 13,
+      "code": "E554",
+      "motif": "A ghost plays a musical instrument",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E402.1.3",
+          "motif": "An unseen ghost plays a musical instrument",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "great-day-in-the-morning-01",
+      "story": "great-day-in-the-morning",
+      "title": "Duffy reads the sign of the handless clock",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-02",
+      "story": "great-day-in-the-morning",
+      "title": "Charlotte serves coffee without cups",
+      "sequence": 2,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-03",
+      "story": "great-day-in-the-morning",
+      "title": "The prohibition on names",
+      "sequence": 3,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-04",
+      "story": "great-day-in-the-morning",
+      "title": "Laughter breaks the spell over the coffee",
+      "sequence": 4,
+      "code": "C480",
+      "motif": "A taboo on vocal expressions",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D2137",
+          "motif": "Natural law is suspended",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "great-day-in-the-morning-05",
+      "story": "great-day-in-the-morning",
+      "title": "Margaret hangs Finnegan’s picture in the air",
+      "sequence": 5,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D2135.0.2",
+          "motif": "A witch makes an object rise into the air and defy gravity",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "great-day-in-the-morning-06",
+      "story": "great-day-in-the-morning",
+      "title": "The warning in Duffy’s satire",
+      "sequence": 6,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-07",
+      "story": "great-day-in-the-morning",
+      "title": "Stein’s growing cigar",
+      "sequence": 7,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "great-day-in-the-morning-08",
+      "story": "great-day-in-the-morning",
+      "title": "A dawn that will not advance",
+      "sequence": 8,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-09",
+      "story": "great-day-in-the-morning",
+      "title": "The statue of Michael speaks and weeps",
+      "sequence": 9,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "great-day-in-the-morning-10",
+      "story": "great-day-in-the-morning",
+      "title": "The wall that stops Duffy",
+      "sequence": 10,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-11",
+      "story": "great-day-in-the-morning",
+      "title": "Duffy wrestles the god of sleep",
+      "sequence": 11,
+      "code": "H1562",
+      "motif": "Tests of strength",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-day-in-the-morning-12",
+      "story": "great-day-in-the-morning",
+      "title": "The last speakers pronounce their verses",
+      "sequence": 12,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "great-green-goat-01",
+      "story": "great-green-goat",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-green-goat-02",
+      "story": "great-green-goat",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "great-green-goat-03",
+      "story": "great-green-goat",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "K1500",
+      "motif": "Deception connected with adultery",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-green-goat-04",
+      "story": "great-green-goat",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "X700",
+      "motif": "Humor concerning sex",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-green-goat-05",
+      "story": "great-green-goat",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "J1713",
+      "motif": "Foolish married couples",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "toffs-test-of-the-rhymes",
+      "story": "great-tom-fool",
+      "title": "Toff’s test of the rhymes",
+      "sequence": 1,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "shakespeare-takes-the-stand",
+      "story": "great-tom-fool",
+      "title": "Shakespeare takes the stand",
+      "sequence": 2,
+      "code": "E380",
+      "motif": "A ghost is summoned",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "shakespeares-lesser-coffer",
+      "story": "great-tom-fool",
+      "title": "Shakespeare’s lesser coffer",
+      "sequence": 3,
+      "code": "N525",
+      "motif": "Treasure found in a chest",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "N517",
+          "motif": "Treasure hidden in a building",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "shakespeares-account-of-toms-doubles",
+      "story": "great-tom-fool",
+      "title": "Shakespeare’s account of Tom’s doubles",
+      "sequence": 4,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-name-in-mores-glass-globe",
+      "story": "great-tom-fool",
+      "title": "The name in More’s glass globe",
+      "sequence": 5,
+      "code": "D1821.3.7.3",
+      "motif": "Crystal gazing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "wolsey-translates-the-sales-prompt",
+      "story": "great-tom-fool",
+      "title": "Wolsey translates the sales prompt",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "dudes-second-flash-of-the-portraits",
+      "story": "great-tom-fool",
+      "title": "Dude’s second flash of the portraits",
+      "sequence": 7,
+      "code": "J2460",
+      "motif": "Literal obedience",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-bids-for-the-greater-coffer",
+      "story": "great-tom-fool",
+      "title": "The bids for the greater coffer",
+      "sequence": 8,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Analogue"
+    },
+    {
       "slug": "the-fishermans-head",
       "story": "groaning-hinges-of-the-world",
       "title": "The fisherman’s head pilots the canoe",
@@ -7476,6 +7903,58 @@
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "the-knot-at-the-edge-of-the-turnover",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The knot at the edge of the turnover",
+      "sequence": 4,
+      "code": "F721",
+      "motif": "A subterranean world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "weapons-for-the-game-at-obi",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The invitation to a game at Obi",
+      "sequence": 5,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-captives-taken-from-obi",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The captives taken from Obi",
+      "sequence": 6,
+      "code": "R10",
+      "motif": "Abduction",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-captives-return-to-obi",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The captives return to Obi",
+      "sequence": 7,
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F721",
+          "motif": "A subterranean world",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-joke-about-turning-armenia",
+      "story": "groaning-hinges-of-the-world",
+      "title": "The joke about turning Armenia",
+      "sequence": 8,
+      "code": "X691*",
+      "motif": "Jokes about supposed national traits",
+      "degree": "Broad heading"
     },
     {
       "slug": "walking-on-the-visitors",
