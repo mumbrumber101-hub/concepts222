@@ -1622,6 +1622,45 @@
       "source": "https://archive.org/details/Galaxy_v21n02_1962.12"
     },
     {
+      "id": "something-rich-and-strange",
+      "title": "Something Rich and Strange",
+      "year": 1986,
+      "commentary": "https://www.arriveateasterwine.com/post/something-rich-and-strange-1985-1986",
+      "edition": "First published in Isaac Asimov’s Science Fiction Magazine, vol. 10, no. 7 (July 1986).",
+      "source": "https://archive.org/details/Asimovs_v10n07_1986-07"
+    },
+    {
+      "id": "a-special-condition-in-summit-city",
+      "title": "A Special Condition in Summit City",
+      "year": 1972,
+      "commentary": "https://www.arriveateasterwine.com/post/a-special-condition-in-summit-city-1972",
+      "edition": "First published in Universe 2, edited by Terry Carr (Ace Books, 1972).",
+      "source": "https://archive.org/details/universe20000terr"
+    },
+    {
+      "id": "splinters",
+      "title": "Splinters",
+      "year": 1978,
+      "commentary": "https://www.arriveateasterwine.com/post/splinters-1978",
+      "edition": "First published in Shadows, edited by Charles L. Grant (Doubleday, 1978).",
+      "source": "https://archive.org/details/shadows00gran"
+    },
+    {
+      "id": "square-and-above-board",
+      "title": "Square and Above Board",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/square-and-above-board-1981-1982",
+      "edition": "First published in The Magazine of Fantasy & Science Fiction, October 1982. Reprinted in The Year’s Best Fantasy Stories: 9, edited by Arthur W. Saha (DAW Books, 1983).",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v063n04_1982-10_Missing_161-bc"
+    },
+    {
+      "id": "st-poleanders-eve",
+      "title": "St. Poleander's Eve",
+      "year": 1979,
+      "commentary": "https://www.arriveateasterwine.com/post/st-poleander-s-eve-1979",
+      "edition": "First published in Chrysalis 4, edited by Roy Torgeson (Zebra Books, February 1979). Collected in Through Elegant Eyes (Corroboree Press, 1983)."
+    },
+    {
       "id": "thou-whited-wall",
       "title": "Thou Whited Wall",
       "year": 1977,
@@ -22396,6 +22435,569 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "something-rich-and-strange-01",
+      "story": "something-rich-and-strange",
+      "title": "Mary makes George earn a million and lose two teeth",
+      "sequence": 1,
+      "code": "H310",
+      "motif": "Tests for suitors",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "something-rich-and-strange-02",
+      "story": "something-rich-and-strange",
+      "title": "George receives distant voices through his front teeth",
+      "sequence": 2,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X916(c)",
+          "motif": "Remarkable jaws and teeth",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "something-rich-and-strange-03",
+      "story": "something-rich-and-strange",
+      "title": "George says a zoo moose picks up radio broadcasts",
+      "sequence": 3,
+      "code": "B15",
+      "motif": "Animals with unusual limbs or members",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-04",
+      "story": "something-rich-and-strange",
+      "title": "Eight voices give George eight winning horses",
+      "sequence": 4,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "something-rich-and-strange-05",
+      "story": "something-rich-and-strange",
+      "title": "George uses his teeth to build a fortune",
+      "sequence": 5,
+      "code": "D1454",
+      "motif": "Parts of the human body furnish treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-06",
+      "story": "something-rich-and-strange",
+      "title": "A familiar voice comes from Mary’s newly fitted teeth",
+      "sequence": 6,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-07",
+      "story": "something-rich-and-strange",
+      "title": "George traces family thought-sharing to inherited teeth",
+      "sequence": 7,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-08",
+      "story": "something-rich-and-strange",
+      "title": "Mary trades her public example for the voices’ help",
+      "sequence": 8,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-09",
+      "story": "something-rich-and-strange",
+      "title": "Mary’s newborn son already has the family teeth",
+      "sequence": 9,
+      "code": "X916(c)",
+      "motif": "Remarkable jaws and teeth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "something-rich-and-strange-10",
+      "story": "something-rich-and-strange",
+      "title": "Millions replace their teeth to follow Mary’s fashion",
+      "sequence": 10,
+      "code": "J2400",
+      "motif": "Foolish imitations",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X916(c)",
+          "motif": "Remarkable jaws and teeth",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "something-rich-and-strange-11",
+      "story": "something-rich-and-strange",
+      "title": "A traveler who warns about Mary is torn apart",
+      "sequence": 11,
+      "code": "D2061",
+      "motif": "Magic murder",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "something-rich-and-strange-12",
+      "story": "something-rich-and-strange",
+      "title": "Mary’s new eyes let her watch a dozen worlds",
+      "sequence": 12,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F540",
+          "motif": "Remarkable physical organs",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "something-rich-and-strange-13",
+      "story": "something-rich-and-strange",
+      "title": "Mary and the dignitaries copy a five-legged walk",
+      "sequence": 13,
+      "code": "J2400",
+      "motif": "Foolish imitations",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-two-languages",
+      "story": "a-special-condition-in-summit-city",
+      "title": "Fenwick describes a marriage conducted in two languages",
+      "sequence": 1,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-friends-names",
+      "story": "a-special-condition-in-summit-city",
+      "title": "Fenwick and Sumner fight and lose track of their names",
+      "sequence": 2,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1785",
+          "motif": "Telepathy",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-wife-unintelligible",
+      "story": "a-special-condition-in-summit-city",
+      "title": "A husband attacks the wife he can no longer understand",
+      "sequence": 3,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-unreadable-paper",
+      "story": "a-special-condition-in-summit-city",
+      "title": "A customer hits the newsboy over his unreadable paper",
+      "sequence": 4,
+      "code": "W183*",
+      "motif": "Anger",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-scaffold-command",
+      "story": "a-special-condition-in-summit-city",
+      "title": "A misheard correction sends two scaffold workers falling",
+      "sequence": 5,
+      "code": "J2259*(p)",
+      "motif": "A fool acts on a pun",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-officers-nose",
+      "story": "a-special-condition-in-summit-city",
+      "title": "A motorist answers a policeman by insulting his nose",
+      "sequence": 6,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-estranged-spouses",
+      "story": "a-special-condition-in-summit-city",
+      "title": "A couple stops understanding what makes them husband and wife",
+      "sequence": 7,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-chief-punches-commissioner",
+      "story": "a-special-condition-in-summit-city",
+      "title": "The police chief demonstrates action by punching a commissioner",
+      "sequence": 8,
+      "code": "J2450",
+      "motif": "The literal-minded fool",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-telepathy-inhibited",
+      "story": "a-special-condition-in-summit-city",
+      "title": "The professors block the city’s everyday telepathy",
+      "sequence": 9,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-guardsmen-lose-contact",
+      "story": "a-special-condition-in-summit-city",
+      "title": "The guardsmen lose the ability to recognize one another",
+      "sequence": 10,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-crams-nose",
+      "story": "a-special-condition-in-summit-city",
+      "title": "Corporal Cram leads the general to the laboratory",
+      "sequence": 11,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-communication-restored",
+      "story": "a-special-condition-in-summit-city",
+      "title": "The professors switch off the device and communication returns",
+      "sequence": 12,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-special-condition-in-summit-city-scientists-sentenced",
+      "story": "a-special-condition-in-summit-city",
+      "title": "The judge sentences both professors to death",
+      "sequence": 13,
+      "code": "Q210",
+      "motif": "Crimes are punished",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-01",
+      "story": "splinters",
+      "title": "Little Otto calls the weatherman into his den",
+      "sequence": 1,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E723.7.1",
+          "motif": "Wraith speaks",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "splinters-02",
+      "story": "splinters",
+      "title": "Hector predicts a fortnight of wandering doubles",
+      "sequence": 2,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-03",
+      "story": "splinters",
+      "title": "Barry refuses Little Otto’s commands",
+      "sequence": 3,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-04",
+      "story": "splinters",
+      "title": "Little Otto summons Evangeline’s double for a secret affair",
+      "sequence": 4,
+      "code": "T400",
+      "motif": "Illicit sexual relations",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "splinters-05",
+      "story": "splinters",
+      "title": "Evangeline watches her double and wakes bruised",
+      "sequence": 5,
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F1068.2",
+          "motif": "A wound received in a dream",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "splinters-06",
+      "story": "splinters",
+      "title": "Little Sigmund studies the man who studies him",
+      "sequence": 6,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-07",
+      "story": "splinters",
+      "title": "Little Otto reopens the den after Otto leaves",
+      "sequence": 7,
+      "code": "E723.7.3",
+      "motif": "A wraith opens and closes a door",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-08",
+      "story": "splinters",
+      "title": "Evangeline’s double walks into the live newscast",
+      "sequence": 8,
+      "code": "E723.7.1",
+      "motif": "Wraith speaks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "splinters-09",
+      "story": "splinters",
+      "title": "Evangeline’s double says it pushed her instead",
+      "sequence": 9,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "splinters-10",
+      "story": "splinters",
+      "title": "The double disappears but keeps screaming",
+      "sequence": 10,
+      "code": "E402.1.1.3",
+      "motif": "A ghost cries and screams",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "square-and-above-board-01",
+      "story": "square-and-above-board",
+      "title": "Cris foresees that he will not marry Bridie",
+      "sequence": 1,
+      "code": "D1812.3.3",
+      "motif": "The future is revealed in a dream",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "square-and-above-board-02",
+      "story": "square-and-above-board",
+      "title": "Colin says a sea monster strips the fallen bodies",
+      "sequence": 2,
+      "code": "G308",
+      "motif": "Sea monster",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "square-and-above-board-03",
+      "story": "square-and-above-board",
+      "title": "Colin loses his castle to Midas on purpose",
+      "sequence": 3,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M201.1",
+          "motif": "A covenant signed or written in blood",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "square-and-above-board-04",
+      "story": "square-and-above-board",
+      "title": "Colin passes his illness to Midas with the castle",
+      "sequence": 4,
+      "code": "G271.13.3*",
+      "motif": "An illness passes from its victim to another person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "square-and-above-board-05",
+      "story": "square-and-above-board",
+      "title": "Sharon recounts how castle masters disposed of murdered guests",
+      "sequence": 5,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "square-and-above-board-06",
+      "story": "square-and-above-board",
+      "title": "Cris puts rooster blood on the door and checkerboard",
+      "sequence": 6,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "square-and-above-board-07",
+      "story": "square-and-above-board",
+      "title": "Bridie introduces Cris to three castle ghosts",
+      "sequence": 7,
+      "code": "E338.1",
+      "motif": "A harmless ghost haunts a house or castle",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "square-and-above-board-08",
+      "story": "square-and-above-board",
+      "title": "Cris substitutes rooster blood for his own",
+      "sequence": 8,
+      "code": "K1875",
+      "motif": "Deception by sham blood",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1510",
+          "motif": "The cheater is cheated",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "square-and-above-board-09",
+      "story": "square-and-above-board",
+      "title": "Midas loses the castle while trying to unload his illness",
+      "sequence": 9,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1510",
+          "motif": "The cheater is cheated",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "st-poleanders-eve-01",
+      "story": "st-poleanders-eve",
+      "title": "Mary speaks from the air to dispute Daisy",
+      "sequence": 1,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E421.1",
+          "motif": "Invisible ghosts",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "st-poleanders-eve-02",
+      "story": "st-poleanders-eve",
+      "title": "Loretta loses sawdust that replenishes itself",
+      "sequence": 2,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "st-poleanders-eve-03",
+      "story": "st-poleanders-eve",
+      "title": "Daisy’s transmitter hurts Mary despite her ghostly condition",
+      "sequence": 3,
+      "code": "D1782",
+      "motif": "Sympathetic magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "st-poleanders-eve-04",
+      "story": "st-poleanders-eve",
+      "title": "Mary watches Daisy play her onstage",
+      "sequence": 4,
+      "code": "E599.9",
+      "motif": "A ghost is seen in two places at once",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "st-poleanders-eve-05",
+      "story": "st-poleanders-eve",
+      "title": "Six performers become a single succubus",
+      "sequence": 5,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "st-poleanders-eve-06",
+      "story": "st-poleanders-eve",
+      "title": "The performers offer children to Moloch",
+      "sequence": 6,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "st-poleanders-eve-07",
+      "story": "st-poleanders-eve",
+      "title": "The painted Dwarf opens the curtain behind Catherine",
+      "sequence": 7,
+      "code": "X1788.3*",
+      "motif": "A painting behaves like the thing it depicts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "st-poleanders-eve-08",
+      "story": "st-poleanders-eve",
+      "title": "Catherine returns carrying grave dirt and a burning rush",
+      "sequence": 8,
+      "code": "E233*",
+      "motif": "The dead return to avenge their deaths",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "st-poleanders-eve-09",
+      "story": "st-poleanders-eve",
+      "title": "Catherine joins two drawings and Harry cries out",
+      "sequence": 9,
+      "code": "D2063.1.1",
+      "motif": "Torment through sympathetic magic",
+      "degree": "Close parallel"
     },
     {
       "slug": "the-rooky-dukes-writing-hand",

@@ -27839,6 +27839,576 @@
           ]
         }
       ]
+    },
+    "something-rich-and-strange": {
+      "scenes": [
+        {
+          "event": "Mary sets two terms for marriage",
+          "decision": "accepted",
+          "codes": [
+            "H310"
+          ]
+        },
+        {
+          "event": "The visitors introduce themselves through George’s teeth",
+          "decision": "accepted",
+          "codes": [
+            "D1310",
+            "X916(c)"
+          ]
+        },
+        {
+          "event": "George describes a moose with musical teeth",
+          "decision": "accepted",
+          "codes": [
+            "B15"
+          ]
+        },
+        {
+          "event": "Eight predictions and eight winners",
+          "decision": "accepted",
+          "codes": [
+            "D1812",
+            "N0"
+          ]
+        },
+        {
+          "event": "Mary turns a winning streak into a million",
+          "decision": "accepted",
+          "codes": [
+            "D1454"
+          ]
+        },
+        {
+          "event": "Mary keeps the two teeth after their extraction",
+          "decision": "accepted",
+          "codes": [
+            "H310"
+          ]
+        },
+        {
+          "event": "A short honeymoon at the lake",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "George hears a voice from Mary’s mouth",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "George tells the history of his family’s teeth",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The voices explain their bargain with Mary",
+          "decision": "accepted",
+          "codes": [
+            "M210",
+            "X916(c)"
+          ]
+        },
+        {
+          "event": "Fashion changes the shape of a smile",
+          "decision": "accepted",
+          "codes": [
+            "J2400",
+            "X916(c)"
+          ]
+        },
+        {
+          "event": "A space traveler revises his warning about Mary",
+          "decision": "accepted",
+          "codes": [
+            "D2061"
+          ]
+        },
+        {
+          "event": "The tooth trade reaches a Dublin zoo",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mary looks beyond Earth through new eyes",
+          "decision": "accepted",
+          "codes": [
+            "D1825.2",
+            "F540"
+          ]
+        },
+        {
+          "event": "George laughs at a question about the visitors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Mary practices the gait heard on a recording",
+          "decision": "accepted",
+          "codes": [
+            "J2400"
+          ]
+        },
+        {
+          "event": "The dignitaries wear stilts to greet the visitors",
+          "decision": "accepted",
+          "codes": [
+            "J2400"
+          ]
+        },
+        {
+          "event": "Mary oversees an attempt to decode the laughter",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "a-special-condition-in-summit-city": {
+      "scenes": [
+        {
+          "event": "A marriage conducted in two languages",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Fenwick and Sumner lose track of their own names",
+          "decision": "accepted",
+          "codes": [
+            "J2010",
+            "D1785"
+          ]
+        },
+        {
+          "event": "The husband can no longer understand his wife",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "A reader blames the newsboy",
+          "decision": "accepted",
+          "codes": [
+            "W183*"
+          ]
+        },
+        {
+          "event": "A correction on the scaffold",
+          "decision": "accepted",
+          "codes": [
+            "J2259*(p)"
+          ]
+        },
+        {
+          "event": "A driver sees red without a command to stop",
+          "decision": "accepted",
+          "codes": [
+            "J1350"
+          ]
+        },
+        {
+          "event": "Uniforms and familiar roles lose their meaning",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The police chief demonstrates action",
+          "decision": "accepted",
+          "codes": [
+            "J2450"
+          ]
+        },
+        {
+          "event": "A reporter sees an almost blank newspaper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The professors disclose what they have blocked",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The guardsmen can no longer recognize their own men",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "A general follows his corporal’s nose",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "The general orders the experiment stopped",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The judge sentences the professors",
+          "decision": "accepted",
+          "codes": [
+            "Q210"
+          ]
+        }
+      ]
+    },
+    "splinters": {
+      "scenes": [
+        {
+          "event": "The fishermen ask for a fresh forecast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Little Otto calls the weatherman into his den",
+          "decision": "accepted",
+          "codes": [
+            "E723",
+            "E723.7.1"
+          ]
+        },
+        {
+          "event": "Hector predicts a fortnight of wandering doubles",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Barry refuses Little Otto’s commands",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Little Otto summons Evangeline’s double for a secret affair",
+          "decision": "accepted",
+          "codes": [
+            "T400"
+          ]
+        },
+        {
+          "event": "Evangeline enters the doctor’s smaller consulting room",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Evangeline watches her double and wakes bruised",
+          "decision": "accepted",
+          "codes": [
+            "E723.1",
+            "F1068.2"
+          ]
+        },
+        {
+          "event": "The doctor explains how a double can leave a body",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Little Sigmund studies the man who studies him",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Evangeline plans a televised return after her staged death",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Little Otto reopens the den after Otto leaves",
+          "decision": "accepted",
+          "codes": [
+            "E723.7.3"
+          ]
+        },
+        {
+          "event": "The fishermen admit that their originals are dead",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Witnesses see Evangeline fall before the newscast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Evangeline’s double walks into the live newscast",
+          "decision": "accepted",
+          "codes": [
+            "E723.7.1"
+          ]
+        },
+        {
+          "event": "Evangeline’s double says it pushed her instead",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "The double disappears but keeps screaming",
+          "decision": "accepted",
+          "codes": [
+            "E402.1.1.3"
+          ]
+        }
+      ]
+    },
+    "square-and-above-board": {
+      "scenes": [
+        {
+          "event": "Midas and Cris compete for money and Bridie",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bridie changes bridegrooms when Cris becomes a millionaire",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cris tells Bridie their wedding eludes his daydream",
+          "decision": "accepted",
+          "codes": [
+            "D1812.3.3"
+          ]
+        },
+        {
+          "event": "Bridie tries to get Colin to sign a will",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Colin describes the castle’s ghosts and sea monster",
+          "decision": "accepted",
+          "codes": [
+            "G308",
+            "E338.1"
+          ]
+        },
+        {
+          "event": "Colin makes Midas his blood brother and loses the estate",
+          "decision": "accepted",
+          "codes": [
+            "K264",
+            "M201.1"
+          ]
+        },
+        {
+          "event": "Bridie marries Midas using Cris’s wedding arrangements",
+          "decision": "accepted",
+          "codes": [
+            "D1812.3.3"
+          ]
+        },
+        {
+          "event": "Cris visits Cork and learns why Colin recovered",
+          "decision": "accepted",
+          "codes": [
+            "G271.13.3*"
+          ]
+        },
+        {
+          "event": "Sharon explains the square that disposes of bodies",
+          "decision": "accepted",
+          "codes": [
+            "K910",
+            "G308"
+          ]
+        },
+        {
+          "event": "Sharon draws three bags of blood from a rooster",
+          "decision": "accepted",
+          "codes": [
+            "D1380"
+          ]
+        },
+        {
+          "event": "Cris marks the door and meets three ghosts",
+          "decision": "accepted",
+          "codes": [
+            "D1380",
+            "E338.1"
+          ]
+        },
+        {
+          "event": "Midas becomes blood brother to a dead rooster",
+          "decision": "accepted",
+          "codes": [
+            "K1875",
+            "J1510",
+            "G271.13.3*"
+          ]
+        },
+        {
+          "event": "Cris wins the castle and signs the two codicils",
+          "decision": "accepted",
+          "codes": [
+            "D1380",
+            "K264",
+            "J1510"
+          ]
+        },
+        {
+          "event": "Midas and Bridie count on different outcomes",
+          "decision": "accepted",
+          "codes": [
+            "K1875",
+            "J1510"
+          ]
+        },
+        {
+          "event": "Cris and Sharon get engaged over roast rooster",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sharon invites the ghosts to stay and warns the monster",
+          "decision": "accepted",
+          "codes": [
+            "E338.1",
+            "G308"
+          ]
+        }
+      ]
+    },
+    "st-poleanders-eve": {
+      "scenes": [
+        {
+          "event": "Daisy appoints herself artistic secretary",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro supplies the missing studio yellow",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Daisy and Roy take over the study",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mary speaks from the air to dispute Daisy",
+          "decision": "accepted",
+          "codes": [
+            "E545",
+            "E421.1"
+          ]
+        },
+        {
+          "event": "Loretta loses sawdust that replenishes itself",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "Daisy’s transmitter hurts Mary despite her ghostly condition",
+          "decision": "accepted",
+          "codes": [
+            "D1782"
+          ]
+        },
+        {
+          "event": "Mary watches Daisy play her onstage",
+          "decision": "accepted",
+          "codes": [
+            "E599.9"
+          ]
+        },
+        {
+          "event": "The gardens behind the study become a countryside",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Goat music announces the release of the devil",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Six performers become a single succubus",
+          "decision": "accepted",
+          "codes": [
+            "D400"
+          ]
+        },
+        {
+          "event": "The performers offer children to Moloch",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "Austro refuses every role assigned to his likeness",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Catherine breaks from the others and rewrites her part",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The painted Dwarf opens the curtain behind Catherine",
+          "decision": "accepted",
+          "codes": [
+            "X1788.3*"
+          ]
+        },
+        {
+          "event": "Harry says the discarded ending used its producers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Helen and Judy return to discuss their parts",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Catherine returns carrying grave dirt and a burning rush",
+          "decision": "accepted",
+          "codes": [
+            "E233*"
+          ]
+        },
+        {
+          "event": "Catherine joins two drawings and Harry cries out",
+          "decision": "accepted",
+          "codes": [
+            "D2063.1.1"
+          ]
+        },
+        {
+          "event": "Austro stops Catherine from altering the next engraving",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
