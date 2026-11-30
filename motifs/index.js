@@ -25,7 +25,7 @@ function sideLink(kind,id,label,count,selected) {
 function compactRef(r) {
   return '<a href="'+hashFor("motif",r.code)+'">'+esc(r.code)+' · '+esc(r.motif)+'</a>';
 }
-// Readers with a cached catalog may still receive editions and notes with locators.
+// Older catalog editions may still include page ranges.
 const numberRange = String.raw`[0-9]+(?:\s*[-–—]\s*[0-9]+)?`;
 const numberList = String.raw`${numberRange}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)${numberRange})*`;
 const labeledLocator = String.raw`\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*${numberList}\b`;
@@ -33,21 +33,30 @@ const parentheticalLocator = new RegExp(String.raw`\s*\(\s*${labeledLocator}\s*\
 const inlineLocator = new RegExp(String.raw`(?:\s*[,;:]\s*|\s*)${labeledLocator}`, "gi");
 const shortSpan = String.raw`[1-9][0-9]{0,2}\s*[-–—]\s*[0-9]{1,3}`;
 const editionLocator = new RegExp(String.raw`(?:(\))\s*[,;:]\s*(?![12][0-9]{3}\b)${numberList}|[,;:]\s*${shortSpan})(?=\s*(?:[.;]|$))`, "gi");
-function readerText(value, isEdition=false) {
-  const text = (value || "").replace(parentheticalLocator, "").replace(inlineLocator, "").trim();
-  return isEdition ? text.replace(editionLocator, "$1") :
-    text.replace("Baughman gives the death-dealing glance on this page.", "Baughman also records the death-dealing glance.");
+function readerEdition(value) {
+  return (value || "").replace(parentheticalLocator, "").replace(inlineLocator, "").replace(editionLocator, "$1").trim();
 }
-function editionSource(story) {
-  return story.source ? '<a href="'+url(story.source)+'">'+esc(story.edition)+'</a>' : esc(story.edition);
+function publication(story) {
+  if (!story.edition) return "";
+  const label = esc(story.edition);
+  const source = story.source ? '<a href="'+url(story.source)+'">'+label+'</a>' : label;
+  return '<p class="citation">'+source+'</p>';
+}
+function commentary(story) {
+  return story.commentary ? '<a href="'+url(story.commentary)+'">Story commentary</a>' : "";
+}
+function relatedRef(ref) {
+  return '<div class="related">'+compactRef(ref)+' <span class="source">· '+esc(ref.degree)+'</span></div>';
 }
 function card(o,highlight) {
   const s=work.get(o.story);
-  const mainRef=(mode==="motif" && refs(o).find(r=>r.code===activeMotif)) || o;
-  const extras=refs(o).filter(r=>r!==mainRef).map(p=>'<div class="related">'+compactRef(p)+' <span class="source"> · '+esc(p.degree)+'</span><br>'+esc(p.note)+'</div>').join("");
+  const allRefs=refs(o);
+  const mainRef=(mode==="motif" && allRefs.find(r=>r.code===activeMotif)) || o;
+  const extras=allRefs.filter(r=>r!==mainRef).map(relatedRef).join("");
   const storyLink=mode==="motif"?'<a href="'+hashFor("story",s.id)+'">'+esc(s.title)+'</a>':'';
-  const citation=mode==="motif"?'<p class="citation">'+editionSource(s)+'</p>':'';
-  return '<article class="entry'+(highlight?' chosen':'')+'" id="o-'+esc(o.slug)+'"><div class="entry-meta">'+storyLink+compactRef(mainRef)+'<span>'+esc(mainRef.degree)+'</span></div><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p class="interpretation">'+esc(mainRef.note)+'</p>'+extras+citation+'<div class="actions"><a href="'+hashFor("occurrence",o.slug)+'">Permalink</a><label><input type="checkbox" data-compare="'+esc(o.slug)+'"'+(compareSet.has(o.slug)?' checked':'')+'>Compare</label></div></article>';
+  const citation=mode==="motif"?publication(s):'';
+  const essayLink=mode==="motif"?commentary(s):'';
+  return '<article class="entry'+(highlight?' chosen':'')+'" id="o-'+esc(o.slug)+'"><div class="entry-meta">'+storyLink+compactRef(mainRef)+'<span>'+esc(mainRef.degree)+'</span></div><h3>'+esc(o.title)+'</h3>'+extras+citation+'<div class="actions"><a href="'+hashFor("occurrence",o.slug)+'">Permalink</a>'+essayLink+'<label><input type="checkbox" data-compare="'+esc(o.slug)+'"'+(compareSet.has(o.slug)?' checked':'')+'>Compare</label></div></article>';
 }
 function render(highlight="") {
   const visible=resultEntries();
@@ -58,9 +67,8 @@ function render(highlight="") {
     const g=groups.find(g=>g.id===activeStory)||groups[0];
     for(const group of groups) links+=sideLink("story",group.id,group.title,group.rows.length,group===g);
     if(g){activeStory=g.id;rows=g.rows;const s=work.get(g.id);
-      const sourceLink=s.source?'<a href="'+url(s.source)+'">Read the story</a>':"";
-      const commentaryLink=s.commentary?'<a href="'+url(s.commentary)+'">Read the commentary</a>':"";
-      header='<h2>'+esc(s.title)+'</h2><div class="source">'+esc(s.edition)+'</div><div class="storylinks">'+sourceLink+commentaryLink+'</div>';}
+      const essay=commentary(s);
+      header='<h2>'+esc(s.title)+'</h2>'+publication(s)+(essay?'<div class="storylinks">'+essay+'</div>':'');}
     el("side-title").textContent="Stories ("+groups.length+")";
   } else {
     groups=[...motifs.values()].map(m=>({id:m.code,title:m.motif,rows:visible.filter(o=>refs(o).some(p=>p.code===m.code))})).filter(g=>g.rows.length);
@@ -71,7 +79,7 @@ function render(highlight="") {
     el("side-title").textContent="Motifs ("+groups.length+")";
   }
   el("list").innerHTML=links;
-  el("view").innerHTML=rows.length?header+rows.map(o=>card(o,o.slug===highlight)).join(""):'<h2>No matching entries</h2><p>Try a story title, an incident, a word such as “magic,” or a motif number.</p><button id="clear-search" type="button">Clear search</button>';
+  el("view").innerHTML=rows.length?header+rows.map(o=>card(o,o.slug===highlight)).join(""):'<h2>No matching entries</h2><p>Try a story title, an entry title, a motif heading or a motif number.</p><button id="clear-search" type="button">Clear search</button>';
   el("status").textContent=visible.length+(visible.length===1?" matching occurrence. ":" matching occurrences. ")+rows.length+" shown.";
 }
 let retainFilter = false;
@@ -98,7 +106,7 @@ function showComparison(){
   const rows=[...compareSet].map(x=>byId.get(x));
   el("comparison").innerHTML=rows.map(o=>{
     const s=work.get(o.story);
-    return '<section><small>'+esc(s.title)+'</small><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p>'+esc(o.note)+'</p>'+refs(o).map(r=>'<p class="source">'+esc(r.code)+' · '+esc(r.motif)+' · '+esc(r.degree)+(r!==o?' · '+esc(r.note):'')+'</p>').join("")+'<p class="citation">'+editionSource(s)+'</p></section>';
+    return '<section><small><a href="'+hashFor("story",s.id)+'">'+esc(s.title)+'</a></small><h3><a href="'+hashFor("occurrence",o.slug)+'">'+esc(o.title)+'</a></h3>'+refs(o).map(relatedRef).join("")+publication(s)+commentary(s)+'</section>';
   }).join("");
   el("dialog").showModal();
 }
@@ -106,15 +114,15 @@ async function init(){
   const response=await fetch("./catalog.json");
   if(!response.ok) throw Error("Catalogue unavailable");
   const data=await response.json();
-  for (const s of data.stories) s.edition=readerText(s.edition,true);
-  for (const o of data.occurrences) for (const ref of refs(o)) ref.note=readerText(ref.note);
+  for (const s of data.stories) s.edition=readerEdition(s.edition);
   stories=data.stories.slice().sort((a,b)=>collator.compare(a.title.replace(/^The /i,""),b.title.replace(/^The /i,"")));
   work=new Map(stories.map(s=>[s.id,s]));
   occurrences=data.occurrences.slice().sort((a,b)=>stories.indexOf(work.get(a.story))-stories.indexOf(work.get(b.story))||a.sequence-b.sequence);
   byId=new Map(occurrences.map(o=>[o.slug,o]));
   for(const o of occurrences){
-    const extra=refs(o).flatMap(r=>[r.code,r.motif,r.degree,r.note,families[r.code[0]]]);
-    words.set(o.slug,[work.get(o.story).title,o.title,o.incident,o.note,...extra].join(" ").toLowerCase());
+    const s=work.get(o.story);
+    const extra=refs(o).flatMap(r=>[r.code,r.motif,r.degree,families[r.code[0]]]);
+    words.set(o.slug,[s.title,s.edition,s.year,o.title,...extra].join(" ").toLowerCase());
     for(const r of refs(o)){if(!motifs.has(r.code))motifs.set(r.code,r);}
   }
   motifs=new Map([...motifs].sort((a,b)=>collator.compare(a[0],b[0])));
@@ -128,7 +136,10 @@ async function init(){
   document.addEventListener("click",event=>{
     if(event.target.id==="clear-search"){el("search").value="";render();el("search").focus();}
     const link=event.target.closest('a[href^="#"]');
-    if(link) retainFilter=link.classList.contains("side-link");
+    if(link) {
+      retainFilter=link.classList.contains("side-link");
+      if(el("dialog").open && el("dialog").contains(link)) el("dialog").close();
+    }
     if(link&&link.hash===location.hash){event.preventDefault();follow(true);}
   });
   el("compare").onclick=showComparison;el("close").onclick=()=>el("dialog").close();

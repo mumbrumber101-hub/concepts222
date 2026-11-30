@@ -164,28 +164,27 @@ def checked_public(record):
 def public_catalog(catalog):
     """Export the public story and motif fields. Keep evidence fields private."""
     stories = []
+    unpublished = set()
     for original in catalog["stories"]:
         story = pick(original, ("id", "title", "year", "commentary"))
         story["edition"] = public_edition(original.get("edition", ""))
+        if not story["edition"]:
+            unpublished.add(story["id"])
         source = edition_link(original.get("source"))
         if source and story["edition"]:
             story["source"] = source
         stories.append(story)
 
-    def reference(row):
-        result = pick(row, ("code", "motif", "degree", "note"))
-        if "note" in result:
-            note = INLINE_LOCATOR.sub("", PARENTHETICAL_LOCATOR.sub("", result["note"])).strip()
-            result["note"] = note.replace("Baughman gives the death-dealing glance on this page.",
-                                          "Baughman also records the death-dealing glance.")
-        return result
-
+    # The public index contains identifying fields and classifications only.
+    # An incident narrative or comparison note belongs in the editorial record.
+    reference_keys = ("code", "motif", "degree")
     entries = []
     for row in catalog["occurrences"]:
-        entry = pick(row, ("slug", "story", "title", "incident", "sequence"))
-        entry.update(reference(row))
+        entry = pick(row, ("slug", "story", "title", "sequence", *reference_keys))
         if row.get("parallels"):
-            entry["parallels"] = [reference(item) for item in row["parallels"]]
+            entry["parallels"] = [pick(ref, reference_keys) for ref in row["parallels"]]
+        if row["story"] in unpublished:
+            entry["title"] = f"Occurrence {row['sequence']}"
         entries.append(entry)
     return checked_public({"stories": stories, "occurrences": entries})
 
@@ -203,13 +202,18 @@ def public_coverage(register):
         edition = public_edition(original.get("edition", ""))
         scenes = []
         for number, row in enumerate(original["scenes"], 1):
-            # The evidence for a decision belongs in the editorial register.
-            # Publish an event label for a published work, and the tested codes.
-            event = row["event"].strip()
-            if not edition:
-                event = f"Scene {number}"
-            else:
-                event = re.split(r"(?<!\b[A-Z]\.)(?<!\bSt\.)(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.)(?<=[.!?])\s+(?=[A-Z“])", event, maxsplit=1)[0]
+            # Only a separately edited heading can become a public scene label.
+            # Legacy records and works without a public edition use scene order.
+            event = f"Scene {number}"
+            caption = row.get("publicLabel") if edition else None
+            if caption:
+                if not isinstance(caption, str) or len(caption) > 64 or len(caption.split()) > 10:
+                    raise ValueError("public scene label must be a short heading")
+                if not re.fullmatch(r"[\w ’‘“”'(),/:–-]+", caption) or not caption.strip():
+                    raise ValueError("invalid public scene label")
+                event = caption.strip()
+            if row["decision"] not in {"accepted", "open", "rejected"}:
+                raise ValueError("invalid scene decision")
             codes = list(dict.fromkeys(code_in_text.findall(row["reason"])))
             reason = "Motif codes considered: " + ", ".join(codes) + "." if codes else ""
             scenes.append({"event": event, "decision": row["decision"], "reason": reason})

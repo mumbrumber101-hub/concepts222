@@ -220,7 +220,7 @@
     {
       "id": "the-casey-machine",
       "title": "The Casey Machine",
-      "url": "https://www.arriveateasterwine.com/argo-cycle"
+      "url": "https://www.arriveateasterwine.com/post/argo-cycle-8-the-books-and-stories#viewer-i3tix8932"
     },
     {
       "id": "chombo",
@@ -1423,62 +1423,62 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "A people remember losing their country.",
+          "event": "Memory of the lost country",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Smith recites six sister languages and says the seventh ran off with a horse trader.",
+          "event": "The seventh sister language",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Rockwell sees a stranger beside him for an instant, then recognizes Smith.",
+          "event": "A stranger at Rockwell’s side",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Smith recalls climbing a cliff in another boyhood, gives his name as Pettalangro and leaves his instruments to walk home.",
+          "event": "Pettalangro walks home",
           "decision": "open",
           "reason": "Motif codes considered: E600."
         },
         {
-          "event": "A St. Louis couple pack.",
+          "event": "Packing in St Louis",
           "decision": "open",
           "reason": "Motif codes considered: D1561.1.3, D1385.9, G256*(a)."
         },
         {
-          "event": "A carnival worker in Nebraska smells the air and tells his fellows the land has returned.",
+          "event": "News at the Nebraska carnival",
           "decision": "accepted",
           "reason": "Motif codes considered: D1813."
         },
         {
-          "event": "Gypsy Red leaves the titles to his cars beneath a brick.",
+          "event": "Car titles beneath a brick",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Margaret seeks a ship to Karachi and finds a sailor who sensed the return that morning.",
+          "event": "Margaret seeks passage to Karachi",
           "decision": "rejected",
           "reason": "Motif codes considered: Q502."
         },
         {
-          "event": "Smirnov reports the missing land has come back.",
+          "event": "Smirnov reports the land’s return",
           "decision": "accepted",
           "reason": "Motif codes considered: X1611.1.11*(a)."
         },
         {
-          "event": "The Visitors rock their samples to let living creatures get off and leave an image of the first sample in its place.",
+          "event": "The Visitors clear their samples",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Tremors and a whistle precede the removal of Los Angeles, buildings and all.",
+          "event": "Los Angeles leaves the ground",
           "decision": "accepted",
           "reason": "Motif codes considered: X1611.1.10*(a)."
         },
         {
-          "event": "A future encyclopedia puzzles over wandering Angelenos, their freeway driving, smog rituals and sacred Sunset Boulevard.",
+          "event": "The encyclopedia describes wandering Angelenos",
           "decision": "rejected",
           "reason": ""
         }
@@ -1488,52 +1488,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Minden fears his colleagues’ laughter.",
+          "event": "Minden anticipates his colleagues’ laughter",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(a), X937(aa)."
         },
         {
-          "event": "Ginny recounts the hoodoo woman who ate water-puppy eggs and claimed never to grow older.",
+          "event": "The hoodoo woman’s water-puppy eggs",
           "decision": "rejected",
           "reason": "Motif codes considered: D1030."
         },
         {
-          "event": "Ginny behaves as if her own house were new to her.",
+          "event": "Ginny’s house seems unfamiliar",
           "decision": "rejected",
           "reason": "Motif codes considered: F321.1.2.1."
         },
         {
-          "event": "The searchers ask Dismas to help them find and kill the mother of a still-unborn child.",
+          "event": "Dismas hears the searchers’ request",
           "decision": "open",
           "reason": "Motif codes considered: K527."
         },
         {
-          "event": "The fathers discuss Krios’s fear that he has done wrong with Ginny and Ginny’s command that Agar and Dall abandon their marriage.",
+          "event": "Krios’s fears and Ginny’s command",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Agar and Dall say that Ginny has summoned them to her cave even though they have only just driven up.",
+          "event": "A summons to Ginny’s cave",
           "decision": "open",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "Minden repeats the four-year-olds’ rhyme about salamanders, tadpoles and newts.",
+          "event": "The four-year-olds’ rhyme",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Agar and Dall go to buy Ginny’s provisions.",
+          "event": "A shopping trip for Ginny",
           "decision": "accepted",
           "reason": "Motif codes considered: K527."
         },
         {
-          "event": "Minden predicts that a single conception can reverse human development.",
+          "event": "Minden’s prediction about conception",
           "decision": "rejected",
           "reason": "Motif codes considered: X937(b)."
         },
         {
-          "event": "Clarinda reports Krios’s death.",
+          "event": "Clarinda brings word of Krios",
           "decision": "rejected",
           "reason": "Motif codes considered: D100, X1547(a)."
         }
@@ -1543,62 +1543,62 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Garamask arranges to sleep through his arrival and wake in the mountains.",
+          "event": "Garamask sleeps through his arrival",
           "decision": "rejected",
           "reason": "Motif codes considered: D2011."
         },
         {
-          "event": "The murdered Allyn names Ocras in a dream and asks for vengeance.",
+          "event": "Allyn names Ocras",
           "decision": "accepted",
           "reason": "Motif codes considered: E231.1, D1810.8.2.3."
         },
         {
-          "event": "Treorai gives his account of Allyn’s death and Garamask sets out with Chavo.",
+          "event": "Treorai recounts Allyn’s death",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The hunt forbids ranged weapons.",
+          "event": "Rules of the hunt",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "As Sinek falls, part of its spirit passes to Garamask.",
+          "event": "Sinek’s spirit passes to Garamask",
           "decision": "accepted",
           "reason": "Motif codes considered: E720, E600."
         },
         {
-          "event": "Chavo’s playing makes rocks dance and he demonstrates what his dark companion can do.",
+          "event": "Chavo plays to the rocks",
           "decision": "accepted",
           "reason": "Motif codes considered: D1641.2.6*, F473.2."
         },
         {
-          "event": "Allyn warns the sleeping Garamask about Chavo, the eagle and the bridge.",
+          "event": "Allyn warns of the bridge",
           "decision": "accepted",
           "reason": "Motif codes considered: E363.3."
         },
         {
-          "event": "The men pursue the king bear.",
+          "event": "Pursuit of the king bear",
           "decision": "rejected",
           "reason": "Motif codes considered: B765.14."
         },
         {
-          "event": "Chavo offers to carve a new nose, plays his hittur again and explains his longing for frogs.",
+          "event": "Chavo speaks of frogs",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The eagle-condor attacks Garamask while he hangs on a climbing line.",
+          "event": "The eagle-condor attacks the climber",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Garamask weakens the line as Allyn advised.",
+          "event": "Garamask weakens the rope",
           "decision": "accepted",
           "reason": "Motif codes considered: E363.3, G10."
         },
         {
-          "event": "The line breaks.",
+          "event": "The climbing line gives way",
           "decision": "open",
           "reason": ""
         }
@@ -1608,77 +1608,77 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "The Dubuque delegation asks for a PTA.",
+          "event": "Dubuque’s request for a PTA",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Philoxenus disputes the visitors’ assumptions about public and typical schools and corrects the expression “sacred cow.”",
+          "event": "Philoxenus on schools and sacred cows",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Xypete knocks down Miss Munch, breaks her glasses, speaks Hindi, offers to examine her, then tests her eyes and grinds and fits better glasses in three minutes.",
+          "event": "New glasses for Miss Munch",
           "decision": "open",
           "reason": "Motif codes considered: X912(i)."
         },
         {
-          "event": "A girl says instruction reduced her reading speed from four thousand words a minute to one hundred and twenty.",
+          "event": "A pupil’s reading speed",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A boy discusses Dubuque land grants and identifies the schoolteacher from Dubuque as a familiar figure.",
+          "event": "A pupil’s knowledge of Dubuque",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Talarium calls the whole world a playground.",
+          "event": "Talarium’s playground",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A third-grade speed-reader must repeat a book he has just put away.",
+          "event": "The third grader’s recitation",
           "decision": "accepted",
           "reason": "Motif codes considered: X1014*."
         },
         {
-          "event": "The visitors dispute the meanings of liberal and progressive, ask about voluntary tithes enforced by hanging, and learn that officeholders are chosen by lot.",
+          "event": "Tithes and selection by lot",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The committee learns that second-graders designed and built the odd-looking school and concludes that an allegedly inferior system produces better results.",
+          "event": "The pupils’ school design",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The first five years introduce riddles, jokes, animal husbandry, acrobatics, defamation, falsification, dissection and a thesis.",
+          "event": "The first five school years",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The middle and upper forms teach prodigious memory, building-scaling, bankruptcy and recovery, book-burning, vehicle and robot construction, and making asteroids and planets.",
+          "event": "The middle and upper forms",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "In the tenth form the pupil builds a viable planet, perfects fifty languages and governs a lesser world for several months.",
+          "event": "Planet building and government",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Comment on the curriculum claims a fifteen-year-old graduate could kill a tiger or Cape buffalo with bare hands and surpass every Earth athletic record.",
+          "event": "Athletic claims for Camiroi graduates",
           "decision": "rejected",
           "reason": "Motif codes considered: X912(f), X912(fc), X912(fd)."
         },
         {
-          "event": "The report describes the graduate’s art, business failure, marriage, independent space flight, robots, judgment and disciplined use of the whole mind.",
+          "event": "A graduate’s adult pursuits",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The report compares the odds of Earth children making a living dog, flying beyond the galaxy or building a working planet.",
+          "event": "The prospects of Earth children",
           "decision": "rejected",
           "reason": ""
         }
@@ -1688,52 +1688,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "A cable carries Epikt’s dragon head into the lounge.",
+          "event": "Epikt’s dragon head arrives",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The Institute reads how the guide Gano secretly pays Basque Christians dressed as Saragossan Mozarabs to ambush the Frankish rear guard.",
+          "event": "Gano recruits disguised attackers",
           "decision": "rejected",
           "reason": "Motif codes considered: K607."
         },
         {
-          "event": "Willy says that as children he and his companions killed future rulers and a philosopher in childhood with a slippery-elm dart.",
+          "event": "Willy recalls the childhood darts",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Thirteen investigators examine a new Hilarius text and a city with two dozen towers, and conclude that nothing has changed.",
+          "event": "Hilarius and the city towers",
           "decision": "rejected",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "The three machines speak in turn of sausage, of taking a road three times and of a tale that ends where it began.",
+          "event": "Three tales from the machines",
           "decision": "accepted",
           "reason": "Motif codes considered: J2071."
         },
         {
-          "event": "A second Avatar is sent to keep John Lutterell from reaching Avignon.",
+          "event": "An Avatar bound for Avignon",
           "decision": "open",
           "reason": "Motif codes considered: D2064."
         },
         {
-          "event": "A five-notch stick has replaced the reference books.",
+          "event": "The stick with five notches",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Gregory questions the spirit, then walks behind the mask to answer.",
+          "event": "Gregory answers from behind the mask",
           "decision": "accepted",
           "reason": "Motif codes considered: K1971."
         },
         {
-          "event": "The wife wishes for a sausage, her husband wishes it stuck to her nose and his third wish removes it.",
+          "event": "Three wishes over a sausage",
           "decision": "accepted",
           "reason": "Motif codes considered: J2071, K175.1*."
         },
         {
-          "event": "Taking a cue from the third wish, Aloysius fires a slippery-elm dart.",
+          "event": "Aloysius fires a dart",
           "decision": "accepted",
           "reason": "Motif codes considered: J2071."
         }
@@ -1743,57 +1743,57 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "A pope extends the missionary command to other worlds.",
+          "event": "A missionary charge beyond Earth",
           "decision": "open",
           "reason": "Motif codes considered: X916(i), X916(ia)."
         },
         {
-          "event": "An early visitor recognizes gargoyles.",
+          "event": "Gargoyles on another world",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "An explorer likens the atmosphere to water.",
+          "event": "A traveler’s account of the air",
           "decision": "rejected",
           "reason": "Motif codes considered: X1031.1.1(a)."
         },
         {
-          "event": "A boy lectures Barnaby about the meanings of sin, monster and fun.",
+          "event": "Barnaby’s lesson from a boy",
           "decision": "rejected",
           "reason": "Motif codes considered: S240."
         },
         {
-          "event": "Seeking sin, Barnaby takes a taxi.",
+          "event": "The taxi ride in search of sin",
           "decision": "rejected",
           "reason": "Motif codes considered: M451.1."
         },
         {
-          "event": "A woman sends Barnaby to buy Sin, the former name of a perfume.",
+          "event": "A perfume’s former name",
           "decision": "rejected",
           "reason": "Motif codes considered: K2310."
         },
         {
-          "event": "Barnaby accuses the Analoi of killing children who do not meet their standard.",
+          "event": "Barnaby’s charge against the Analoi",
           "decision": "accepted",
           "reason": "Motif codes considered: J1499.12*."
         },
         {
-          "event": "Barnaby says the Analoi have kept the venom and changed the snake’s name.",
+          "event": "Barnaby’s name for the snake",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Barnaby smells burning wood.",
+          "event": "The smell of burning wood",
           "decision": "rejected",
           "reason": "Motif codes considered: Q582."
         },
         {
-          "event": "Landmaster quotes a cannibal chief who says his wife made excellent soup and adds that he will miss her.",
+          "event": "Landmaster’s joke about the soup",
           "decision": "accepted",
           "reason": "Motif codes considered: G10, G61."
         },
         {
-          "event": "Shareshuffler tests Barnaby with a fork.",
+          "event": "Shareshuffler’s fork",
           "decision": "accepted",
           "reason": "Motif codes considered: G10."
         }
@@ -1803,72 +1803,72 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Chosky speaks to the post at the Sky-Port.",
+          "event": "Chosky at the Sky-Port post",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Residence for one oodle qualifies the visitors as citizens.",
+          "event": "Citizenship by residence",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Chosky criticizes a landscaped pond.",
+          "event": "Chosky at the pond",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The visitors promulgate a law requiring oversight of the citizens’ groups.",
+          "event": "The visitors’ oversight law",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The hosts explain the finger deposits for removing or restoring old laws, the punishment for repeatedly making silly ones, the temporary presidency and the possible dismissal of the president by a hasty senate.",
+          "event": "The price of changing laws",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Piggott lists restrictions on spectators, print runs and repeated resort to specialists, the laws governing public assignments, and the test of invention under threat of death.",
+          "event": "Piggott’s account of public duties",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Chosky reports the comparison of a working polity to a man saving himself from falling at each step.",
+          "event": "Chosky’s comparison with walking",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "In the legend, worlds that persevered become stars and may become universes.",
+          "event": "The legend of worlds becoming stars",
           "decision": "open",
           "reason": "Motif codes considered: E610."
         },
         {
-          "event": "In the third case the first Camiroi hesitate at their test.",
+          "event": "The first Camiroi at their test",
           "decision": "accepted",
           "reason": "Motif codes considered: F251.11, Q580."
         },
         {
-          "event": "An informant explains the demand for bad Earth art and the Camiroi sense of lack.",
+          "event": "The market for Earth art",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Holm witnesses three campaign debates.",
+          "event": "Holm at the campaign debates",
           "decision": "open",
           "reason": "Motif codes considered: C200."
         },
         {
-          "event": "At the Archives the visitors request translations of Camiroi proverbs.",
+          "event": "Proverbs from the Archives",
           "decision": "accepted",
           "reason": "Motif codes considered: D1610."
         },
         {
-          "event": "Holm receives orders to equip and dispatch a relief force in two hours.",
+          "event": "Holm’s relief assignment",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "At the Sky-Port the hosts say goodbye.",
+          "event": "Farewell at the Sky-Port",
           "decision": "rejected",
           "reason": ""
         }
@@ -1878,47 +1878,47 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Art watches a seven-foot shack fill a forty-foot trailer with cartons.",
+          "event": "Cartons from the little shack",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The stenographer mimics a typewriter, hears Art’s letter in full, then shuts both customers outside to do the work.",
+          "event": "Art’s dictation",
           "decision": "accepted",
           "reason": "Motif codes considered: F348.8."
         },
         {
-          "event": "The stenographer says she grows her nails out between filings and stalls over Art’s change until she remembers the image on the back of a quarter.",
+          "event": "The stenographer’s difficulty making change",
           "decision": "rejected",
           "reason": "Motif codes considered: F342, F348.9.1."
         },
         {
-          "event": "The worker at the Cool Man Club supplies two cold beers in a bare bar, corrects a misspelled label with her hand, and produces another pair while the men look away.",
+          "event": "Beer at the Cool Man Club",
           "decision": "accepted",
           "reason": "Motif codes considered: G296*."
         },
         {
-          "event": "The bar worker says she deals with insects on Jupiter and that her cousin can grow hair of any color on bald men.",
+          "event": "The bar worker’s family talents",
           "decision": "rejected",
           "reason": "Motif codes considered: G295*(n)."
         },
         {
-          "event": "A man explains that he has just made the weather-beaten shack with rusty nails at the end of the row.",
+          "event": "The builder of the weathered shack",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Jim remembers earlier workers on the block, one who could gobble like a turkey and another who could roll his eyes in opposite directions.",
+          "event": "Jim’s memories of earlier workers",
           "decision": "rejected",
           "reason": "Motif codes considered: G295*(a)."
         },
         {
-          "event": "The stenographer says that she writes with her tongue and uses a second tongue for carbon copies.",
+          "event": "The stenographer’s second tongue",
           "decision": "accepted",
           "reason": "Motif codes considered: X1006*(d)."
         },
         {
-          "event": "The men see twenty-foot rigid pipe coming from the seven-foot shed.",
+          "event": "Long pipes from the shed",
           "decision": "rejected",
           "reason": "Motif codes considered: J2199.2."
         }
@@ -1928,52 +1928,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "The dog bristles at the first Homer, then welcomes his familiar scent.",
+          "event": "The dog recognizes Homer’s scent",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The next Homer sees an unfamiliar creature whom his own household recognizes as Homer.",
+          "event": "Another Homer comes home",
           "decision": "accepted",
           "reason": "Motif codes considered: E723.1."
         },
         {
-          "event": "Dr. Corte hears about householders coming home to themselves.",
+          "event": "Corte hears of duplicate householders",
           "decision": "rejected",
           "reason": "Motif codes considered: E723.1."
         },
         {
-          "event": "Diogenes pins his pet anaconda before agreeing to visit Homer.",
+          "event": "Diogenes wrestles his anaconda",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Diogenes twice recites a string of memories.",
+          "event": "Diogenes repeats his memories",
           "decision": "accepted",
           "reason": "Motif codes considered: D1273."
         },
         {
-          "event": "Diogenes explains his overlapping worlds, the part dreams can play in visiting them, and his dislike of the world he discovered first.",
+          "event": "Dreams between overlapping worlds",
           "decision": "rejected",
           "reason": "Motif codes considered: F92."
         },
         {
-          "event": "A third Homer discovers his two counterparts with Regina.",
+          "event": "Three Homers and Regina",
           "decision": "rejected",
           "reason": "Motif codes considered: E723.1."
         },
         {
-          "event": "One Homer deliberately retraces his route to the corner.",
+          "event": "Homer retraces his steps",
           "decision": "accepted",
           "reason": "Motif codes considered: F110."
         },
         {
-          "event": "Lycosa Regina eats her husband, to the mild disapproval of their daughter.",
+          "event": "Lycosa Regina eats her husband",
           "decision": "accepted",
           "reason": "Motif codes considered: X1293*(a)."
         },
         {
-          "event": "Fregona says Papa finds it harder to grow replacement limbs nowadays.",
+          "event": "Fregona explains Papa’s missing limbs",
           "decision": "open",
           "reason": "Motif codes considered: E30, X1786.1*(c)."
         }
@@ -1983,42 +1983,42 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Epikt hints that he and Smirnov are investigating something big.",
+          "event": "Epikt and Smirnov’s investigation",
           "decision": "rejected",
           "reason": "Motif codes considered: H472."
         },
         {
-          "event": "Smirnov feels compelled to recover something he has been made to forget.",
+          "event": "Smirnov’s missing memory",
           "decision": "open",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "The staff celebrates Shiplap’s left-handed grass.",
+          "event": "Shiplap’s left-handed grass",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "One cookie quotes a Little Willy rhyme about chewing gum mixed with body parts.",
+          "event": "The rhyme in the cookie",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Epikt reports that an unnamed Midwestern city of seven million was destroyed in seconds in 1980.",
+          "event": "Epikt’s account of a vanished city",
           "decision": "accepted",
           "reason": "Motif codes considered: F944.1(e)."
         },
         {
-          "event": "Epikt describes the Tele-Pantographic Distorter erasing or replacing written references.",
+          "event": "The machine for altering records",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "After hearing the city’s history, Shiplap demands its name.",
+          "event": "Shiplap’s demand for a name",
           "decision": "accepted",
           "reason": "Motif codes considered: Z13."
         },
         {
-          "event": "Epikt accounts for the encyclopedia padding, the Loop, the Cubs, the loss of Chicago jazz and the children’s chewing-gum verses.",
+          "event": "The surviving traces of Chicago",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         }
@@ -2028,62 +2028,62 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Smirnov and Cogsworth recall their time machine.",
+          "event": "Smirnov and Cogsworth’s time machine",
           "decision": "rejected",
           "reason": "Motif codes considered: D1825.1."
         },
         {
-          "event": "Cogsworth explains his new scanner.",
+          "event": "Cogsworth’s new scanner",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Cogsworth sits in darkness while Smirnov walks outside.",
+          "event": "Smirnov’s walk outside",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785, D1331.1."
         },
         {
-          "event": "Balbo’s wide view suggests a king, Grammont’s geometrical world a blind hermit, and Euler’s grasp of tangled detail a general.",
+          "event": "Balbo and the other sitters",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A behaviorist finds the chimpanzee spying back through the keyhole.",
+          "event": "The chimpanzee at the keyhole",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Guillames’s world repels Cogsworth.",
+          "event": "Cogsworth’s encounter with Guillames",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Smirnov reports a session with an actual pig.",
+          "event": "Smirnov’s session with the pig",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Cogsworth describes hearing worms through Valery’s senses.",
+          "event": "The worms in Valery’s hearing",
           "decision": "accepted",
           "reason": "Motif codes considered: X936(b)."
         },
         {
-          "event": "Cogsworth avoids Valery’s letters, returns to work and samples the sensations of other people and animals, including a hunting fox and a lamb clamoring for milk.",
+          "event": "The fox and the hungry lamb",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "By accident Cogsworth sees through the fleshless eyes of a poltergeist.",
+          "event": "A glimpse through a poltergeist’s eyes",
           "decision": "open",
           "reason": "Motif codes considered: F473."
         },
         {
-          "event": "Seeing Valery through Smirnov’s eyes revives Cogsworth’s affection.",
+          "event": "Valery through Smirnov’s eyes",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Cogsworth comes to appreciate Valery.",
+          "event": "Cogsworth’s new regard for Valery",
           "decision": "rejected",
           "reason": ""
         }
@@ -2093,52 +2093,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "People who call themselves Skandias appear behind the immigration fence.",
+          "event": "Skandias at the immigration fence",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Trixie brings in more than a thousand visitors to use the Trux bathroom.",
+          "event": "A thousand guests need the bathroom",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Truman inventories the city in his backyard.",
+          "event": "Truman’s backyard city",
           "decision": "open",
           "reason": "Motif codes considered: X1521, X903(a)."
         },
         {
-          "event": "Jessica watches tragedies about women who cannot have more children.",
+          "event": "Jessica watches the childbearing tragedies",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The newspaper predicts catastrophe.",
+          "event": "The newspaper’s forecast",
           "decision": "open",
           "reason": "Motif codes considered: G303.4.8.11."
         },
         {
-          "event": "Truman says walking on people has become unavoidable.",
+          "event": "Walking on the guests",
           "decision": "accepted",
           "reason": "Motif codes considered: X1238.1*(a)."
         },
         {
-          "event": "Truman takes a higher seat to hear a street orator call the Skandia locusts.",
+          "event": "Truman above the street orator",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "As the audience disperses, the young woman carrying Truman descends with the layers of the crowd.",
+          "event": "Truman’s descent through the crowd",
           "decision": "accepted",
           "reason": "Motif codes considered: X1238.1*(dc)."
         },
         {
-          "event": "Earth’s rulers arrange an armed attack.",
+          "event": "Earth’s rulers order an attack",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "After the week-long visit the leader calls his party an advance contingent and announces a bigger visit.",
+          "event": "A larger visit to come",
           "decision": "accepted",
           "reason": "Motif codes considered: X1238.1*(da)."
         }
@@ -2148,72 +2148,72 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Ceran keeps his birth name at the expedition’s naming.",
+          "event": "Ceran keeps his birth name",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Manbreaker asks about the rumored living dolls.",
+          "event": "Manbreaker’s question about living dolls",
           "decision": "rejected",
           "reason": "Motif codes considered: X1663.2."
         },
         {
-          "event": "Asked whether the Proavitoi never die, Nokoma jokes that the dead would hardly be around to make that claim.",
+          "event": "Nokoma jokes about the dead",
           "decision": "accepted",
           "reason": "Motif codes considered: J1455."
         },
         {
-          "event": "Nokoma explains that old Proavitoi lose energy and stay home.",
+          "event": "Old age among the Proavitoi",
           "decision": "accepted",
           "reason": "Motif codes considered: X1663.3*(b)."
         },
         {
-          "event": "Nokoma describes the yearly visit in which elders wake the very old and ask how the race began.",
+          "event": "A yearly question for the elders",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "George Blood thinks the aliens’ apparent faces might be masks.",
+          "event": "George Blood suspects masks",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Manbreaker bellows his dismissal at Ceran.",
+          "event": "Manbreaker dismisses Ceran",
           "decision": "accepted",
           "reason": "Motif codes considered: K1887.1."
         },
         {
-          "event": "Ceran slips into Nokoma’s house while she is away.",
+          "event": "Ceran enters Nokoma’s house",
           "decision": "accepted",
           "reason": "Motif codes considered: X1739.4*."
         },
         {
-          "event": "Ceran likens his growing credulity to a lobster gradually boiled.",
+          "event": "Ceran and the boiled lobster",
           "decision": "accepted",
           "reason": "Motif codes considered: X1663.3*(b)."
         },
         {
-          "event": "Ceran refuses his guide’s invitation to turn back.",
+          "event": "Beyond the guide’s turning point",
           "decision": "accepted",
           "reason": "Motif codes considered: F721.2, X1739.4*."
         },
         {
-          "event": "Ceran calls to the sleepers in the lowest chamber.",
+          "event": "Sleepers in the lowest chamber",
           "decision": "rejected",
           "reason": "Motif codes considered: D1960.2.2*."
         },
         {
-          "event": "The earliest grandmother calls the beginning a joke.",
+          "event": "The first grandmother’s joke",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The grandmother declines to put a stranger in danger of dying from laughter.",
+          "event": "Laughter a stranger might not survive",
           "decision": "accepted",
           "reason": "Motif codes considered: X913(c)."
         },
         {
-          "event": "On the next voyage Ceran takes the name Blaze Bolt and rules a sweet-sea island for ninety-seven days.",
+          "event": "Blaze Bolt’s brief island reign",
           "decision": "rejected",
           "reason": ""
         }
@@ -2223,82 +2223,82 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "The alarm booms, the shower hangs in the air, and the fire cannot heat breakfast.",
+          "event": "Breakfast in suspended time",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Vincent brakes a taxi whose driver appears dead.",
+          "event": "Vincent takes the taxi brake",
           "decision": "accepted",
           "reason": "Motif codes considered: J1782.7."
         },
         {
-          "event": "Vincent takes breakfast in a still-moving cafeteria, then finishes two days of office work before his colleagues arrive.",
+          "event": "Two days’ work before opening",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A stranger in the dark club knows what happened to Vincent, refills his glass without being seen, and makes every clock seem to stop for him.",
+          "event": "The stranger at the club",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The stranger draws the diagrams.",
+          "event": "Diagrams of altered time",
           "decision": "accepted",
           "reason": "Motif codes considered: D2122."
         },
         {
-          "event": "Vincent startles a train driver, interferes in the boxing ring and scores dozens of hockey goals.",
+          "event": "Vincent disrupts the games",
           "decision": "rejected",
           "reason": "Motif codes considered: X1796.2.1*, F473.1(f)."
         },
         {
-          "event": "Food vanishes off forks and living animals appear in bowls of soup.",
+          "event": "Pranks at the dinner table",
           "decision": "accepted",
           "reason": "Motif codes considered: F473.6.3."
         },
         {
-          "event": "Wallets, clothing, sports equipment and money change hands.",
+          "event": "Belongings change hands",
           "decision": "accepted",
           "reason": "Motif codes considered: F473.2.3, F473.6.2."
         },
         {
-          "event": "Jenny describes unexplained bruises and loose teeth.",
+          "event": "Jenny counts her injuries",
           "decision": "accepted",
           "reason": "Motif codes considered: F473.3, F473.3(f)."
         },
         {
-          "event": "Vincent studies languages and the history of human knowledge.",
+          "event": "Vincent turns to scholarship",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Night watchmen see Vincent among the clay tablets and lose sight of him when he moves.",
+          "event": "An apparition among the tablets",
           "decision": "accepted",
           "reason": "Motif codes considered: J1782, X1796.2.2*."
         },
         {
-          "event": "The stranger warns that students who take only the first step destroy themselves.",
+          "event": "The stranger warns his pupils",
           "decision": "accepted",
           "reason": "Motif codes considered: G303.4.8.1."
         },
         {
-          "event": "Jennifer Parkey talks to the caller she cannot see and later looks closely at Vincent in ordinary time.",
+          "event": "Jennifer studies her visitor",
           "decision": "accepted",
           "reason": "Motif codes considered: X1796.2*(a), F472.2."
         },
         {
-          "event": "Vincent ignores the summons.",
+          "event": "An unanswered summons",
           "decision": "accepted",
           "reason": "Motif codes considered: F473.3, M211.10*."
         },
         {
-          "event": "The museum’s young ghost is reported to have grown old or been replaced.",
+          "event": "The museum ghost grows old",
           "decision": "accepted",
           "reason": "Motif codes considered: J1782, D1890, E557.1."
         },
         {
-          "event": "Vincent believes he has won the race to knowledge.",
+          "event": "Vincent declares victory",
           "decision": "accepted",
           "reason": "Motif codes considered: D1890, F377(d)."
         }
@@ -2308,52 +2308,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Mike Delado tells Trotz that he probably recognizes a hundred thousand faces and has never forgotten anyone he knew.",
+          "event": "Delado estimates his memory for faces",
           "decision": "accepted",
           "reason": "Motif codes considered: X1014*."
         },
         {
-          "event": "The philosopher Mindel knows his wife’s name and sometimes stumbles over the children’s.",
+          "event": "Mindel recalls his family",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Trotz knows the names and faces of people in cities he has never visited and can tell when people are born or die.",
+          "event": "Trotz knows distant strangers",
           "decision": "accepted",
           "reason": "Motif codes considered: D1813."
         },
         {
-          "event": "At the center, Trotz tells Adrian who is sick in Kalamazoo and Wellington who is just going to bed in Beirut.",
+          "event": "Reports from Kalamazoo and Beirut",
           "decision": "accepted",
           "reason": "Motif codes considered: D1813."
         },
         {
-          "event": "The bartender refuses to serve Trotz because he is restricted.",
+          "event": "The bartender turns Trotz away",
           "decision": "accepted",
           "reason": "Motif codes considered: D1813."
         },
         {
-          "event": "With the seven newcomers still unlocated, Trotz refuses to help Cooper until he explains the taunt.",
+          "event": "Trotz demands an explanation",
           "decision": "accepted",
           "reason": "Motif codes considered: J2013."
         },
         {
-          "event": "Cooper takes Trotz below the center to see an accumulator of more than twelve hundred cubic meters.",
+          "event": "Cooper reveals the accumulator",
           "decision": "accepted",
           "reason": "Motif codes considered: X599.1*(a)."
         },
         {
-          "event": "Cooper explains that the machine tracks a personal aura for every living person.",
+          "event": "How the machine follows people",
           "decision": "rejected",
           "reason": "Motif codes considered: E761, D1813."
         },
         {
-          "event": "Children and dogs that once pursued Trotz are now tormenting a stranger who could pass for human.",
+          "event": "A stranger inherits Trotz’s tormentors",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Trotz sees the stranger kill a child by pointing.",
+          "event": "A gesture kills a child",
           "decision": "accepted",
           "reason": "Motif codes considered: D2061, D1813."
         }
@@ -2363,57 +2363,57 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "A young couple lend Basil a thousand dollars after recalling he repaid their previous loan tenfold.",
+          "event": "A new loan for Basil",
           "decision": "rejected",
           "reason": "Motif codes considered: F332(a)."
         },
         {
-          "event": "The narrator predicts four fortunes for Basil in one night, explains the childhood operation that speeds decisions and introduces three cultures on successive shifts.",
+          "event": "Basil’s prospects for the night",
           "decision": "rejected",
           "reason": "Motif codes considered: X1011(be)."
         },
         {
-          "event": "Freddy Fixico furnishes an office, designs a hand-sized module and sells millions.",
+          "event": "Freddy Fixico’s new module",
           "decision": "rejected",
           "reason": "Motif codes considered: N411."
         },
         {
-          "event": "The leftover modules go to bargain hunters.",
+          "event": "The market for the remaining modules",
           "decision": "rejected",
           "reason": "Motif codes considered: L101."
         },
         {
-          "event": "Maxwell Mouser sets the controls on a device that writes his monograph, down to a final sprinkling of learned words.",
+          "event": "Mouser’s machine for writing monographs",
           "decision": "accepted",
           "reason": "Motif codes considered: D1601."
         },
         {
-          "event": "Publishers return Mouser’s work ten times before another author’s success makes it timely.",
+          "event": "The publishers’ reversals",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Ildefonsa leaves Mouser after a short mountain honeymoon.",
+          "event": "Ildefonsa’s mountain honeymoon",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Judy has already married the popular actor Stanley Skuldugger when Ildefonsa comes for him.",
+          "event": "Judy’s marriage to Stanley Skuldugger",
           "decision": "rejected",
           "reason": "Motif codes considered: U66.1.1."
         },
         {
-          "event": "As the shift ends, the narrator counts its products and hit plays.",
+          "event": "The closing tally for the shift",
           "decision": "accepted",
           "reason": "Motif codes considered: X988*(b), G303.9.1.4(a)."
         },
         {
-          "event": "Basil loses nine billion in five minutes.",
+          "event": "Basil’s loss in five minutes",
           "decision": "rejected",
           "reason": "Motif codes considered: L400."
         },
         {
-          "event": "As the Dawners take over, Basil asks Ildefonsa to marry him the next night.",
+          "event": "Basil’s proposal to Ildefonsa",
           "decision": "accepted",
           "reason": "Motif codes considered: W154."
         }
@@ -2423,82 +2423,82 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Brian calls Bellota a world made for fun.",
+          "event": "Brian sizes up Bellota",
           "decision": "open",
           "reason": "Motif codes considered: X1752.1*."
         },
         {
-          "event": "Billy says children dream of bears without ever learning about them.",
+          "event": "The bears in children’s dreams",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Snuffles turns book pages, operates a can opener, prepares firewood to order and brings water to boil.",
+          "event": "Snuffles tends the fire",
           "decision": "accepted",
           "reason": "Motif codes considered: X1221(b)."
         },
         {
-          "event": "Snuffles imitates Hardy’s order to stay outside the weapons dump by drawing his own boundary around a pile of rocks.",
+          "event": "Snuffles claims a pile of rocks",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "While Snuffles sleeps outside, Brian observes rain everywhere except on him.",
+          "event": "Rain around the sleeping bear",
           "decision": "accepted",
           "reason": "Motif codes considered: X1654.5*(a), X1654.1(a)."
         },
         {
-          "event": "Snuffles charges the guarded weapons center.",
+          "event": "The charge at the weapons center",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Snuffles drives the survivors away from their weapons.",
+          "event": "The survivors lose their weapons",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Brian answers a voice that asks why he thinks Snuffles a bear.",
+          "event": "A voice questions Brian",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "Snuffles describes how the four victims reacted to him.",
+          "event": "How the four victims faced Snuffles",
           "decision": "accepted",
           "reason": "Motif codes considered: E599.3, E750.1."
         },
         {
-          "event": "Brian waits at the rimrock, hoping to dodge the charge and send his pursuer over the cliff.",
+          "event": "Brian waits at the cliff",
           "decision": "accepted",
           "reason": "Motif codes considered: K1600, K894.5*."
         },
         {
-          "event": "Brian wakes over Georgina’s shoulder.",
+          "event": "Georgina carries Brian",
           "decision": "accepted",
           "reason": "Motif codes considered: R161."
         },
         {
-          "event": "Snuffles identifies himself as the world’s maker.",
+          "event": "The maker of Bellota",
           "decision": "accepted",
           "reason": "Motif codes considered: A2200, Q221."
         },
         {
-          "event": "Snuffles promises to use his victims’ matter for new things, including something compounded from both lovers.",
+          "event": "Snuffles considers the lovers’ remains",
           "decision": "accepted",
           "reason": "Motif codes considered: A2730."
         },
         {
-          "event": "The fugitives have gone over halfway around Bellota.",
+          "event": "Halfway around Bellota",
           "decision": "accepted",
           "reason": "Motif codes considered: K11."
         },
         {
-          "event": "As the narcotic season ends, Georgina realizes they might have separated and outmaneuvered Snuffles but could not bear to part.",
+          "event": "Georgina sees another way out",
           "decision": "accepted",
           "reason": "Motif codes considered: K11, X1221(b)."
         },
         {
-          "event": "The ship will arrive too late.",
+          "event": "The ship’s late arrival",
           "decision": "accepted",
           "reason": "Motif codes considered: Q221."
         }
@@ -2508,67 +2508,67 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Clarence Big-Saddle burns cedar bark and jack-oak leaves on his allotment.",
+          "event": "Clarence’s fire on the allotment",
           "decision": "accepted",
           "reason": "Motif codes considered: D1787."
         },
         {
-          "event": "Tax sales and homestead claims leave the Big-Saddles in possession.",
+          "event": "The Big-Saddle land claims",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "On the walk to the valley, Tom invents a story about his birth in Mexico.",
+          "event": "Tom’s invented birthplace",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Dublin shows Rampart the two fences.",
+          "event": "Dublin’s two fences",
           "decision": "accepted",
           "reason": "Motif codes considered: J2214.12.1."
         },
         {
-          "event": "Dublin tells how a shot aimed across the ditch fell short.",
+          "event": "A shot across the ditch",
           "decision": "accepted",
           "reason": "Motif codes considered: J2214.12(a)."
         },
         {
-          "event": "The five children run down into the gully for minutes and appear to shrink.",
+          "event": "The children’s descent into the gully",
           "decision": "accepted",
           "reason": "Motif codes considered: X1521."
         },
         {
-          "event": "The children call Clarence Little-Saddle a trespasser and question his identity because he wears no war bonnet.",
+          "event": "The absent war bonnet",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Nina goes back for the camper.",
+          "event": "Nina’s return for the camper",
           "decision": "rejected",
           "reason": "Motif codes considered: X1521."
         },
         {
-          "event": "Little-Saddle gives Robert until nightfall to join his family.",
+          "event": "Robert’s deadline at nightfall",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Arpad cites a variable German valley, an intermittent Tennessee mountain and a Texas mirage from which people pumped water.",
+          "event": "Arpad’s examples of shifting landscapes",
           "decision": "accepted",
           "reason": "Motif codes considered: Z13.4.1*(b)."
         },
         {
-          "event": "Willy remembers using a different recipe to make childhood hideouts.",
+          "event": "Willy’s childhood hideouts",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Willy and Clarence light a new fire.",
+          "event": "Willy and Clarence’s second fire",
           "decision": "accepted",
           "reason": "Motif codes considered: D1787, D2143.1."
         },
         {
-          "event": "The family emerges flattened inside its camper.",
+          "event": "The flattened family in the camper",
           "decision": "accepted",
           "reason": "Motif codes considered: X1611.1.1*(e), X1521(d)."
         }
@@ -2578,52 +2578,52 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Joe fills out the psychologist’s card for him and takes a remark about being single as a compliment.",
+          "event": "Joe fills in the psychologist’s card",
           "decision": "rejected",
           "reason": "Motif codes considered: J2460."
         },
         {
-          "event": "Joe slaps the doctor and Maurice on their backs.",
+          "event": "Joe’s hearty slap on the back",
           "decision": "accepted",
           "reason": "Motif codes considered: X945."
         },
         {
-          "event": "Maurice needs a computer.",
+          "event": "Maurice needs computing power",
           "decision": "accepted",
           "reason": "Motif codes considered: K60."
         },
         {
-          "event": "Maurice asks Joe about a calculation.",
+          "event": "A calculation to test Joe",
           "decision": "accepted",
           "reason": "Motif codes considered: X1010."
         },
         {
-          "event": "The collaborators let the machine help decide what goes into its own construction.",
+          "event": "The machine helps build itself",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Maurice asks a Latin question, and Joe pours him brandy.",
+          "event": "Brandy and a Latin question",
           "decision": "accepted",
           "reason": "Motif codes considered: X1011(bj)."
         },
         {
-          "event": "Maurice instructs the machine to clear the effects of drink from his body.",
+          "event": "Maurice asks to sober up",
           "decision": "accepted",
           "reason": "Motif codes considered: X1721, X1721.2."
         },
         {
-          "event": "At the trade fair the machine eliminates scraps and unwanted objects.",
+          "event": "The machine clears the fairground",
           "decision": "accepted",
           "reason": "Motif codes considered: X1025(ea)."
         },
         {
-          "event": "Joe shouts a warning in slang.",
+          "event": "Joe’s warning in slang",
           "decision": "accepted",
           "reason": "Motif codes considered: J1730, J1741.3.1."
         },
         {
-          "event": "From a hotel in Mexico Joe turns on his Voxo.",
+          "event": "Joe listens from Mexico",
           "decision": "accepted",
           "reason": "Motif codes considered: D1827.2."
         }
@@ -2633,62 +2633,62 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Nine-year-old Clarence tries his homemade disappearer on the neighbor’s cat after deciding his mother’s dishes cost too much to risk.",
+          "event": "Clarence’s test on the cat",
           "decision": "accepted",
           "reason": "Motif codes considered: D1717."
         },
         {
-          "event": "Clarence rules out trying the device on Nokomis’s belly.",
+          "event": "The untried test on Nokomis",
           "decision": "accepted",
           "reason": "Motif codes considered: G297*(ca)."
         },
         {
-          "event": "Nokomis and Clarence agree to keep quiet.",
+          "event": "An agreement on secrecy",
           "decision": "accepted",
           "reason": "Motif codes considered: K2310."
         },
         {
-          "event": "Clarissa connects the missing cat and hydrant.",
+          "event": "Clarissa’s link between the disappearances",
           "decision": "accepted",
           "reason": "Motif codes considered: G265.8.2(a)."
         },
         {
-          "event": "Trees, lamp posts and a parked car vanish.",
+          "event": "Losses along the street",
           "decision": "open",
           "reason": "Motif codes considered: D1361."
         },
         {
-          "event": "Three replacement attempts culminate in a public test.",
+          "event": "The public replacement test",
           "decision": "accepted",
           "reason": "Motif codes considered: G265.8.3(a)."
         },
         {
-          "event": "Nokomis sells drinks made with hydrant water.",
+          "event": "Nokomis’s hydrant drinks",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Two eminent scientists reach for grand explanations.",
+          "event": "The scientists’ explanations",
           "decision": "open",
           "reason": "Motif codes considered: D1717, D1361."
         },
         {
-          "event": "The investigators visit the Willoughbys.",
+          "event": "A visit to the Willoughbys",
           "decision": "accepted",
           "reason": "Motif codes considered: G297*(ca), K1970."
         },
         {
-          "event": "Clarissa watches the second hand and brings the hammer down on the mayor’s gold watch.",
+          "event": "Clarissa and the mayor’s watch",
           "decision": "accepted",
           "reason": "Motif codes considered: K1970."
         },
         {
-          "event": "Clarissa announces that every missing object will return exactly seven days after it vanished.",
+          "event": "Clarissa’s timetable for the returns",
           "decision": "accepted",
           "reason": "Motif codes considered: M300."
         },
         {
-          "event": "Clarissa describes other durations, including a device that she says she tried to make with blood from Cyril.",
+          "event": "Clarissa’s other experiments",
           "decision": "rejected",
           "reason": "Motif codes considered: K1970."
         }
@@ -2698,57 +2698,57 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
       "scenes": [
         {
-          "event": "Barnaby summons Sour John to watch a stranger eat.",
+          "event": "Sour John meets the eater",
           "decision": "accepted",
           "reason": "Motif codes considered: X931(e)."
         },
         {
-          "event": "McSkee seems to glow as he fills out, names the pleasures he takes in order, and boasts that he sets records even in sleep.",
+          "event": "McSkee ranks his pleasures",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A promised last meal allows McSkee to keep eating past the time of his hanging.",
+          "event": "A last meal delays the hanging",
           "decision": "accepted",
           "reason": "Motif codes considered: K551, K1860."
         },
         {
-          "event": "After the food, McSkee moves on to wine, brandy and rum.",
+          "event": "McSkee works through the drinks",
           "decision": "accepted",
           "reason": "Motif codes considered: X932(d)."
         },
         {
-          "event": "McSkee calls himself an ordinary man made from earth, with a little extra slime.",
+          "event": "McSkee’s share of earth and slime",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "McSkee says sailors shackled him and dropped him overboard.",
+          "event": "McSkee remembers his shackles",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The night court shelters the two men from a lynch mob.",
+          "event": "Refuge in the night court",
           "decision": "rejected",
           "reason": "Motif codes considered: K620."
         },
         {
-          "event": "McSkee tells John that dying at will takes practice, borrows twenty dollars and sums up his night’s pleasures.",
+          "event": "A loan and lessons in dying",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The pursuers catch the pair on the beach.",
+          "event": "Pursuit ends on the beach",
           "decision": "accepted",
           "reason": "Motif codes considered: X972(a), X937(a)."
         },
         {
-          "event": "The crowd kicks McSkee after he goes rigid.",
+          "event": "The crowd kicks a rigid McSkee",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "John uncovers McSkee and says he will replace the twenty when he can.",
+          "event": "John promises to replace the twenty",
           "decision": "accepted",
           "reason": "Motif codes considered: K426, D1960."
         }
@@ -2758,47 +2758,47 @@
       "edition": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
       "scenes": [
         {
-          "event": "Simpson rents the last of his three buildings and collects the first three months in advance.",
+          "event": "The lease on Simpson’s last building",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Jane says the ninety-ninth booth is too dangerous to keep on offer.",
+          "event": "Jane’s concern about the last booth",
           "decision": "accepted",
           "reason": "Motif codes considered: C420."
         },
         {
-          "event": "Jane promises to forget where she has stored the booth.",
+          "event": "Jane’s promise about the storage place",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "Simpson begins sampling the booths.",
+          "event": "Simpson’s first visits to the booths",
           "decision": "accepted",
           "reason": "Motif codes considered: D1355."
         },
         {
-          "event": "Harold confirms that Jane and Avram have each forgotten what they did.",
+          "event": "Harold’s account of the partners’ memories",
           "decision": "accepted",
           "reason": "Motif codes considered: C420, D2000."
         },
         {
-          "event": "Jane urges Simpson to try Ogre’s Orange, then lets a customer out of Generosity Green.",
+          "event": "Jane’s invitation to Ogre’s Orange",
           "decision": "accepted",
           "reason": "Motif codes considered: D1350."
         },
         {
-          "event": "Simpson tries Basking Brown and Sadistic Saffron, then Ogre’s Orange.",
+          "event": "Simpson’s three further visits",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Jane explains that the four were simulations that can be repaired and reused.",
+          "event": "Jane’s explanation of the simulations",
           "decision": "accepted",
           "reason": "Motif codes considered: X1788.1*(d)."
         },
         {
-          "event": "On the stairs Simpson suddenly sees everything in garish orange.",
+          "event": "Simpson’s vision on the stairs",
           "decision": "open",
           "reason": "Motif codes considered: K714."
         }
@@ -2808,52 +2808,52 @@
       "edition": "Galaxy Magazine 30, no. 5 (August–September 1970).",
       "scenes": [
         {
-          "event": "The narrator lists secret societies for finance, fashion, politics, jokes and other pursuits.",
+          "event": "A catalog of secret societies",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "James Dandi orders John Candor to find whoever is undoing ABNC’s publicity.",
+          "event": "Dandi’s assignment for Candor",
           "decision": "rejected",
           "reason": "Motif codes considered: L140."
         },
         {
-          "event": "The computer takes a minute to identify three strangers, their different powers and where they can usually be found.",
+          "event": "The computer’s three suspects",
           "decision": "rejected",
           "reason": "Motif codes considered: D1318."
         },
         {
-          "event": "Mike Zhestovitch, a zipper repairman with outsized hands and a small voice, dismisses a prediction about a baseball game.",
+          "event": "Mike and the baseball prediction",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Mike sweeps aside August’s offer of money.",
+          "event": "August’s offer of money",
           "decision": "accepted",
           "reason": "Motif codes considered: X1739.4*(a)."
         },
         {
-          "event": "Mary grimaces at ABNC’s film-award predictions, and a customer facing away from her makes the same face.",
+          "event": "Mary and the film award predictions",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(cgb)."
         },
         {
-          "event": "Morgan finds Clivendon, a motorcycle mechanic who acquired his aristocratic intonation in a school play.",
+          "event": "Clivendon’s stage accent",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(cb)."
         },
         {
-          "event": "The three meet.",
+          "event": "The meeting of the three strangers",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Dandi orders Candor to cripple the three.",
+          "event": "Dandi’s order against the three",
           "decision": "accepted",
           "reason": "Motif codes considered: F235.4.1(a), Q580."
         },
         {
-          "event": "ABNC has recovered its monopoly.",
+          "event": "The return of ABNC’s monopoly",
           "decision": "open",
           "reason": ""
         }
@@ -2863,52 +2863,52 @@
       "edition": "New Mexico Quarterly 30, no. 3 (autumn 1960).",
       "scenes": [
         {
-          "event": "The narrator introduces Wreckville.",
+          "event": "An introduction to Wreckville",
           "decision": "accepted",
           "reason": "Motif codes considered: F251.10."
         },
         {
-          "event": "Catherine talks a dissatisfied oil investor into approaching her brother again, renews a pupil’s lessons by praising her genius, and persuades a disappointed bettor that the nonexistent horse and track were code names.",
+          "event": "Catherine’s dissatisfied customers",
           "decision": "rejected",
           "reason": "Motif codes considered: K134."
         },
         {
-          "event": "Catherine drops losing bettors from her visiting list.",
+          "event": "The list of losing bettors",
           "decision": "accepted",
           "reason": "Motif codes considered: K100, N95.4*."
         },
         {
-          "event": "Mazuma names Catherine’s trick and offers an ostensibly better one.",
+          "event": "Mazuma’s offer to Catherine",
           "decision": "accepted",
           "reason": "Motif codes considered: K1350, J1510."
         },
         {
-          "event": "The newlyweds travel the world swindling wealthy people.",
+          "event": "The newlyweds’ travels",
           "decision": "accepted",
           "reason": "Motif codes considered: N511.1.8."
         },
         {
-          "event": "In a Scottish jail Mazuma stages a contest over a pound note.",
+          "event": "Mazuma’s jailhouse contest",
           "decision": "accepted",
           "reason": "Motif codes considered: K620, K527, K842."
         },
         {
-          "event": "Mazuma’s earlier racing claim is revealed as a marriage ploy.",
+          "event": "The purpose of Mazuma’s racing tip",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "A tiny gambling room turns away gamblers for five nights.",
+          "event": "The gambling room’s closed door",
           "decision": "accepted",
           "reason": "Motif codes considered: N0, N81."
         },
         {
-          "event": "The three children practice their parents’ trade.",
+          "event": "The children’s apprenticeship",
           "decision": "accepted",
           "reason": "Motif codes considered: X912(i), D1812.3.3."
         },
         {
-          "event": "Mazuma proposes buying a farm and working honestly.",
+          "event": "Mazuma’s farming proposal",
           "decision": "open",
           "reason": ""
         }
@@ -2973,52 +2973,52 @@
       "edition": "Galaxy Magazine 32, no. 1 (July–August 1971).",
       "scenes": [
         {
-          "event": "The instant translation project survives twelve years without achieving its aim because it produces valuable discoveries along the way.",
+          "event": "Unexpected benefits of failed translations",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The narrator recalls how Cogsworth went into Valery’s mind with his scanner and was shocked by what he found.",
+          "event": "Cogsworth scans Valery",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "Existing instruments can interpret the thoughts of worms and ferns and register the apprehensions of metal under stress.",
+          "event": "Worms, ferns and anxious metal",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Smirnov urges Energine to write as she would to a lonely-hearts correspondent, though he declines to hear the letter she offers to read aloud.",
+          "event": "Smirnov recommends a personal letter",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "After years of unsuccessful formulas, the least distinguished researcher sends a stranger an affectionate personal letter.",
+          "event": "A stranger receives a personal letter",
           "decision": "accepted",
           "reason": "Motif codes considered: L140, L144."
         },
         {
-          "event": "The achievement is announced and the two messages are classified.",
+          "event": "Two letters under wraps",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Smirnov repeatedly tells Energine that Albert cannot visit.",
+          "event": "Smirnov rules out a visit",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Energine tells Smirnov how Albert ate at a Syrian restaurant and holds her finger up to her cheek.",
+          "event": "Albert at the Syrian restaurant",
           "decision": "accepted",
           "reason": "Motif codes considered: J1769.4*."
         },
         {
-          "event": "With amplification, Albert can answer the press in fluent speech.",
+          "event": "The press hears Albert speak",
           "decision": "rejected",
           "reason": "Motif codes considered: Z11."
         },
         {
-          "event": "Smirnov answers the President in clipped phrases.",
+          "event": "Smirnov’s reply to the President",
           "decision": "accepted",
           "reason": "Motif codes considered: W225, W225.1."
         }
@@ -3028,52 +3028,52 @@
       "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985).",
       "scenes": [
         {
-          "event": "Valery anticipates Epikt’s visitors.",
+          "event": "Valery expects visitors",
           "decision": "accepted",
           "reason": "Motif codes considered: X1547(a)."
         },
         {
-          "event": "Over breakfast, Gregory disputes Epikt’s paper on hollow spheres.",
+          "event": "Hollow spheres at breakfast",
           "decision": "accepted",
           "reason": "Motif codes considered: F92, X1545.1(b)."
         },
         {
-          "event": "Interior and surface members meet at the Institute.",
+          "event": "The two delegations meet",
           "decision": "accepted",
           "reason": "Motif codes considered: F103*."
         },
         {
-          "event": "The institute scientists fear ridicule when the delegates call for a public debate.",
+          "event": "The prospect of public debate",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "An interior delegate describes hundreds of exchange points and offends the hosts by calling their locality remote.",
+          "event": "A delegate describes the exchange points",
           "decision": "accepted",
           "reason": "Motif codes considered: F92, Z11.1."
         },
         {
-          "event": "Delegates conduct scientists deep into a luminous, spongelike earth shell and push two goats off opposing crags to demonstrate how local gravity works.",
+          "event": "Two goats and opposing crags",
           "decision": "accepted",
           "reason": "Motif codes considered: F721, X1741."
         },
         {
-          "event": "Above ground, the visitors honor a supposed Austro as an artist and as one of the race that first came to the surface.",
+          "event": "The visitors honor an artist",
           "decision": "accepted",
           "reason": "Motif codes considered: K1810."
         },
         {
-          "event": "Austro bites the alligator extension and Epikt escapes in a peacock extension.",
+          "event": "Alligator and peacock extensions",
           "decision": "accepted",
           "reason": "Motif codes considered: D702.1."
         },
         {
-          "event": "Laughter spreads and the scientific debaters call for a consensus from the elite.",
+          "event": "The debaters appeal to the elite",
           "decision": "open",
           "reason": "Motif codes considered: K445."
         },
         {
-          "event": "The judge stops inflow to the reservoir and orders the rain controllers to withhold rain.",
+          "event": "The judge cuts the water supply",
           "decision": "accepted",
           "reason": "Motif codes considered: Z11.1, H1023.2."
         }
@@ -3083,57 +3083,57 @@
       "edition": "Orbit 8, edited by Damon Knight (Berkley Medallion, March 1971). First published in Orbit 8 (G. P. Putnam’s Sons, 1970).",
       "scenes": [
         {
-          "event": "Pieces of an old river shore have been baled, rolled, cut up and scattered.",
+          "event": "The scattered lengths of shoreline",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "In one of his hay barns Leo runs a reel between two drums.",
+          "event": "Leo runs a barn reel",
           "decision": "rejected",
           "reason": "Motif codes considered: J1792."
         },
         {
-          "event": "Charles picks out passenger pigeons.",
+          "event": "Charles spots passenger pigeons",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Leo advertises, travels and goes into debt for more sections.",
+          "event": "Leo goes looking for more",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A cave owner says visitors took his reel for a movie projection.",
+          "event": "A reel mistaken for a movie",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Don Caetano recounts how the old families carried sections south into Mexico.",
+          "event": "Families carry the river south",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "After offering the river section freely, Don Caetano shows Leo bright stones.",
+          "event": "Don Caetano’s bright stones",
           "decision": "accepted",
           "reason": "Motif codes considered: K196."
         },
         {
-          "event": "Ginger has a new barn ready when Leo returns.",
+          "event": "Ginger prepares another barn",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Leo and Charles identify the southernmost scene with the Atchafalaya.",
+          "event": "Locating the Atchafalaya",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The reel bearing the glacier has run out.",
+          "event": "The glacier reel runs out",
           "decision": "accepted",
           "reason": "Motif codes considered: X1788.3*(af)."
         },
         {
-          "event": "Charles wishes the marks really were clouds.",
+          "event": "Charles studies the marks",
           "decision": "accepted",
           "reason": "Motif codes considered: A972(ca)."
         }
@@ -3143,52 +3143,52 @@
       "edition": "Galaxy 30, no. 4 (July 1970).",
       "scenes": [
         {
-          "event": "Augustine’s two senses of everlasting frame Laff’s account.",
+          "event": "Augustine on two kinds of eternity",
           "decision": "open",
           "reason": "Motif codes considered: D1856, D1856.2."
         },
         {
-          "event": "John explains his aim through the Gnostic aeons.",
+          "event": "John invokes the Gnostic aeons",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "An Osage epigraph names four divisions of life.",
+          "event": "Four Osage divisions of life",
           "decision": "accepted",
           "reason": "Motif codes considered: D1751."
         },
         {
-          "event": "Barney imagines a cosmic sphere which can only begin to rotate in relation to a speck.",
+          "event": "Barney’s sphere and speck",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "John says he took an exclusive power from Prester John, who wanted to be rid of it and has since crumbled to dust.",
+          "event": "The gift from Prester John",
           "decision": "accepted",
           "reason": "Motif codes considered: D1751, D1896."
         },
         {
-          "event": "After ten years of pleasure John breaks apart and Zoe leaves.",
+          "event": "John comes apart",
           "decision": "accepted",
           "reason": "Motif codes considered: D1890, E251.3.3(a)."
         },
         {
-          "event": "Zoe waits abroad.",
+          "event": "Zoe’s time abroad",
           "decision": "accepted",
           "reason": "Motif codes considered: E337.1.3, E321.2."
         },
         {
-          "event": "Zoe returns, admits taking the gift, and moves in to give it back to John.",
+          "event": "Zoe returns the gift",
           "decision": "accepted",
           "reason": "Motif codes considered: E723, D1751, E321.2."
         },
         {
-          "event": "John visits the men who saw him dead.",
+          "event": "John calls on the witnesses",
           "decision": "accepted",
           "reason": "Motif codes considered: E321.2, E30."
         },
         {
-          "event": "Zoe answers the police.",
+          "event": "Zoe speaks to the police",
           "decision": "open",
           "reason": "Motif codes considered: E321.2, E402.1.3."
         }
@@ -3263,57 +3263,57 @@
       "edition": "First published in Who Done It?, edited by Alice Laurance and Isaac Asimov (Houghton Mifflin, 1980).",
       "scenes": [
         {
-          "event": "Grimoire grins at Dalton and kills him, confident that townspeople will come to see the body and never suspect him.",
+          "event": "Grimoire’s expectations at Dalton’s death",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Doctor Land estimates that Dalton will be on the laying-out table in a month and puts a quart of whiskey on his estimate.",
+          "event": "Doctor Land’s wager",
           "decision": "rejected",
           "reason": "Motif codes considered: M341.1."
         },
         {
-          "event": "Dalton has made four undated wills, each leaving everything to a different son.",
+          "event": "Dalton’s four undated wills",
           "decision": "rejected",
           "reason": "Motif codes considered: P236.2."
         },
         {
-          "event": "Dalton is pronounced dead early enough for Grimoire to collect the whiskey.",
+          "event": "The reckoning for the whiskey",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Dalton sits up after midnight and stretches out a hand.",
+          "event": "Dalton’s hand after midnight",
           "decision": "accepted",
           "reason": "Motif codes considered: N78(b)."
         },
         {
-          "event": "Dalton is breathing and appears to recognize Grimoire.",
+          "event": "A sign of recognition",
           "decision": "accepted",
           "reason": "Motif codes considered: X1662*(a)."
         },
         {
-          "event": "Betty-Jo asks why her once peaceful grandfather now looks frightened.",
+          "event": "Betty-Jo’s question about her grandfather",
           "decision": "open",
           "reason": "Motif codes considered: D1318.5.2."
         },
         {
-          "event": "Eugene says Doctor Land refused to support his claim to the inheritance.",
+          "event": "Eugene’s inheritance claim",
           "decision": "rejected",
           "reason": "Motif codes considered: J1192."
         },
         {
-          "event": "Grimoire suffers another stroke, goes to see Doctor Land and arrives at the hearing tired enough to doze.",
+          "event": "Grimoire’s stroke before the hearing",
           "decision": "rejected",
           "reason": "Motif codes considered: J1141."
         },
         {
-          "event": "Grimoire says that Dalton sat up and recognized his surroundings but never spoke.",
+          "event": "Grimoire’s testimony about Dalton",
           "decision": "accepted",
           "reason": "Motif codes considered: N271, E231.5."
         },
         {
-          "event": "Carl J. challenges Grimoire to bet on his prognosis.",
+          "event": "A new wager on the prognosis",
           "decision": "rejected",
           "reason": ""
         }
@@ -3323,82 +3323,82 @@
       "edition": "Amazing Stories 61, no. 2 (July 1986).",
       "scenes": [
         {
-          "event": "The directors hope for a sudden evolutionary leap.",
+          "event": "The directors await a leap",
           "decision": "accepted",
           "reason": "Motif codes considered: F1068, B15."
         },
         {
-          "event": "The calf Rob Roy appeared to have two miniature flags on his eyes.",
+          "event": "Flags in Rob Roy’s eyes",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Hermione displays one red and one green eye.",
+          "event": "Hermione’s mismatched eyes",
           "decision": "accepted",
           "reason": "Motif codes considered: B15.4."
         },
         {
-          "event": "Hermione answers Jordan, speaks to Irene and echoes an expression that is already part of her vocabulary.",
+          "event": "Hermione joins the conversation",
           "decision": "accepted",
           "reason": "Motif codes considered: B211."
         },
         {
-          "event": "Laboratory supplies disappear.",
+          "event": "Missing laboratory supplies",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Other ducks turn on a duck that sings like a meadowlark.",
+          "event": "The flock attacks a singer",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "At Merlin’s Circle the children choose ducks, drink, and break their cups.",
+          "event": "Broken cups at Merlin’s Circle",
           "decision": "accepted",
           "reason": "Motif codes considered: D447, D1242."
         },
         {
-          "event": "Anatole predicts a reversal as the elixir reaches the audience.",
+          "event": "Anatole anticipates a reversal",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Salto invokes a population under ten as evidence that the observed group of twelve fits his prediction.",
+          "event": "Salto defends his arithmetic",
           "decision": "accepted",
           "reason": "Motif codes considered: J2213.5."
         },
         {
-          "event": "The fathers propose mating the six pairs, celebrate human flight, and advise perching.",
+          "event": "The fathers recommend perching",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Anatole predicts a shared change.",
+          "event": "Anatole forecasts a common fate",
           "decision": "accepted",
           "reason": "Motif codes considered: D2031, B211, D2031.1."
         },
         {
-          "event": "Rory avoids the outbreak because he never drinks water.",
+          "event": "Rory’s choice of drink",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Titus, who led the mob, still has the most pronounced change.",
+          "event": "The change lingers in Titus",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Three government lawyers invoke eminent domain over Titus and demand that he mate.",
+          "event": "Federal lawyers claim a bachelor",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The besiegers hope that Titus’s aim will fail, but the guards who peer out each lose the tip of a nose.",
+          "event": "The besiegers lose their noses",
           "decision": "accepted",
           "reason": "Motif codes considered: X981*(ac)."
         },
         {
-          "event": "Three girls compose a hoedown ballad about the bachelor’s refusal.",
+          "event": "A ballad for Titus",
           "decision": "rejected",
           "reason": ""
         }
@@ -3408,42 +3408,42 @@
       "edition": "Galaxy Magazine 19, no. 6 (August 1961).",
       "scenes": [
         {
-          "event": "The narrator recalls a vanished celebrity and calls later encounters meetings with his ghost.",
+          "event": "Reports of a vanished celebrity",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "An invitation to collect a prize comes with a check that Aloys fails to recognize.",
+          "event": "An invitation and an unrecognized check",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Aloys begs for a meal, has his clothes cleaned and waits outside the hall.",
+          "event": "Aloys outside the prize ceremony",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A gentleman who calls himself the Graf-Doktor meets Aloys outside, flatters him and brings him into a private room.",
+          "event": "The Graf-Doktor’s private invitation",
           "decision": "accepted",
           "reason": "Motif codes considered: K1900."
         },
         {
-          "event": "Aloys loses his English again in the room behind the cloakroom.",
+          "event": "Lost English behind the cloakroom",
           "decision": "accepted",
           "reason": "Motif codes considered: H607.2.1(b), H561.2."
         },
         {
-          "event": "Maecenas cashes the check for the speaker.",
+          "event": "The speaker’s check",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The real Aloys slips out of his bonds, leaves the hall and eventually remembers to remove his gag.",
+          "event": "Aloys’s escape from the hall",
           "decision": "accepted",
           "reason": "Motif codes considered: H607.2.1(b), H561.2."
         },
         {
-          "event": "Aloys identifies the Wreckville group as con men, tells them they were born on another world and asks to join.",
+          "event": "Aloys and the Wreckville con men",
           "decision": "open",
           "reason": ""
         }
@@ -3453,77 +3453,77 @@
       "edition": "Galaxy 24, no. 6 (August 1966).",
       "scenes": [
         {
-          "event": "A historian explains an anomalous period by the visit of seven Children from another world.",
+          "event": "The historian’s seven visitors",
           "decision": "accepted",
           "reason": "Motif codes considered: F377(b)."
         },
         {
-          "event": "The Children assume bodies of their choosing.",
+          "event": "The Children’s choice of bodies",
           "decision": "accepted",
           "reason": "Motif codes considered: K1810."
         },
         {
-          "event": "Laurie plays thirteen queens, Bea is remembered as five saints, and Lonnie plays five generations of Medici.",
+          "event": "Queens and saints and Medici",
           "decision": "rejected",
           "reason": "Motif codes considered: V225."
         },
         {
-          "event": "The Children carry out Bea’s Witches’ Bonfire as a pastoral entertainment, with twenty thousand victims.",
+          "event": "Bea’s deadly bonfire",
           "decision": "accepted",
           "reason": "Motif codes considered: G275.3."
         },
         {
-          "event": "At Hobble’s furnaces the Children exchange fortune-telling globes among their glass gifts.",
+          "event": "Hobble’s fortune-telling globes",
           "decision": "accepted",
           "reason": "Motif codes considered: D1323.4, G242."
         },
         {
-          "event": "The Children weave costumes and tapestries of their home and Earth.",
+          "event": "The Children’s costumes and tapestries",
           "decision": "open",
           "reason": "Motif codes considered: X1788.3*."
         },
         {
-          "event": "The Children turn real wars into games, cast cannon and command armies.",
+          "event": "War games with real armies",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Ralpha lutes the birds from the trees.",
+          "event": "Ralpha’s lute and the birds",
           "decision": "open",
           "reason": "Motif codes considered: D1427.1."
         },
         {
-          "event": "Michael carves and paints fanciful winged figures for Earthlings to call angels.",
+          "event": "Michael’s painted angels",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Hobble constructs and animates his only second body.",
+          "event": "Hobble’s second body",
           "decision": "accepted",
           "reason": "Motif codes considered: F990, D1601."
         },
         {
-          "event": "Earthlings adopt the visitors’ inventions.",
+          "event": "The visitors’ inventions on Earth",
           "decision": "accepted",
           "reason": "Motif codes considered: X1011(a), F377(b)."
         },
         {
-          "event": "A Pilgrim on a road in Syria thrashes all seven royal visitors.",
+          "event": "The Pilgrim on the Syrian road",
           "decision": "open",
           "reason": "Motif codes considered: D1401.1."
         },
         {
-          "event": "The Children play at repentance in hair shirts and ashes before leaving from a hill near Florence.",
+          "event": "Hair shirts on the Florentine hillside",
           "decision": "accepted",
           "reason": "Motif codes considered: Q520."
         },
         {
-          "event": "One version of the departure leaves either Hobble or his manufactured double behind.",
+          "event": "The uncertainty over Hobble’s departure",
           "decision": "accepted",
           "reason": "Motif codes considered: A570."
         },
         {
-          "event": "The historian weighs evidence of other visits in both hemispheres.",
+          "event": "The historian’s evidence for other visits",
           "decision": "open",
           "reason": ""
         }
@@ -3533,87 +3533,87 @@
       "edition": "First published by United Mythologies Press in Weston, Ontario, in 1992 as a separate chapbook accompanying the limited edition of Tales of Midnight.",
       "scenes": [
         {
-          "event": "A doggerel verse heralds the Duffeys.",
+          "event": "The Duffeys in verse",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The narrator identifies Absalom with King Hiram of Tyre, then leaves open whether Hiram’s life is past or continuing.",
+          "event": "Absalom and the king of Tyre",
           "decision": "accepted",
           "reason": "Motif codes considered: E600."
         },
         {
-          "event": "The Duffeys call out names they have never heard.",
+          "event": "Names the Duffeys never learned",
           "decision": "accepted",
           "reason": "Motif codes considered: D1810."
         },
         {
-          "event": "Mary Catherine says she saw Finnegan in a dream and expects to recognize him.",
+          "event": "Finnegan before the first meeting",
           "decision": "accepted",
           "reason": "Motif codes considered: D1810.8."
         },
         {
-          "event": "Mary Catherine tells Hans that she is an Oread Pony.",
+          "event": "Mary Catherine’s pony identity",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The women receive verse portraits, and Mary Virginia announces Duffey so gently that the chandeliers shake.",
+          "event": "An announcement shakes the chandeliers",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(cc)."
         },
         {
-          "event": "Time stands still around Duffey and his company, then restarts.",
+          "event": "The pause around Duffey",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The family hears Teresa approaching.",
+          "event": "The sound of Teresa approaching",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(aa)."
         },
         {
-          "event": "When Teresa and her father enter, the shutters bang.",
+          "event": "Teresa sets the shutters banging",
           "decision": "accepted",
           "reason": "Motif codes considered: V222."
         },
         {
-          "event": "The account of a mirror breaking into a thousand pieces is immediately corrected to thirteen.",
+          "event": "Thirteen pieces of mirror",
           "decision": "accepted",
           "reason": "Motif codes considered: X904."
         },
         {
-          "event": "Teresa’s quick changes are remembered from her vaudeville act.",
+          "event": "Teresa’s vaudeville changes",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Finnegan orders a hundred oysters and acknowledges an earlier identity as Finn McCool.",
+          "event": "Oysters for Finn McCool",
           "decision": "accepted",
           "reason": "Motif codes considered: X931(e)."
         },
         {
-          "event": "Finnegan keeps drawing large bundles from his pockets.",
+          "event": "Finnegan’s bulging pockets",
           "decision": "open",
           "reason": "Motif codes considered: D1652."
         },
         {
-          "event": "Finnegan and Teresa discuss the marriage and children they both remember in detail.",
+          "event": "A marriage both lovers remember",
           "decision": "accepted",
           "reason": "Motif codes considered: F377."
         },
         {
-          "event": "Finnegan reports meeting a dead man still living in his own past and speaking with another who died in New Guinea.",
+          "event": "Finnegan’s conversations with the dead",
           "decision": "accepted",
           "reason": "Motif codes considered: E300."
         },
         {
-          "event": "The lovers choose to allow their incongruous memories.",
+          "event": "Room for the lovers’ memories",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The narrator answers objections about the continued existence of Duffey’s world.",
+          "event": "Does Duffey’s world endure",
           "decision": "accepted",
           "reason": "Motif codes considered: Z13."
         }
@@ -3623,62 +3623,62 @@
       "edition": "First published in Universe 10, edited by Terry Carr (Doubleday, September 1980).",
       "scenes": [
         {
-          "event": "Chiara and Ivan turn thirteen and nominate younger replacements.",
+          "event": "Chiara and Ivan choose successors",
           "decision": "accepted",
           "reason": "Motif codes considered: X1215.2."
         },
         {
-          "event": "The Local Anaesthetics name themselves in opposition to the willow dancers.",
+          "event": "The willow dancers gain rivals",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Amelia dances a shower into a birdbath.",
+          "event": "Amelia fills the birdbath",
           "decision": "accepted",
           "reason": "Motif codes considered: D2143.1.9."
         },
         {
-          "event": "Susie tells two people their glasses are cracked, and the narrator compares her with the destructive girl in the Rocky McCrocky strip.",
+          "event": "Susie and the cracked glasses",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Dog visits after clearing oak thickets for roughage.",
+          "event": "Dog’s diet of oak thickets",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Austro advertises a free fish fry to follow the civic demonstration.",
+          "event": "Austro promises a fish fry",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Clouds form in the likeness of the seven willow dancers and follow their movements.",
+          "event": "Clouds copy the dancers",
           "decision": "accepted",
           "reason": "Motif codes considered: D1782.1."
         },
         {
-          "event": "A spectator loses sight of Dog and sees a hairy hill instead.",
+          "event": "Dog gives way to a hill",
           "decision": "accepted",
           "reason": "Motif codes considered: X1322.1*(c)."
         },
         {
-          "event": "The Locals bring down a fish, then more fish, crinoid stems and giant fronds.",
+          "event": "The Locals bring down fish",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The pure-water dancers still lead.",
+          "event": "Water keeps the dancers ahead",
           "decision": "accepted",
           "reason": "Motif codes considered: D1273, D1273.1.1.2."
         },
         {
-          "event": "Roy’s truck and several others carry the catch to Sheen’s Ravine.",
+          "event": "The catch goes to Sheen’s Ravine",
           "decision": "rejected",
           "reason": "Motif codes considered: D1652.1."
         },
         {
-          "event": "Susie directs a shower of water creatures onto Barnaby as he eats.",
+          "event": "Susie directs the shower at Barnaby",
           "decision": "accepted",
           "reason": "Motif codes considered: X1654.4*(a)."
         }
@@ -3688,77 +3688,77 @@
       "edition": "First published in The Berserkers, edited by Roger Elwood (Trident Press, 1974).",
       "scenes": [
         {
-          "event": "An asylum inmate asks who can distinguish mad people from their keepers.",
+          "event": "An inmate questions the distinction",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The pilgrims abstain from song and dance while birds sing and deer and ferrets dance about them.",
+          "event": "Pilgrims among dancing animals",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Several pilgrims see the approaching motorcyclist before he comes above the horizon and discuss the features they can see.",
+          "event": "A rider beyond the horizon",
           "decision": "accepted",
           "reason": "Motif codes considered: D1825.2."
         },
         {
-          "event": "Whole-Hog challenges everyone at once.",
+          "event": "Whole-Hog challenges the company",
           "decision": "accepted",
           "reason": "Motif codes considered: G265.8.3(e)."
         },
         {
-          "event": "Celsus takes a blow, breaks the chain by hand, casts away his half, and wrestles Whole-Hog.",
+          "event": "Celsus breaks the chain",
           "decision": "accepted",
           "reason": "Motif codes considered: X948(a)."
         },
         {
-          "event": "Cecilia speaks as the men wrestle from noon until dusk.",
+          "event": "Cecilia speaks through the match",
           "decision": "open",
           "reason": "Motif codes considered: D2161.4.9."
         },
         {
-          "event": "Glomerule accepts its member Boris as a bear on the doctor’s authority.",
+          "event": "Boris gains recognition",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The rulers read lips in the din.",
+          "event": "Lipreading above the din",
           "decision": "accepted",
           "reason": "Motif codes considered: X937(a)."
         },
         {
-          "event": "Glomerule’s enforcers dissect the people they kill.",
+          "event": "The enforcers dissect their victims",
           "decision": "accepted",
           "reason": "Motif codes considered: G10."
         },
         {
-          "event": "Amplifiers make pilgrims’ ears bleed, yet they keep marching.",
+          "event": "The pilgrims march through deafening music",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Helga suspects the condition adheres to clothing.",
+          "event": "Helga suspects the clothes",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The concert has run for two days.",
+          "event": "The concert’s second day",
           "decision": "accepted",
           "reason": "Motif codes considered: S260."
         },
         {
-          "event": "When the eleven appear, Boris enters the arena.",
+          "event": "Boris enters the arena",
           "decision": "accepted",
           "reason": "Motif codes considered: G265.8.3(e)."
         },
         {
-          "event": "The bears form a ring between the pilgrims and the advancing big cats, and then make a passage for concertgoers to join the group.",
+          "event": "A passage through the bears",
           "decision": "accepted",
           "reason": "Motif codes considered: B520."
         },
         {
-          "event": "Medved orders the bears to dance.",
+          "event": "Medved calls for a dance",
           "decision": "accepted",
           "reason": "Motif codes considered: B241, Q582."
         }
@@ -3768,57 +3768,57 @@
       "edition": "Orbit 13, edited by Damon Knight (Berkley Medallion, November 1974). First published in Orbit 13 (G. P. Putnam’s Sons, 1974).",
       "scenes": [
         {
-          "event": "Seven apes travel to the Kurdish highlands in robes and shoes.",
+          "event": "The apes’ journey to the highlands",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "A bear orders a drink in Istanbul.",
+          "event": "A bear at an Istanbul bar",
           "decision": "accepted",
           "reason": "Motif codes considered: B210."
         },
         {
-          "event": "Seven elephants greet the people who can plainly see them crossing the desert.",
+          "event": "The elephants’ desert crossing",
           "decision": "accepted",
           "reason": "Motif codes considered: K445."
         },
         {
-          "event": "Other travelers report Irish elk thought extinct, floating islands crowded with animals from the Americas, and kangaroos and wallabies coming across Asia.",
+          "event": "Travelers’ reports of animal migrations",
           "decision": "accepted",
           "reason": "Motif codes considered: X1654.5*(a)."
         },
         {
-          "event": "Whales are reported in the highlands after floods.",
+          "event": "Whales in the flooded highlands",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The delegates discuss whether a new age is about to begin.",
+          "event": "The delegates’ debate over ages",
           "decision": "accepted",
           "reason": "Motif codes considered: B210.1."
         },
         {
-          "event": "Helen says that the world looks and sounds doubled.",
+          "event": "Helen’s double vision and hearing",
           "decision": "accepted",
           "reason": "Motif codes considered: E723.1."
         },
         {
-          "event": "The clubroom seems by turns a ski lodge and a cave.",
+          "event": "The clubroom’s changing appearance",
           "decision": "open",
           "reason": "Motif codes considered: F377."
         },
         {
-          "event": "Joe Sunrise protests when the man calls his delegation apes.",
+          "event": "Joe Sunrise’s objection",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The human delegates call themselves the first age of mankind.",
+          "event": "The humans’ claim to precedence",
           "decision": "accepted",
           "reason": "Motif codes considered: A1715.2."
         },
         {
-          "event": "As the delegates insist, Anatole loses command of his tongue.",
+          "event": "Anatole’s failing speech",
           "decision": "accepted",
           "reason": "Motif codes considered: A1715.2."
         }
@@ -3828,62 +3828,62 @@
       "edition": "First published in Universe 4, edited by Terry Carr (Random House, March 1974).",
       "scenes": [
         {
-          "event": "A friendly rumble in the room above the garages troubles Barnaby.",
+          "event": "Rumbling above the garages",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "A Rocky McCrocky verse credits Loretta with a spirit knock.",
+          "event": "A rhyme about Loretta",
           "decision": "open",
           "reason": "Motif codes considered: D2000, F473.5(a)."
         },
         {
-          "event": "Barnaby introduces his sawdust daughter Loretta and the ghost Mary Mondo, a second personality of the late Violet Lonsdale.",
+          "event": "Barnaby introduces his companions",
           "decision": "accepted",
           "reason": "Motif codes considered: F990, D1610."
         },
         {
-          "event": "Barnaby says the Alexandrian libraries exploded, describes years omitted from history and proposes a number series that allows several incompatible pasts.",
+          "event": "Alexandria and the competing pasts",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000, D2011."
         },
         {
-          "event": "Barnaby credits the fabulist Atrox with preserving vanished Roman kingdoms and emperors.",
+          "event": "Atrox remembers the lost emperors",
           "decision": "accepted",
           "reason": "Motif codes considered: X942(b)."
         },
         {
-          "event": "Barnaby recounts a missing millennium.",
+          "event": "A millennium missing from history",
           "decision": "accepted",
           "reason": "Motif codes considered: D231, G303.16.19(b)."
         },
         {
-          "event": "Once the millennium ends, the Devil splits himself up.",
+          "event": "The Devil divides himself",
           "decision": "rejected",
           "reason": "Motif codes considered: G303.16.19(a)."
         },
         {
-          "event": "Barnaby describes the three children as kin and recalls a forgotten President John Braintree Adams.",
+          "event": "Children and a forgotten president",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         },
         {
-          "event": "Stone comics and an explosion at Migdal lead Barnaby to compare a library with a magazine of explosives.",
+          "event": "An explosion at Migdal",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "Barnaby lists the forms in which libraries can preserve history.",
+          "event": "Barnaby lists forms of libraries",
           "decision": "accepted",
           "reason": "Motif codes considered: F990, D1610, E363.3(a)."
         },
         {
-          "event": "The clubroom explodes.",
+          "event": "The clubroom blows up",
           "decision": "accepted",
           "reason": "Motif codes considered: E500, E535, E723.1."
         },
         {
-          "event": "In the longer Rocky McCrocky ending, Austro survives with an injured eye, speaks his first full sentence in English and draws his comic on salvaged stone blocks.",
+          "event": "Austro draws on salvaged stone",
           "decision": "accepted",
           "reason": "Motif codes considered: E723.1, D2000."
         }
@@ -3893,67 +3893,67 @@
       "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984).",
       "scenes": [
         {
-          "event": "A verse promises a method for finding aliens.",
+          "event": "A rhyme for finding aliens",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Sam admits that his new neighbors looked human and seemed nice.",
+          "event": "Sam’s new neighbors",
           "decision": "accepted",
           "reason": "Motif codes considered: F402.1.4."
         },
         {
-          "event": "A voice apparently belonging to a superior summons Madras.",
+          "event": "The summons to Madras",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The judge still counts six prisoners after Elmer says only five remain.",
+          "event": "The judge’s prisoner count",
           "decision": "accepted",
           "reason": "Motif codes considered: K1889(b), X1759*(ec)."
         },
         {
-          "event": "Madras returns looking different.",
+          "event": "Madras after the summons",
           "decision": "accepted",
           "reason": "Motif codes considered: X1788.1*."
         },
         {
-          "event": "Thelma describes her improved marriage and the moment Caleb’s explanation of his sexual difficulty made her realize he had been replaced.",
+          "event": "Thelma’s discovery about Caleb",
           "decision": "accepted",
           "reason": "Motif codes considered: F321.1.1.1, F322.1."
         },
         {
-          "event": "Elmer has painted his bare feet to look shod.",
+          "event": "The shoes painted on Elmer’s feet",
           "decision": "rejected",
           "reason": "Motif codes considered: X1788.1*."
         },
         {
-          "event": "An epigraph compares landscapes that look alike despite having different components.",
+          "event": "Two landscapes in the epigraph",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Buck describes dating Bridget and the weight-guesser who recognizes trouble before she sits down on his scales.",
+          "event": "Bridget at the weighing scales",
           "decision": "accepted",
           "reason": "Motif codes considered: H234, X1015*."
         },
         {
-          "event": "Bridget disputes the weight-guesser’s claim to have guessed within three pounds.",
+          "event": "Bridget’s challenge to the weight-guesser",
           "decision": "rejected",
           "reason": "Motif codes considered: N95.4.1*."
         },
         {
-          "event": "Anthony returns looking different.",
+          "event": "Anthony’s changed appearance",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Elmer describes successive occupants layered in a body and offers to take over Fulgence.",
+          "event": "Elmer’s offer to Fulgence",
           "decision": "accepted",
           "reason": "Motif codes considered: E728."
         },
         {
-          "event": "Thelma challenges the returned officials.",
+          "event": "Thelma and the returning officials",
           "decision": "accepted",
           "reason": "Motif codes considered: K1900."
         }
@@ -3963,82 +3963,82 @@
       "edition": "And Walk Now Gently Through the Fire and Other Science Fiction Stories, edited by Roger Elwood (Chilton Book Company, 1972).",
       "scenes": [
         {
-          "event": "The Putty Dwarf describes the Ichthyans as plague carriers who must be exterminated.",
+          "event": "The Putty Dwarf accuses the Ichthyans",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Judy directs whole droves around her and keeps hundreds of horned bulls for protection.",
+          "event": "Judy and her horned guard",
           "decision": "accepted",
           "reason": "Motif codes considered: B576."
         },
         {
-          "event": "A white-eyed cow approaches Gregory.",
+          "event": "The white-eyed cow approaches Gregory",
           "decision": "accepted",
           "reason": "Motif codes considered: G303.3.3.1.4."
         },
         {
-          "event": "Azazel challenges Gregory to turn stones to bread, throw himself down and take the world.",
+          "event": "Azazel’s three challenges",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The Coprophilous Monkey boasts that the human race has been unmade.",
+          "event": "The Monkey’s boast about humanity",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Gregory prepares fine unleavened bread and a larger leavened loaf.",
+          "event": "Two kinds of bread",
           "decision": "accepted",
           "reason": "Motif codes considered: D1031.1.1."
         },
         {
-          "event": "A young bull settles before Gregory and supplies the feast.",
+          "event": "A young bull for the feast",
           "decision": "rejected",
           "reason": "Motif codes considered: B251.1.2.3."
         },
         {
-          "event": "Judy writes that the sabbatical is near and she knows she will not be alive for its day.",
+          "event": "Judy foresees the sabbatical",
           "decision": "accepted",
           "reason": "Motif codes considered: M341."
         },
         {
-          "event": "The family leaves fires burning and moves a short distance.",
+          "event": "Fires at the abandoned camp",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Gregory recalls that a visitor once requested a letter and sacrament from his father.",
+          "event": "The visitor’s request for a sacrament",
           "decision": "accepted",
           "reason": "Motif codes considered: D1751, E1."
         },
         {
-          "event": "While Gregory rides his watch, a deep sleep comes over boy and horse.",
+          "event": "Gregory sleeps in the saddle",
           "decision": "accepted",
           "reason": "Motif codes considered: D1960."
         },
         {
-          "event": "The bulls open a path for Levi.",
+          "event": "The bulls admit Levi",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "After burying the two women, Levi and Gregory walk toward the Dakotas more quickly than they could ride.",
+          "event": "On foot to the Dakotas",
           "decision": "accepted",
           "reason": "Motif codes considered: D2122."
         },
         {
-          "event": "Gregory knows Jim Alpha before being introduced.",
+          "event": "Gregory recognizes Jim Alpha",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "The Twelve assemble with the Seventy-Two, the hundreds and the Other Sheep.",
+          "event": "The Twelve and the Other Sheep",
           "decision": "accepted",
           "reason": "Motif codes considered: X1282(e), B251."
         },
         {
-          "event": "The white night turns to white dawn.",
+          "event": "Dawn after the white night",
           "decision": "rejected",
           "reason": ""
         }
@@ -4048,62 +4048,62 @@
       "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983).",
       "scenes": [
         {
-          "event": "The epigraph asks why the hearers did not dance or wail.",
+          "event": "The epigraph asks about mourning",
           "decision": "accepted",
           "reason": "Motif codes considered: J1818."
         },
         {
-          "event": "Giro remembers a milder outbreak in his grandfather’s day, denounces the present outbreak and begins to weep himself.",
+          "event": "Giro begins to weep",
           "decision": "open",
           "reason": "Motif codes considered: M201.1."
         },
         {
-          "event": "Giro fears the movement has gone too far to reverse.",
+          "event": "Giro doubts the movement can stop",
           "decision": "accepted",
           "reason": "Motif codes considered: J2259*(p)."
         },
         {
-          "event": "The first report denies that there is a disease and calls dissenters abnormal.",
+          "event": "The first report disputes the diagnosis",
           "decision": "rejected",
           "reason": "Motif codes considered: K445."
         },
         {
-          "event": "The third writer recalls using his horn to pick one person out of a crowd and win that listener for his band.",
+          "event": "A horn singles out one listener",
           "decision": "accepted",
           "reason": "Motif codes considered: D1427.1, K551.9."
         },
         {
-          "event": "The fourth writer tells how Eratosthenes made fourteen mechanical people who celebrated their humanity and how he later destroyed them.",
+          "event": "The mechanical people of Eratosthenes",
           "decision": "accepted",
           "reason": "Motif codes considered: F990."
         },
         {
-          "event": "The office girls give Basil a little cake with a burning candle in it.",
+          "event": "Basil’s cake and candle",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The fifth writer claims the dances of Hamelin and earlier dancing manias as precedents for contemporary ecstasy.",
+          "event": "The precedent of Hamelin",
           "decision": "rejected",
           "reason": "Motif codes considered: E431.16.2."
         },
         {
-          "event": "The sixth writer likens the trouble to failure of the governor that keeps an engine from running too fast.",
+          "event": "The runaway engine comparison",
           "decision": "accepted",
           "reason": "Motif codes considered: H561.2."
         },
         {
-          "event": "Basil learns that Sixteen is a garbage collector habitually sent out with engineers.",
+          "event": "Basil learns Sixteen’s occupation",
           "decision": "accepted",
           "reason": "Motif codes considered: H561.2."
         },
         {
-          "event": "One expert tells Basil that his colleagues routinely restore dead men to life two afternoons a week.",
+          "event": "The experts’ resurrection schedule",
           "decision": "accepted",
           "reason": "Motif codes considered: E1."
         },
         {
-          "event": "Brain’s only workable proposal is to start again with a pair of lemur-like animals.",
+          "event": "Brain’s lemur-like pair",
           "decision": "open",
           "reason": ""
         }
@@ -4113,92 +4113,92 @@
       "edition": "First published in New Dimensions IV, edited by Robert Silverberg (Signet/New American Library, October 1974).",
       "scenes": [
         {
-          "event": "Mrs. Bagby says Austro’s gaze spoils her garden; Barnaby and Laff find it conspicuously vigorous.",
+          "event": "The Bagby garden",
           "decision": "open",
           "reason": "Motif codes considered: D2157."
         },
         {
-          "event": "Chiara requests hospitality for Austro’s delegates.",
+          "event": "Chiara’s request for hospitality",
           "decision": "accepted",
           "reason": "Motif codes considered: B870."
         },
         {
-          "event": "The brook runs in nearly as sewage and runs out clear.",
+          "event": "The waters of the brook",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Mary asks who among three passing men knew a woman.",
+          "event": "Mary’s question about three men",
           "decision": "accepted",
           "reason": "Motif codes considered: E421.1, J2259*(p)."
         },
         {
-          "event": "The Men Who Knew Everything are asked to sit as the Upper House.",
+          "event": "Candidates for the Upper House",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Barnaby buys hay, pet food and fish food.",
+          "event": "Barnaby’s animal feed",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Mrs. Bagby recognizes a cartoon witch as herself.",
+          "event": "Bagby’s cartoon likeness",
           "decision": "accepted",
           "reason": "Motif codes considered: G242.1."
         },
         {
-          "event": "Austro draws the buffalo’s oratory and the clash of views between a wildcat and a rabbit.",
+          "event": "The animals in Austro’s drawings",
           "decision": "accepted",
           "reason": "Motif codes considered: B200."
         },
         {
-          "event": "Harry recalls a game that brings animals out of the shapes of rocks and shrubs.",
+          "event": "Harry’s game of animal shapes",
           "decision": "accepted",
           "reason": "Motif codes considered: D2031.23*, X1788.2*."
         },
         {
-          "event": "While Barnaby puzzles over his purchases, Loretta winks and sheds sawdust.",
+          "event": "Loretta’s wink and sawdust",
           "decision": "accepted",
           "reason": "Motif codes considered: F990, F480."
         },
         {
-          "event": "In Chiara’s retelling of Chesterton, a boy’s effort to uproot a small desert plant brings distant landscapes down and upsets the whole earth.",
+          "event": "Chiara’s story of the desert plant",
           "decision": "accepted",
           "reason": "Motif codes considered: D1654.1(a)."
         },
         {
-          "event": "Barnaby says a beaver has discussed restoring the stream and the spirits of its features.",
+          "event": "The beaver’s plans for the stream",
           "decision": "accepted",
           "reason": "Motif codes considered: B211."
         },
         {
-          "event": "Mary adds something to one drink after another.",
+          "event": "Mary’s additions to the drinks",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000, D1960."
         },
         {
-          "event": "Austro uses the door when he enters the study.",
+          "event": "Austro at the study door",
           "decision": "accepted",
           "reason": "Motif codes considered: E572."
         },
         {
-          "event": "The men voice ideas the apparently unheard Seedman has just explained.",
+          "event": "The Seedman’s ideas among the men",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Austro takes down the animals’ verdict.",
+          "event": "The animals’ verdict",
           "decision": "accepted",
           "reason": "Motif codes considered: B200, E572."
         },
         {
-          "event": "Austro draws the Shaper’s enormous hand.",
+          "event": "The Shaper’s hand",
           "decision": "accepted",
           "reason": "Motif codes considered: X1788.3*, H234."
         },
         {
-          "event": "Austro tells Laff the animals are already forgetting because they drank from the brook.",
+          "event": "Austro’s explanation of the brook",
           "decision": "accepted",
           "reason": "Motif codes considered: D2000."
         }
@@ -4208,67 +4208,67 @@
       "edition": "First published in Episodes of the Argo (United Mythologies Press, 1990). The editor identifies this passage as the intended ending of The Devil Is Dead. It reached Avon too late for inclusion in the novel.",
       "scenes": [
         {
-          "event": "X, a former vaudeville escape artist, gets free.",
+          "event": "The vaudevillian’s escape",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Doll’s gait gives away a kinship she does not suspect.",
+          "event": "Doll’s family resemblance",
           "decision": "accepted",
           "reason": "Motif codes considered: H50."
         },
         {
-          "event": "Doll and Finnegan swim the surf.",
+          "event": "Doll and Finnegan in the surf",
           "decision": "open",
           "reason": "Motif codes considered: X964."
         },
         {
-          "event": "The pianist reads the dancers’ minds and shapes the music to them.",
+          "event": "The pianist and the dancers’ thoughts",
           "decision": "accepted",
           "reason": "Motif codes considered: D1785."
         },
         {
-          "event": "Dotty predicts both the killing that night and a longer pursuit.",
+          "event": "Dotty’s prediction",
           "decision": "accepted",
           "reason": "Motif codes considered: D1812."
         },
         {
-          "event": "A boy brings a summons to a street corner.",
+          "event": "The boy’s summons",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Lagrume keeps company with Finnegan and saves his life.",
+          "event": "Lagrume’s rescue of Finnegan",
           "decision": "accepted",
           "reason": "Motif codes considered: F990."
         },
         {
-          "event": "A star seems to go out as Finnegan swims toward it.",
+          "event": "Finnegan’s swim toward a star",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Finnegan asks Saxon for a quip and Saxon answers.",
+          "event": "Saxon’s quip",
           "decision": "accepted",
           "reason": "Motif codes considered: K551."
         },
         {
-          "event": "Saxon goes limp and then renews the struggle.",
+          "event": "Saxon’s return to the struggle",
           "decision": "accepted",
           "reason": "Motif codes considered: K1860."
         },
         {
-          "event": "Finnegan kills Saxon and the narrator insists that Saxon will stay dead.",
+          "event": "Saxon’s death",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Splashing steps first enter Dotty’s music and follow Finnegan after Saxon dies.",
+          "event": "The splashing footsteps",
           "decision": "accepted",
           "reason": "Motif codes considered: E402.1.2, D2125.1, E231.5(cb)."
         },
         {
-          "event": "Finnegan expects the stalker to go on receiving instructions from Saxon.",
+          "event": "Finnegan’s expectation of further pursuit",
           "decision": "open",
           "reason": ""
         }
@@ -4278,47 +4278,47 @@
       "edition": "First published in Beyond Time, edited by Sandra Ley (Pocket Books, October 1976).",
       "scenes": [
         {
-          "event": "The opening imagines the other face of a Spanish dollar.",
+          "event": "The Spanish dollar’s other face",
           "decision": "accepted",
           "reason": "Motif codes considered: N100."
         },
         {
-          "event": "A joke book from Watauga catches a United-Statser in his own objection to a joke about lowlanders.",
+          "event": "The Watauga joke rebounds",
           "decision": "accepted",
           "reason": "Motif codes considered: X640*."
         },
         {
-          "event": "In Boston a speaker lists Appalachian foods and manufactures, calls the country a Big Rock Candy Mountain, and admits that some of the recipient nation’s aid has financed weapons for an invasion.",
+          "event": "Boston’s account of Appalachian aid",
           "decision": "accepted",
           "reason": "Motif codes considered: W181."
         },
         {
-          "event": "The Child’s History of Appalachia credits twelve frontiersmen with pushing Governor Sevier to defend Franklin.",
+          "event": "Twelve frontiersmen urge Franklin’s defense",
           "decision": "accepted",
           "reason": "Motif codes considered: N100."
         },
         {
-          "event": "A free relief train reaches Pittsburgh.",
+          "event": "The relief train reaches Pittsburgh",
           "decision": "accepted",
           "reason": "Motif codes considered: W154."
         },
         {
-          "event": "A Port Chicago speaker presents the bloody nose as a national outrage.",
+          "event": "Port Chicago’s bloody nose",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "At Red River Narrow State a speaker describes the neighbors’ olives, citrus, honey and abundant potatoes, the manipulation of apple trees for a Christmas harvest, and nine cuttings from one clover field in a year.",
+          "event": "A Christmas apple harvest",
           "decision": "accepted",
           "reason": "Motif codes considered: F971.5.2, X1452*(b), X1532(d)."
         },
         {
-          "event": "The Red River speaker blames Appalachian good fortune on the Devil, objects to the size of the relief shares, and boasts about withholding part of the aid to buy weapons.",
+          "event": "Relief money buys weapons",
           "decision": "accepted",
           "reason": "Motif codes considered: W154.32*."
         },
         {
-          "event": "The Union invaders are footsore, hungry and lost before they reach their own border.",
+          "event": "An invasion lost at home",
           "decision": "open",
           "reason": ""
         }
@@ -4328,97 +4328,97 @@
       "edition": "First published in A Spadeful of Spacetime, edited by Fred Saberhagen (Ace Books, February 1981).",
       "scenes": [
         {
-          "event": "Five researchers accept an invitation to Moonwick.",
+          "event": "The invitation to Moonwick",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The visitors compare apparently stopped watches.",
+          "event": "The visitors’ watches",
           "decision": "accepted",
           "reason": "Motif codes considered: F377."
         },
         {
-          "event": "The company debates how far a traveler can go.",
+          "event": "The limits of time travel",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Luna describes an unborn child’s spirit leaving the womb, traveling into the past and returning to the child’s body.",
+          "event": "The unborn traveler’s journey",
           "decision": "accepted",
           "reason": "Motif codes considered: E721."
         },
         {
-          "event": "Some children later recognize strangers and claim to have been their dead child.",
+          "event": "Children with borrowed memories",
           "decision": "rejected",
           "reason": "Motif codes considered: E600."
         },
         {
-          "event": "Jacques Claxon returns with Jemima and finds rubble where he saw a mansion.",
+          "event": "Rubble at the mansion site",
           "decision": "open",
           "reason": "Motif codes considered: V229.21."
         },
         {
-          "event": "After tennis and a nap in the prolonged noon, Rowena tells the others all nine ghosts she has seen wore clothes.",
+          "event": "The clothes on Rowena’s ghosts",
           "decision": "accepted",
           "reason": "Motif codes considered: E422.4."
         },
         {
-          "event": "Rowena recalls witches who stripped off their clothes and greased their bodies to slip through a narrow place into another time.",
+          "event": "The witches’ grease",
           "decision": "accepted",
           "reason": "Motif codes considered: G224.2."
         },
         {
-          "event": "Three guests search the house, cellar and grounds for a machine of the right size.",
+          "event": "The hunt for the machine",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Ethan presents his theory of controlling experienced time.",
+          "event": "Ethan’s theory of time",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Eustace brings Ermadine to the ruins.",
+          "event": "Eustace and Ermadine at the ruins",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Henry has shaved repeatedly in the extended noon.",
+          "event": "Henry’s repeated shaves",
           "decision": "accepted",
           "reason": "Motif codes considered: D1812.0.1."
         },
         {
-          "event": "Henry describes a body he built that never lived.",
+          "event": "Henry’s lifeless creation",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Luna recalls sensing five shadows and voices.",
+          "event": "Luna’s five shadows",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Annabella explains what she means by accumulated dreams, bakes a cake for Luna’s death day and shares the party with him.",
+          "event": "Annabella’s cake for Luna",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Ethan asks whether Luna’s clock will stop at his death.",
+          "event": "The last tick of Luna’s clock",
           "decision": "accepted",
           "reason": "Motif codes considered: E766.1."
         },
         {
-          "event": "Abel recalls a witch’s rite involving a cat and a burning hoop.",
+          "event": "The cat and the burning hoop",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Luna reveals that all five are already in the past.",
+          "event": "The date of the visit",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Rowena produces her aura amplifier.",
+          "event": "Rowena’s aura amplifier",
           "decision": "accepted",
           "reason": "Motif codes considered: F218*."
         }
@@ -4428,67 +4428,67 @@
       "edition": "First published in Showcase, edited by Roger Elwood (Harper & Row, 1973).",
       "scenes": [
         {
-          "event": "In the first false start a boy asks his uncle to date grass, a hill, breakfast cereals, a cloud, saxophones and mice.",
+          "event": "Questions for a boy’s uncle",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "In the second false start a cosmologist lists the shortcomings of clocks for dating the earth.",
+          "event": "A cosmologist weighs the clocks",
           "decision": "rejected",
           "reason": "Motif codes considered: J2470."
         },
         {
-          "event": "At the start the narrator finally accepts, Barnaby is late to his own meeting.",
+          "event": "Barnaby’s late arrival",
           "decision": "accepted",
           "reason": "Motif codes considered: E766.1."
         },
         {
-          "event": "Barnaby declines to exhibit the speaker behind the partition.",
+          "event": "The voice Barnaby keeps hidden",
           "decision": "accepted",
           "reason": "Motif codes considered: X1022(ad), M341.1."
         },
         {
-          "event": "The narrator describes the movable walls, the forbidden sofa and the doll Barnaby calls Loretta.",
+          "event": "Loretta and the forbidden sofa",
           "decision": "accepted",
           "reason": "Motif codes considered: E532(c)."
         },
         {
-          "event": "Behind the partition Barnaby praises the hidden learner, who cries out in recognizably different tones.",
+          "event": "Lessons behind the partition",
           "decision": "accepted",
           "reason": "Motif codes considered: E545.17."
         },
         {
-          "event": "Barnaby describes a network of machines, dates and calculations.",
+          "event": "Barnaby’s network of machines",
           "decision": "accepted",
           "reason": "Motif codes considered: D1610."
         },
         {
-          "event": "Barnaby schedules his public test while Willy McGilly is out of town.",
+          "event": "A test during Willy’s absence",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The typewriter gives Barnaby’s own age down to seconds.",
+          "event": "Barnaby’s age to the second",
           "decision": "accepted",
           "reason": "Motif codes considered: K1971.8."
         },
         {
-          "event": "The machine’s estimates for a stone are close enough to satisfy Eimer.",
+          "event": "Eimer accepts the stone’s date",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "A dinosaur bone and a Hemicyon bone receive dates much younger than the visitors expect.",
+          "event": "Unexpected ages for two fossils",
           "decision": "accepted",
           "reason": "Motif codes considered: K1971.8."
         },
         {
-          "event": "Austro emerges in a bartender’s jacket and writes down the drinks orders.",
+          "event": "Austro takes the drinks orders",
           "decision": "accepted",
           "reason": "Motif codes considered: E556.1, D1610."
         },
         {
-          "event": "The narrator calls the living Australopithecus a boy and wonders what he will become.",
+          "event": "Austro’s unwritten future",
           "decision": "accepted",
           "reason": "Motif codes considered: X1022(aj)."
         }
@@ -4498,52 +4498,52 @@
       "edition": "First published in Shock: The Magazine of Terrifying Tales 1, no. 3 (September 1960).",
       "scenes": [
         {
-          "event": "Stephen treats luck, professional skill and his marriage to Vivian as triumphs of logic.",
+          "event": "Stephen’s faith in logic",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A sweep of headlights and the crunch of tires tell Stephen that Vivian has turned into the drive.",
+          "event": "Headlights in the drive",
           "decision": "accepted",
           "reason": "Motif codes considered: E581.8*."
         },
         {
-          "event": "The bird responds to Vivian’s arrival by whistling the song she taught it.",
+          "event": "The bird’s song for Vivian",
           "decision": "accepted",
           "reason": "Motif codes considered: B733."
         },
         {
-          "event": "The police telephone to ask Stephen to come in about his wife just as he believes he hears her.",
+          "event": "The call from the police",
           "decision": "accepted",
           "reason": "Motif codes considered: E574, D1827.1.4(h)."
         },
         {
-          "event": "Stephen checks his house and his doorstep.",
+          "event": "Stephen’s search of the house",
           "decision": "accepted",
           "reason": "Motif codes considered: E421.2.1."
         },
         {
-          "event": "Stephen acknowledges Vivian’s identity, takes little interest in the funeral or the search for her murderer, and tries to explain why anyone might want to mar something perfect.",
+          "event": "Stephen’s theory of spoiled perfection",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The doctor advises Stephen to rehearse a possible account involving sleep, a gusty night, reflected light and the bird’s response to his anticipation.",
+          "event": "The doctor’s suggested explanation",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "On a still night Stephen hears the same car and the bird’s full welcome again.",
+          "event": "The second arrival in the drive",
           "decision": "accepted",
           "reason": "Motif codes considered: E581.8*, B733."
         },
         {
-          "event": "Vivian’s key is audible although Stephen knows where it is locked away.",
+          "event": "The sound of Vivian’s key",
           "decision": "accepted",
           "reason": "Motif codes considered: E338(e), E402.1.1.4."
         },
         {
-          "event": "Stephen barricades his door, insists Vivian is dead, and orders her back.",
+          "event": "Stephen behind the barricaded door",
           "decision": "accepted",
           "reason": "Motif codes considered: E572, E322."
         }
@@ -4553,47 +4553,47 @@
       "edition": "First published as “Been a Long, Long Time” in Fantastic, December 1970 (vol. 20, no. 2).",
       "scenes": [
         {
-          "event": "Boshel stands between Michael’s host and Helel’s and lets both go without him.",
+          "event": "Boshel lets both armies pass",
           "decision": "accepted",
           "reason": "Motif codes considered: F251.11."
         },
         {
-          "event": "Michael devises a punishment after finding the monkey-and-typewriter proposition in a book.",
+          "event": "Michael chooses a punishment",
           "decision": "accepted",
           "reason": "Motif codes considered: Q580, Q500."
         },
         {
-          "event": "Michael teaches the monkeys to speak and comes to an agreement with them.",
+          "event": "Michael bargains with the monkeys",
           "decision": "accepted",
           "reason": "Motif codes considered: B211."
         },
         {
-          "event": "A bird sharpens its beak on a stone clock once each millennium.",
+          "event": "A bird sharpens its beak",
           "decision": "accepted",
           "reason": "Motif codes considered: X1022(a)."
         },
         {
-          "event": "Michael offers to chain Boshel to the stone and send a larger bird to feed on his liver.",
+          "event": "A second punishment offered",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The monkeys produce isolated words, then phrases and a sentence.",
+          "event": "The monkeys form a sentence",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Pete reproduces The Tempest and writes a better version.",
+          "event": "Pete revises The Tempest",
           "decision": "accepted",
           "reason": "Motif codes considered: B200."
         },
         {
-          "event": "Two angels approve a nearly perfect text.",
+          "event": "Two angels approve the text",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Boshel weeps.",
+          "event": "Boshel in tears",
           "decision": "accepted",
           "reason": "Motif codes considered: Z11."
         }
@@ -4603,42 +4603,42 @@
       "edition": "First published in Rooms of Paradise, edited by Lee Harding (Quartet Books Australia, 1978).",
       "scenes": [
         {
-          "event": "Angela asks Potter for money for a gold pick that will spare her pinion bones.",
+          "event": "Angela’s request for a gold pick",
           "decision": "accepted",
           "reason": "Motif codes considered: X1741, D2135.0.2."
         },
         {
-          "event": "At Ace’s tavern the adults debate the origins of bat wings, young people’s bodily changes and the prospect of clipping.",
+          "event": "The adults’ debate at Ace’s",
           "decision": "accepted",
           "reason": "Motif codes considered: D447, T551."
         },
         {
-          "event": "Angela flies away in tears when her father jokes about her pallor.",
+          "event": "Angela’s flight in tears",
           "decision": "open",
           "reason": "Motif codes considered: F262.1, E402.4."
         },
         {
-          "event": "The young people work together to overcome their inability to grasp.",
+          "event": "The young people’s work together",
           "decision": "accepted",
           "reason": "Motif codes considered: D447, D1531."
         },
         {
-          "event": "Hexbird describes the affliction and the risks of clipping.",
+          "event": "Hexbird on the risks of clipping",
           "decision": "open",
           "reason": "Motif codes considered: D2062."
         },
         {
-          "event": "Angela asks for cloud-grown moss and three wax-bug candles in case she dies.",
+          "event": "Angela’s request for moss and candles",
           "decision": "accepted",
           "reason": "Motif codes considered: M300."
         },
         {
-          "event": "Ace imagines two future populations, one fully birdlike and one content to stay as it is.",
+          "event": "Ace’s two possible futures",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The companions lay Angela, bleeding but smiling, on the moss bed.",
+          "event": "Angela on the moss bed",
           "decision": "accepted",
           "reason": "Motif codes considered: M300."
         }
@@ -4648,47 +4648,47 @@
       "edition": "Whispers, no. 9 (December 1976), edited by Stuart David Schiff.",
       "scenes": [
         {
-          "event": "The narrator opens with a saying about what makes a house a home.",
+          "event": "What makes a house a home",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Three grave markers are said to carry the siblings’ names and future death dates.",
+          "event": "Dates on the three gravestones",
           "decision": "accepted",
           "reason": "Motif codes considered: M341.1."
         },
         {
-          "event": "The household grows vegetables and keeps goats.",
+          "event": "The household’s goats and vegetables",
           "decision": "accepted",
           "reason": "Motif codes considered: K2100."
         },
         {
-          "event": "The two members of the Lost Creek Bobcats have injured a sheep, fouled a well and wrecked other people’s property.",
+          "event": "The Lost Creek Bobcats’ damage",
           "decision": "rejected",
           "reason": "Motif codes considered: Q285.1."
         },
         {
-          "event": "Jimmy walks alone to Berryhill.",
+          "event": "Jimmy sets out for Berryhill",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Something gray that Jimmy first takes for a bush gives way under him.",
+          "event": "The gray shape gives way",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Jimmy pushes open the unlatched door.",
+          "event": "Jimmy opens the door",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Sophronia sets the table.",
+          "event": "Sophronia lays the table",
           "decision": "rejected",
           "reason": "Motif codes considered: G10."
         },
         {
-          "event": "As the men pray, Jimmy takes his hatchet and strikes them.",
+          "event": "Jimmy interrupts the prayers",
           "decision": "accepted",
           "reason": "Motif codes considered: E728."
         }
@@ -4698,67 +4698,67 @@
       "edition": "First published in Four Stories, Drumm Booklet no. 7 (Chris Drumm, 1983).",
       "scenes": [
         {
-          "event": "Passages attributed to Harry Fire-Island introduce a ghost elk whose whistle chills the land, precedes human deaths and signals the migration of birds.",
+          "event": "The elk’s whistle and the migration",
           "decision": "accepted",
           "reason": "Motif codes considered: E574(i), E721."
         },
         {
-          "event": "Fire-Island lists the Bird-Master’s sky figures, his gift with bird languages and his fishing from a cloud.",
+          "event": "Fire-Island catalogues the boy’s gifts",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "A shout and a huge shadow frighten Epikt.",
+          "event": "A shadow frightens Epikt",
           "decision": "accepted",
           "reason": "Motif codes considered: D1782.1."
         },
         {
-          "event": "Epikt recalls his friends’ objections.",
+          "event": "Epikt remembers his friends’ doubts",
           "decision": "accepted",
           "reason": "Motif codes considered: D1782.1, D1717."
         },
         {
-          "event": "Epikt recalls fishing on a cloud with the boy.",
+          "event": "Fishing from a cloud",
           "decision": "accepted",
           "reason": "Motif codes considered: X1651.3.1*, D1717."
         },
         {
-          "event": "The boy names a Whistling Tapir as the elk’s Brazilian counterpart.",
+          "event": "A Brazilian cousin of the elk",
           "decision": "accepted",
           "reason": "Motif codes considered: B576, A1415.2.1."
         },
         {
-          "event": "Epikt sees the elk and hears its initial blare.",
+          "event": "Epikt hears the elk",
           "decision": "accepted",
           "reason": "Motif codes considered: E574(i)."
         },
         {
-          "event": "Valery interviews the boy between appearances of the giant and the ghostly leader.",
+          "event": "Valery interviews the boy",
           "decision": "accepted",
           "reason": "Motif codes considered: E728."
         },
         {
-          "event": "Valery can see through the boy.",
+          "event": "Valery sees through the boy",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The supposed smell of sacrifice leads Diogenes to the barbecue.",
+          "event": "Diogenes follows the smell",
           "decision": "accepted",
           "reason": "Motif codes considered: G275.14(a)."
         },
         {
-          "event": "Diogenes revises his count of living men and scarecrows until he identifies six noosed initiates and the Bird-Master in the seventh place.",
+          "event": "Counting figures in the nooses",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Shrikes attack the Mummers’ eyes and blind about a dozen before the rest put on goggles.",
+          "event": "Shrikes attack the Mummers",
           "decision": "accepted",
           "reason": "Motif codes considered: G275.14(a), B211, K621."
         },
         {
-          "event": "Epikt reports that Anthony seems to have won the fight.",
+          "event": "Epikt gives Anthony the victory",
           "decision": "open",
           "reason": ""
         }
@@ -4768,82 +4768,82 @@
       "edition": "If 20, no. 12 (July–August 1971).",
       "scenes": [
         {
-          "event": "Arpad offers his life for a successful search.",
+          "event": "Arpad’s wager with his life",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "A recorded informant describes riding out a flood on the riverbed with mud in the face and a rock on the chest.",
+          "event": "Shelter on the flooded riverbed",
           "decision": "accepted",
           "reason": "Motif codes considered: X1654.4*(b), X1737."
         },
         {
-          "event": "The informant tells how mothers lick newborns into shape.",
+          "event": "Mothers shape their newborns",
           "decision": "open",
           "reason": "Motif codes considered: T550.4."
         },
         {
-          "event": "The recorded speaker claims kinship with the people and credits the local elixir for their ability to live as long as they choose.",
+          "event": "The informant’s elixir of longevity",
           "decision": "accepted",
           "reason": "Motif codes considered: D1242, D1338.1."
         },
         {
-          "event": "Residents of Boomer dispute the existence of Boomer Flats.",
+          "event": "Boomer doubts its namesake",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "A pool player sheds pieces of himself.",
+          "event": "The pool player comes apart",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Arpad’s green snake drinks all the liquor in his cup, expires and evaporates.",
+          "event": "A snake empties Arpad’s cup",
           "decision": "accepted",
           "reason": "Motif codes considered: E721, E730."
         },
         {
-          "event": "Arpad refuses the fish eggs mixed with mud and breaks his spoon.",
+          "event": "Fish eggs and a broken spoon",
           "decision": "accepted",
           "reason": "Motif codes considered: B200."
         },
         {
-          "event": "Crayola gives Arpad the very name the tape had supplied.",
+          "event": "Crayola confirms the recorded name",
           "decision": "accepted",
           "reason": "Motif codes considered: J2022."
         },
         {
-          "event": "A clam digger identifies the tall openings in the riverbank as the Giants’ caves.",
+          "event": "The caves in the riverbank",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The Comet names the horse and the buggy he drives beyond the planets.",
+          "event": "The Comet’s celestial buggy",
           "decision": "accepted",
           "reason": "Motif codes considered: D2135."
         },
         {
-          "event": "Crayola warns the visitors about lightning and has them touch clay as flashes come through the cracks in the hotel.",
+          "event": "Clay against the lightning",
           "decision": "accepted",
           "reason": "Motif codes considered: D1380."
         },
         {
-          "event": "The nine-foot Giants enter through the storm.",
+          "event": "Giants arrive with the storm",
           "decision": "accepted",
           "reason": "Motif codes considered: F531.2."
         },
         {
-          "event": "The Comet remembers Magi still on their journey nearly two thousand years after hearing the news.",
+          "event": "The Magi still traveling",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "The Comet claims human kinship and intends to drive above the flood.",
+          "event": "The Comet’s route above the flood",
           "decision": "accepted",
           "reason": "Motif codes considered: X1654.4*(b), X1737, F531.5.1."
         },
         {
-          "event": "Willy and Velikof emerge and plan to return.",
+          "event": "Willy and Velikof plan another visit",
           "decision": "rejected",
           "reason": "Motif codes considered: D1273.1.1."
         }
@@ -4853,77 +4853,77 @@
       "edition": "First published in Universe 7, edited by Terry Carr (Doubleday, 1977).",
       "scenes": [
         {
-          "event": "A Tibetan grammar becomes a bestseller in adult bookstores.",
+          "event": "The bestselling Tibetan grammar",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Austro fears losing his idea.",
+          "event": "Austro fears losing an idea",
           "decision": "accepted",
           "reason": "Motif codes considered: X1014*."
         },
         {
-          "event": "Austro and Roy both suggest tracing the craze to its source.",
+          "event": "Austro and Roy trace the craze",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Publishers anticipate enormous orders for scholarly books.",
+          "event": "The publishers forecast a windfall",
           "decision": "accepted",
           "reason": "Motif codes considered: D1810."
         },
         {
-          "event": "Gippo traces the influence to Barnaby’s laboratory and points out that the southern cities are missing from Barnaby’s chart.",
+          "event": "The missing southern cities",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "The hot-brain boom overtakes the north.",
+          "event": "The craze spreads north",
           "decision": "accepted",
           "reason": "Motif codes considered: X1765*, X1521(c)."
         },
         {
-          "event": "Austro names two African centers for recalling the seasons and credits his own people with setting up the equator.",
+          "event": "Austro accounts for the equator",
           "decision": "accepted",
           "reason": "Motif codes considered: X957*(a)."
         },
         {
-          "event": "Austro interrupts his explanation to report a broken pool cue in Kansas and give the number of the pool hall.",
+          "event": "The broken cue in Kansas",
           "decision": "accepted",
           "reason": "Motif codes considered: D1813."
         },
         {
-          "event": "Austro describes reviving the old seasonal signals.",
+          "event": "The old seasonal signals",
           "decision": "open",
           "reason": ""
         },
         {
-          "event": "Austro says a group in the Gunas once shot stars out during hot-brain season, producing the simultaneous novas.",
+          "event": "Austro explains the simultaneous novas",
           "decision": "accepted",
           "reason": "Motif codes considered: X956*."
         },
         {
-          "event": "Roy describes transmitting reminders of the seasons.",
+          "event": "Roy sends seasonal reminders",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "On the night of the full moon, Gippo and Austro urge Barnaby to sell.",
+          "event": "Advice under the full moon",
           "decision": "rejected",
           "reason": ""
         },
         {
-          "event": "Austro carves verse, Gippo paints the sun, Drakos plays a surgical saw, Cris declaims and Harry sculpts.",
+          "event": "The friends take up the arts",
           "decision": "accepted",
           "reason": "Motif codes considered: X1788.3*."
         },
         {
-          "event": "Mary Mondo’s voice joins the morning’s music in cantatas.",
+          "event": "Mary Mondo joins the cantatas",
           "decision": "accepted",
           "reason": "Motif codes considered: E402.1.1.4."
         },
         {
-          "event": "Austro will not tell Barnaby whom to invest in.",
+          "event": "Barnaby asks where to invest",
           "decision": "open",
           "reason": ""
         }
@@ -4966,6 +4966,591 @@
           "event": "Scene 7",
           "decision": "accepted",
           "reason": "Motif codes considered: X1010."
+        }
+      ]
+    },
+    "bright-coins-in-never-ending-stream": {
+      "edition": "First published in Orbit 20, edited by Damon Knight (Harper & Row, March 1978).",
+      "scenes": [
+        {
+          "event": "The checkout line",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The gold bargain",
+          "decision": "accepted",
+          "reason": "Motif codes considered: M211.11*(c)."
+        },
+        {
+          "event": "The silver-dollar years",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The replenishing pocketbook",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1652.5."
+        },
+        {
+          "event": "The terms of the bargain",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The salvage dealer’s offer",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Matthew’s refusal",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The robin’s offer",
+          "decision": "accepted",
+          "reason": "Motif codes considered: B211, B300."
+        }
+      ]
+    },
+    "bright-flightways": {
+      "edition": "First published in Chrysalis 3, edited by Roy Torgeson (Zebra Books, December 1978).",
+      "scenes": [
+        {
+          "event": "The autumn gathering",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Rabbi Kaltbrot’s blessing",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The journey to Winter Detroit",
+          "decision": "open",
+          "reason": "Motif codes considered: A1414."
+        },
+        {
+          "event": "The midwinter weddings",
+          "decision": "accepted",
+          "reason": "Motif codes considered: C897."
+        },
+        {
+          "event": "Leo’s wish to be remembered",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Leo’s imagined worlds",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The flowering palmetto",
+          "decision": "rejected",
+          "reason": "Motif codes considered: F971.5.2.1."
+        },
+        {
+          "event": "The fire in the thicket",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1286.4*(f)."
+        },
+        {
+          "event": "Very’s bracelet",
+          "decision": "accepted",
+          "reason": "Motif codes considered: G10, G60, G84."
+        }
+      ]
+    },
+    "bubbles-when-they-burst": {
+      "edition": "Galaxy 32, no. 3 (November–December 1971).",
+      "scenes": [
+        {
+          "event": "Corn’s case file",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1785."
+        },
+        {
+          "event": "Pung’s call from Mars",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1827.1.4(b)."
+        },
+        {
+          "event": "The second experiment",
+          "decision": "rejected",
+          "reason": "Motif codes considered: M341."
+        },
+        {
+          "event": "Valery’s notes",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E545.3."
+        },
+        {
+          "event": "Valery’s testimony",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K2100."
+        },
+        {
+          "event": "The annual review",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Gregory’s examples of divination",
+          "decision": "accepted",
+          "reason": "Motif codes considered: B147."
+        },
+        {
+          "event": "Epiktistes on bubbles",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The nine messages",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1827.1.4."
+        },
+        {
+          "event": "Gregory’s account of the apparitions",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E723.6, M252."
+        },
+        {
+          "event": "The confirming signals",
+          "decision": "open",
+          "reason": ""
+        }
+      ]
+    },
+    "buckets-full-of-brains": {
+      "edition": "First published in Mischief Malicious (And Murder Most Strange) (United Mythologies Press, 1991).",
+      "scenes": [
+        {
+          "event": "The Seven’s creation account",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Six identifies the spy",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1785."
+        },
+        {
+          "event": "The experiment in stasis",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D2072."
+        },
+        {
+          "event": "The request to remain unplugged",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The birdhouse comparison",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The microscopic playing field",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X938."
+        },
+        {
+          "event": "The baseball joke",
+          "decision": "accepted",
+          "reason": "Motif codes considered: J1250, H341."
+        },
+        {
+          "event": "The gap in the technician’s memory",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D2000."
+        },
+        {
+          "event": "The power test",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E464."
+        }
+      ]
+    },
+    "by-the-sea-shore": {
+      "edition": "First published as “By the Seashore” in Galaxy 34, no. 2 (November 1973).",
+      "scenes": [
+        {
+          "event": "Oliver’s find on the beach",
+          "decision": "accepted",
+          "reason": "Motif codes considered: L140."
+        },
+        {
+          "event": "Oliver consults Shell",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1300."
+        },
+        {
+          "event": "The classroom ban",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1300, E765.3."
+        },
+        {
+          "event": "The shell collector’s warning",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The dentist’s examination",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D100, B210."
+        },
+        {
+          "event": "The family business",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1300, B292."
+        },
+        {
+          "event": "The wine measure",
+          "decision": "open",
+          "reason": "Motif codes considered: D1652.5."
+        },
+        {
+          "event": "Brenda’s visit",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1386."
+        },
+        {
+          "event": "The visitor’s arrival",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D2122."
+        },
+        {
+          "event": "Dinner with the visitor",
+          "decision": "rejected",
+          "reason": "Motif codes considered: X931."
+        },
+        {
+          "event": "The crabs’ contracts",
+          "decision": "accepted",
+          "reason": "Motif codes considered: B292."
+        },
+        {
+          "event": "The price of Shell",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F321.1."
+        },
+        {
+          "event": "The Sea of Moyle",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D100."
+        }
+      ]
+    },
+    "cabrito": {
+      "edition": "First published in Funnyfingers & Cabrito (Pendragon Press, 1976).",
+      "scenes": [
+        {
+          "event": "The mirrors in the taberna",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E723, E723.7.1."
+        },
+        {
+          "event": "Trevino’s buggy ride",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1241.1(b)."
+        },
+        {
+          "event": "Amata names her prices",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The goat and the dogs",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Two accounts of the family",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The shape of an anima",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E722.1."
+        },
+        {
+          "event": "The seven Ibarra brothers",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F92."
+        },
+        {
+          "event": "What the friends eat",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Amata’s third story",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The return to the buggy",
+          "decision": "accepted",
+          "reason": "Motif codes considered: G60."
+        }
+      ]
+    },
+    "calamities-of-the-last-pauper": {
+      "edition": "First published in Fantasy Book, vol. 1, no. 6 (November 1982). Reprinted in The Back Door of History (United Mythologies Press, 1988).",
+      "scenes": [
+        {
+          "event": "The last man who refuses property",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The callers nobody noticed",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F531.2."
+        },
+        {
+          "event": "Warnings about the Paupers’ Truce",
+          "decision": "accepted",
+          "reason": "Motif codes considered: M340."
+        },
+        {
+          "event": "A killing booked for the show",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Noah’s ark on Turkey Mountain",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The caller claiming to be God",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K1971."
+        },
+        {
+          "event": "Twenty-one volunteers declared dead",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "A song in a jug and rhinos in Tibet",
+          "decision": "open",
+          "reason": "Motif codes considered: X1623.2(da)."
+        },
+        {
+          "event": "Bochtan gets Henson to drop the pistol",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The goose loses its brass feathers",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1611.1.7*(cb), X1611.1.7*(ba)."
+        },
+        {
+          "event": "An ark turned around and a chronicle finished",
+          "decision": "rejected",
+          "reason": ""
+        }
+      ]
+    },
+    "camels-and-dromedaries-clem": {
+      "edition": "The Magazine of Fantasy and Science Fiction 33, no. 4 (October 1967).",
+      "scenes": [
+        {
+          "event": "Clem’s registration check",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Three meals around a nap",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X931(a)."
+        },
+        {
+          "event": "Both men recognize the voice",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E723, X1215.11(a)."
+        },
+        {
+          "event": "The money and the newspaper photographs",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E723.3, J2010."
+        },
+        {
+          "event": "The analyst and the hearing aid",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Joe’s test order",
+          "decision": "accepted",
+          "reason": "Motif codes considered: G294*(a)."
+        },
+        {
+          "event": "Two faces in one photograph",
+          "decision": "accepted",
+          "reason": "Motif codes considered: H50."
+        },
+        {
+          "event": "A discussion of Matthew’s pairs",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Genuine signatures and an offer to change places",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "A dean and his doubting counterpart",
+          "decision": "open",
+          "reason": "Motif codes considered: E723."
+        },
+        {
+          "event": "Veronica’s reunion with Clem",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The encounter in the hotel room",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E723.1."
+        },
+        {
+          "event": "Veronica proposes a fast",
+          "decision": "rejected",
+          "reason": "Motif codes considered: D1733.3.1."
+        },
+        {
+          "event": "Veronica’s exercise in pairs",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1782.1."
+        },
+        {
+          "event": "Two stones on one grave",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1262*(aa), J2470."
+        }
+      ]
+    },
+    "the-casey-machine": {
+      "edition": "First published as a separately titled story in Episodes of the Argo (United Mythologies Press, 1990).",
+      "scenes": [
+        {
+          "event": "Prescott begins his journal",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Lorenzo questions his pastor",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Private conversations recovered",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1827."
+        },
+        {
+          "event": "Josephine’s account of the meeting",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1810."
+        },
+        {
+          "event": "The material machines",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1278, D1323."
+        },
+        {
+          "event": "The licensing boom",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The engineers read each other’s minds",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1785."
+        },
+        {
+          "event": "Bodies in the abiding moment",
+          "decision": "open",
+          "reason": "Motif codes considered: D2122.3."
+        },
+        {
+          "event": "Prescott’s precautions",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1812.4, D1812.5."
+        },
+        {
+          "event": "The boy’s Wiper",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1782.1, X921(w)."
+        },
+        {
+          "event": "The journal after the mania",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D2000."
+        }
+      ]
+    },
+    "chombo": {
+      "edition": "",
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "reason": "Motif codes considered: K602."
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X942(aa), X962*(ba)."
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X945."
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K264."
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K264, K261.1."
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K1810."
+        },
+        {
+          "event": "Scene 8",
+          "decision": "rejected",
+          "reason": "Motif codes considered: K10."
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K1699*(j)."
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "reason": "Motif codes considered: K341."
         }
       ]
     }
