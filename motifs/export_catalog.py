@@ -229,6 +229,9 @@ def public_coverage(register):
                 raise ValueError("invalid public motif code")
             scenes.append({"event": event, "decision": row["decision"], "codes": codes})
         result["reviews"][slug] = {"scenes": scenes}
+        # A register rebuilt from the nine-column scene CSV carries its scope in the reading note.
+        if original.get("partial", original.get("secondRead", "").startswith("Partial reading. ")) is True:
+            result["reviews"][slug]["partial"] = True
     return checked_public(result)
 
 

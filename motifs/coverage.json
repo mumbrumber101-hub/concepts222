@@ -28409,6 +28409,1099 @@
           "codes": []
         }
       ]
+    },
+    "the-story-of-little-briar-rose-a-scholarly-study": {
+      "scenes": [
+        {
+          "event": "The sleeper stays fifteen",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "An investigation with a limit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Property changes hands before the end",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "The camel gives back the world",
+          "decision": "accepted",
+          "codes": [
+            "F910"
+          ]
+        },
+        {
+          "event": "The Jonah-Fish contains everybody",
+          "decision": "accepted",
+          "codes": [
+            "X1723.1.2"
+          ]
+        },
+        {
+          "event": "Indra gets a headache",
+          "decision": "open",
+          "codes": [
+            "F910"
+          ]
+        },
+        {
+          "event": "A name and an obscure footnote",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Perrault and the brothers Grimm",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sleep aboard Noah’s ark",
+          "decision": "accepted",
+          "codes": [
+            "D1960"
+          ]
+        },
+        {
+          "event": "The tale in music and painting",
+          "decision": "accepted",
+          "codes": [
+            "F770"
+          ]
+        },
+        {
+          "event": "Eight fairies and thirteen wise women",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "An earthen vessel and a disputed castle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Arutinov and Atrox answer questions",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The girl still dreams the world",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "Three alternatives to the present dreamer",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "symposium": {
+      "scenes": [
+        {
+          "event": "The world-box empties",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Gee and Zed define a frame",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A universe with different geometry",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "You imagines rocks walking",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "En inspects the argument from the motor",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Ex invents the motor and its witnesses",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Eye recognizes a jolt",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Ex reads the package",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Are imagines a circuit of persons",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Pea names the approaching child",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Thorn insists on being counted",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Letters at the edge of the table",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Thorn remembers larger atoms",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The blocks go back to the box",
+          "decision": "accepted",
+          "codes": [
+            "D1602",
+            "D1610"
+          ]
+        }
+      ]
+    },
+    "task-force-fifty-eight-and-one-half": {
+      "scenes": [
+        {
+          "event": "George Isocrates on the world's one afternoon",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stuff chooses Ita Pulau",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A tide jolts the boat",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Elias spots a fish",
+          "decision": "accepted",
+          "codes": [
+            "J1922"
+          ]
+        },
+        {
+          "event": "A familiar host receives the four",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Shoe-Horn adds to the welcome",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The cuscus asks about eggs",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Stuff describes the deal",
+          "decision": "accepted",
+          "codes": [
+            "M211"
+          ]
+        },
+        {
+          "event": "Elias recalls his promise",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "The view from the hill",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Plunkett counts Aileen his luck",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The dose that gives knowledge",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "Ahmad urges them home",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Ahmad calls after the boat",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The shore draws near",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The oars go overboard",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Awakening in the swamp",
+          "decision": "accepted",
+          "codes": [
+            "F0"
+          ]
+        },
+        {
+          "event": "The boy explains the rescue",
+          "decision": "accepted",
+          "codes": [
+            "R100"
+          ]
+        },
+        {
+          "event": "The road through the mud",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "teresa": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "L100"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "D1355"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "F540"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "D1355"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "U60"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "D1355"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "D1355"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "V20"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "open",
+          "codes": []
+        }
+      ],
+      "partial": true
+    },
+    "therell-always-be-another-me": {
+      "scenes": [
+        {
+          "event": "Otto and Roxie send away for instructions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Otto follows the booklet and divides",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Moxie at breakfast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two partners praise seven visits",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "The pay voucher bears Otto’s signature",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Roxie can be glimpsed from the side",
+          "decision": "accepted",
+          "codes": [
+            "E421.1"
+          ]
+        },
+        {
+          "event": "Otto meets Ottoman on the doorstep",
+          "decision": "accepted",
+          "codes": [
+            "E723.1"
+          ]
+        },
+        {
+          "event": "Otto and Roxie leave without shadows",
+          "decision": "accepted",
+          "codes": [
+            "E421.2"
+          ]
+        },
+        {
+          "event": "A car goes through Roxie",
+          "decision": "accepted",
+          "codes": [
+            "E572"
+          ]
+        },
+        {
+          "event": "Roxie speaks to Otto without making a sound",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The Spaltmans walk through an apartment wall",
+          "decision": "accepted",
+          "codes": [
+            "E572"
+          ]
+        },
+        {
+          "event": "Otto and Roxie eat a stranger’s dinner",
+          "decision": "accepted",
+          "codes": [
+            "F473.6.3"
+          ]
+        },
+        {
+          "event": "Roxie chooses a record",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Another couple offers rooms at the Avalon",
+          "decision": "accepted",
+          "codes": [
+            "E338.1"
+          ]
+        },
+        {
+          "event": "Roxie strips Moxie of her pajamas",
+          "decision": "accepted",
+          "codes": [
+            "E279.3"
+          ]
+        },
+        {
+          "event": "Otto punches Ottoman in the nose",
+          "decision": "accepted",
+          "codes": [
+            "E542.1.4"
+          ]
+        },
+        {
+          "event": "Otto takes the booklets away",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "thieving-bear-planet": {
+      "scenes": [
+        {
+          "event": "Chancel qualifies his favorable report",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Twelve ship outlines in the grass",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bears get into the ship’s stores",
+          "decision": "accepted",
+          "codes": [
+            "F365(c)"
+          ]
+        },
+        {
+          "event": "A bear echoes Selma’s greeting",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Young bears act out the stolen comics",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The guest and her chair go missing",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mahoon’s monitor finds the meal missing",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "The bears send a pierced doll of Dixie",
+          "decision": "accepted",
+          "codes": [
+            "D2061.2.2.3(ba)"
+          ]
+        },
+        {
+          "event": "Seven apparent corpses run off",
+          "decision": "accepted",
+          "codes": [
+            "D2061.2.2.3(ba)"
+          ]
+        },
+        {
+          "event": "Gladys asks why every ship landed here",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Luke loses the contents of his ideas",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "Lightning collects in the lowlands",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Chancel recalls leaving his living counterpart",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "The six ask after Dixie",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Chancel travels in the shape of a bear",
+          "decision": "accepted",
+          "codes": [
+            "E423.2"
+          ]
+        },
+        {
+          "event": "The first settlers draw ships to their feeding ground",
+          "decision": "accepted",
+          "codes": [
+            "E541"
+          ]
+        },
+        {
+          "event": "The claimant to discovery names earlier explorers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Chancel tells the explorers to leave by capsule",
+          "decision": "accepted",
+          "codes": [
+            "E363.3"
+          ]
+        },
+        {
+          "event": "Crag takes out his own dead body",
+          "decision": "accepted",
+          "codes": [
+            "E422"
+          ]
+        },
+        {
+          "event": "Crag describes what the dead consume",
+          "decision": "accepted",
+          "codes": [
+            "E541",
+            "E251.3.3(a)"
+          ]
+        },
+        {
+          "event": "Mahoon’s stake breaks against Crag",
+          "decision": "accepted",
+          "codes": [
+            "E442"
+          ]
+        },
+        {
+          "event": "The abandoned ship supplies a thirteenth outline",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The crew write before their memories disappear",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        }
+      ]
+    },
+    "this-boding-itch": {
+      "scenes": [
+        {
+          "event": "The comedians scratch their palms",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The commentator interviews Arutinov",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Vera opens Arutinov’s book",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Fritz worries about the two lines",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The first treatment goes worldwide",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Mantes describes a seventh line",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The company agrees to keep the left hands",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The hands take the window ledges",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "Dolphins turn from the experimenters",
+          "decision": "accepted",
+          "codes": [
+            "B140"
+          ]
+        },
+        {
+          "event": "The crew treats thirty right palms",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The pursuers go out of the windows",
+          "decision": "accepted",
+          "codes": [
+            "K894.5*"
+          ]
+        },
+        {
+          "event": "A call from three floors up",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "New sight at Fritz’s table",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "Fritz proposes a second operation",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "The second crew arrives",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fritz recognizes the leaping figures",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        },
+        {
+          "event": "The elephants inspect their trunks",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Buford tries to save his third eye",
+          "decision": "accepted",
+          "codes": [
+            "X1726"
+          ]
+        },
+        {
+          "event": "Vera takes her last reading",
+          "decision": "accepted",
+          "codes": [
+            "D1825.1",
+            "F235.4.1(a)"
+          ]
+        }
+      ]
+    },
+    "this-grand-carcass-yet": {
+      "scenes": [
+        {
+          "event": "Mord names his price",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gahn draws the check",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The accumulator rings",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "The new machine takes first place",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Analgismos warns Tell",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "Tell keeps the names to himself",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Midas completes his journey",
+          "decision": "accepted",
+          "codes": [
+            "D1812.0.2.4(a)"
+          ]
+        },
+        {
+          "event": "The partners take the rival fortunes",
+          "decision": "accepted",
+          "codes": [
+            "D1450"
+          ]
+        },
+        {
+          "event": "The tonic wears off",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "KLM declares itself",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tell chooses the order of the names",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The doctors send Tell back",
+          "decision": "accepted",
+          "codes": [
+            "E765.3"
+          ]
+        },
+        {
+          "event": "Gahn presents an understudy",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The foundling machine remembers the Sisters",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Analgismos examines the power supply",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Tell asks what fuels his partner",
+          "decision": "accepted",
+          "codes": [
+            "E251.3.3(a)",
+            "E765.3"
+          ]
+        },
+        {
+          "event": "Tell chooses Sharecropper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bargain for the tomb",
+          "decision": "accepted",
+          "codes": [
+            "M250"
+          ]
+        }
+      ]
+    },
+    "thousand-dollar-melon": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "Z10"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "H310"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "X1411.1.1"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "X1410(da)",
+            "X1411.1.1"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "X1401.2(b)",
+            "X941",
+            "X1411.1.1"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "X1411.1.1(g)"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "K1955"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "X1411.1.1(g)",
+            "H310"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "Z10"
+          ]
+        }
+      ]
+    },
+    "three-for-a-quarrel": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K2150",
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "J1280"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "J1290"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 12",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "J1262"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }

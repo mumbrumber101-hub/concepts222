@@ -1661,12 +1661,82 @@
       "edition": "First published in Chrysalis 4, edited by Roy Torgeson (Zebra Books, February 1979). Collected in Through Elegant Eyes (Corroboree Press, 1983)."
     },
     {
+      "id": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "The Story of Little Briar Rose: A Scholarly Study",
+      "year": 1988,
+      "commentary": "https://www.arriveateasterwine.com/post/the-story-of-little-briar-rose-a-scholarly-study-1985-1988",
+      "edition": "First published in the signed limited edition of East of Laughter (Morrigan Publications, 1988). Reprinted in The Year’s Best Fantasy and Horror: Fourth Annual Collection, edited by Ellen Datlow and Terri Windling (St. Martin’s Press, 1991).",
+      "source": "https://archive.org/details/yearsbestfantasy00elle_0"
+    },
+    {
+      "id": "symposium",
+      "title": "Symposium",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/symposium-1965-1973",
+      "edition": "The Third Foundation, no. 95 (1970). Reprinted in Omega, edited by Roger Elwood (Walker & Co., 1973)."
+    },
+    {
+      "id": "task-force-fifty-eight-and-one-half",
+      "title": "Task Force Fifty-Eight and One Half",
+      "year": 1988,
+      "commentary": "https://www.arriveateasterwine.com/post/task-force-fifty-eight-and-one-half-1960-1988",
+      "edition": "First published as “Task Force Fifty-Eight and One Half” in The Early Lafferty (United Mythologies Press, 1988)."
+    },
+    {
+      "id": "teresa",
+      "title": "Teresa",
+      "commentary": "https://www.arriveateasterwine.com/post/teresa-1961-and-the-ultimate-creature-1966-1967",
+      "edition": ""
+    },
+    {
+      "id": "therell-always-be-another-me",
+      "title": "There'll Always Be Another Me",
+      "year": 2003,
+      "commentary": "https://www.arriveateasterwine.com/post/there-ll-always-be-another-me-1981-2003",
+      "edition": "First published in Alchemy, no. 1 (Winter 2003)."
+    },
+    {
+      "id": "thieving-bear-planet",
+      "title": "Thieving Bear Planet",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/thieving-bear-planet-1980-1982-and-the-fishhooks-of-hesebon",
+      "edition": "First published in Universe 12, edited by Terry Carr (Doubleday, 1982).",
+      "source": "https://archive.org/details/universe120000unse"
+    },
+    {
+      "id": "this-boding-itch",
+      "title": "This Boding Itch",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/this-boding-itch-1979-1982",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
+      "id": "this-grand-carcass-yet",
+      "title": "This Grand Carcass Yet",
+      "year": 1968,
+      "commentary": "https://www.arriveateasterwine.com/post/this-grand-carcass-yet-1962-1968",
+      "edition": "First published as “This Grand Carcass” in Amazing Stories 42, no. 4 (November 1968). Collected as “This Grand Carcass Yet” in Does Anyone Else Have Something Further to Add? (Charles Scribner’s Sons, 1974).",
+      "source": "https://archive.org/details/AmazingStoriesV42N04196811"
+    },
+    {
       "id": "thou-whited-wall",
       "title": "Thou Whited Wall",
       "year": 1977,
       "commentary": "https://www.arriveateasterwine.com/post/thou-whited-wall-1974",
       "edition": "The Magazine of Fantasy and Science Fiction 52, no. 1 (January 1977).",
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v052n01_1977-01"
+    },
+    {
+      "id": "thousand-dollar-melon",
+      "title": "Thousand-Dollar Melon",
+      "commentary": "https://www.arriveateasterwine.com/post/thousand-dollar-melon",
+      "edition": ""
+    },
+    {
+      "id": "three-for-a-quarrel",
+      "title": "Three for a Quarrel",
+      "commentary": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril",
+      "edition": ""
     },
     {
       "id": "through-other-eyes",
@@ -23000,6 +23070,618 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "briar-rose-remains-fifteen-in-her-sleep",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Briar-Rose remains fifteen in her sleep",
+      "sequence": 1,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "prophets-date-the-end-to-all-fools-day",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Prophets name the morning the world will end",
+      "sequence": 2,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-camel-swallows-the-world-and-spits-it-out",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "A camel swallows the world and spits it out",
+      "sequence": 3,
+      "code": "F910",
+      "motif": "Extraordinary swallowings",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "each-person-thinks-the-jonah-fish-swallowed-him-alone",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Each person thinks the Jonah-Fish swallowed him alone",
+      "sequence": 4,
+      "code": "X1723.1.2",
+      "motif": "A fish or other animal swallows a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "noah-puts-his-passengers-to-sleep",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Noah puts his passengers to sleep",
+      "sequence": 5,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-brambles-of-briar-castle-merge-with-clouds",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Briar Castle hangs outside space",
+      "sequence": 6,
+      "code": "F770",
+      "motif": "Extraordinary buildings and furnishings",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "atrox-judges-how-much-room-the-brain-affords",
+      "story": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "Atrox measures the room behind the pineal gland",
+      "sequence": 7,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-alphabet-blocks-wake-and-talk",
+      "story": "symposium",
+      "title": "The alphabet blocks wake and talk",
+      "sequence": 1,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ex-supplies-two-rocks-to-witness-his-motor",
+      "story": "symposium",
+      "title": "Ex supplies two rocks to witness his motor",
+      "sequence": 2,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "eye-hears-the-world-ending",
+      "story": "symposium",
+      "title": "Eye recognizes the noise before the world ends",
+      "sequence": 3,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ex-reads-the-answer-on-the-box",
+      "story": "symposium",
+      "title": "Ex gives the source of the blocks’ self-knowledge",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "letters-spell-riddles-apart-from-the-debate",
+      "story": "symposium",
+      "title": "Other letters spell riddles at the table’s edge",
+      "sequence": 5,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-child-calls-the-blocks-back-to-the-box",
+      "story": "symposium",
+      "title": "The blocks jump back into their box",
+      "sequence": 6,
+      "code": "D1602",
+      "motif": "A magic object returns by itself",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-the-soldiers-can-find-the-same-fishing-spot",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "The soldiers can find the same fishing spot",
+      "sequence": 1,
+      "code": "J1922",
+      "motif": "Marking the place",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-shoe-horn-gives-the-company-its-death-day",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "Shoe-Horn gives the company its death day",
+      "sequence": 2,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-the-turtle-sends-the-cuscus-looking-elsewhere",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "The turtle sends the cuscus looking elsewhere",
+      "sequence": 3,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-stuff-would-take-twenty-years-of-power",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "Stuff would take twenty years of power",
+      "sequence": 4,
+      "code": "M211",
+      "motif": "A person sells a soul to the Devil",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-elias-stakes-his-soul-on-surviving-the-war",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "Elias stakes his soul on surviving the war",
+      "sequence": 5,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-the-four-smell-the-life-around-the-hill",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "The four smell the life around the hill",
+      "sequence": 6,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-the-drinkers-know-everything-for-a-moment",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "The drinkers know everything for a moment",
+      "sequence": 7,
+      "code": "D1300",
+      "motif": "A magic object gives extraordinary wisdom",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-the-four-wake-in-a-purgatorial-swamp",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "The four wake in a purgatorial swamp",
+      "sequence": 8,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "task-force-fifty-eight-and-one-half-a-disliked-boy-hauls-the-four-ashore",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "A disliked boy hauls the four ashore",
+      "sequence": 9,
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "teresa-01",
+      "story": "teresa",
+      "title": "Peter reaches his least promising sales territory",
+      "sequence": 1,
+      "code": "L100",
+      "motif": "The unpromising hero",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "teresa-02",
+      "story": "teresa",
+      "title": "Teresa rolls the second cigar",
+      "sequence": 2,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "teresa-03",
+      "story": "teresa",
+      "title": "The host takes Peter’s fork for Koch",
+      "sequence": 3,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "teresa-04",
+      "story": "teresa",
+      "title": "Teresa draws in her net",
+      "sequence": 4,
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "teresa-05",
+      "story": "teresa",
+      "title": "Peter returns to confession",
+      "sequence": 5,
+      "code": "V20",
+      "motif": "Confession of sins",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "teresa-06",
+      "story": "teresa",
+      "title": "Peter and Teresa prosper together",
+      "sequence": 6,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "otto-follows-the-booklet-and-divides",
+      "story": "therell-always-be-another-me",
+      "title": "Otto follows the booklet and divides",
+      "sequence": 1,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "roxie-can-be-glimpsed-from-the-side",
+      "story": "therell-always-be-another-me",
+      "title": "Roxie can be glimpsed from the side",
+      "sequence": 2,
+      "code": "E421.1",
+      "motif": "Invisible ghosts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "otto-meets-ottoman-on-the-doorstep",
+      "story": "therell-always-be-another-me",
+      "title": "Otto meets Ottoman on the doorstep",
+      "sequence": 3,
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "otto-and-roxie-leave-without-shadows",
+      "story": "therell-always-be-another-me",
+      "title": "Otto and Roxie leave without shadows",
+      "sequence": 4,
+      "code": "E421.2",
+      "motif": "Ghosts cast no shadow",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "roxie-speaks-to-otto-without-making-a-sound",
+      "story": "therell-always-be-another-me",
+      "title": "Roxie speaks to Otto without making a sound",
+      "sequence": 5,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-spaltmans-walk-through-an-apartment-wall",
+      "story": "therell-always-be-another-me",
+      "title": "The Spaltmans walk through an apartment wall",
+      "sequence": 6,
+      "code": "E572",
+      "motif": "A ghost walks through solid matter",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "otto-and-roxie-eat-a-stranger-s-dinner",
+      "story": "therell-always-be-another-me",
+      "title": "Otto and Roxie eat a stranger’s dinner",
+      "sequence": 7,
+      "code": "F473.6.3",
+      "motif": "A spirit takes food from a table or cupboard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "another-couple-offers-rooms-at-the-avalon",
+      "story": "therell-always-be-another-me",
+      "title": "Another couple offers rooms at the Avalon",
+      "sequence": 8,
+      "code": "E338.1",
+      "motif": "A harmless ghost haunts a house or castle",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "roxie-strips-moxie-of-her-pajamas",
+      "story": "therell-always-be-another-me",
+      "title": "Roxie strips Moxie of her pajamas",
+      "sequence": 9,
+      "code": "E279.3",
+      "motif": "A ghost pulls the bedclothes off a sleeper",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "otto-punches-ottoman-in-the-nose",
+      "story": "therell-always-be-another-me",
+      "title": "Otto punches Ottoman in the nose",
+      "sequence": 10,
+      "code": "E542.1.4",
+      "motif": "A ghost strikes a man in the face",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-bears-get-into-the-ship-s-stores",
+      "story": "thieving-bear-planet",
+      "title": "The bears get into the ship’s stores",
+      "sequence": 1,
+      "code": "F365(c)",
+      "motif": "Fairies steal grain through a keyhole",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-bear-echoes-selma-s-greeting",
+      "story": "thieving-bear-planet",
+      "title": "A bear echoes Selma’s greeting",
+      "sequence": 2,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "young-bears-act-out-the-stolen-comics",
+      "story": "thieving-bear-planet",
+      "title": "Young bears act out the stolen comics",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mahoon-s-monitor-finds-the-meal-missing",
+      "story": "thieving-bear-planet",
+      "title": "Mahoon’s monitor finds the meal missing",
+      "sequence": 4,
+      "code": "E251.3.3(a)",
+      "motif": "A vampire drains its relatives by unknown means",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-bears-send-a-pierced-doll-of-dixie",
+      "story": "thieving-bear-planet",
+      "title": "The bears send a pierced doll of Dixie",
+      "sequence": 5,
+      "code": "D2061.2.2.3(ba)",
+      "motif": "Wax image stuck with pins",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "chancel-recalls-leaving-his-living-counterpart",
+      "story": "thieving-bear-planet",
+      "title": "Chancel recalls leaving his living counterpart",
+      "sequence": 6,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "chancel-travels-in-the-shape-of-a-bear",
+      "story": "thieving-bear-planet",
+      "title": "Chancel travels in the shape of a bear",
+      "sequence": 7,
+      "code": "E423.2",
+      "motif": "A revenant appears as a wild animal",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-first-settlers-draw-ships-to-their-feeding-ground",
+      "story": "thieving-bear-planet",
+      "title": "The first settlers draw ships to their feeding ground",
+      "sequence": 8,
+      "code": "E541",
+      "motif": "Revenants eat",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "chancel-tells-the-explorers-to-leave-by-capsule",
+      "story": "thieving-bear-planet",
+      "title": "Chancel tells the explorers to leave by capsule",
+      "sequence": 9,
+      "code": "E363.3",
+      "motif": "A ghost warns the living",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "crag-takes-out-his-own-dead-body",
+      "story": "thieving-bear-planet",
+      "title": "Crag takes out his own dead body",
+      "sequence": 10,
+      "code": "E422",
+      "motif": "The living corpse",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mahoon-s-stake-breaks-against-crag",
+      "story": "thieving-bear-planet",
+      "title": "Mahoon’s stake breaks against Crag",
+      "sequence": 11,
+      "code": "E442",
+      "motif": "A stake driven into a grave lays a ghost",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-crew-write-before-their-memories-disappear",
+      "story": "thieving-bear-planet",
+      "title": "The crew write before their memories disappear",
+      "sequence": 12,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "arutinov-forecasts-two-new-faculties",
+      "story": "this-boding-itch",
+      "title": "Arutinov forecasts two new faculties",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-severed-hands-open-the-windows",
+      "story": "this-boding-itch",
+      "title": "The severed hands open the windows",
+      "sequence": 2,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "claire-reads-the-dolphins-behavior",
+      "story": "this-boding-itch",
+      "title": "Claire explains why the dolphins study their navels",
+      "sequence": 3,
+      "code": "B140",
+      "motif": "Prophetic animals",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hands-outwit-the-tracking-dogs",
+      "story": "this-boding-itch",
+      "title": "The hands elude the dogs at the windows",
+      "sequence": 4,
+      "code": "K894.5*",
+      "motif": "A fugitive dodges aside at a precipice so that his pursuers run over",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "horaces-left-hand-telephones",
+      "story": "this-boding-itch",
+      "title": "Horace’s left hand telephones from upstairs",
+      "sequence": 5,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-third-eye-begins-to-open",
+      "story": "this-boding-itch",
+      "title": "A third eye opens at the fontanel",
+      "sequence": 6,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "fritz-recognizes-the-leopard-marks",
+      "story": "this-boding-itch",
+      "title": "Fritz recognizes the leopard marks on his palm",
+      "sequence": 7,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "buford-removes-his-head",
+      "story": "this-boding-itch",
+      "title": "Buford cuts off his own head",
+      "sequence": 8,
+      "code": "X1726",
+      "motif": "A man cuts off his own head",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "vera-reads-the-group-future",
+      "story": "this-boding-itch",
+      "title": "Vera reads a future her companions will share",
+      "sequence": 9,
+      "code": "D1825.1",
+      "motif": "Second sight reveals future events",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-crew-extinguishes-veras-third-eye",
+      "story": "this-boding-itch",
+      "title": "The crew extinguishes Vera’s new sight",
+      "sequence": 10,
+      "code": "F235.4.1(a)",
+      "motif": "A fairy puts out the eye with which a midwife can see him",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gahn-fills-the-suggestion-accumulator",
+      "story": "this-grand-carcass-yet",
+      "title": "Gahn fills the suggestion accumulator",
+      "sequence": 1,
+      "code": "D1300",
+      "motif": "A magic object gives extraordinary wisdom",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gahn-reads-tells-unspoken-list",
+      "story": "this-grand-carcass-yet",
+      "title": "Gahn reads Tell’s unspoken list",
+      "sequence": 2,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "midas-reaches-tells-door-before-the-summons",
+      "story": "this-grand-carcass-yet",
+      "title": "Midas reaches Tell’s door before the summons",
+      "sequence": 3,
+      "code": "D1812.0.2.4(a)",
+      "motif": "A wizard knows in advance that clients are coming",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gahn-makes-tell-the-wealthiest-man",
+      "story": "this-grand-carcass-yet",
+      "title": "Gahn makes Tell the wealthiest man",
+      "sequence": 4,
+      "code": "D1450",
+      "motif": "A magic object supplies treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "tell-nearly-dies-away-from-gahn",
+      "story": "this-grand-carcass-yet",
+      "title": "Tell nearly dies away from Gahn",
+      "sequence": 5,
+      "code": "E765.3",
+      "motif": "A person’s life is bound to an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "analgismos-meters-gahns-power-intake",
+      "story": "this-grand-carcass-yet",
+      "title": "Analgismos meters Gahn’s power intake",
+      "sequence": 6,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "gahn-admits-what-it-eats",
+      "story": "this-grand-carcass-yet",
+      "title": "Gahn admits what it eats",
+      "sequence": 7,
+      "code": "E251.3.3(a)",
+      "motif": "A vampire drains its relatives by unknown means",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sharecropper-promises-to-bury-tell",
+      "story": "this-grand-carcass-yet",
+      "title": "Sharecropper promises to bury Tell",
+      "sequence": 8,
+      "code": "M250",
+      "motif": "Promises connected with death",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "the-rooky-dukes-writing-hand",
       "story": "thou-whited-wall",
       "title": "The Rooky Duke’s writing hand",
@@ -23015,6 +23697,132 @@
       "sequence": 2,
       "code": "M300",
       "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "thousand-dollar-melon-01",
+      "story": "thousand-dollar-melon",
+      "title": "Clarissa gives Willy until the next fair",
+      "sequence": 1,
+      "code": "H310",
+      "motif": "Tests for suitors",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "thousand-dollar-melon-02",
+      "story": "thousand-dollar-melon",
+      "title": "Clarissa tends melons larger than Walter’s best",
+      "sequence": 2,
+      "code": "X1411.1.1",
+      "motif": "The giant watermelon of a tall tale",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "thousand-dollar-melon-03",
+      "story": "thousand-dollar-melon",
+      "title": "Willy takes a test plug from the smallest melon",
+      "sequence": 3,
+      "code": "X1410(da)",
+      "motif": "Giant strawberries are plugged to test ripeness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "thousand-dollar-melon-04",
+      "story": "thousand-dollar-melon",
+      "title": "Clarissa lifts the reserve melon into the wagon",
+      "sequence": 4,
+      "code": "X941",
+      "motif": "A remarkable lifter",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "thousand-dollar-melon-05",
+      "story": "thousand-dollar-melon",
+      "title": "The prize melon explodes at the judging",
+      "sequence": 5,
+      "code": "X1411.1.1(g)",
+      "motif": "A great melon explodes and scatters its seeds",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "thousand-dollar-melon-06",
+      "story": "thousand-dollar-melon",
+      "title": "Willy reconsiders his customers’ medical histories",
+      "sequence": 6,
+      "code": "K1955",
+      "motif": "A sham physician",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "thousand-dollar-melon-07",
+      "story": "thousand-dollar-melon",
+      "title": "A question about shrimp sets Willy going again",
+      "sequence": 7,
+      "code": "Z10",
+      "motif": "A formula frames the telling of a tale",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "three-for-a-quarrel-01",
+      "story": "three-for-a-quarrel",
+      "title": "Clarissa accuses her father to punish him over homework",
+      "sequence": 1,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "three-for-a-quarrel-02",
+      "story": "three-for-a-quarrel",
+      "title": "Blanche’s shout produces evidence against Tom",
+      "sequence": 2,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "three-for-a-quarrel-03",
+      "story": "three-for-a-quarrel",
+      "title": "Myra tells Comstock how to reproduce the sound",
+      "sequence": 3,
+      "code": "J1280",
+      "motif": "Repartee with a ruler or judge",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "three-for-a-quarrel-04",
+      "story": "three-for-a-quarrel",
+      "title": "Myra revises Blanche’s lodging arrangements",
+      "sequence": 4,
+      "code": "J1290",
+      "motif": "A question or proposal is reduced to absurdity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "three-for-a-quarrel-05",
+      "story": "three-for-a-quarrel",
+      "title": "Tom lets Ramona draw her own conclusion",
+      "sequence": 5,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "three-for-a-quarrel-06",
+      "story": "three-for-a-quarrel",
+      "title": "Carla defends the office gossips",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "three-for-a-quarrel-07",
+      "story": "three-for-a-quarrel",
+      "title": "Monsignor Growley singles out the peacemakers",
+      "sequence": 7,
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
       "degree": "Broad heading"
     },
     {
