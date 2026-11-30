@@ -3,6 +3,8 @@
 From this directory, run:
     python3 export_catalog.py < wix-items.json > catalog.candidate.json
 
+Use --with-locators for a private verification copy with source pagination.
+
 Supply the full collection query response or a list of its dataItems combined
 from every page. Check the candidate before replacing the published catalog.
 Reviewed rows need a story slug, first publication year, and sequence number
@@ -10,6 +12,7 @@ in addition to the required editorial fields. The CMS item ID can be generated
 by Wix; the occurrence slug supplies the public permalink.
 """
 
+import argparse
 import json
 import re
 import sys
@@ -18,7 +21,17 @@ from urllib.parse import urlsplit
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 MOTIF = re.compile(r"[A-HJ-NP-XZ][0-9]+(?:\.[0-9]+)*\*?(?:\([a-z]+\))*")
-PAGE = re.compile(r"[1-9][0-9]*(?:[-–][1-9][0-9]*)?")
+PAGE = re.compile(r"([1-9][0-9]*)(?:[-–]([1-9][0-9]*))?")
+NUMBER_RANGE = r"[0-9]+(?:\s*[-–—]\s*[0-9]+)?"
+NUMBER_LIST = rf"{NUMBER_RANGE}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+){NUMBER_RANGE})*"
+LABELED_LOCATOR = rf"\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*{NUMBER_LIST}\b"
+PARENTHETICAL_LOCATOR = re.compile(rf"\s*\(\s*{LABELED_LOCATOR}\s*\)", re.I)
+INLINE_LOCATOR = re.compile(rf"(?:\s*[,;:]\s*|\s*){LABELED_LOCATOR}", re.I)
+# A bare page list can follow an imprint/date. Unlabeled spans after a title or
+# issue may also be pagination. Four-digit year spans are bibliographic data.
+SHORT_SPAN = r"[1-9][0-9]{0,2}\s*[-–—]\s*[0-9]{1,3}"
+EDITION_LOCATOR = re.compile(
+    rf"(?:(?<=\))\s*[,;:]\s*(?![12][0-9]{{3}}\b){NUMBER_LIST}|[,;:]\s*{SHORT_SPAN})(?=\s*(?:[.;]|$))", re.I)
 
 
 def required(data, key, pattern=None):
@@ -38,10 +51,18 @@ def integer(data, key):
     return value
 
 
-def page_number(value):
+def page_number(value, label="Baughman"):
     pages = str(value).strip()
-    if not all(PAGE.fullmatch(p.strip()) for p in pages.split(",")):
-        raise ValueError(f"invalid Baughman page reference: {value!r}")
+    for reference in pages.split(","):
+        match = PAGE.fullmatch(reference.strip())
+        if not match:
+            raise ValueError(f"invalid {label} page reference: {value!r}")
+        first, last = match.groups()
+        if last:
+            # Expand a shortened end such as 12 in 111–12 before checking direction.
+            end = first[:max(0, len(first) - len(last))] + last
+            if int(end) < int(first):
+                raise ValueError(f"reversed {label} page reference: {value!r}")
     return int(pages) if pages.isdecimal() else pages
 
 
@@ -85,13 +106,38 @@ def public_occurrence(data, story_id):
                  note=data.get("note") or "", sequence=integer(data, "sequence"))
     if not isinstance(entry["note"], str):
         raise ValueError("note must be text")
+    page_number(entry["pages"], "story")
     parallels = related_motifs(data.get("relatedMotifs") or "")
     if parallels:
         entry["parallels"] = parallels
     return entry
 
 
-def export(payload):
+def public_catalog(catalog):
+    """Remove private locators from a verification catalog without reordering it."""
+    def project(value):
+        if isinstance(value, list):
+            return [project(item) for item in value]
+        if not isinstance(value, dict):
+            return value
+        result = {}
+        for key, item in value.items():
+            if key in ("bp", "pages"):
+                continue
+            if key in ("edition", "note"):
+                item = INLINE_LOCATOR.sub("", PARENTHETICAL_LOCATOR.sub("", item)).strip()
+                if key == "edition":
+                    item = EDITION_LOCATOR.sub("", item)
+                else:
+                    item = item.replace("Baughman gives the death-dealing glance on this page.",
+                                        "Baughman also records the death-dealing glance.")
+            result[key] = project(item)
+        return result
+
+    return {key: project(catalog[key]) for key in ("stories", "occurrences")}
+
+
+def export(payload, *, with_locators=False):
     if isinstance(payload, dict):
         paging = payload.get("pagingMetadata") or {}
         if paging.get("hasNext") or (paging.get("offset") or 0) > 0:
@@ -124,12 +170,17 @@ def export(payload):
     ordered = sorted(stories.values(), key=title_key)
     rank = {s["id"]: i for i, s in enumerate(ordered)}
     entries = sorted(occurrences.values(), key=lambda o: (rank[o["story"]], o["sequence"], o["slug"]))
-    return dict(stories=ordered, occurrences=entries)
+    catalog = dict(stories=ordered, occurrences=entries)
+    return catalog if with_locators else public_catalog(catalog)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Export reviewed Wix motif entries.")
+    parser.add_argument("--with-locators", action="store_true",
+                        help="include private source pagination for verification")
+    args = parser.parse_args()
     try:
-        catalog = export(json.load(sys.stdin))
+        catalog = export(json.load(sys.stdin), with_locators=args.with_locators)
     except ValueError as exc:
         sys.exit(f"Cannot export catalog: {exc}")
     print(json.dumps(catalog, ensure_ascii=False, indent=2))

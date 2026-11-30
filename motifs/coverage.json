@@ -1,0 +1,1751 @@
+{
+  "inventorySource": "https://www.arriveateasterwine.com/works",
+  "inventoryAsOf": "2026-11-29",
+  "collection": {
+    "title": "Nine Hundred Grandmothers",
+    "edition": "Ace Books, 1970. Contents checked against the January 1982 Ace printing.",
+    "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf",
+    "queue": [
+      {
+        "id": "nine-hundred-grandmothers",
+        "title": "Nine Hundred Grandmothers"
+      },
+      {
+        "id": "land-of-the-great-horses",
+        "title": "Land of the Great Horses"
+      },
+      {
+        "id": "ginny-wrapped-in-the-sun",
+        "title": "Ginny Wrapped in the Sun"
+      },
+      {
+        "id": "the-six-fingers-of-time",
+        "title": "The Six Fingers of Time"
+      },
+      {
+        "id": "frog-on-the-mountain",
+        "title": "Frog on the Mountain"
+      },
+      {
+        "id": "all-the-people",
+        "title": "All the People"
+      },
+      {
+        "id": "primary-education-of-the-camiroi",
+        "title": "Primary Education of the Camiroi"
+      },
+      {
+        "id": "slow-tuesday-night",
+        "title": "Slow Tuesday Night"
+      },
+      {
+        "id": "snuffles",
+        "title": "Snuffles"
+      },
+      {
+        "id": "thus-we-frustrate-charlemagne",
+        "title": "Thus We Frustrate Charlemagne"
+      },
+      {
+        "id": "name-of-the-snake",
+        "title": "Name of the Snake"
+      },
+      {
+        "id": "narrow-valley",
+        "title": "Narrow Valley"
+      },
+      {
+        "id": "polity-and-custom-of-the-camiroi",
+        "title": "Polity and Custom of the Camiroi"
+      },
+      {
+        "id": "in-our-block",
+        "title": "In Our Block"
+      },
+      {
+        "id": "hog-belly-honey",
+        "title": "Hog-Belly Honey"
+      },
+      {
+        "id": "seven-day-terror",
+        "title": "Seven-Day Terror"
+      },
+      {
+        "id": "the-hole-on-the-corner",
+        "title": "The Hole on the Corner"
+      },
+      {
+        "id": "whats-the-name-of-that-town",
+        "title": "What’s the Name of That Town?"
+      },
+      {
+        "id": "through-other-eyes",
+        "title": "Through Other Eyes"
+      },
+      {
+        "id": "one-at-a-time",
+        "title": "One at a Time"
+      },
+      {
+        "id": "guesting-time",
+        "title": "Guesting Time"
+      }
+    ]
+  },
+  "inventory": [
+    {
+      "id": "the-99th-cubicle",
+      "title": "The 99th Cubicle",
+      "url": "https://www.arriveateasterwine.com/post/the-ninety-ninth-cubicle-1984"
+    },
+    {
+      "id": "about-a-secret-crocodile",
+      "title": "About a Secret Crocodile",
+      "url": "https://www.arriveateasterwine.com/post/conspiracy-and-about-a-secret-crocodile-1970"
+    },
+    {
+      "id": "adam-had-three-brothers",
+      "title": "Adam Had Three Brothers",
+      "url": "https://www.arriveateasterwine.com/post/adam-had-three-brothers-1959-1960"
+    },
+    {
+      "id": "ahoy-the-whale",
+      "title": "Ahoy the Whale!",
+      "url": "https://www.arriveateasterwine.com/post/ahoy-the-whale-1977"
+    },
+    {
+      "id": "all-but-the-words",
+      "title": "All But the Words",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "all-hollow-though-you-be",
+      "title": "All Hollow Though You Be",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "all-pieces-of-a-river-shore",
+      "title": "All Pieces of a River Shore",
+      "url": "https://www.arriveateasterwine.com/post/all-pieces-of-a-river-shore-1969-1970"
+    },
+    {
+      "id": "all-the-people",
+      "title": "All the People",
+      "url": "https://www.arriveateasterwine.com/post/all-the-people-1960-1961"
+    },
+    {
+      "id": "the-all-at-once-man",
+      "title": "The All-At-Once Man",
+      "url": "https://www.arriveateasterwine.com/post/the-all-at-once-man-1970"
+    },
+    {
+      "id": "the-all-star-series",
+      "title": "The All-Star Series",
+      "url": "https://www.arriveateasterwine.com/post/the-all-star-series-1958"
+    },
+    {
+      "id": "almost-perfect",
+      "title": "Almost Perfect",
+      "url": "https://www.arriveateasterwine.com/post/almost-perfect-1961-1980"
+    },
+    {
+      "id": "along-the-san-pennatus-fault",
+      "title": "Along the San Pennatus Fault",
+      "url": "https://www.arriveateasterwine.com/post/along-the-san-pennatus-fault-1986"
+    },
+    {
+      "id": "aloys",
+      "title": "Aloys",
+      "url": "https://www.arriveateasterwine.com/post/aloys-1957-1961"
+    },
+    {
+      "id": "among-the-hairy-earthmen",
+      "title": "Among the Hairy Earthmen",
+      "url": "https://www.arriveateasterwine.com/post/among-the-hairy-earthmen-1966"
+    },
+    {
+      "id": "anamnesis",
+      "title": "Anamnesis",
+      "url": "https://www.arriveateasterwine.com/argo-cycle"
+    },
+    {
+      "id": "and-all-the-skies-are-full-of-fish",
+      "title": "And All the Skies Are Full of Fish",
+      "url": "https://www.arriveateasterwine.com/post/and-all-the-skies-were-full-of-fish-1974-1980"
+    },
+    {
+      "id": "and-mad-undancing-bears",
+      "title": "And Mad Undancing Bears",
+      "url": "https://www.arriveateasterwine.com/post/and-mad-undancing-bears-1972-1974"
+    },
+    {
+      "id": "and-name-my-name",
+      "title": "And Name My Name",
+      "url": "https://www.arriveateasterwine.com/post/and-name-my-name-1972-1974"
+    },
+    {
+      "id": "and-read-the-flesh-between-the-lines",
+      "title": "And Read the Flesh Between the Lines",
+      "url": "https://www.arriveateasterwine.com/post/and-read-the-flesh-between-the-lines-1972-1974"
+    },
+    {
+      "id": "and-some-in-velvet-gowns",
+      "title": "And Some in Velvet Gowns",
+      "url": "https://www.arriveateasterwine.com/post/and-some-in-velvet-gowns-1974-1984"
+    },
+    {
+      "id": "and-walk-now-gently-through-the-fire",
+      "title": "And Walk Now Gently Through the Fire",
+      "url": "https://www.arriveateasterwine.com/post/and-walk-now-genlty-through-the-fire-1971-1972"
+    },
+    {
+      "id": "and-you-did-not-wail",
+      "title": "And You Did Not Wail",
+      "url": "https://www.arriveateasterwine.com/post/and-you-did-not-wail-1974-1984"
+    },
+    {
+      "id": "animal-fair",
+      "title": "Animal Fair",
+      "url": "https://www.arriveateasterwine.com/post/animal-fair-1972-1974"
+    },
+    {
+      "id": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Apocryphal Passage of the Last Night of Count Finnegan on Galveston Island",
+      "url": "https://www.arriveateasterwine.com/post/apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island"
+    },
+    {
+      "id": "assault-on-fat-mountain",
+      "title": "Assault on Fat Mountain",
+      "url": "https://www.arriveateasterwine.com/post/interurban-queen-1968-1970-and-assault-on-fat-mountain-1973-1976"
+    },
+    {
+      "id": "bank-and-shoal-of-time",
+      "title": "Bank and Shoal of Time",
+      "url": "https://www.arriveateasterwine.com/post/bank-and-shoal-of-time-1979-1981"
+    },
+    {
+      "id": "barnabys-clock",
+      "title": "Barnaby's Clock",
+      "url": "https://www.arriveateasterwine.com/post/barnaby-s-clock-1972-1973"
+    },
+    {
+      "id": "beautiful-dreamer",
+      "title": "Beautiful Dreamer",
+      "url": "https://www.arriveateasterwine.com/post/beautiful-dreamer-1960"
+    },
+    {
+      "id": "been-a-long-long-time",
+      "title": "Been a Long Long Time",
+      "url": "https://www.arriveateasterwine.com/post/beyond-a-long-long-time-1970"
+    },
+    {
+      "id": "bequest-of-wings",
+      "title": "Bequest of Wings",
+      "url": "https://www.arriveateasterwine.com/post/bequest-of-wings-1979"
+    },
+    {
+      "id": "berryhill",
+      "title": "Berryhill",
+      "url": "https://www.arriveateasterwine.com/post/berryhill-1960-1976"
+    },
+    {
+      "id": "bird-master",
+      "title": "Bird-Master",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "boomer-flats",
+      "title": "Boomer Flats",
+      "url": "https://www.arriveateasterwine.com/post/boomer-flats-1971"
+    },
+    {
+      "id": "brain-fever-season",
+      "title": "Brain Fever Season",
+      "url": "https://www.arriveateasterwine.com/post/brain-fever-season-1977"
+    },
+    {
+      "id": "bridlegoose",
+      "title": "Bridlegoose",
+      "url": "https://www.arriveateasterwine.com/post/bridlegoose-1958"
+    },
+    {
+      "id": "bright-coins-in-never-ending-stream",
+      "title": "Bright Coins in Never-Ending Stream",
+      "url": "https://www.arriveateasterwine.com/post/bright-coins-in-never-ending-stream-1976-1978"
+    },
+    {
+      "id": "bright-flightways",
+      "title": "Bright Flightways",
+      "url": "https://www.arriveateasterwine.com/post/bright-flightways-1975-1978"
+    },
+    {
+      "id": "bubbles-when-they-burst",
+      "title": "Bubbles When They Burst",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "buckets-full-of-brains",
+      "title": "Buckets Full of Brains",
+      "url": "https://www.arriveateasterwine.com/post/buckets-full-of-blood-1991"
+    },
+    {
+      "id": "by-the-sea-shore",
+      "title": "By the Sea Shore",
+      "url": "https://www.arriveateasterwine.com/post/by-the-seashore-1973"
+    },
+    {
+      "id": "cabrito",
+      "title": "Cabrito",
+      "url": "https://www.arriveateasterwine.com/post/cabrito-1957-1976"
+    },
+    {
+      "id": "calamities-of-the-last-pauper",
+      "title": "Calamities of the Last Pauper",
+      "url": "https://www.arriveateasterwine.com/post/calamities-of-the-last-pauper-1982"
+    },
+    {
+      "id": "camels-and-dromedaries-clem",
+      "title": "Camels and Dromedaries, Clem",
+      "url": "https://www.arriveateasterwine.com/post/camels-and-dromedaries-clem-1967"
+    },
+    {
+      "id": "the-casey-machine",
+      "title": "The Casey Machine",
+      "url": "https://www.arriveateasterwine.com/argo-cycle"
+    },
+    {
+      "id": "chombo",
+      "title": "Chombo",
+      "url": "https://www.arriveateasterwine.com/post/chombo-1958"
+    },
+    {
+      "id": "claudius-and-charles",
+      "title": "Claudius and Charles",
+      "url": "https://www.arriveateasterwine.com/post/claudius-and-charles-1983"
+    },
+    {
+      "id": "the-cliff-climbers",
+      "title": "The Cliff Climbers",
+      "url": "https://www.arriveateasterwine.com/post/the-cliff-climbers-1970"
+    },
+    {
+      "id": "cliffs-that-laughed",
+      "title": "Cliffs That Laughed",
+      "url": "https://www.arriveateasterwine.com/post/the-cliffs-that-laughed-1966-1968"
+    },
+    {
+      "id": "club-mentiros",
+      "title": "Club Mentiros",
+      "url": "https://www.arriveateasterwine.com/post/club-mentiros-1958"
+    },
+    {
+      "id": "communion-of-saints",
+      "title": "Communion of Saints",
+      "url": "https://www.arriveateasterwine.com/post/communion-of-saints-1959"
+    },
+    {
+      "id": "company-in-the-wings",
+      "title": "Company in the Wings",
+      "url": "https://www.arriveateasterwine.com/post/company-in-the-wings-1960-1983"
+    },
+    {
+      "id": "condillacs-statue",
+      "title": "Condillac's Statue",
+      "url": "https://www.arriveateasterwine.com/post/condilliac-s-statue-1968-1970"
+    },
+    {
+      "id": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Condition Quick: A Dialog for Two Dia-Persons",
+      "url": "https://www.arriveateasterwine.com/post/condition-quick-a-dialog-for-two-dia-persons-1982"
+    },
+    {
+      "id": "configuration-of-the-north-shore",
+      "title": "Configuration of the North Shore",
+      "url": "https://www.arriveateasterwine.com/post/configuration-of-the-north-shore-19671969-and-the-oceanic-novels"
+    },
+    {
+      "id": "continued-on-next-rock",
+      "title": "Continued on Next Rock",
+      "url": "https://www.arriveateasterwine.com/post/continued-on-next-rock-1970"
+    },
+    {
+      "id": "crocodile",
+      "title": "Crocodile",
+      "url": "https://www.arriveateasterwine.com/post/crocodile-1965-1980"
+    },
+    {
+      "id": "day-of-the-glacier",
+      "title": "Day of the Glacier",
+      "url": "https://www.arriveateasterwine.com/post/day-of-the-glacier-1958-1960"
+    },
+    {
+      "id": "days-of-grass-days-of-straw",
+      "title": "Days of Grass, Days of Straw",
+      "url": "https://www.arriveateasterwine.com/post/days-of-grass-days-of-straw-1972-1973"
+    },
+    {
+      "id": "dig-a-crooked-hole",
+      "title": "Dig a Crooked Hole",
+      "url": "https://www.arriveateasterwine.com/post/dig-a-crooked-hole-1976"
+    },
+    {
+      "id": "the-doggone-highly-scientific-door",
+      "title": "The Doggone Highly Scientific Door",
+      "url": "https://www.arriveateasterwine.com/post/the-doggone-highly-scientific-door-1974-1984"
+    },
+    {
+      "id": "dorg",
+      "title": "Dorg",
+      "url": "https://www.arriveateasterwine.com/post/dorg-1972"
+    },
+    {
+      "id": "dream-world",
+      "title": "Dream World",
+      "url": "https://www.arriveateasterwine.com/post/dream-world-1962"
+    },
+    {
+      "id": "the-effigy-histories",
+      "title": "The Effigy Histories",
+      "url": "https://www.arriveateasterwine.com/post/the-effigy-histories-1975-1984"
+    },
+    {
+      "id": "the-emperors-shoestrings",
+      "title": "The Emperor's Shoestrings",
+      "url": "https://www.arriveateasterwine.com/post/the-emperor-s-shoestrings-1974-1997"
+    },
+    {
+      "id": "the-end-of-outward",
+      "title": "The End of Outward",
+      "url": "https://www.arriveateasterwine.com/post/the-end-of-outward-1979-1983"
+    },
+    {
+      "id": "end-of-the-line",
+      "title": "End of the Line",
+      "url": "https://www.arriveateasterwine.com/post/end-of-the-line-1961"
+    },
+    {
+      "id": "endangered-species",
+      "title": "Endangered Species",
+      "url": "https://www.arriveateasterwine.com/post/endangered-species-1973-1974"
+    },
+    {
+      "id": "enfants-terribles",
+      "title": "Enfants Terribles",
+      "url": "https://www.arriveateasterwine.com/post/enfants-terrible-1959-1971"
+    },
+    {
+      "id": "entire-and-perfect-chrysolite",
+      "title": "Entire and Perfect Chrysolite",
+      "url": "https://www.arriveateasterwine.com/post/entire-and-perfect-chrysolite-1968-1970"
+    },
+    {
+      "id": "episodes-of-the-argo",
+      "title": "Episodes of the Argo",
+      "url": "https://www.arriveateasterwine.com/argo-cycle"
+    },
+    {
+      "id": "euremas-dam",
+      "title": "Eurema's Dam",
+      "url": "https://www.arriveateasterwine.com/post/eurema-s-dam-1964-1972"
+    },
+    {
+      "id": "ewe-lamb",
+      "title": "Ewe Lamb",
+      "url": "https://www.arriveateasterwine.com/post/ewe-lamb-1960-1985"
+    },
+    {
+      "id": "faith-sufficient",
+      "title": "Faith Sufficient",
+      "url": "https://www.arriveateasterwine.com/post/faith-sufficient-1983"
+    },
+    {
+      "id": "fall-of-pebble-stones",
+      "title": "Fall of Pebble-Stones",
+      "url": "https://www.arriveateasterwine.com/post/oh-whatta-you-do-when-the-well-runs-dry-1974-1984-fall-of-pebble-stones-1977"
+    },
+    {
+      "id": "fish-hooks-of-hesebon",
+      "title": "Fish-Hooks of Hesebon",
+      "url": "https://www.arriveateasterwine.com/post/thieving-bear-planet-1980-1982-and-the-fishhooks-of-hesebon"
+    },
+    {
+      "id": "flaming-arrow",
+      "title": "Flaming Arrow",
+      "url": "https://www.arriveateasterwine.com/post/flaming-arrow-1982-1985"
+    },
+    {
+      "id": "flaming-ducks-and-giant-bread",
+      "title": "Flaming Ducks and Giant Bread",
+      "url": "https://www.arriveateasterwine.com/post/flaming-ducks-and-giant-bread-1973-1974"
+    },
+    {
+      "id": "fog-in-my-throat",
+      "title": "Fog in My Throat",
+      "url": "https://www.arriveateasterwine.com/post/fog-in-my-throat-1974-1976"
+    },
+    {
+      "id": "for-all-poor-folks-at-picketwire",
+      "title": "For All Poor Folks at Picketwire",
+      "url": "https://www.arriveateasterwine.com/post/for-all-the-poor-folks-at-picketwire-1975"
+    },
+    {
+      "id": "the-forty-seventh-island",
+      "title": "The Forty-Seventh Island",
+      "url": "https://www.arriveateasterwine.com/post/forty-seventh-island-1977-1980"
+    },
+    {
+      "id": "frog-on-the-mountain",
+      "title": "Frog on the Mountain",
+      "url": "https://www.arriveateasterwine.com/post/frog-on-the-mountain-1970"
+    },
+    {
+      "id": "from-the-thunder-colts-mouth",
+      "title": "From the Thunder-Colt's Mouth",
+      "url": "https://www.arriveateasterwine.com/argo-cycle"
+    },
+    {
+      "id": "the-funny-face-murders",
+      "title": "The Funny Face Murders",
+      "url": "https://www.arriveateasterwine.com/post/the-funny-face-murders-1975-1980"
+    },
+    {
+      "id": "funnyfingers",
+      "title": "Funnyfingers",
+      "url": "https://www.arriveateasterwine.com/post/funnyfingers-1973-1976"
+    },
+    {
+      "id": "get-off-the-world",
+      "title": "Get off the World",
+      "url": "https://www.arriveateasterwine.com/post/get-off-the-world-1958"
+    },
+    {
+      "id": "ghost-in-the-corn-crib",
+      "title": "Ghost in the Corn Crib",
+      "url": "https://www.arriveateasterwine.com/post/ghost-in-the-corn-crib-1959-1973"
+    },
+    {
+      "id": "ginny-wrapped-in-the-sun",
+      "title": "Ginny Wrapped in the Sun",
+      "url": "https://www.arriveateasterwine.com/post/ginny-wrapped-in-the-sun-1967"
+    },
+    {
+      "id": "girl-of-the-month",
+      "title": "Girl of the Month",
+      "url": "https://www.arriveateasterwine.com/post/girl-of-the-month-1958"
+    },
+    {
+      "id": "give-it-back",
+      "title": "Give It Back",
+      "url": "https://www.arriveateasterwine.com/post/golden-gate-1958-1982"
+    },
+    {
+      "id": "golden-gate",
+      "title": "Golden Gate",
+      "url": "https://www.arriveateasterwine.com/post/golden-gate-1958-1982"
+    },
+    {
+      "id": "golden-trabant",
+      "title": "Golden Trabant",
+      "url": "https://www.arriveateasterwine.com/post/golden-trabant-1960-r1965-1966"
+    },
+    {
+      "id": "goldfish",
+      "title": "Goldfish",
+      "url": "https://www.arriveateasterwine.com/post/goldfish-1960-1996"
+    },
+    {
+      "id": "gray-ghost-a-reminiscence",
+      "title": "Gray Ghost: A Reminiscence",
+      "url": "https://www.arriveateasterwine.com/post/gray-ghost-a-reminisce-1988"
+    },
+    {
+      "id": "great-day-in-the-morning",
+      "title": "Great Day in the Morning",
+      "url": "https://www.arriveateasterwine.com/post/great-day-in-the-morning-1974-1975"
+    },
+    {
+      "id": "great-green-goat",
+      "title": "Great Green Goat",
+      "url": "https://www.arriveateasterwine.com/post/great-green-goat-1958"
+    },
+    {
+      "id": "great-tom-fool",
+      "title": "Great Tom Fool",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "groaning-hinges-of-the-world",
+      "title": "Groaning Hinges of the World",
+      "url": "https://www.arriveateasterwine.com/post/groaning-hinges-of-the-world-1968-1971"
+    },
+    {
+      "id": "guesting-time",
+      "title": "Guesting Time",
+      "url": "https://www.arriveateasterwine.com/post/guesting-time-1960-1965"
+    },
+    {
+      "id": "hand-of-the-potter-an-idyll",
+      "title": "Hand of the Potter: An Idyll",
+      "url": "https://www.arriveateasterwine.com/post/the-hand-of-the-potter-an-idyll-1984-2020"
+    },
+    {
+      "id": "the-hand-with-one-hundred-fingers",
+      "title": "The Hand With One-Hundred Fingers",
+      "url": "https://www.arriveateasterwine.com/post/the-hand-with-one-hundred-fingers-1974-1976"
+    },
+    {
+      "id": "handful-of-fire",
+      "title": "Handful of Fire",
+      "url": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril"
+    },
+    {
+      "id": "hands-of-the-man",
+      "title": "Hands of the Man",
+      "url": "https://www.arriveateasterwine.com/post/hands-of-the-man-1957-1972"
+    },
+    {
+      "id": "happening-in-chosky-bottoms",
+      "title": "Happening in Chosky Bottoms",
+      "url": "https://www.arriveateasterwine.com/post/happening-at-chosky-bottoms-1977"
+    },
+    {
+      "id": "haruspex",
+      "title": "Haruspex",
+      "url": "https://www.arriveateasterwine.com/post/haruspex-1974"
+    },
+    {
+      "id": "heart-grow-fonder",
+      "title": "Heart Grow Fonder",
+      "url": "https://www.arriveateasterwine.com/post/heart-grow-fonder-1973-1975"
+    },
+    {
+      "id": "heart-of-stone-dear",
+      "title": "Heart of Stone, Dear",
+      "url": "https://www.arriveateasterwine.com/post/heart-of-stone-dear-1980-1983"
+    },
+    {
+      "id": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The Hellaceous Rocket of Harry O'Donovan",
+      "url": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973"
+    },
+    {
+      "id": "hog-belly-honey",
+      "title": "Hog-Belly Honey",
+      "url": "https://www.arriveateasterwine.com/post/hog-belly-honey-1961-1965"
+    },
+    {
+      "id": "the-hole-on-the-corner",
+      "title": "Hole on the Corner",
+      "url": "https://www.arriveateasterwine.com/post/the-hole-on-the-corner-1965-1967"
+    },
+    {
+      "id": "holy-woman",
+      "title": "Holy Woman",
+      "url": "https://www.arriveateasterwine.com/post/holy-woman-1958"
+    },
+    {
+      "id": "hooligs",
+      "title": "Hooligs",
+      "url": "https://www.arriveateasterwine.com/post/hooligs"
+    },
+    {
+      "id": "horns-on-their-heads",
+      "title": "Horns on Their Heads",
+      "url": "https://www.arriveateasterwine.com/post/horns-on-their-heads"
+    },
+    {
+      "id": "hound-dogs-ear",
+      "title": "Hound Dog's Ear",
+      "url": "https://www.arriveateasterwine.com/post/hound-dog-s-ear-1973-1991"
+    },
+    {
+      "id": "how-many-miles-to-babylon",
+      "title": "How Many Miles to Babylon?",
+      "url": "https://www.arriveateasterwine.com/post/babylon-thoughts"
+    },
+    {
+      "id": "how-they-gave-it-back",
+      "title": "How They Gave It Back",
+      "url": "https://www.arriveateasterwine.com/post/how-they-gave-it-back-1968"
+    },
+    {
+      "id": "i-dont-care-who-keeps-the-cows",
+      "title": "I Don't Care Who Keeps the Cows",
+      "url": "https://www.arriveateasterwine.com/post/i-don-t-care-who-keeps-the-cows-1976-1994"
+    },
+    {
+      "id": "i-dont-like-you",
+      "title": "I Don't Like You",
+      "url": "https://www.arriveateasterwine.com/post/i-don-t-like-you"
+    },
+    {
+      "id": "ill-see-it-done-and-then-ill-die",
+      "title": "I'll See It Done and Then I'll Die",
+      "url": "https://www.arriveateasterwine.com/post/i-ll-see-it-done-and-then-i-ll-die-1975-1984"
+    },
+    {
+      "id": "ifrit",
+      "title": "Ifrit",
+      "url": "https://www.arriveateasterwine.com/post/ifrit-1982-and-janusian-peripetia"
+    },
+    {
+      "id": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "In Deepest Glass: An Informal History of Stained Glass Windows",
+      "url": "https://www.arriveateasterwine.com/post/in-deepest-glass-1980-1981"
+    },
+    {
+      "id": "in-our-block",
+      "title": "In Our Block",
+      "url": "https://www.arriveateasterwine.com/post/in-our-block-1965"
+    },
+    {
+      "id": "in-outraged-stone",
+      "title": "In Outraged Stone",
+      "url": "https://www.arriveateasterwine.com/post/in-outraged-stone-1971-1973"
+    },
+    {
+      "id": "in-the-garden",
+      "title": "In the Garden",
+      "url": "https://www.arriveateasterwine.com/post/in-the-garden-1961"
+    },
+    {
+      "id": "in-the-turpentine-trees",
+      "title": "In the Turpentine Trees",
+      "url": "https://www.arriveateasterwine.com/post/kabbala-and-in-the-turpentine-trees-1982-1983"
+    },
+    {
+      "id": "incased-in-ancient-rind",
+      "title": "Incased in Ancient Rind",
+      "url": "https://www.arriveateasterwine.com/post/encased-in-ancient-rind-1971"
+    },
+    {
+      "id": "interglossia-to-the-devil-is-dead",
+      "title": "Interglossia to The Devil Is Dead",
+      "url": "https://www.arriveateasterwine.com/argo-cycle"
+    },
+    {
+      "id": "interurban-queen",
+      "title": "Interurban Queen",
+      "url": "https://www.arriveateasterwine.com/post/interurban-queen-1968-1970-and-assault-on-fat-mountain-1973-1976"
+    },
+    {
+      "id": "inventions-bright-and-new",
+      "title": "Inventions Bright and New",
+      "url": "https://www.arriveateasterwine.com/post/inventions-bright-and-new-1986"
+    },
+    {
+      "id": "ishmael-into-the-barrens",
+      "title": "Ishmael Into the Barrens",
+      "url": "https://www.arriveateasterwine.com/post/ishmael-into-the-barrens-1969-1971"
+    },
+    {
+      "id": "jack-bangs-eyes",
+      "title": "Jack Bang's Eyes",
+      "url": "https://www.arriveateasterwine.com/post/jack-bang-s-eyes-1976-1983"
+    },
+    {
+      "id": "john-salt",
+      "title": "John Salt",
+      "url": "https://www.arriveateasterwine.com/post/john-salt-1959-1985"
+    },
+    {
+      "id": "johnny-crookedhouse",
+      "title": "Johnny Crookedhouse",
+      "url": "https://www.arriveateasterwine.com/post/johnny-crookedhouse-1957"
+    },
+    {
+      "id": "junkyard-thoughts",
+      "title": "Junkyard Thoughts",
+      "url": "https://www.arriveateasterwine.com/post/junkyard-thoughts-1983-1986"
+    },
+    {
+      "id": "lavare",
+      "title": "L'Avare",
+      "url": "https://www.arriveateasterwine.com/post/l-avare-1958"
+    },
+    {
+      "id": "land-of-the-great-horses",
+      "title": "Land of the Great Horses + Afterword",
+      "url": "https://www.arriveateasterwine.com/post/lafferty-and-magic-realism"
+    },
+    {
+      "id": "the-last-astronomer",
+      "title": "The Last Astronomer",
+      "url": "https://www.arriveateasterwine.com/post/the-last-astronomer-1979-1983"
+    },
+    {
+      "id": "last-laugh",
+      "title": "Last Laugh",
+      "url": "https://www.arriveateasterwine.com/post/last-laugh-1963"
+    },
+    {
+      "id": "le-hot-sport",
+      "title": "Le Hot Sport",
+      "url": "https://www.arriveateasterwine.com/post/le-hot-sport-1984-1988"
+    },
+    {
+      "id": "live-it-again",
+      "title": "Live It Again",
+      "url": "https://www.arriveateasterwine.com/post/live-it-again-1958-and-of-laughter-and-the-love-of-friends-1975-1954"
+    },
+    {
+      "id": "long-teeth",
+      "title": "Long Teeth",
+      "url": "https://www.arriveateasterwine.com/post/long-teeth-1959-1960"
+    },
+    {
+      "id": "lord-torpedo-lord-gyroscope",
+      "title": "Lord Torpedo, Lord Gyroscope",
+      "url": "https://www.arriveateasterwine.com/post/lord-torpedo-lord-gyroscope-1976-1980"
+    },
+    {
+      "id": "love-affair-with-ten-thousand-springs",
+      "title": "Love Affair with Ten Thousand Springs",
+      "url": "https://www.arriveateasterwine.com/post/love-affair-with-ten-thousand-springs-1975-1976"
+    },
+    {
+      "id": "mad-man",
+      "title": "Mad Man",
+      "url": "https://www.arriveateasterwine.com/post/mad-man-1963-1964"
+    },
+    {
+      "id": "magazine-section",
+      "title": "Magazine Section",
+      "url": "https://www.arriveateasterwine.com/post/magazine-section-1985"
+    },
+    {
+      "id": "make-sure-the-eyes-are-big-enough",
+      "title": "Make Sure the Eyes Are Big Enough",
+      "url": "https://www.arriveateasterwine.com/post/make-sure-the-eyes-are-big-enough-1979-1982"
+    },
+    {
+      "id": "maleficent-morning",
+      "title": "Maleficent Morning",
+      "url": "https://www.arriveateasterwine.com/post/selenium-ghosts-maleficent-morning-and-originality"
+    },
+    {
+      "id": "the-man-underneath",
+      "title": "The Man Underneath",
+      "url": "https://www.arriveateasterwine.com/post/the-man-underneath-1960"
+    },
+    {
+      "id": "the-man-who-lost-his-magic",
+      "title": "The Man Who Lost His Magic",
+      "url": "https://www.arriveateasterwine.com/post/i-the-man-who-lost-his-magic"
+    },
+    {
+      "id": "the-man-who-made-models",
+      "title": "The Man Who Made Models",
+      "url": "https://www.arriveateasterwine.com/post/the-man-who-made-models-1974-1989"
+    },
+    {
+      "id": "the-man-who-never-was",
+      "title": "The Man Who Never Was",
+      "url": "https://www.arriveateasterwine.com/post/the-man-who-never-was-1961-64-1967"
+    },
+    {
+      "id": "the-man-with-the-aura",
+      "title": "The Man with the Aura",
+      "url": "https://www.arriveateasterwine.com/post/the-man-with-the-aura-1961-1974"
+    },
+    {
+      "id": "the-man-who-walked-through-cracks",
+      "title": "The Man Who Walked Through Cracks",
+      "url": "https://www.arriveateasterwine.com/post/the-man-who-walked-through-cracks-1974-1978"
+    },
+    {
+      "id": "the-man-with-the-speckled-eyes",
+      "title": "The Man with the Speckled Eyes",
+      "url": "https://www.arriveateasterwine.com/post/the-man-with-the-speckled-eyes-1964"
+    },
+    {
+      "id": "marsilia-v",
+      "title": "Marsilia V",
+      "url": "https://www.arriveateasterwine.com/post/marsilia-v-and-iconographic-insetting"
+    },
+    {
+      "id": "maybe-jones-and-the-city",
+      "title": "Maybe Jones and the City",
+      "url": "https://www.arriveateasterwine.com/post/maybe-jones-and-the-city-964-1968"
+    },
+    {
+      "id": "mcgonigals-worm",
+      "title": "McGonigal's Worm",
+      "url": "https://www.arriveateasterwine.com/post/mcgonigal-s-worm-1959-1960"
+    },
+    {
+      "id": "mcgruders-marvels",
+      "title": "McGruder's Marvels",
+      "url": "https://www.arriveateasterwine.com/post/mcgruder-s-marvels-1968"
+    },
+    {
+      "id": "milly",
+      "title": "Milly",
+      "url": "https://www.arriveateasterwine.com/post/milly-1957"
+    },
+    {
+      "id": "the-most-forgettable-story-in-the-world",
+      "title": "The Most Forgettable Story in the World",
+      "url": "https://www.arriveateasterwine.com/post/the-most-forgettable-story-in-the-world-1971-1974"
+    },
+    {
+      "id": "mr-hamadryad",
+      "title": "Mr. Hamadryad",
+      "url": "https://www.arriveateasterwine.com/post/mr-hamadryad-1973-1974"
+    },
+    {
+      "id": "mud-violet",
+      "title": "Mud Violet",
+      "url": "https://www.arriveateasterwine.com/post/mud-violet"
+    },
+    {
+      "id": "name-of-the-snake",
+      "title": "Name of the Snake",
+      "url": "https://www.arriveateasterwine.com/post/name-of-the-snake-1962-1964"
+    },
+    {
+      "id": "narrow-valley",
+      "title": "Narrow Valley",
+      "url": "https://www.arriveateasterwine.com/post/narrow-valley-1966-1966"
+    },
+    {
+      "id": "new-people",
+      "title": "New People",
+      "url": "https://www.arriveateasterwine.com/post/new-people-1979-1981"
+    },
+    {
+      "id": "nine-hundred-grandmothers",
+      "title": "Nine Hundred Grandmothers",
+      "url": "https://www.arriveateasterwine.com/post/nine-hundred-grandmothers-1964-1966"
+    },
+    {
+      "id": "nor-limestone-islands",
+      "title": "Nor Limestone Islands",
+      "url": "https://www.arriveateasterwine.com/post/nor-limestone-islands-1971"
+    },
+    {
+      "id": "of-laughter-and-the-love-of-friends",
+      "title": "Of Laughter and the Love of Friends",
+      "url": "https://www.arriveateasterwine.com/post/live-it-again-1958-and-of-laughter-and-the-love-of-friends-1975-1954"
+    },
+    {
+      "id": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
+      "title": "Oh Happy Double-Jointed Tongues! by Maj. Audifax O'Hanlon (Unretired)",
+      "url": "https://www.arriveateasterwine.com/post/the-man-who-more-than-talled-tales"
+    },
+    {
+      "id": "oh-tell-me-will-it-freeze-tonight",
+      "title": "Oh Tell Me Will It Freeze Tonight",
+      "url": "https://www.arriveateasterwine.com/post/oh-tell-me-will-it-freeze-tonight-1974-1976"
+    },
+    {
+      "id": "oh-those-trepidatious-eyes",
+      "title": "Oh Those Trepidatious Eyes!",
+      "url": "https://www.arriveateasterwine.com/post/oh-those-trepidatious-eyes-1975-1977"
+    },
+    {
+      "id": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Oh Whatta You Do When the Well Runs Dry?",
+      "url": "https://www.arriveateasterwine.com/post/oh-whatta-you-do-when-the-well-runs-dry-1974-1984-fall-of-pebble-stones-1977"
+    },
+    {
+      "id": "old-foot-forgot",
+      "title": "Old Foot Forgot",
+      "url": "https://www.arriveateasterwine.com/post/old-foot-forgot-1968-1970"
+    },
+    {
+      "id": "old-halloweens-on-the-guna-slopes",
+      "title": "Old Halloweens on the Guna Slopes",
+      "url": "https://www.arriveateasterwine.com/post/old-halloweens-on-the-guna-slopes-1975-rev-1984"
+    },
+    {
+      "id": "once-on-aranea",
+      "title": "Once on Aranea",
+      "url": "https://www.arriveateasterwine.com/post/once-on-aranea-1961-1972"
+    },
+    {
+      "id": "one-at-a-time",
+      "title": "One at a Time",
+      "url": "https://www.arriveateasterwine.com/post/one-at-a-time-1963-1968"
+    },
+    {
+      "id": "one-minute-before",
+      "title": "One Minute Before",
+      "url": "https://www.arriveateasterwine.com/post/one-minute-before-1960"
+    },
+    {
+      "id": "one-eyed-mocking-bird",
+      "title": "One-Eyed Mocking-Bird",
+      "url": "https://www.arriveateasterwine.com/post/one-eyed-mocking-bird-1979-1982"
+    },
+    {
+      "id": "the-only-tune-that-he-could-play",
+      "title": "The Only Tune That He Could Play",
+      "url": "https://www.arriveateasterwine.com/post/the-only-tune-that-he-could-play-1976-1980"
+    },
+    {
+      "id": "or-little-ducks-each-day",
+      "title": "Or Little Ducks Each Day",
+      "url": "https://www.arriveateasterwine.com/post/or-little-ducks-each-day-1973-1975"
+    },
+    {
+      "id": "other-kind-of-animal",
+      "title": "Other Kind of Animal",
+      "url": "https://www.arriveateasterwine.com/post/other-kind-of-animal-1960"
+    },
+    {
+      "id": "the-other-side-of-the-moon",
+      "title": "The Other Side of the Moon",
+      "url": "https://www.arriveateasterwine.com/post/other-side-of-the-moon-1960"
+    },
+    {
+      "id": "pamponia",
+      "title": "Pamponia",
+      "url": "https://www.arriveateasterwine.com/post/pamponia-1958"
+    },
+    {
+      "id": "pani-planet",
+      "title": "Pani Planet",
+      "url": "https://www.arriveateasterwine.com/post/the-pani-planet-1963-1965"
+    },
+    {
+      "id": "panic-flight",
+      "title": "Panic Flight",
+      "url": "https://www.arriveateasterwine.com/post/panic-flight-1958"
+    },
+    {
+      "id": "parthen",
+      "title": "Parthen",
+      "url": "https://www.arriveateasterwine.com/post/parthen-1962-1973"
+    },
+    {
+      "id": "phoenic",
+      "title": "Phoenic'",
+      "url": "https://www.arriveateasterwine.com/post/phoenic-1960-1980"
+    },
+    {
+      "id": "pig-in-a-pokey",
+      "title": "Pig in a Pokey",
+      "url": "https://www.arriveateasterwine.com/post/pig-in-a-pokey"
+    },
+    {
+      "id": "pine-castle",
+      "title": "Pine Castle",
+      "url": "https://www.arriveateasterwine.com/post/pine-castle-1983"
+    },
+    {
+      "id": "pleasures-and-palaces",
+      "title": "Pleasures and Palaces",
+      "url": "https://www.arriveateasterwine.com/post/pleasures-and-palaces-1974-1983"
+    },
+    {
+      "id": "the-polite-people-of-pudibundia",
+      "title": "The Polite People of Pudibundia",
+      "url": "https://www.arriveateasterwine.com/post/the-polite-people-of-pudibundia-19591961"
+    },
+    {
+      "id": "polity-and-custom-of-the-camiroi",
+      "title": "Polity and Custom of the Camiroi",
+      "url": "https://www.arriveateasterwine.com/post/the-camiroi"
+    },
+    {
+      "id": "posterior-analytics",
+      "title": "Posterior Analytics",
+      "url": "https://www.arriveateasterwine.com/post/posterior-analytics-1983"
+    },
+    {
+      "id": "primary-education-of-the-camiroi",
+      "title": "Primary Education of the Camiroi",
+      "url": "https://www.arriveateasterwine.com/post/the-camiroi"
+    },
+    {
+      "id": "promontory-goats",
+      "title": "Promontory Goats",
+      "url": "https://www.arriveateasterwine.com/post/promontory-goats-1975-1988"
+    },
+    {
+      "id": "puddle-on-the-floor",
+      "title": "Puddle on the Floor",
+      "url": "https://www.arriveateasterwine.com/post/puddle-on-the-floor-1976"
+    },
+    {
+      "id": "quiz-ship-loose",
+      "title": "Quiz Ship Loose",
+      "url": "https://www.arriveateasterwine.com/post/quiz-ship-loose-1978"
+    },
+    {
+      "id": "rain-mountain",
+      "title": "Rain Mountain",
+      "url": "https://www.arriveateasterwine.com/post/rain-mountin-1959-1988"
+    },
+    {
+      "id": "rainbird",
+      "title": "Rainbird",
+      "url": "https://www.arriveateasterwine.com/post/rainbird-1961"
+    },
+    {
+      "id": "rainy-day-in-halicarnassus",
+      "title": "Rainy Day in Halicarnassus",
+      "url": "https://www.arriveateasterwine.com/post/rainy-day-in-halicarnassus-1978-1988"
+    },
+    {
+      "id": "rang-dang-kaloof",
+      "title": "Rang Dang Kaloof",
+      "url": "https://www.arriveateasterwine.com/post/rang-dang-kaloof-1971-1972"
+    },
+    {
+      "id": "red-headed-future",
+      "title": "Red-Headed Future",
+      "url": "https://www.arriveateasterwine.com/post/red-headed-future-1959"
+    },
+    {
+      "id": "ride-a-tin-can",
+      "title": "Ride a Tin Can",
+      "url": "https://www.arriveateasterwine.com/post/ride-a-tin-can-1960-1970"
+    },
+    {
+      "id": "rivers-of-damascus",
+      "title": "Rivers of Damascus",
+      "url": "https://www.arriveateasterwine.com/post/rivers-of-damascus-1973-1974"
+    },
+    {
+      "id": "the-rod-and-the-ring",
+      "title": "The Rod and the Ring",
+      "url": "https://www.arriveateasterwine.com/post/the-rod-and-the-ring-1980-2017"
+    },
+    {
+      "id": "royal-licorice",
+      "title": "Royal Licorice",
+      "url": "https://www.arriveateasterwine.com/post/royal-licorice-1973-1974"
+    },
+    {
+      "id": "saturday-you-die",
+      "title": "Saturday You Die",
+      "url": "https://www.arriveateasterwine.com/post/saturday-you-die-1959-1960"
+    },
+    {
+      "id": "the-saving-grace",
+      "title": "The Saving Grace",
+      "url": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril"
+    },
+    {
+      "id": "scorners-seat",
+      "title": "Scorner's Seat",
+      "url": "https://www.arriveateasterwine.com/post/scorners-seat-1971-1973"
+    },
+    {
+      "id": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Selenium Ghosts of the Eighteen Seventies",
+      "url": "https://www.arriveateasterwine.com/post/selenium-ghosts-of-the-eighteen-seventies-1978-i"
+    },
+    {
+      "id": "seven-day-terror",
+      "title": "Seven-Day Terror",
+      "url": "https://www.arriveateasterwine.com/post/seven-day-terror-1962-and-exposition"
+    },
+    {
+      "id": "seven-story-dream",
+      "title": "Seven-Story Dream",
+      "url": "https://www.arriveateasterwine.com/post/seven-story-dream"
+    },
+    {
+      "id": "sex-sorcery",
+      "title": "Sex & Sorcery",
+      "url": "https://www.arriveateasterwine.com/post/sex-sorcery-1973"
+    },
+    {
+      "id": "the-shape-were-in",
+      "title": "The Shape We're In",
+      "url": "https://www.arriveateasterwine.com/post/why-epiktistes"
+    },
+    {
+      "id": "the-six-fingers-of-time",
+      "title": "Six Fingers of Time",
+      "url": "https://www.arriveateasterwine.com/post/the-six-fingers-of-time-1959-1960"
+    },
+    {
+      "id": "six-leagues-from-lop",
+      "title": "Six Leagues from Lop",
+      "url": "https://www.arriveateasterwine.com/post/six-leagues-from-lop-1980-1988"
+    },
+    {
+      "id": "the-skinny-people-of-leptophlebo-street",
+      "title": "The Skinny People of Leptophlebo Street",
+      "url": "https://www.arriveateasterwine.com/post/the-skinny-people-of-leptophlebo-street-1975"
+    },
+    {
+      "id": "sky",
+      "title": "Sky",
+      "url": "https://www.arriveateasterwine.com/post/sky-1969-1971"
+    },
+    {
+      "id": "slippery",
+      "title": "Slippery",
+      "url": "https://www.arriveateasterwine.com/post/slippery-1985"
+    },
+    {
+      "id": "slow-tuesday-night",
+      "title": "Slow Tuesday Night",
+      "url": "https://www.arriveateasterwine.com/post/slow-tuesday-night-1964-1965"
+    },
+    {
+      "id": "smoe-and-the-implicit-clay",
+      "title": "Smoe and the Implicit Clay",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "snake-cabin",
+      "title": "Snake Cabin",
+      "url": "https://www.arriveateasterwine.com/post/snake-cabin-1959"
+    },
+    {
+      "id": "snake-in-his-bosom",
+      "title": "Snake in His Bosom",
+      "url": "https://www.arriveateasterwine.com/post/snake-in-his-bosom-1977-1983"
+    },
+    {
+      "id": "snuffles",
+      "title": "Snuffles",
+      "url": "https://www.arriveateasterwine.com/post/snuffles-and-plato"
+    },
+    {
+      "id": "sodom-and-gomorrah-texas",
+      "title": "Sodom and Gomorrah, Texas",
+      "url": "https://www.arriveateasterwine.com/post/sodom-and-gomorrah-texas-1960-1962"
+    },
+    {
+      "id": "something-rich-and-strange",
+      "title": "Something Rich and Strange",
+      "url": "https://www.arriveateasterwine.com/post/something-rich-and-strange-1985-1986"
+    },
+    {
+      "id": "a-special-condition-in-summit-city",
+      "title": "A Special Condition in Summit City",
+      "url": "https://www.arriveateasterwine.com/post/a-special-condition-in-summit-city-1972"
+    },
+    {
+      "id": "splinters",
+      "title": "Splinters",
+      "url": "https://www.arriveateasterwine.com/post/splinters-1978"
+    },
+    {
+      "id": "square-and-above-board",
+      "title": "Square and Above Board",
+      "url": "https://www.arriveateasterwine.com/post/square-and-above-board-1981-1982"
+    },
+    {
+      "id": "st-poleanders-eve",
+      "title": "St. Poleander's Eve",
+      "url": "https://www.arriveateasterwine.com/post/st-poleander-s-eve-1979"
+    },
+    {
+      "id": "the-story-of-little-briar-rose-a-scholarly-study",
+      "title": "The Story of Little Briar Rose: A Scholarly Study",
+      "url": "https://www.arriveateasterwine.com/post/the-story-of-little-briar-rose-a-scholarly-study-1985-1988"
+    },
+    {
+      "id": "symposium",
+      "title": "Symposium",
+      "url": "https://www.arriveateasterwine.com/post/symposium-1965-1973"
+    },
+    {
+      "id": "task-force-fifty-eight-and-one-half",
+      "title": "Task Force Fifty-Eight and One Half",
+      "url": "https://www.arriveateasterwine.com/post/task-force-fifty-eight-and-one-half-1960-1988"
+    },
+    {
+      "id": "teresa",
+      "title": "Teresa",
+      "url": "https://www.arriveateasterwine.com/post/teresa-1961-and-the-ultimate-creature-1966-1967"
+    },
+    {
+      "id": "therell-always-be-another-me",
+      "title": "There'll Always Be Another Me",
+      "url": "https://www.arriveateasterwine.com/post/there-ll-always-be-another-me-1981-2003"
+    },
+    {
+      "id": "thieving-bear-planet",
+      "title": "Thieving Bear Planet",
+      "url": "https://www.arriveateasterwine.com/post/thieving-bear-planet-1980-1982-and-the-fishhooks-of-hesebon"
+    },
+    {
+      "id": "this-boding-itch",
+      "title": "This Boding Itch",
+      "url": "https://www.arriveateasterwine.com/post/this-boding-itch-1979-1982"
+    },
+    {
+      "id": "this-grand-carcass-yet",
+      "title": "This Grand Carcass Yet",
+      "url": "https://www.arriveateasterwine.com/post/this-grand-carcass-yet-1962-1968"
+    },
+    {
+      "id": "thou-whited-wall",
+      "title": "Thou Whited Wall",
+      "url": "https://www.arriveateasterwine.com/post/thou-whited-wall-1974"
+    },
+    {
+      "id": "thousand-dollar-melon",
+      "title": "Thousand-Dollar Melon",
+      "url": "https://www.arriveateasterwine.com/post/thousand-dollar-melon"
+    },
+    {
+      "id": "three-for-a-quarrel",
+      "title": "Three for a Quarrel",
+      "url": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril"
+    },
+    {
+      "id": "three-men-in-the-morning",
+      "title": "Three Men in the Morning",
+      "url": "https://www.arriveateasterwine.com/post/three-men-in-the-morning-1962"
+    },
+    {
+      "id": "three-shadows-of-the-wolf",
+      "title": "Three Shadows of the Wolf",
+      "url": "https://www.arriveateasterwine.com/post/loup-garou-1960-and-three-shadows-of-the-wolf-1974-1975"
+    },
+    {
+      "id": "through-other-eyes",
+      "title": "Through Other Eyes",
+      "url": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "thus-we-frustrate-charlemagne",
+      "title": "Thus We Frustrate Charlemagne",
+      "url": "https://www.arriveateasterwine.com/post/thus-we-frustrate-charlemagne"
+    },
+    {
+      "id": "tongues-of-the-matagorda",
+      "title": "Tongues of the Matagorda",
+      "url": "https://www.arriveateasterwine.com/post/tales-of-the-matagorda-1979-1982"
+    },
+    {
+      "id": "the-transcendent-tigers",
+      "title": "The Transcendent Tigers",
+      "url": "https://www.arriveateasterwine.com/post/the-transcendent-tigers-1962"
+    },
+    {
+      "id": "try-to-remember",
+      "title": "Try To Remember",
+      "url": "https://www.arriveateasterwine.com/post/try-to-remember-1959-1960"
+    },
+    {
+      "id": "two-for-four-ninety-nine",
+      "title": "Two for Four Ninety-Nine",
+      "url": "https://www.arriveateasterwine.com/post/two-for-four-ninety-nine-1975-1984"
+    },
+    {
+      "id": "the-two-headed-lion-of-cris-benedetti",
+      "title": "The Two-Headed Lion of Cris Benedetti",
+      "url": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973"
+    },
+    {
+      "id": "the-ugly-sea",
+      "title": "The Ugly Sea",
+      "url": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961"
+    },
+    {
+      "id": "the-ultimate-creature",
+      "title": "The Ultimate Creature",
+      "url": "https://www.arriveateasterwine.com/post/teresa-1961-and-the-ultimate-creature-1966-1967"
+    },
+    {
+      "id": "the-ungodly-mice-of-doctor-drakos",
+      "title": "The Ungodly Mice of Doctor Drakos",
+      "url": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973"
+    },
+    {
+      "id": "unique-adventure-gone",
+      "title": "Unique Adventure Gone",
+      "url": "https://www.arriveateasterwine.com/post/unique-adventure-gone-1979-1983"
+    },
+    {
+      "id": "the-vanquished",
+      "title": "The Vanquished",
+      "url": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril"
+    },
+    {
+      "id": "vestige",
+      "title": "Vestige",
+      "url": "https://www.arriveateasterwine.com/post/vestige-1963"
+    },
+    {
+      "id": "the-wagons",
+      "title": "The Wagons",
+      "url": "https://www.arriveateasterwine.com/post/the-wagons-1959"
+    },
+    {
+      "id": "the-weirdest-world",
+      "title": "The Weirdest World",
+      "url": "https://www.arriveateasterwine.com/post/the-weirdest-world-1958-1961"
+    },
+    {
+      "id": "whats-the-name-of-that-town",
+      "title": "What's the Name of That Town?",
+      "url": "https://www.arriveateasterwine.com/post/what-s-the-name-of-that-town-1964"
+    },
+    {
+      "id": "what-big-tears-the-dinosaurs",
+      "title": "What Big Tears the Dinosaur's",
+      "url": "https://www.arriveateasterwine.com/post/what-big-tears-the-dinosaur-s-1983"
+    },
+    {
+      "id": "when-all-the-lands-pour-out-again",
+      "title": "When All the Lands Pour Out Again",
+      "url": "https://www.arriveateasterwine.com/post/when-all-the-lands-pour-out-again-1969-1971"
+    },
+    {
+      "id": "whittle-come-back",
+      "title": "Whittle Come Back",
+      "url": "https://www.arriveateasterwine.com/post/whittle-come-back-1961"
+    },
+    {
+      "id": "the-wooly-world-of-barnaby-sheen",
+      "title": "The Wooly World of Barnaby Sheen",
+      "url": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973"
+    },
+    {
+      "id": "world-abounding",
+      "title": "World Abounding",
+      "url": "https://www.arriveateasterwine.com/post/world-abounding-1970-1971"
+    },
+    {
+      "id": "the-world-as-will-and-wallpaper",
+      "title": "The World as Will and Wallpaper",
+      "url": "https://www.arriveateasterwine.com/post/the-world-as-will-and-wallpaper-1973"
+    },
+    {
+      "id": "you-cant-go-back",
+      "title": "You Can't Go Back",
+      "url": "https://www.arriveateasterwine.com/post/you-can-t-go-back-1981"
+    }
+  ],
+  "reviews": {
+    "land-of-the-great-horses": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=22",
+      "scenes": [
+        {
+          "event": "A people remember losing their country. Thunder and rain reach the Thar, and Smith knows the name of an unfamiliar draw.",
+          "decision": "rejected",
+          "reason": "The restored heights bring rain by lifting passing moisture. Nobody summons it. Smith knows a local place name, and the explorers only later learn what changed in the landscape."
+        },
+        {
+          "event": "Smith recites six sister languages and says the seventh ran off with a horse trader. At parting he names her as Deep Romany.",
+          "decision": "rejected",
+          "reason": "This is a saying about a dispersed language. There is no sister or horse trader acting in the story."
+        },
+        {
+          "event": "Rockwell sees a stranger beside him for an instant, then recognizes Smith.",
+          "decision": "rejected",
+          "reason": "Rockwell recognizes that Smith looks as he always did. The scene supplies neither a second person nor a physical transformation."
+        },
+        {
+          "event": "Smith recalls climbing a cliff in another boyhood, gives his name as Pettalangro and leaves his instruments to walk home.",
+          "decision": "open",
+          "reason": "His words invite comparison with E600 (reincarnation). The story supplies ancestral recognition and a homing instinct but gives no prior death or return in another body."
+        },
+        {
+          "event": "A St. Louis couple pack. A mechanic in Camargo sells his business, chooses a horse-drawn wagon and proposes nailing a giant horseshoe to its lintel.",
+          "decision": "open",
+          "reason": "The horseshoe over an opening resembles documented customs. Lafferty gives it no stated purpose. D1561.1.3 promises luck, D1385.9 wards off devils, trolls and witches, and G256*(a) confines a witch who has entered."
+        },
+        {
+          "event": "A carnival worker in Nebraska smells the air and tells his fellows the land has returned.",
+          "decision": "accepted",
+          "reason": "D1813, an analogue for knowing a particular distant event. Margaret and a sailor later confirm this experience in Galveston. The return has already happened. The narrator attributes the capacity to an implanted homing instinct."
+        },
+        {
+          "event": "Gypsy Red leaves the titles to his cars beneath a brick. Nobody takes a car because the offer sounds too good.",
+          "decision": "rejected",
+          "reason": "There is no hidden condition or successful bargain trick. Fear of being cheated keeps the bystanders from accepting a genuine gift."
+        },
+        {
+          "event": "Margaret seeks a ship to Karachi and finds a sailor who sensed the return that morning. Two million Romani converge on India by land and sea.",
+          "decision": "rejected",
+          "reason": "Q502 (wandering as punishment) requires a penalty. Loss of their land and an imposed instinct explain their dispersal, and the journey here ends it."
+        },
+        {
+          "event": "Smirnov reports the missing land has come back. The narrator explains how the Visitors once lifted it away and left an immaterial marker.",
+          "decision": "accepted",
+          "reason": "X1611.1.11*(a) treats a farm as detachable ground whose owner expects it to return. The corresponding highland really comes back. Baughman’s farm goes north in the wind."
+        },
+        {
+          "event": "The Visitors rock their samples to let living creatures get off and leave an image of the first sample in its place.",
+          "decision": "rejected",
+          "reason": "The image is a marker, mistaken by humans for a mirage. Its role does not independently establish a magical land, a deceptive abduction or a substitute living being."
+        },
+        {
+          "event": "Tremors and a whistle precede the removal of Los Angeles, buildings and all. Its people evacuate before it goes.",
+          "decision": "accepted",
+          "reason": "X1611.1.10*(a) has a Nevada tornado carry a whole town away. The unit displaced is the same. The Visitors take the city as a sample."
+        },
+        {
+          "event": "A future encyclopedia puzzles over wandering Angelenos, their freeway driving, smog rituals and sacred Sunset Boulevard. Their last words repeat the opening lament.",
+          "decision": "rejected",
+          "reason": "The encyclopedia turns familiar local practices into puzzles for a future outsider. No character travels to a supernatural paradise or wanders under sentence. The closing lament repeats the city’s displacement."
+        }
+      ],
+      "secondRead": "A second reading from the surveyors’ arrival through the encyclopedia entry checked the displaced town, Smith’s recognition of the plateau and the horseshoe on the lintel. The story gives the horseshoe no explicit power."
+    },
+    "ginny-wrapped-in-the-sun": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=31",
+      "scenes": [
+        {
+          "event": "Minden fears his colleagues’ laughter. Ginny comes down the mountain howling, and both scientists laugh. She explains that she beat Susanna Shonk in an hour-long shouting contest.",
+          "decision": "accepted",
+          "reason": "X937(a), matches the extraordinary loudness Ginny demonstrates. X937(aa) specifies a girl heard for five miles. Ginny claims the title by outlasting a rival. The references to shattering rocks describe the sound. No stone breaks."
+        },
+        {
+          "event": "Ginny recounts the hoodoo woman who ate water-puppy eggs and claimed never to grow older. The woman went gray, lost her hair and teeth, and died. Ginny has never found the eggs and claims a trick of her own.",
+          "decision": "rejected",
+          "reason": "D1030, magic food, supplies neither a parallel for the contradiction in the woman’s claim nor evidence of a successful remedy. Ginny expressly denies eating the eggs."
+        },
+        {
+          "event": "Ginny behaves as if her own house were new to her. Krios teaches Minden how to see her grotesque features beneath the movement that makes her look beautiful. Minden calls her a goblin and begins his argument about the Xauen skeletons.",
+          "decision": "rejected",
+          "reason": "F321.1.2.1, abnormal growth or features of a changeling, describes a substituted child. The parents’ account and the later explanation concern their own daughter. The scientists dispute the classification of actual bones in the story."
+        },
+        {
+          "event": "The searchers ask Dismas to help them find and kill the mother of a still-unborn child. They know Ginny and have dismissed her as the child they seek because she is already four. Dismas drives them off, and Minden suggests that earlier searches may have succeeded.",
+          "decision": "open",
+          "reason": "A threat to a still-unborn child is explicit. The searchers’ statement and Minden’s conjecture establish neither a particular prophecy of usurpation nor any previous killing. Their mistaken identification later makes Agar’s plan possible (K527)."
+        },
+        {
+          "event": "The fathers discuss Krios’s fear that he has done wrong with Ginny and Ginny’s command that Agar and Dall abandon their marriage. Ginny asks her mother for 3,780 sandwiches, disowns her, and is led away for a paddling. Minden recalls the killing of the Screaming Monkeys of Rhodesia.",
+          "decision": "rejected",
+          "reason": "The sandwiches are three daily rations for 1,260 days, so the request supplies no feat of extraordinary eating. Minden presents the Rhodesian episode as a previous, failed reversion. Ginny’s relationship to Krios and the commanded celibacy of the older pair do not establish an enchantment."
+        },
+        {
+          "event": "Agar and Dall say that Ginny has summoned them to her cave even though they have only just driven up. They cannot tell the fathers how they received word.",
+          "decision": "open",
+          "reason": "D1785, magic telepathy, is possible. The characters leave the means of communication unexplained."
+        },
+        {
+          "event": "Minden repeats the four-year-olds’ rhyme about salamanders, tadpoles and newts. He relates it to reproduction among immature amphibians. Clarinda finds Krios locked in the bathroom. Minden reclassifies the fossil population and discusses comparative heartbeats and reproductive age.",
+          "decision": "rejected",
+          "reason": "The children know a fact known to few scientists, but the source of their knowledge is unstated. The rhyme, the fossils and the heartbeats are evidence in Minden’s argument about the species. No spell is spoken or enacted."
+        },
+        {
+          "event": "Agar and Dall go to buy Ginny’s provisions. Agar plans to be where the searchers expect the mother and hopes that killing her will satisfy them.",
+          "decision": "accepted",
+          "reason": "K527, fits the proposed exchange of victims. Agar volunteers. No killing of Agar or encounter on the mountain is narrated."
+        },
+        {
+          "event": "Minden predicts that a single conception can reverse human development. Ginny says she means to give up speech and might eat mice and ground squirrels. She explains that the provisions were chiefly a test of obedience.",
+          "decision": "rejected",
+          "reason": "Ginny predicts her new diet and cessation of speech. No animal-feeding or permanent loss of speech is witnessed. X937(b), the visible voice, suggests a verbal analogue for the green yowling, but the narration reports no visible object made by sound."
+        },
+        {
+          "event": "Clarinda reports Krios’s death. Ginny says she told him to kill himself, fails to recognize the adults as people, and leaves. The last sentence calls the departing figure a screaming monkey. Her ascent like crazy water reverses her waterfall-like descent on the opening page.",
+          "decision": "rejected",
+          "reason": "The report establishes Krios’s death; Ginny claims responsibility for the command. D100, transformation from human to animal, would require an individual metamorphosis which the reader never sees. X1547(a), a river running uphill, matches the concluding image only. The figure that runs uphill is Ginny. The child’s birth and the subsequent fate of humanity remain untold."
+        }
+      ]
+    },
+    "frog-on-the-mountain": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=76",
+      "scenes": [
+        {
+          "event": "Garamask arranges to sleep through his arrival and wake in the mountains.",
+          "decision": "rejected",
+          "reason": "The sleep is induced and timed to preserve his sense of a planet’s size. There is no lost interval of years as in D2011."
+        },
+        {
+          "event": "The murdered Allyn names Ocras in a dream and asks for vengeance.",
+          "decision": "accepted",
+          "reason": "E231.1, and D1810.8.2.3. Garamask checks the injury described by the apparition and confirms the unfamiliar name at the lodge."
+        },
+        {
+          "event": "Treorai gives his account of Allyn’s death and Garamask sets out with Chavo.",
+          "decision": "open",
+          "reason": "Treorai’s apparently conflicting account proves accurate in an unexpected sense: the guide can himself be the fourth prey. A general deception code would beg the question of what Treorai said falsely."
+        },
+        {
+          "event": "The hunt forbids ranged weapons. On Domba Chavo rolls boulders toward Garamask while claiming to help him.",
+          "decision": "open",
+          "reason": "The rule makes these human hunters fight with the weapons their prey possess. Chavo’s attempted murder is an act of feigned assistance, but a close entry for this particular ruse is still needed."
+        },
+        {
+          "event": "As Sinek falls, part of its spirit passes to Garamask.",
+          "decision": "accepted",
+          "reason": "E720. The narration specifies a partial transfer. E600, reincarnation, would require a further claim about Sinek returning in another form."
+        },
+        {
+          "event": "Chavo’s playing makes rocks dance and he demonstrates what his dark companion can do.",
+          "decision": "accepted",
+          "reason": "D1641.2.6*, and F473.2. The stones dance to his music. Chavo describes both the visible man and the poltergeist as himself."
+        },
+        {
+          "event": "Allyn warns the sleeping Garamask about Chavo, the eagle and the bridge.",
+          "decision": "accepted",
+          "reason": "E363.3. These later visitations protect the living hunter. The bridge warning prompts Garamask to weaken the rope."
+        },
+        {
+          "event": "The men pursue the king bear. Riksino draws Garamask into its mouth, and Chavo cuts its throat.",
+          "decision": "rejected",
+          "reason": "B765.14, specifies a snake that stares a person into immobility. The bear opens its mouth and draws the man toward it. Garamask gets only partway inside, making a tale of life in an animal’s belly a poor fit as well."
+        },
+        {
+          "event": "Chavo offers to carve a new nose, plays his hittur again and explains his longing for frogs.",
+          "decision": "rejected",
+          "reason": "The proposed nose is never made. The presence of frog worship does not make this the Frog Prince tale (Type 440)."
+        },
+        {
+          "event": "The eagle-condor attacks Garamask while he hangs on a climbing line.",
+          "decision": "open",
+          "reason": "Garamask himself invokes Prometheus. Its attack is neither endless nor a punishment meted out by a god, and the hunter kills the bird. The named classical allusion can be recorded without assigning it a folklore code."
+        },
+        {
+          "event": "Garamask weakens the line as Allyn advised. Chavo identifies the fourth prey and explains the missing Rogha.",
+          "decision": "accepted",
+          "reason": "E363.3, is fulfilled in the rope episode. G10, applies broadly to eating the adult form of one’s own species. Ocras’s killing of the human Allyn demonstrates a second means of transformation."
+        },
+        {
+          "event": "The line breaks. Garamask takes apart his spear and the two fight on the summit.",
+          "decision": "open",
+          "reason": "The narrative predicts a death by sunset and leaves its identity open. Chavo’s stated intention to eat Garamask cannot be indexed as an accomplished act."
+        }
+      ]
+    },
+    "primary-education-of-the-camiroi": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=121",
+      "scenes": [
+        {
+          "event": "The Dubuque delegation asks for a PTA. Philoxenus has passersby arrested to make one and recalls serving one week as planetary president.",
+          "decision": "rejected",
+          "reason": "The arrests constitute an ordinary Camiroi civic body on the spot. Nobody is crowned, impersonates an officer, or wins a kingship by chance."
+        },
+        {
+          "event": "Philoxenus disputes the visitors’ assumptions about public and typical schools and corrects the expression “sacred cow.”",
+          "decision": "rejected",
+          "reason": "The buffalo correction is an argument about the Earth idiom. No animal receives worship in the episode."
+        },
+        {
+          "event": "Xypete knocks down Miss Munch, breaks her glasses, speaks Hindi, offers to examine her, then tests her eyes and grinds and fits better glasses in three minutes.",
+          "decision": "open",
+          "reason": "X912(i), covers miscellaneous feats of precocious heroes. Its riding and burden-carrying examples supply no close parallel for the work of an eight-year-old optician. The lenses improve a prescription rather than confer magic sight."
+        },
+        {
+          "event": "A girl says instruction reduced her reading speed from four thousand words a minute to one hundred and twenty.",
+          "decision": "rejected",
+          "reason": "The paradox explains a teaching method. This interview reports speed, whereas the separate recitation incident demonstrates remarkable recall."
+        },
+        {
+          "event": "A boy discusses Dubuque land grants and identifies the schoolteacher from Dubuque as a familiar figure. A girl reports Camiroi claims to have settled four worlds and later sent the Dorian Greeks to Earth.",
+          "decision": "rejected",
+          "reason": "The interview distinguishes a questionable claim of first settlement from a later historical incursion. Neither is the creation of humanity or the origin of the world."
+        },
+        {
+          "event": "Talarium calls the whole world a playground. Philoxenus reports confining pupils in a pit until they know their work and hanging persistent offenders.",
+          "decision": "rejected",
+          "reason": "These are described disciplinary practices. The pit does not lead to another world. No individual child faces an ordeal, escapes the pit, or dies in the narrated visit."
+        },
+        {
+          "event": "A third-grade speed-reader must repeat a book he has just put away. Philoxenus counts his omissions and his one error of understanding.",
+          "decision": "accepted",
+          "reason": "X1014*, remarkable memory. His teacher regards the loss of four words in thirty pages as a deficiency. The adjoining prenatal-memory subtype is more specific than this incident warrants."
+        },
+        {
+          "event": "The visitors dispute the meanings of liberal and progressive, ask about voluntary tithes enforced by hanging, and learn that officeholders are chosen by lot. The PTA disbands.",
+          "decision": "rejected",
+          "reason": "Sortition is an established practice rather than succession decided by an extraordinary sign. No one is elected or executed in this conversation."
+        },
+        {
+          "event": "The committee learns that second-graders designed and built the odd-looking school and concludes that an allegedly inferior system produces better results.",
+          "decision": "open",
+          "reason": "The school is evidence of unusual skill in children. No more specific Baughman match for pupils building their own school was verified."
+        },
+        {
+          "event": "The first five years introduce riddles, jokes, animal husbandry, acrobatics, defamation, falsification, dissection and a thesis.",
+          "decision": "rejected",
+          "reason": "The syllabus supplies no actual riddle, riddle contest, slander victim or deception to compare with a numbered incident."
+        },
+        {
+          "event": "The middle and upper forms teach prodigious memory, building-scaling, bankruptcy and recovery, book-burning, vehicle and robot construction, and making asteroids and planets.",
+          "decision": "rejected",
+          "reason": "The listed memory courses corroborate the earlier recitation. The course titles alone give no further recitation feat, trick, escape or account of how a world originated."
+        },
+        {
+          "event": "In the tenth form the pupil builds a viable planet, perfects fifty languages and governs a lesser world for several months.",
+          "decision": "rejected",
+          "reason": "These are scheduled assignments. The student receives no gift of tongues, wins no throne and undergoes no test to acquire the right to rule."
+        },
+        {
+          "event": "Comment on the curriculum claims a fifteen-year-old graduate could kill a tiger or Cape buffalo with bare hands and surpass every Earth athletic record.",
+          "decision": "rejected",
+          "reason": "X912(f), covers the strength of the young hero. Bunyan strangles a grizzly at three weeks (X912(fc)), and Pecos Bill kills a panther at one month (X912(fd)). The report claims that any graduate could perform a comparable feat. It records no encounter and no attempt."
+        },
+        {
+          "event": "The report describes the graduate’s art, business failure, marriage, independent space flight, robots, judgment and disciplined use of the whole mind.",
+          "decision": "rejected",
+          "reason": "These accomplishments are generalized. The report supplies no particular con, voyage encounter, artificial creature exhibiting independent life, or memory performance beyond the earlier recitation."
+        },
+        {
+          "event": "The report compares the odds of Earth children making a living dog, flying beyond the galaxy or building a working planet. The visitors recommend kidnapping five Camiroi, burning books and hanging malingerers.",
+          "decision": "rejected",
+          "reason": "The comparisons are hypothetical and the recommendations prospective. No child constructs the dog here, no abductee is taken, and no books are burned in the frame narrative."
+        }
+      ],
+      "secondRead": "A separate check of the recitation and the graduation claims distinguished the pupil who repeats the book from the graduate who could, in principle, kill a tiger. Only the recitation enters the index."
+    },
+    "thus-we-frustrate-charlemagne": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=173",
+      "scenes": [
+        {
+          "event": "A cable carries Epikt’s dragon head into the lounge. Eight people and one machine assemble. Willy has a seeing finger from a planet of Kapteyn’s Star.",
+          "decision": "rejected",
+          "reason": "The head copies a carnival float. No creature turns into a dragon or confronts the party. The finger is an extraordinary possession, but Willy never uses it to see something in the story."
+        },
+        {
+          "event": "The Institute reads how the guide Gano secretly pays Basque Christians dressed as Saragossan Mozarabs to ambush the Frankish rear guard.",
+          "decision": "rejected",
+          "reason": "K607 involves getting a concealed or disguised enemy to betray his presence. The ambushers in the Institute’s text keep their disguise and carry out the attack."
+        },
+        {
+          "event": "Willy says that as children he and his companions killed future rulers and a philosopher in childhood with a slippery-elm dart. Epikt sends an Avatar that hangs Gano from the only carob among the oaks and beeches.",
+          "decision": "open",
+          "reason": "Willy’s victims disappear from recorded history. Gano’s death changes the record the Institute is watching. The text singles out the woods of the dart and the tree, but specifies neither a special power nor a condition that must be met to kill its target."
+        },
+        {
+          "event": "Thirteen investigators examine a new Hilarius text and a city with two dozen towers, and conclude that nothing has changed.",
+          "decision": "rejected",
+          "reason": "D2000, magic forgetfulness, would describe a loss of memory. Here the book, people, buildings and remembered past agree with one another in each new world. No act of making someone forget is shown."
+        },
+        {
+          "event": "The three machines speak in turn of sausage, of taking a road three times and of a tale that ends where it began. Gregory announces two further trials.",
+          "decision": "accepted",
+          "reason": "J2071. This exchange anticipates the three foolish wishes told later by the experimenters. It belongs to that occurrence."
+        },
+        {
+          "event": "A second Avatar is sent to keep John Lutterell from reaching Avignon. Already a sick man, he takes ill on the road. He never arrives, and his death remains uncertain.",
+          "decision": "open",
+          "reason": "D2064, magic sickness, is a possible broad heading. The party deliberately arranges the illness through a partly mechanical, partly ghostly agent. The story leaves the means of inducing this particular bout unspecified."
+        },
+        {
+          "event": "A five-notch stick has replaced the reference books. Aloysius wishes the experiment had furnished a new color with which to paint birds. The three people crack nuts and recall making a mask from sticks and grasses.",
+          "decision": "rejected",
+          "reason": "The hoped-for birds never appear on the rock. Neither the birds nor any existing figure in the painting comes alive."
+        },
+        {
+          "event": "Gregory questions the spirit, then walks behind the mask to answer. Valery and Aloysius take turns with the speaking tube, and Valery later voices an answer identifying Willy.",
+          "decision": "accepted",
+          "reason": "K1971. A person speaks from behind an image in the person of a spirit. The participants openly make the responses together, which changes the trick Baughman indexes."
+        },
+        {
+          "event": "The wife wishes for a sausage, her husband wishes it stuck to her nose and his third wish removes it. Gregory claims he invented this old tale that morning.",
+          "decision": "accepted",
+          "reason": "J2071. All three wishes are spent in the telling, and the last restores the couple’s starting position. There is no bargaining with a devil as in K175.1*."
+        },
+        {
+          "event": "Taking a cue from the third wish, Aloysius fires a slippery-elm dart. An Avatar dies in an unnumbered year. Cogsworth remembers being absent and Valery refuses to repeat the experiment.",
+          "decision": "accepted",
+          "reason": "J2071, also structures the experimenters’ response. They try to undo an earlier intervention with a third. Lafferty leaves the Avatar unidentified and ends before the group can establish which details of its world have returned."
+        }
+      ]
+    }
+  }
+}

@@ -24,15 +24,29 @@ function sideLink(kind,id,label,count,selected) {
 function compactRef(r) {
   return '<a href="'+hashFor("motif",r.code)+'">'+esc(r.code)+' · '+esc(r.motif)+'</a>';
 }
-function citation(o, ref=o) {
-  return esc(work.get(o.story).title)+', '+esc(/^\d+$/.test(o.pages)?"p. ":"pp. ")+esc(o.pages)+' · Baughman, p. '+esc(ref.bp);
+// Readers with a cached catalog may still receive editions and notes with locators.
+const numberRange = String.raw`[0-9]+(?:\s*[-–—]\s*[0-9]+)?`;
+const numberList = String.raw`${numberRange}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)${numberRange})*`;
+const labeledLocator = String.raw`\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*${numberList}\b`;
+const parentheticalLocator = new RegExp(String.raw`\s*\(\s*${labeledLocator}\s*\)`, "gi");
+const inlineLocator = new RegExp(String.raw`(?:\s*[,;:]\s*|\s*)${labeledLocator}`, "gi");
+const shortSpan = String.raw`[1-9][0-9]{0,2}\s*[-–—]\s*[0-9]{1,3}`;
+const editionLocator = new RegExp(String.raw`(?:(\))\s*[,;:]\s*(?![12][0-9]{3}\b)${numberList}|[,;:]\s*${shortSpan})(?=\s*(?:[.;]|$))`, "gi");
+function readerText(value, isEdition=false) {
+  const text = (value || "").replace(parentheticalLocator, "").replace(inlineLocator, "").trim();
+  return isEdition ? text.replace(editionLocator, "$1") :
+    text.replace("Baughman gives the death-dealing glance on this page.", "Baughman also records the death-dealing glance.");
+}
+function editionSource(story) {
+  return story.source ? '<a href="'+url(story.source)+'">'+esc(story.edition)+'</a>' : esc(story.edition);
 }
 function card(o,highlight) {
   const s=work.get(o.story);
   const mainRef=(mode==="motif" && refs(o).find(r=>r.code===activeMotif)) || o;
-  const extras=refs(o).filter(r=>r!==mainRef).map(p=>'<div class="related">'+compactRef(p)+' <span class="source"> · '+esc(p.degree)+', Baughman, p. '+esc(p.bp)+'</span><br>'+esc(p.note)+'</div>').join("");
+  const extras=refs(o).filter(r=>r!==mainRef).map(p=>'<div class="related">'+compactRef(p)+' <span class="source"> · '+esc(p.degree)+'</span><br>'+esc(p.note)+'</div>').join("");
   const storyLink=mode==="motif"?'<a href="'+hashFor("story",s.id)+'">'+esc(s.title)+'</a>':'';
-  return '<article class="entry'+(highlight?' chosen':'')+'" id="o-'+esc(o.slug)+'"><div class="entry-meta">'+storyLink+compactRef(mainRef)+'<span>'+esc(mainRef.degree)+'</span></div><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p class="interpretation">'+esc(mainRef.note)+'</p>'+extras+'<p class="citation">'+citation(o,mainRef)+'</p><div class="actions"><a href="'+hashFor("occurrence",o.slug)+'">Permalink</a><label><input type="checkbox" data-compare="'+esc(o.slug)+'"'+(compareSet.has(o.slug)?' checked':'')+'>Compare</label></div></article>';
+  const citation=mode==="motif"?'<p class="citation">'+editionSource(s)+'</p>':'';
+  return '<article class="entry'+(highlight?' chosen':'')+'" id="o-'+esc(o.slug)+'"><div class="entry-meta">'+storyLink+compactRef(mainRef)+'<span>'+esc(mainRef.degree)+'</span></div><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p class="interpretation">'+esc(mainRef.note)+'</p>'+extras+citation+'<div class="actions"><a href="'+hashFor("occurrence",o.slug)+'">Permalink</a><label><input type="checkbox" data-compare="'+esc(o.slug)+'"'+(compareSet.has(o.slug)?' checked':'')+'>Compare</label></div></article>';
 }
 function render(highlight="") {
   const visible=resultEntries();
@@ -52,7 +66,7 @@ function render(highlight="") {
     const g=groups.find(g=>g.id===activeMotif)||groups[0];let previous="";
     for(const group of groups){const cls=group.id[0];if(cls!==previous){links+='<div class="family">'+esc(cls)+' · '+esc(families[cls])+'</div>';previous=cls;}links+=sideLink("motif",group.id,group.id+" · "+group.title,group.rows.length,group===g);}
     if(g){activeMotif=g.id;rows=g.rows;const m=motifs.get(g.id);
-      header='<h2>'+esc(g.id)+' · '+esc(m.motif)+'</h2><div class="source">'+esc(families[g.id[0]])+' · Baughman, p. '+esc(m.bp)+'</div>';}
+      header='<h2>'+esc(g.id)+' · '+esc(m.motif)+'</h2><div class="source">'+esc(families[g.id[0]])+' · Baughman</div>';}
     el("side-title").textContent="Motifs ("+groups.length+")";
   }
   el("list").innerHTML=links;
@@ -83,7 +97,7 @@ function showComparison(){
   const rows=[...compareSet].map(x=>byId.get(x));
   el("comparison").innerHTML=rows.map(o=>{
     const s=work.get(o.story);
-    return '<section><small>'+esc(s.title)+'</small><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p>'+esc(o.note)+'</p>'+refs(o).map(r=>'<p class="source">'+esc(r.code)+' · '+esc(r.motif)+' · '+esc(r.degree)+' · p. '+esc(r.bp)+(r!==o?' · '+esc(r.note):'')+'</p>').join("")+'<p class="citation">'+esc(s.edition)+' Passage on '+(/^\d+$/.test(o.pages)?'p. ':'pp. ')+esc(o.pages)+'.'+'</p></section>';
+    return '<section><small>'+esc(s.title)+'</small><h3>'+esc(o.title)+'</h3><p>'+esc(o.incident)+'</p><p>'+esc(o.note)+'</p>'+refs(o).map(r=>'<p class="source">'+esc(r.code)+' · '+esc(r.motif)+' · '+esc(r.degree)+(r!==o?' · '+esc(r.note):'')+'</p>').join("")+'<p class="citation">'+editionSource(s)+'</p></section>';
   }).join("");
   el("dialog").showModal();
 }
@@ -91,6 +105,8 @@ async function init(){
   const response=await fetch("./catalog.json");
   if(!response.ok) throw Error("Catalogue unavailable");
   const data=await response.json();
+  for (const s of data.stories) s.edition=readerText(s.edition,true);
+  for (const o of data.occurrences) for (const ref of refs(o)) ref.note=readerText(ref.note);
   stories=data.stories.slice().sort((a,b)=>collator.compare(a.title.replace(/^The /i,""),b.title.replace(/^The /i,"")));
   work=new Map(stories.map(s=>[s.id,s]));
   occurrences=data.occurrences.slice().sort((a,b)=>stories.indexOf(work.get(a.story))-stories.indexOf(work.get(b.story))||a.sequence-b.sequence);
