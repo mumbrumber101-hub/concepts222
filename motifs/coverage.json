@@ -24369,6 +24369,689 @@
           "codes": []
         }
       ]
+    },
+    "pleasures-and-palaces": {
+      "scenes": [
+        {
+          "event": "Swing’s theory of smiling at God",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The specialists and the cameras",
+          "decision": "accepted",
+          "codes": [
+            "F600"
+          ]
+        },
+        {
+          "event": "Belinda’s question over satay",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A flying people and a Singapore donation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Victor asks about the hidden ancestors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A shark that tests the diners’ teeth",
+          "decision": "accepted",
+          "codes": [
+            "H1562"
+          ]
+        },
+        {
+          "event": "The waiter’s ear and the tip",
+          "decision": "accepted",
+          "codes": [
+            "F647",
+            "F540"
+          ]
+        },
+        {
+          "event": "Swing gives at another meeting",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Abel predicts pursuit of Swing",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The beef makes its own noise",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The Kansas City gathering",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Mary examines the supper in Ostend",
+          "decision": "accepted",
+          "codes": [
+            "D1030"
+          ]
+        },
+        {
+          "event": "The cooks’ obligation",
+          "decision": "accepted",
+          "codes": [
+            "C420"
+          ]
+        },
+        {
+          "event": "Mary disputes what God knows",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Swing predicts a divine successor",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Mary’s dog and Swing’s moon",
+          "decision": "accepted",
+          "codes": [
+            "J1262"
+          ]
+        },
+        {
+          "event": "The listener who warns Swing about pride",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The expedition to Apateon",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The outfitter’s carnival story",
+          "decision": "accepted",
+          "codes": [
+            "D400",
+            "K1900"
+          ]
+        },
+        {
+          "event": "The monkeys with fruit",
+          "decision": "accepted",
+          "codes": [
+            "B530"
+          ]
+        },
+        {
+          "event": "The guard on the path",
+          "decision": "accepted",
+          "codes": [
+            "B576"
+          ]
+        },
+        {
+          "event": "The trees beside the cliffs",
+          "decision": "accepted",
+          "codes": [
+            "F810"
+          ]
+        },
+        {
+          "event": "Cleaning the cave floor",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The family greeting",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        }
+      ]
+    },
+    "the-polite-people-of-pudibundia": {
+      "scenes": [
+        {
+          "event": "A pilot reports the lens colors",
+          "decision": "accepted",
+          "codes": [
+            "C310"
+          ]
+        },
+        {
+          "event": "Reports of faces, speech and crops",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Marlow asks which pilots he can interview",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two versions of Marlow’s name",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The ball changes hands",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "How burglary is counted",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The police official explains violent deaths",
+          "decision": "accepted",
+          "codes": [
+            "J1499.12*"
+          ]
+        },
+        {
+          "event": "The host withholds an explanation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Marlow recognizes his own face",
+          "decision": "accepted",
+          "codes": [
+            "D400"
+          ]
+        },
+        {
+          "event": "Mitzi works from Irma’s photograph",
+          "decision": "accepted",
+          "codes": [
+            "D447"
+          ]
+        },
+        {
+          "event": "Goggles come off at the club",
+          "decision": "accepted",
+          "codes": [
+            "C310"
+          ]
+        },
+        {
+          "event": "Mitzi leaves a clue",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The host removes his goggles",
+          "decision": "accepted",
+          "codes": [
+            "D2061.2.1",
+            "W137"
+          ]
+        },
+        {
+          "event": "What the glasses protect against",
+          "decision": "accepted",
+          "codes": [
+            "C310"
+          ]
+        },
+        {
+          "event": "A second look",
+          "decision": "accepted",
+          "codes": [
+            "D2061.2.1",
+            "C920"
+          ]
+        }
+      ]
+    },
+    "posterior-analytics": {
+      "scenes": [
+        {
+          "event": "Grass covers the night’s graves before lunch",
+          "decision": "accepted",
+          "codes": [
+            "X1402"
+          ]
+        },
+        {
+          "event": "Lunchers draw lots for mutton and light the graves",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The buried climb out during lunch",
+          "decision": "accepted",
+          "codes": [
+            "E1"
+          ]
+        },
+        {
+          "event": "The Stoiks find the center behind its false sign",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jill vanishes while questioning Kerelspook",
+          "decision": "accepted",
+          "codes": [
+            "E721"
+          ]
+        },
+        {
+          "event": "The agents question Kerelspook about Jill",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Kerelspook dies under questioning",
+          "decision": "accepted",
+          "codes": [
+            "E722"
+          ]
+        },
+        {
+          "event": "Kerelspook catches up with Henry after burial",
+          "decision": "accepted",
+          "codes": [
+            "E1"
+          ]
+        },
+        {
+          "event": "Jill sends Henry a dream asking for help",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8",
+            "D1785"
+          ]
+        },
+        {
+          "event": "Jill describes how strangers examined her spirit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jill rejoins her buried body",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "E1"
+          ]
+        },
+        {
+          "event": "A salesman proposes grass that can hold the buried",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Henry’s spirit crosses the horizon",
+          "decision": "accepted",
+          "codes": [
+            "E721"
+          ]
+        },
+        {
+          "event": "The examiners unwind Henry’s spirit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Henry returns to his body beside Jill",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "E1"
+          ]
+        },
+        {
+          "event": "Henry explains how the Stoiks evade the agents",
+          "decision": "accepted",
+          "codes": [
+            "K1860"
+          ]
+        },
+        {
+          "event": "Henry recognizes the Stoiks’ silent speech",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Jill calls for a shovel and revelers answer",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "promontory-goats": {
+      "scenes": [
+        {
+          "event": "Glauch tries to reconstruct Casey’s work",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey appoints himself the Devil’s advocate",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "Casey asks to bear the Devil’s punishment",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "Schrade describes a drawing of hell",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey remembers a visiting witch",
+          "decision": "accepted",
+          "codes": [
+            "G200"
+          ]
+        },
+        {
+          "event": "Elena remembers an advertisement and a surviving score",
+          "decision": "accepted",
+          "codes": [
+            "D1031.1.1"
+          ]
+        },
+        {
+          "event": "The reporter counts claimants and the professor misses a joke",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey proposes an exchange for universal knowledge",
+          "decision": "accepted",
+          "codes": [
+            "M211"
+          ]
+        },
+        {
+          "event": "The Whiterices inspect a variant encyclopedia entry",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey claims three animal creations",
+          "decision": "accepted",
+          "codes": [
+            "A1700"
+          ]
+        },
+        {
+          "event": "Hilton reads Casey’s marks and agrees to love him",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4",
+            "M210"
+          ]
+        },
+        {
+          "event": "The inhabitants of hell choose reciprocal punishments",
+          "decision": "accepted",
+          "codes": [
+            "Q580",
+            "M210"
+          ]
+        },
+        {
+          "event": "Duffey assigns Casey roles in several ages",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Duffey recounts Peleus’s losses and Gorshok’s new eyes",
+          "decision": "accepted",
+          "codes": [
+            "N320",
+            "F540",
+            "D1710"
+          ]
+        },
+        {
+          "event": "Gorshok shelters lice and Casimir renounces the succession",
+          "decision": "accepted",
+          "codes": [
+            "D1710",
+            "T300",
+            "V220"
+          ]
+        },
+        {
+          "event": "Duffey compares the Hiltons with ancient adversaries",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Duffey cuts short his account of the future",
+          "decision": "accepted",
+          "codes": [
+            "C420",
+            "F0"
+          ]
+        },
+        {
+          "event": "Stein distinguishes an inner goblin from a soul",
+          "decision": "accepted",
+          "codes": [
+            "F490",
+            "M210"
+          ]
+        },
+        {
+          "event": "Casey describes limits on the invading spirits",
+          "decision": "accepted",
+          "codes": [
+            "E728"
+          ]
+        },
+        {
+          "event": "Margaret describes her visits to Purgatory",
+          "decision": "accepted",
+          "codes": [
+            "F0",
+            "Q520"
+          ]
+        },
+        {
+          "event": "Schultz watches the equations change",
+          "decision": "accepted",
+          "codes": [
+            "M210",
+            "D1820"
+          ]
+        },
+        {
+          "event": "Casey wins a bet at the theater",
+          "decision": "accepted",
+          "codes": [
+            "D1710"
+          ]
+        },
+        {
+          "event": "The followers put a notice beside the open grave",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey questions the source of his older memories",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Casey remembers the dead Cid riding into battle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rulers consult the snake in Justinian’s skull",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        },
+        {
+          "event": "Bagby describes the daily goat caravans",
+          "decision": "accepted",
+          "codes": [
+            "Q520"
+          ]
+        },
+        {
+          "event": "Glauch connects the missing body with an advertisement",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "puddle-on-the-floor": {
+      "scenes": [
+        {
+          "event": "Two giggles behind the den door",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The neighborhood’s new pets grow anemic",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Greg brings two real callers at once",
+          "decision": "accepted",
+          "codes": [
+            "D1717"
+          ]
+        },
+        {
+          "event": "Strega’s rhymes draw attention to the blood",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Petronilla dreams of the three jars",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8"
+          ]
+        },
+        {
+          "event": "Petronilla catches Greg hiding the bran",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Petronilla catches the visitor despite the callers",
+          "decision": "accepted",
+          "codes": [
+            "K730"
+          ]
+        },
+        {
+          "event": "Eugene falls apart on the sidewalk",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        },
+        {
+          "event": "Three witnesses deny there was a boy",
+          "decision": "accepted",
+          "codes": [
+            "K1700"
+          ]
+        },
+        {
+          "event": "Greg makes Greatheart as his new father",
+          "decision": "accepted",
+          "codes": [
+            "D1717"
+          ]
+        },
+        {
+          "event": "Greatheart passes his examination and impresses the guests",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Greatheart suspects his body sleeps in Transylvania",
+          "decision": "accepted",
+          "codes": [
+            "E721"
+          ]
+        },
+        {
+          "event": "Greg can make only one visitor at once",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Greatheart empties his pockets into laundry baskets",
+          "decision": "accepted",
+          "codes": [
+            "D1450",
+            "D1652"
+          ]
+        },
+        {
+          "event": "Petronilla dismantles Greatheart and reports an accident",
+          "decision": "accepted",
+          "codes": [
+            "K2300"
+          ]
+        },
+        {
+          "event": "The judge asks for proof of death",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The expert confirms what the towels contain",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The frightened judge begins to come apart",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        }
+      ]
     }
   }
 }

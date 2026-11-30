@@ -1357,6 +1357,21 @@
       "source": "https://archive.org/details/Amazing_Stories_v57n03_1983-09_EXciter-dtsg0318"
     },
     {
+      "id": "pleasures-and-palaces",
+      "title": "Pleasures and Palaces",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/pleasures-and-palaces-1974-1983",
+      "edition": "First published in Snake in His Bosom and Other Stories, Drumm Booklet no. 13 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "the-polite-people-of-pudibundia",
+      "title": "The Polite People of Pudibundia",
+      "year": 1961,
+      "commentary": "https://www.arriveateasterwine.com/post/the-polite-people-of-pudibundia-19591961",
+      "edition": "First published in If: Worlds of Science Fiction, January 1961.",
+      "source": "https://archive.org/details/1961-01_IF"
+    },
+    {
       "id": "polity-and-custom-of-the-camiroi",
       "title": "Polity and Custom of the Camiroi",
       "year": 1967,
@@ -1364,11 +1379,33 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine, June 1967."
     },
     {
+      "id": "posterior-analytics",
+      "title": "Posterior Analytics",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/posterior-analytics-1983",
+      "edition": "First published in Snake in His Bosom and Other Stories, Drumm Booklet no. 13 (Chris Drumm, 1983)."
+    },
+    {
       "id": "primary-education-of-the-camiroi",
       "title": "Primary Education of the Camiroi",
       "year": 1966,
       "commentary": "https://www.arriveateasterwine.com/post/the-camiroi",
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 25, no. 2 (December 1966)."
+    },
+    {
+      "id": "promontory-goats",
+      "title": "Promontory Goats",
+      "year": 1988,
+      "commentary": "https://www.arriveateasterwine.com/post/promontory-goats-1975-1988",
+      "edition": "First published as Promontory Goats (United Mythologies Press, Weston, Ontario, 1988)."
+    },
+    {
+      "id": "puddle-on-the-floor",
+      "title": "Puddle on the Floor",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/puddle-on-the-floor-1976",
+      "edition": "First published in New Constellations: An Anthology of Tomorrow’s Mythologies, edited by Thomas M. Disch and Charles Naylor (Harper & Row, 1976).",
+      "source": "https://archive.org/details/newconstellation00disc"
     },
     {
       "id": "seven-day-terror",
@@ -18618,6 +18655,250 @@
       ]
     },
     {
+      "slug": "pleasures-and-palaces-01",
+      "story": "pleasures-and-palaces",
+      "title": "Cameras record Mary’s gestures for others to learn",
+      "sequence": 1,
+      "code": "F600",
+      "motif": "A person with extraordinary powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pleasures-and-palaces-02",
+      "story": "pleasures-and-palaces",
+      "title": "Swing and Victor eat shark without borrowed teeth",
+      "sequence": 2,
+      "code": "H1562",
+      "motif": "Tests of strength",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pleasures-and-palaces-03",
+      "story": "pleasures-and-palaces",
+      "title": "Swing places the right tip in a waiter’s ear",
+      "sequence": 3,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F540",
+          "motif": "Remarkable physical organs",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "pleasures-and-palaces-04",
+      "story": "pleasures-and-palaces",
+      "title": "Swing and Abel dine on beef that bawls",
+      "sequence": 4,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pleasures-and-palaces-05",
+      "story": "pleasures-and-palaces",
+      "title": "Mary fishes fossils out of her stew",
+      "sequence": 5,
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "pleasures-and-palaces-06",
+      "story": "pleasures-and-palaces",
+      "title": "Cooks conceal the life carried in their starter",
+      "sequence": 6,
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pleasures-and-palaces-07",
+      "story": "pleasures-and-palaces",
+      "title": "Swing predicts a sleeper will overthrow God",
+      "sequence": 7,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pleasures-and-palaces-08",
+      "story": "pleasures-and-palaces",
+      "title": "Swing challenges Mary to find bite marks on the moon",
+      "sequence": 8,
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pleasures-and-palaces-09",
+      "story": "pleasures-and-palaces",
+      "title": "Swing turns a warning about pride into praise",
+      "sequence": 9,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pleasures-and-palaces-10",
+      "story": "pleasures-and-palaces",
+      "title": "The captive wild man impersonates the carnival owner",
+      "sequence": 10,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K1900",
+          "motif": "Impostures",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "pleasures-and-palaces-11",
+      "story": "pleasures-and-palaces",
+      "title": "Monkeys bring Swing fruit on his return journey",
+      "sequence": 11,
+      "code": "B530",
+      "motif": "Animals provide nourishment for a person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pleasures-and-palaces-12",
+      "story": "pleasures-and-palaces",
+      "title": "An ape guard answers Swing by pointing",
+      "sequence": 12,
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pleasures-and-palaces-13",
+      "story": "pleasures-and-palaces",
+      "title": "Swing finds his kin leaping between cliffside trees",
+      "sequence": 13,
+      "code": "F810",
+      "motif": "Extraordinary trees, plants and fruit",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pleasures-and-palaces-14",
+      "story": "pleasures-and-palaces",
+      "title": "Swing’s mother clears the cave with a stone tool",
+      "sequence": 14,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "pleasures-and-palaces-15",
+      "story": "pleasures-and-palaces",
+      "title": "Swing’s mother recognizes him and calls his name",
+      "sequence": 15,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-protective-lenses",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Pudibundians change lenses according to whom they meet",
+      "sequence": 1,
+      "code": "C310",
+      "motif": "A taboo on looking at a certain person or thing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-hosts-name",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Marlow’s host adopts a qualified version of his name",
+      "sequence": 2,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-euphemistic-homicide",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "The police official describes murder as a death from shame",
+      "sequence": 3,
+      "code": "J1499.12*",
+      "motif": "Euphemisms about murder",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-visitors-likeness",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Marlow recognizes his own features in the Pudibundian women",
+      "sequence": 4,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-mitzi-copies-irma",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Mitzi copies Irma’s face and adjusts her hair",
+      "sequence": 5,
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-iris-room",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Clubgoers remove their goggles in filtered light",
+      "sequence": 6,
+      "code": "C310",
+      "motif": "A taboo on looking at a certain person or thing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-first-glance",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Marlow asks to see his host’s eyes",
+      "sequence": 7,
+      "code": "D2061.2.1",
+      "motif": "The death-giving glance",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "W137",
+          "motif": "Curiosity",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-reason-for-shielding",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "The host explains why his people shield their eyes",
+      "sequence": 8,
+      "code": "C310",
+      "motif": "A taboo on looking at a certain person or thing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-polite-people-of-pudibundia-second-glance",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "A second glance kills Marlow before his gun can help",
+      "sequence": 9,
+      "code": "D2061.2.1",
+      "motif": "The death-giving glance",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "C920",
+          "motif": "Death for breaking a taboo",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
       "slug": "the-first-camiroi-hesitate",
       "story": "polity-and-custom-of-the-camiroi",
       "title": "The first Camiroi hesitate",
@@ -18643,6 +18924,126 @@
       "degree": "Analogue"
     },
     {
+      "slug": "posterior-analytics-01",
+      "story": "posterior-analytics",
+      "title": "Grass covers the night’s graves before lunch",
+      "sequence": 1,
+      "code": "X1402",
+      "motif": "Tall tale of a fast-growing plant",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "posterior-analytics-02",
+      "story": "posterior-analytics",
+      "title": "The buried climb out during lunch",
+      "sequence": 2,
+      "code": "E1",
+      "motif": "A person comes to life",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "posterior-analytics-03",
+      "story": "posterior-analytics",
+      "title": "Jill vanishes while questioning Kerelspook",
+      "sequence": 3,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "posterior-analytics-04",
+      "story": "posterior-analytics",
+      "title": "Kerelspook dies under questioning",
+      "sequence": 4,
+      "code": "E722",
+      "motif": "The soul leaves the body at death",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "posterior-analytics-05",
+      "story": "posterior-analytics",
+      "title": "Kerelspook catches up with Henry after burial",
+      "sequence": 5,
+      "code": "E1",
+      "motif": "A person comes to life",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "posterior-analytics-06",
+      "story": "posterior-analytics",
+      "title": "Jill sends Henry a dream asking for help",
+      "sequence": 6,
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1785",
+          "motif": "Telepathy",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "posterior-analytics-07",
+      "story": "posterior-analytics",
+      "title": "Jill rejoins her buried body",
+      "sequence": 7,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E1",
+          "motif": "A person comes to life",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "posterior-analytics-08",
+      "story": "posterior-analytics",
+      "title": "Henry’s spirit crosses the horizon",
+      "sequence": 8,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "posterior-analytics-09",
+      "story": "posterior-analytics",
+      "title": "Henry returns to his body beside Jill",
+      "sequence": 9,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E1",
+          "motif": "A person comes to life",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "posterior-analytics-10",
+      "story": "posterior-analytics",
+      "title": "Henry explains how the Stoiks evade the agents",
+      "sequence": 10,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "posterior-analytics-11",
+      "story": "posterior-analytics",
+      "title": "Henry recognizes the Stoiks’ silent speech",
+      "sequence": 11,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "four-words-in-thirty-pages",
       "story": "primary-education-of-the-camiroi",
       "title": "Four words missed in thirty pages",
@@ -18650,6 +19051,320 @@
       "code": "X1014*",
       "motif": "Lie: remarkable memory",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "promontory-goats-01",
+      "story": "promontory-goats",
+      "title": "Casey offers to suffer in the Devil’s place",
+      "sequence": 1,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-02",
+      "story": "promontory-goats",
+      "title": "Casey summons a witch as a child",
+      "sequence": 2,
+      "code": "G200",
+      "motif": "A witch",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "promontory-goats-03",
+      "story": "promontory-goats",
+      "title": "Casey’s journal advertises consecrated hosts",
+      "sequence": 3,
+      "code": "D1031.1.1",
+      "motif": "Consecrated bread as a magic object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-04",
+      "story": "promontory-goats",
+      "title": "Casey offers his soul to learn everyone’s secrets",
+      "sequence": 4,
+      "code": "M211",
+      "motif": "A person sells a soul to the Devil",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-05",
+      "story": "promontory-goats",
+      "title": "Casey claims his group made goats before sheep",
+      "sequence": 5,
+      "code": "A1700",
+      "motif": "Creation of animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "promontory-goats-06",
+      "story": "promontory-goats",
+      "title": "Hilton reads instructions written on Casey",
+      "sequence": 6,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-07",
+      "story": "promontory-goats",
+      "title": "The damned choose to share their neighbors’ torments",
+      "sequence": 7,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-08",
+      "story": "promontory-goats",
+      "title": "Peleus kills two relatives by accident",
+      "sequence": 8,
+      "code": "N320",
+      "motif": "A person is killed unwittingly",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "promontory-goats-09",
+      "story": "promontory-goats",
+      "title": "Gorshok makes new eyes after weeping his away",
+      "sequence": 9,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1710",
+          "motif": "Possession of magic powers",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "promontory-goats-10",
+      "story": "promontory-goats",
+      "title": "Gorshok makes hosts for persecuted lice",
+      "sequence": 10,
+      "code": "D1710",
+      "motif": "Possession of magic powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "promontory-goats-11",
+      "story": "promontory-goats",
+      "title": "Prince Casimir refuses the succession by a vow",
+      "sequence": 11,
+      "code": "T300",
+      "motif": "Chastity and celibacy",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "V220",
+          "motif": "Saints",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "promontory-goats-12",
+      "story": "promontory-goats",
+      "title": "Duffey stops short of disclosing the future",
+      "sequence": 12,
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F0",
+          "motif": "Journey to other world",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "promontory-goats-13",
+      "story": "promontory-goats",
+      "title": "Stein and Casey swap two inner goblins",
+      "sequence": 13,
+      "code": "F490",
+      "motif": "Other spirits and demons",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "promontory-goats-14",
+      "story": "promontory-goats",
+      "title": "Casey says spirits read signals from his brain",
+      "sequence": 14,
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-15",
+      "story": "promontory-goats",
+      "title": "Margaret takes a forgotten soul’s place in Purgatory",
+      "sequence": 15,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "Q520",
+          "motif": "Penances",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "promontory-goats-16",
+      "story": "promontory-goats",
+      "title": "Schultz sees a classroom uncover a changed universe",
+      "sequence": 16,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-17",
+      "story": "promontory-goats",
+      "title": "Casey rouses a theater by reading seven names",
+      "sequence": 17,
+      "code": "D1710",
+      "motif": "Possession of magic powers",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "promontory-goats-18",
+      "story": "promontory-goats",
+      "title": "A snake in Justinian’s skull answers questions",
+      "sequence": 18,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "promontory-goats-19",
+      "story": "promontory-goats",
+      "title": "Bagby identifies Purgatory’s goat keeper as Casey",
+      "sequence": 19,
+      "code": "Q520",
+      "motif": "Penances",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "puddle-on-the-floor-01",
+      "story": "puddle-on-the-floor",
+      "title": "Greg brings two real callers at once",
+      "sequence": 1,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "puddle-on-the-floor-02",
+      "story": "puddle-on-the-floor",
+      "title": "Petronilla dreams of the three jars",
+      "sequence": 2,
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "puddle-on-the-floor-03",
+      "story": "puddle-on-the-floor",
+      "title": "Petronilla catches Greg hiding the bran",
+      "sequence": 3,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "puddle-on-the-floor-04",
+      "story": "puddle-on-the-floor",
+      "title": "Petronilla catches the visitor despite the callers",
+      "sequence": 4,
+      "code": "K730",
+      "motif": "The victim is trapped",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "puddle-on-the-floor-05",
+      "story": "puddle-on-the-floor",
+      "title": "Eugene falls apart on the sidewalk",
+      "sequence": 5,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "puddle-on-the-floor-06",
+      "story": "puddle-on-the-floor",
+      "title": "Three witnesses deny there was a boy",
+      "sequence": 6,
+      "code": "K1700",
+      "motif": "Deception by bluffing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "puddle-on-the-floor-07",
+      "story": "puddle-on-the-floor",
+      "title": "Greg makes Greatheart as his new father",
+      "sequence": 7,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "puddle-on-the-floor-08",
+      "story": "puddle-on-the-floor",
+      "title": "Greatheart suspects his body sleeps in Transylvania",
+      "sequence": 8,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "puddle-on-the-floor-09",
+      "story": "puddle-on-the-floor",
+      "title": "Greatheart empties his pockets into laundry baskets",
+      "sequence": 9,
+      "code": "D1450",
+      "motif": "A magic object supplies treasure",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1652",
+          "motif": "An inexhaustible object renews itself or expands",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "puddle-on-the-floor-10",
+      "story": "puddle-on-the-floor",
+      "title": "Petronilla dismantles Greatheart and reports an accident",
+      "sequence": 10,
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "puddle-on-the-floor-11",
+      "story": "puddle-on-the-floor",
+      "title": "The expert confirms what the towels contain",
+      "sequence": 11,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "puddle-on-the-floor-12",
+      "story": "puddle-on-the-floor",
+      "title": "The frightened judge begins to come apart",
+      "sequence": 12,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Analogue"
     },
     {
       "slug": "clarence-makes-the-neighbors-cat-disappear",
