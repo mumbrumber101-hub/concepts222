@@ -1514,7 +1514,7 @@
     {
       "slug": "sally-sees-the-whale-eating-people",
       "story": "ahoy-the-whale",
-      "title": "Occurrence 1",
+      "title": "Sally mistakes the whale kite’s effigies for people",
       "sequence": 1,
       "code": "J1792",
       "motif": "Picture mistaken for original",
@@ -1523,7 +1523,7 @@
     {
       "slug": "the-intern-who-sweeps-the-floors-becomes-duke",
       "story": "ahoy-the-whale",
-      "title": "Occurrence 2",
+      "title": "Joshua’s first orders as duke include bronzing a desk",
       "sequence": 2,
       "code": "L144",
       "motif": "Ignorant surpasses learned man",
@@ -1532,7 +1532,7 @@
     {
       "slug": "the-audience-jeers-at-its-own-reflection",
       "story": "ahoy-the-whale",
-      "title": "Occurrence 3",
+      "title": "Theatergoers mistake their mirrored doubles for puppets",
       "sequence": 3,
       "code": "J2013(a)",
       "motif": "A charcoal burner takes his own reflection in a bar mirror for the bartender",
@@ -1541,7 +1541,7 @@
     {
       "slug": "mose-walks-out-of-his-captors-hands",
       "story": "ahoy-the-whale",
-      "title": "Occurrence 4",
+      "title": "Mose slips free and eludes pursuit near Candula station",
       "sequence": 4,
       "code": "R200",
       "motif": "Escapes and pursuits",
@@ -1796,7 +1796,7 @@
     {
       "slug": "the-radio-operator-lifts-the-ball-from-the-pitchers-hand",
       "story": "the-all-star-series",
-      "title": "Occurrence 1",
+      "title": "A fan can pull the ball from the pitcher’s hand",
       "sequence": 1,
       "code": "D2135.0.2",
       "motif": "A witch makes an object rise into the air and defy gravity",
@@ -1805,7 +1805,7 @@
     {
       "slug": "andy-amphi-jumps-for-fly-balls",
       "story": "the-all-star-series",
-      "title": "Occurrence 2",
+      "title": "Andy Amphi springs after a high fly",
       "sequence": 2,
       "code": "X1342.2(d)",
       "motif": "A bullfrog leaps a hundred yards into the air and catches a chickenhawk",
@@ -1814,7 +1814,7 @@
     {
       "slug": "gobbo-swallows-the-ball",
       "story": "the-all-star-series",
-      "title": "Occurrence 3",
+      "title": "Gobbo swallows the baseball and holds up play",
       "sequence": 3,
       "code": "X1342.3",
       "motif": "A frog eats a plowshare",
@@ -1830,7 +1830,7 @@
     {
       "slug": "moxie-materializes-a-ball-for-the-tag",
       "story": "the-all-star-series",
-      "title": "Occurrence 4",
+      "title": "Moxie conjures a spare ball at second base",
       "sequence": 4,
       "code": "K10",
       "motif": "An athletic contest won by deception",
@@ -1839,7 +1839,7 @@
     {
       "slug": "sammy-spans-the-distance-between-bases",
       "story": "the-all-star-series",
-      "title": "Occurrence 5",
+      "title": "Sammy can reach two bases at once",
       "sequence": 5,
       "code": "X1321.1.1",
       "motif": "A remarkably long snake",
@@ -1855,7 +1855,7 @@
     {
       "slug": "sammy-tells-stories-on-the-banquet-circuit",
       "story": "the-all-star-series",
-      "title": "Occurrence 6",
+      "title": "Sammy coils beside banquet tables to tell stories",
       "sequence": 6,
       "code": "B211",
       "motif": "Animal uses human speech",
@@ -1864,7 +1864,7 @@
     {
       "slug": "the-imperator-insists-on-horsehide",
       "story": "the-all-star-series",
-      "title": "Occurrence 7",
+      "title": "The Imperator keeps baseball tied to the last horse",
       "sequence": 7,
       "code": "J1161.1",
       "motif": "Three depositors can reclaim their money when all three ask for it",
@@ -3533,7 +3533,7 @@
     {
       "slug": "the-judges-fear-a-lawsuit",
       "story": "bridlegoose",
-      "title": "Occurrence 1",
+      "title": "Bridlegoose can sue the judges who hear his cases",
       "sequence": 1,
       "code": "X330",
       "motif": "Jokes about magistrates",
@@ -3542,7 +3542,7 @@
     {
       "slug": "myra-learns-law-on-wednesday-evening",
       "story": "bridlegoose",
-      "title": "Occurrence 2",
+      "title": "Myra masters legal briefs in a single evening",
       "sequence": 2,
       "code": "X1010",
       "motif": "A tall tale about remarkable mental powers",
@@ -3551,7 +3551,7 @@
     {
       "slug": "myra-uses-bridlegooses-own-precedents",
       "story": "bridlegoose",
-      "title": "Occurrence 3",
+      "title": "Bridlegoose’s parrot case strengthens Myra’s claim",
       "sequence": 3,
       "code": "K1655.2*",
       "motif": "A man uses a lawyer’s objection to an unwritten bargain against him",
@@ -4105,7 +4105,7 @@
     {
       "slug": "chombo-carries-his-donkey",
       "story": "chombo",
-      "title": "Occurrence 1",
+      "title": "Chombo trains by carrying his donkey",
       "sequence": 1,
       "code": "X942(aa)",
       "motif": "A strong man carries a cow across his shoulders",
@@ -4114,7 +4114,7 @@
     {
       "slug": "chombo-says-he-can-run-down-a-deer",
       "story": "chombo",
-      "title": "Occurrence 2",
+      "title": "Chombo says he can wear out a buck",
       "sequence": 2,
       "code": "X962*(ba)",
       "motif": "Pecos Bill runs down a deer",
@@ -4123,7 +4123,7 @@
     {
       "slug": "chombo-overwhelms-iceman-mellish",
       "story": "chombo",
-      "title": "Occurrence 3",
+      "title": "Chombo beats Iceman Mellish in ninety seconds",
       "sequence": 3,
       "code": "X945",
       "motif": "A person who can strike an extraordinary blow",
@@ -4132,7 +4132,7 @@
     {
       "slug": "bagby-offers-doc-a-bet-on-chombo",
       "story": "chombo",
-      "title": "Occurrence 4",
+      "title": "The fighters’ names mislead Doc about his bet",
       "sequence": 4,
       "code": "K264",
       "motif": "A deceptive wager",
@@ -4148,7 +4148,7 @@
     {
       "slug": "jerry-enters-with-the-ironheads",
       "story": "chombo",
-      "title": "Occurrence 5",
+      "title": "Jerry enters the ring in an Ironhead disguise",
       "sequence": 5,
       "code": "K1810",
       "motif": "Deception by disguise",
@@ -4157,7 +4157,7 @@
     {
       "slug": "bagbys-bout-fails-to-deliver-jerry",
       "story": "chombo",
-      "title": "Occurrence 6",
+      "title": "Jerry is gone when the lights come back",
       "sequence": 6,
       "code": "K1699*(j)",
       "motif": "A trickster outwits the person trying to catch him",
@@ -4166,7 +4166,7 @@
     {
       "slug": "jerry-takes-the-box-of-wagers",
       "story": "chombo",
-      "title": "Occurrence 7",
+      "title": "Jerry calls Doc about the missing strongbox",
       "sequence": 7,
       "code": "K341",
       "motif": "Goods are stolen while the owner’s attention is elsewhere",
@@ -4175,7 +4175,7 @@
     {
       "slug": "atrox-writes-the-lives-of-people-yet-to-come",
       "story": "claudius-and-charles",
-      "title": "Occurrence 1",
+      "title": "Atrox writes Darwin’s biography centuries before his birth",
       "sequence": 1,
       "code": "D1812",
       "motif": "Magic power of prophecy",
@@ -4184,7 +4184,7 @@
     {
       "slug": "the-crystal-insects-fall",
       "story": "claudius-and-charles",
-      "title": "Occurrence 2",
+      "title": "Atrox recounts the Crystal Insect’s fall",
       "sequence": 2,
       "code": "V236",
       "motif": "Fallen angels",
@@ -4193,7 +4193,7 @@
     {
       "slug": "the-devils-view-through-the-earth",
       "story": "claudius-and-charles",
-      "title": "Occurrence 3",
+      "title": "The Crystal Insect shows Ptolemy Earth from within",
       "sequence": 3,
       "code": "D1825.4",
       "motif": "Magic power to see concealed things",
@@ -4202,7 +4202,7 @@
     {
       "slug": "ptolemy-agrees-to-write-the-almagest",
       "story": "claudius-and-charles",
-      "title": "Occurrence 4",
+      "title": "Ptolemy accepts the Devil’s terms for his book",
       "sequence": 4,
       "code": "M210",
       "motif": "Bargain with the devil",
@@ -4211,7 +4211,7 @@
     {
       "slug": "darwins-promised-noontime-stars",
       "story": "claudius-and-charles",
-      "title": "Occurrence 5",
+      "title": "Darwin bargains with the Devil over life’s origins",
       "sequence": 5,
       "code": "M210",
       "motif": "Bargain with the devil",
@@ -4220,7 +4220,7 @@
     {
       "slug": "alexandria-compared-with-hell",
       "story": "claudius-and-charles",
-      "title": "Occurrence 6",
+      "title": "Ptolemy finds Alexandria hotter than Hell",
       "sequence": 6,
       "code": "X686*",
       "motif": "Town likened to hell",
@@ -4446,7 +4446,7 @@
     {
       "slug": "felicity-defends-timothy",
       "story": "communion-of-saints",
-      "title": "Occurrence 1",
+      "title": "Felicity quibbles over what kind of drunk Timothy is",
       "sequence": 1,
       "code": "X800",
       "motif": "Humor based on drunkenness",
@@ -4455,7 +4455,7 @@
     {
       "slug": "browning-answers-from-beyond-the-grave",
       "story": "communion-of-saints",
-      "title": "Occurrence 2",
+      "title": "Timothy credits the late Browning with answering Chesterton",
       "sequence": 2,
       "code": "E557",
       "motif": "A dead person writes",
@@ -4464,7 +4464,7 @@
     {
       "slug": "the-barroom-scholars-return-journeys",
       "story": "communion-of-saints",
-      "title": "Occurrence 3",
+      "title": "Woznick says his absences were trips to Hell",
       "sequence": 3,
       "code": "F90",
       "motif": "Access to the lower world",
@@ -4473,7 +4473,7 @@
     {
       "slug": "timothy-makes-a-case-for-a-drink",
       "story": "communion-of-saints",
-      "title": "Occurrence 4",
+      "title": "Timothy invokes church fellowship to get a drink",
       "sequence": 4,
       "code": "J1262",
       "motif": "Repartee based on doctrinal discussion",
@@ -4606,7 +4606,7 @@
     {
       "slug": "ss-and-vw-receive-thoughts-through-the-network",
       "story": "condition-quick-a-dialog-for-two-dia-persons",
-      "title": "Occurrence 1",
+      "title": "SS and VW pick up ideas from other minds",
       "sequence": 1,
       "code": "D1785",
       "motif": "Telepathy",
@@ -4615,7 +4615,7 @@
     {
       "slug": "vw-recalls-a-first-sight-of-the-ocean",
       "story": "condition-quick-a-dialog-for-two-dia-persons",
-      "title": "Occurrence 2",
+      "title": "A newcomer to the shore thinks the surf will stop",
       "sequence": 2,
       "code": "J1810",
       "motif": "Misunderstanding a physical phenomenon",
@@ -4624,7 +4624,7 @@
     {
       "slug": "ss-plans-a-magazine-around-a-pun",
       "story": "condition-quick-a-dialog-for-two-dia-persons",
-      "title": "Occurrence 3",
+      "title": "VW considers printing a magazine on dynamite",
       "sequence": 3,
       "code": "J2259*(p)",
       "motif": "A fool acts on a pun",
@@ -4633,7 +4633,7 @@
     {
       "slug": "vw-classifies-the-prospective-readership",
       "story": "condition-quick-a-dialog-for-two-dia-persons",
-      "title": "Occurrence 4",
+      "title": "VW jokes that the readers haven’t hatched yet",
       "sequence": 4,
       "code": "J1250",
       "motif": "Clever verbal retorts",
@@ -5055,7 +5055,7 @@
     {
       "slug": "dig-a-crooked-hole-01",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 1",
+      "title": "The McGuires drill for buried thoughts",
       "sequence": 1,
       "code": "X1084.4*",
       "motif": "A driller bores through extraordinary strata and pools",
@@ -5064,7 +5064,7 @@
     {
       "slug": "dig-a-crooked-hole-02",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 2",
+      "title": "Peter bottles evidence of a conspiracy",
       "sequence": 2,
       "code": "D1817",
       "motif": "Magic detection of crime",
@@ -5073,7 +5073,7 @@
     {
       "slug": "dig-a-crooked-hole-03",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 3",
+      "title": "Peter tricks his captors into giving him the deepest cell",
       "sequence": 3,
       "code": "K580",
       "motif": "A captive induces the captor to impose an illusory punishment",
@@ -5082,7 +5082,7 @@
     {
       "slug": "dig-a-crooked-hole-04",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 4",
+      "title": "Peter gets the coup leaders to use his chosen cell",
       "sequence": 4,
       "code": "D1785",
       "motif": "Telepathy",
@@ -5091,7 +5091,7 @@
     {
       "slug": "dig-a-crooked-hole-05",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 5",
+      "title": "The imprisoned president finds himself growing wiser",
       "sequence": 5,
       "code": "D1300",
       "motif": "A magic object gives extraordinary wisdom",
@@ -5100,7 +5100,7 @@
     {
       "slug": "dig-a-crooked-hole-06",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 6",
+      "title": "The pigeons’ territory keeps vultures away from Peter",
       "sequence": 6,
       "code": "B576",
       "motif": "Animal as guard",
@@ -5109,7 +5109,7 @@
     {
       "slug": "dig-a-crooked-hole-07",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 7",
+      "title": "Pigeons feed Peter on the pillar",
       "sequence": 7,
       "code": "B530",
       "motif": "Animals provide nourishment for a person",
@@ -5118,7 +5118,7 @@
     {
       "slug": "dig-a-crooked-hole-08",
       "story": "dig-a-crooked-hole",
-      "title": "Occurrence 8",
+      "title": "Pigeons supply the paper for Peter’s appeal",
       "sequence": 8,
       "code": "B292",
       "motif": "An animal works in a person’s service",
@@ -5536,7 +5536,7 @@
     {
       "slug": "end-of-the-line-01",
       "story": "end-of-the-line",
-      "title": "Occurrence 1",
+      "title": "Flagman recalls a chicken dropping dead on command",
       "sequence": 1,
       "code": "G265.4.1.5*",
       "motif": "A witch causes the death of chickens",
@@ -5545,7 +5545,7 @@
     {
       "slug": "end-of-the-line-02",
       "story": "end-of-the-line",
-      "title": "Occurrence 2",
+      "title": "Flagman blames a neighbor for his missing teeth",
       "sequence": 2,
       "code": "G263.4.1",
       "motif": "A witch causes toothache",
@@ -5554,7 +5554,7 @@
     {
       "slug": "end-of-the-line-03",
       "story": "end-of-the-line",
-      "title": "Occurrence 3",
+      "title": "Flagman says spells turn flour into worms",
       "sequence": 3,
       "code": "G265.8.1.1*",
       "motif": "A witch bewitches food in the house",
@@ -5570,7 +5570,7 @@
     {
       "slug": "end-of-the-line-04",
       "story": "end-of-the-line",
-      "title": "Occurrence 4",
+      "title": "John must steal a guarded chicken to join the club",
       "sequence": 4,
       "code": "H1400",
       "motif": "A test of fear",
@@ -5579,7 +5579,7 @@
     {
       "slug": "end-of-the-line-05",
       "story": "end-of-the-line",
-      "title": "Occurrence 5",
+      "title": "A rat springs the trap that fatally injures John",
       "sequence": 5,
       "code": "Z510*",
       "motif": "The fatal fraternity initiation",
@@ -6358,7 +6358,7 @@
     {
       "slug": "fish-hooks-of-hesebon-01",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 1",
+      "title": "Tim watches the pool rise to meet a frog",
       "sequence": 1,
       "code": "D1242.1",
       "motif": "Magic water",
@@ -6367,7 +6367,7 @@
     {
       "slug": "fish-hooks-of-hesebon-02",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 2",
+      "title": "Cyrus says his customer’s coins melt in the till",
       "sequence": 2,
       "code": "G303.21.1",
       "motif": "The devil’s money becomes ashes",
@@ -6376,7 +6376,7 @@
     {
       "slug": "fish-hooks-of-hesebon-03",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 3",
+      "title": "Peter listens for a spirit’s words in a hydrant",
       "sequence": 3,
       "code": "E421.1.0.3*",
       "motif": "An invisible ghost speaks from an oven",
@@ -6385,7 +6385,7 @@
     {
       "slug": "fish-hooks-of-hesebon-04",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 4",
+      "title": "A voice falls silent when Cyrus stills the duct",
       "sequence": 4,
       "code": "D1610",
       "motif": "Magic speaking objects",
@@ -6394,7 +6394,7 @@
     {
       "slug": "fish-hooks-of-hesebon-05",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 5",
+      "title": "A revived research subject asks to return to death",
       "sequence": 5,
       "code": "E1",
       "motif": "A person comes to life",
@@ -6403,7 +6403,7 @@
     {
       "slug": "fish-hooks-of-hesebon-06",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 6",
+      "title": "Researchers photograph a poltergeist with monkeylike hands",
       "sequence": 6,
       "code": "F473",
       "motif": "Poltergeist",
@@ -6419,7 +6419,7 @@
     {
       "slug": "fish-hooks-of-hesebon-07",
       "story": "fish-hooks-of-hesebon",
-      "title": "Occurrence 7",
+      "title": "The university offers to ship spirits for plants",
       "sequence": 7,
       "code": "F440",
       "motif": "Vegetation spirits",
@@ -7512,7 +7512,7 @@
     {
       "slug": "get-off-the-world-01",
       "story": "get-off-the-world",
-      "title": "Occurrence 1",
+      "title": "A substitute body is buried in Battleby’s place",
       "sequence": 1,
       "code": "K520",
       "motif": "Death escaped through disguise, shamming or substitution",
@@ -7528,7 +7528,7 @@
     {
       "slug": "get-off-the-world-02",
       "story": "get-off-the-world",
-      "title": "Occurrence 2",
+      "title": "Erpresser finds Battleby’s likeness on his mirror",
       "sequence": 2,
       "code": "E281.3(e)",
       "motif": "A ghost frightens someone by appearing over their shoulder in a mirror",
@@ -7537,7 +7537,7 @@
     {
       "slug": "get-off-the-world-03",
       "story": "get-off-the-world",
-      "title": "Occurrence 3",
+      "title": "Masterman takes a dead man’s fingers to compare",
       "sequence": 3,
       "code": "N384.0.1.1",
       "motif": "The cadaver arm",
@@ -7546,7 +7546,7 @@
     {
       "slug": "get-off-the-world-04",
       "story": "get-off-the-world",
-      "title": "Occurrence 4",
+      "title": "The gang gets paid for a killing it never committed",
       "sequence": 4,
       "code": "K1950",
       "motif": "Sham prowess",
@@ -7555,7 +7555,7 @@
     {
       "slug": "get-off-the-world-05",
       "story": "get-off-the-world",
-      "title": "Occurrence 5",
+      "title": "Battleby’s phone call traces back to the cemetery",
       "sequence": 5,
       "code": "K2310",
       "motif": "Deception by equivocation",
@@ -7564,7 +7564,7 @@
     {
       "slug": "get-off-the-world-06",
       "story": "get-off-the-world",
-      "title": "Occurrence 6",
+      "title": "Masterman answers a ringing phone inside the coffin",
       "sequence": 6,
       "code": "K1887",
       "motif": "Illusory sounds",
@@ -7573,7 +7573,7 @@
     {
       "slug": "get-off-the-world-07",
       "story": "get-off-the-world",
-      "title": "Occurrence 7",
+      "title": "Crawley dies before anyone answers the buried phone",
       "sequence": 7,
       "code": "N384",
       "motif": "Death from fright",
@@ -7582,7 +7582,7 @@
     {
       "slug": "get-off-the-world-08",
       "story": "get-off-the-world",
-      "title": "Occurrence 8",
+      "title": "Willy’s crew robs three strongboxes during the graveyard search",
       "sequence": 8,
       "code": "K341",
       "motif": "Goods are stolen while the owner’s attention is elsewhere",
@@ -7598,7 +7598,7 @@
     {
       "slug": "get-off-the-world-09",
       "story": "get-off-the-world",
-      "title": "Occurrence 9",
+      "title": "Battleby survives and recovers half his savings",
       "sequence": 9,
       "code": "L160",
       "motif": "Success of the unpromising hero",
@@ -7688,7 +7688,7 @@
     {
       "slug": "girl-of-the-month-01",
       "story": "girl-of-the-month",
-      "title": "Occurrence 1",
+      "title": "Moluney expects conversation from his club date",
       "sequence": 1,
       "code": "X700",
       "motif": "Humor concerning sex",
@@ -7697,7 +7697,7 @@
     {
       "slug": "girl-of-the-month-02",
       "story": "girl-of-the-month",
-      "title": "Occurrence 2",
+      "title": "Moluney reconsiders Ginger’s answer about his reputation",
       "sequence": 2,
       "code": "J1250",
       "motif": "Clever verbal retorts",
@@ -7706,7 +7706,7 @@
     {
       "slug": "girl-of-the-month-03",
       "story": "girl-of-the-month",
-      "title": "Occurrence 3",
+      "title": "Ginger thinks Moluney has trouble swallowing a quince",
       "sequence": 3,
       "code": "J2470",
       "motif": "Metaphors taken literally",
@@ -7715,7 +7715,7 @@
     {
       "slug": "girl-of-the-month-04",
       "story": "girl-of-the-month",
-      "title": "Occurrence 4",
+      "title": "Moluney misses Ginger’s invitation while discussing courtesans",
       "sequence": 4,
       "code": "J1745",
       "motif": "Absurd ignorance of sex",
@@ -7724,7 +7724,7 @@
     {
       "slug": "girl-of-the-month-05",
       "story": "girl-of-the-month",
-      "title": "Occurrence 5",
+      "title": "Moluney keeps lecturing after Ginger falls asleep",
       "sequence": 5,
       "code": "X370",
       "motif": "Jokes on scholars",
@@ -8231,7 +8231,7 @@
     {
       "slug": "great-green-goat-01",
       "story": "great-green-goat",
-      "title": "Occurrence 1",
+      "title": "Lila lists food for fish already dead",
       "sequence": 1,
       "code": "J2000",
       "motif": "Absurd absent-mindedness",
@@ -8240,7 +8240,7 @@
     {
       "slug": "great-green-goat-02",
       "story": "great-green-goat",
-      "title": "Occurrence 2",
+      "title": "Peter recognizes Absentia despite her altered voice",
       "sequence": 2,
       "code": "K1810",
       "motif": "Deception by disguise",
@@ -8249,7 +8249,7 @@
     {
       "slug": "great-green-goat-03",
       "story": "great-green-goat",
-      "title": "Occurrence 3",
+      "title": "Lila tells Peter that Freddy is her cousin",
       "sequence": 3,
       "code": "K1500",
       "motif": "Deception connected with adultery",
@@ -8258,7 +8258,7 @@
     {
       "slug": "great-green-goat-04",
       "story": "great-green-goat",
-      "title": "Occurrence 4",
+      "title": "Peter offers Freddy advice on storing clothes",
       "sequence": 4,
       "code": "X700",
       "motif": "Humor concerning sex",
@@ -8267,7 +8267,7 @@
     {
       "slug": "great-green-goat-05",
       "story": "great-green-goat",
-      "title": "Occurrence 5",
+      "title": "Peter means the pistol and Lila means the gopher",
       "sequence": 5,
       "code": "J1713",
       "motif": "Foolish married couples",
@@ -8698,7 +8698,7 @@
     {
       "slug": "handful-of-fire-01",
       "story": "handful-of-fire",
-      "title": "Occurrence 1",
+      "title": "Cyril helps stage his own kidnapping",
       "sequence": 1,
       "code": "R10",
       "motif": "Abduction",
@@ -8707,7 +8707,7 @@
     {
       "slug": "handful-of-fire-02",
       "story": "handful-of-fire",
-      "title": "Occurrence 2",
+      "title": "Myra checks whether the ducks still have an appetite",
       "sequence": 2,
       "code": "J50",
       "motif": "Knowledge acquired from observation",
@@ -8716,7 +8716,7 @@
     {
       "slug": "handful-of-fire-03",
       "story": "handful-of-fire",
-      "title": "Occurrence 3",
+      "title": "Hodl follows the ransom note’s vacant-lot clue",
       "sequence": 3,
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
@@ -8725,7 +8725,7 @@
     {
       "slug": "handful-of-fire-04",
       "story": "handful-of-fire",
-      "title": "Occurrence 4",
+      "title": "Danny and Cyril supply the noise of a feigned explosion",
       "sequence": 4,
       "code": "K1870",
       "motif": "Illusions",
@@ -8741,7 +8741,7 @@
     {
       "slug": "handful-of-fire-05",
       "story": "handful-of-fire",
-      "title": "Occurrence 5",
+      "title": "Myra spanks Danny for the staged threat to Cyril",
       "sequence": 5,
       "code": "K1682",
       "motif": "A disguised trickster is beaten by the person he tries to frighten",
@@ -9732,7 +9732,7 @@
     {
       "slug": "hooligs-01",
       "story": "hooligs",
-      "title": "Occurrence 1",
+      "title": "The owner pays Glic to take the hotel",
       "sequence": 1,
       "code": "M201",
       "motif": "The making of bargains and promises",
@@ -9741,7 +9741,7 @@
     {
       "slug": "hooligs-02",
       "story": "hooligs",
-      "title": "Occurrence 2",
+      "title": "A lawyer offers to sue for half the proceeds",
       "sequence": 2,
       "code": "X310",
       "motif": "Jokes about lawyers",
@@ -9750,7 +9750,7 @@
     {
       "slug": "hooligs-03",
       "story": "hooligs",
-      "title": "Occurrence 3",
+      "title": "The smell of Fion’s cooking brings in guests",
       "sequence": 3,
       "code": "X1005(a)",
       "motif": "Tall tales about a skillful cook",
@@ -9759,7 +9759,7 @@
     {
       "slug": "hooligs-04",
       "story": "hooligs",
-      "title": "Occurrence 4",
+      "title": "Fion fills ten oversize bowls from one pot",
       "sequence": 4,
       "code": "D1652.5",
       "motif": "Inexhaustible vessel",
@@ -9768,7 +9768,7 @@
     {
       "slug": "hooligs-05",
       "story": "hooligs",
-      "title": "Occurrence 5",
+      "title": "Nine rooms must earn ten rents by sundown",
       "sequence": 5,
       "code": "H1023",
       "motif": "A task contrary to the nature of the objects involved",
@@ -9777,7 +9777,7 @@
     {
       "slug": "hooligs-06",
       "story": "hooligs",
-      "title": "Occurrence 6",
+      "title": "Mil saves room one for the tenth guest",
       "sequence": 6,
       "code": "J1539.2",
       "motif": "A scholar who counts two eggs as three is given the third egg",
@@ -9786,7 +9786,7 @@
     {
       "slug": "hooligs-07",
       "story": "hooligs",
-      "title": "Occurrence 7",
+      "title": "Mil uses a fire drill to add another room",
       "sequence": 7,
       "code": "D1652",
       "motif": "An inexhaustible object renews itself or expands",
@@ -10624,7 +10624,7 @@
     {
       "slug": "i-dont-like-you-01",
       "story": "i-dont-like-you",
-      "title": "Occurrence 1",
+      "title": "Soapy bets his lawyer he will hang",
       "sequence": 1,
       "code": "N0",
       "motif": "Wagers and gambling",
@@ -10633,7 +10633,7 @@
     {
       "slug": "i-dont-like-you-02",
       "story": "i-dont-like-you",
-      "title": "Occurrence 2",
+      "title": "Soapy points out his assailants in court",
       "sequence": 2,
       "code": "J1280",
       "motif": "Repartee with a ruler or judge",
@@ -10642,7 +10642,7 @@
     {
       "slug": "i-dont-like-you-03",
       "story": "i-dont-like-you",
-      "title": "Occurrence 3",
+      "title": "Fell plants clues implicating Soapy in Doris’s murder",
       "sequence": 3,
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
@@ -10651,7 +10651,7 @@
     {
       "slug": "i-dont-like-you-04",
       "story": "i-dont-like-you",
-      "title": "Occurrence 4",
+      "title": "Asked about his blackout, Soapy recalls an eyelid",
       "sequence": 4,
       "code": "J1250",
       "motif": "Clever verbal retorts",
@@ -10660,7 +10660,7 @@
     {
       "slug": "i-dont-like-you-05",
       "story": "i-dont-like-you",
-      "title": "Occurrence 5",
+      "title": "Soapy recognizes a medical sign in Fell’s eyelid",
       "sequence": 5,
       "code": "J50",
       "motif": "Knowledge acquired from observation",
@@ -10669,7 +10669,7 @@
     {
       "slug": "i-dont-like-you-06",
       "story": "i-dont-like-you",
-      "title": "Occurrence 6",
+      "title": "Fell blames Soapy for Doris’s murder",
       "sequence": 6,
       "code": "K2100",
       "motif": "False accusations",
@@ -10678,7 +10678,7 @@
     {
       "slug": "i-dont-like-you-07",
       "story": "i-dont-like-you",
-      "title": "Occurrence 7",
+      "title": "Soapy recognizes one of the mob’s ringleaders by ear",
       "sequence": 7,
       "code": "J50",
       "motif": "Knowledge acquired from observation",
@@ -10687,7 +10687,7 @@
     {
       "slug": "i-dont-like-you-08",
       "story": "i-dont-like-you",
-      "title": "Occurrence 8",
+      "title": "Doris’s neighbor identifies Fell by his voice",
       "sequence": 8,
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
@@ -10708,7 +10708,7 @@
     {
       "slug": "i-dont-like-you-09",
       "story": "i-dont-like-you",
-      "title": "Occurrence 9",
+      "title": "Fell takes Soapy’s place on Doris’s sofa",
       "sequence": 9,
       "code": "K1900",
       "motif": "Impostures",
@@ -10717,7 +10717,7 @@
     {
       "slug": "i-dont-like-you-10",
       "story": "i-dont-like-you",
-      "title": "Occurrence 10",
+      "title": "Fell describes his anger at Doris’s rejection",
       "sequence": 10,
       "code": "T70",
       "motif": "The scorned lover",
@@ -10726,7 +10726,7 @@
     {
       "slug": "i-dont-like-you-11",
       "story": "i-dont-like-you",
-      "title": "Occurrence 11",
+      "title": "Fell confesses and accounts for the two knives",
       "sequence": 11,
       "code": "N271",
       "motif": "Murder will out",
@@ -12244,7 +12244,7 @@
     {
       "slug": "johnny-crookedhouse-01",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 1",
+      "title": "Steinhard mocks executives who cannot retire",
       "sequence": 1,
       "code": "J1250",
       "motif": "Clever verbal retorts",
@@ -12253,7 +12253,7 @@
     {
       "slug": "johnny-crookedhouse-02",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 2",
+      "title": "Steinhard bets on a dishwasher’s intelligence",
       "sequence": 2,
       "code": "K264",
       "motif": "A deceptive wager",
@@ -12262,7 +12262,7 @@
     {
       "slug": "johnny-crookedhouse-03",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 3",
+      "title": "Charley O’Malley gains Random’s confidence as a retired doctor",
       "sequence": 3,
       "code": "K1900",
       "motif": "Impostures",
@@ -12271,7 +12271,7 @@
     {
       "slug": "johnny-crookedhouse-04",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 4",
+      "title": "Johnny stacks the stock with its markings hidden",
       "sequence": 4,
       "code": "K330",
       "motif": "Deceiving the guardian or owner",
@@ -12280,7 +12280,7 @@
     {
       "slug": "johnny-crookedhouse-05",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 5",
+      "title": "Steinhard recalls a patient who drowned in bed",
       "sequence": 5,
       "code": "N384",
       "motif": "Death from fright",
@@ -12289,7 +12289,7 @@
     {
       "slug": "johnny-crookedhouse-06",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 6",
+      "title": "The thieves enter the vault through the floor above",
       "sequence": 6,
       "code": "K310",
       "motif": "Means of entering a house or treasury",
@@ -12298,7 +12298,7 @@
     {
       "slug": "johnny-crookedhouse-07",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 7",
+      "title": "Farnsworth thinks he recognizes Johnny behind the mask",
       "sequence": 7,
       "code": "K1810",
       "motif": "Deception by disguise",
@@ -12307,7 +12307,7 @@
     {
       "slug": "johnny-crookedhouse-08",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 8",
+      "title": "The thieves pick out the specialty stock",
       "sequence": 8,
       "code": "K301",
       "motif": "The master thief steals closely guarded goods",
@@ -12316,7 +12316,7 @@
     {
       "slug": "johnny-crookedhouse-09",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 9",
+      "title": "Steinhard sees Random produce the hidden money",
       "sequence": 9,
       "code": "J1392",
       "motif": "The owner assists the thief",
@@ -12325,7 +12325,7 @@
     {
       "slug": "johnny-crookedhouse-10",
       "story": "johnny-crookedhouse",
-      "title": "Occurrence 10",
+      "title": "Steinhard claims the bet a day early",
       "sequence": 10,
       "code": "N81",
       "motif": "Wagers won by trickery",
@@ -12469,7 +12469,7 @@
     {
       "slug": "lavare-01",
       "story": "lavare",
-      "title": "Occurrence 1",
+      "title": "Alphonse collects Labatt’s half-smoked cigars",
       "sequence": 1,
       "code": "W152.14",
       "motif": "A man insists on using everything that is useful",
@@ -12478,7 +12478,7 @@
     {
       "slug": "lavare-02",
       "story": "lavare",
-      "title": "Occurrence 2",
+      "title": "Alphonse tips with the previous diner’s quarter",
       "sequence": 2,
       "code": "K300",
       "motif": "Thefts and cheats",
@@ -12487,7 +12487,7 @@
     {
       "slug": "lavare-03",
       "story": "lavare",
-      "title": "Occurrence 3",
+      "title": "Alphonse denounces a poor tipper and leaves nothing",
       "sequence": 3,
       "code": "W152",
       "motif": "Stinginess",
@@ -12496,7 +12496,7 @@
     {
       "slug": "lavare-04",
       "story": "lavare",
-      "title": "Occurrence 4",
+      "title": "Alphonse skims each generous tip down to a dime",
       "sequence": 4,
       "code": "K300",
       "motif": "Thefts and cheats",
@@ -12505,7 +12505,7 @@
     {
       "slug": "lavare-05",
       "story": "lavare",
-      "title": "Occurrence 5",
+      "title": "Alphonse breakfasts on pastries others leave behind",
       "sequence": 5,
       "code": "W152.14",
       "motif": "A man insists on using everything that is useful",
@@ -12514,7 +12514,7 @@
     {
       "slug": "lavare-06",
       "story": "lavare",
-      "title": "Occurrence 6",
+      "title": "Alphonse takes the shoes guests leave outside hotel rooms",
       "sequence": 6,
       "code": "K300",
       "motif": "Thefts and cheats",
@@ -12523,7 +12523,7 @@
     {
       "slug": "lavare-07",
       "story": "lavare",
-      "title": "Occurrence 7",
+      "title": "Alphonse pockets the savings he negotiates for his employer",
       "sequence": 7,
       "code": "K300",
       "motif": "Thefts and cheats",
@@ -12532,7 +12532,7 @@
     {
       "slug": "lavare-08",
       "story": "lavare",
-      "title": "Occurrence 8",
+      "title": "The millionaire’s chauffeur fetches Labatt’s half-smoked cigar",
       "sequence": 8,
       "code": "W153",
       "motif": "Miserliness",
@@ -12711,7 +12711,7 @@
     {
       "slug": "last-laugh-01",
       "story": "last-laugh",
-      "title": "Occurrence 1",
+      "title": "Johnny loses toes for telling jokes in public",
       "sequence": 1,
       "code": "C490",
       "motif": "Other prohibitions on speaking",
@@ -12727,7 +12727,7 @@
     {
       "slug": "last-laugh-02",
       "story": "last-laugh",
-      "title": "Occurrence 2",
+      "title": "Rhetor preaches to people and machines",
       "sequence": 2,
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
@@ -12736,7 +12736,7 @@
     {
       "slug": "last-laugh-03",
       "story": "last-laugh",
-      "title": "Occurrence 3",
+      "title": "Shudzy tries to run to Molly on missing legs",
       "sequence": 3,
       "code": "J2000",
       "motif": "Absurd absent-mindedness",
@@ -12752,7 +12752,7 @@
     {
       "slug": "last-laugh-04",
       "story": "last-laugh",
-      "title": "Occurrence 4",
+      "title": "Molly turns Rhetor’s religious comparison into a pregnancy joke",
       "sequence": 4,
       "code": "J2470",
       "motif": "Metaphors taken literally",
@@ -12768,7 +12768,7 @@
     {
       "slug": "last-laugh-05",
       "story": "last-laugh",
-      "title": "Occurrence 5",
+      "title": "Molly pays for her joke with her remaining ear",
       "sequence": 5,
       "code": "C900",
       "motif": "Punishment for breaking a taboo",
@@ -12777,7 +12777,7 @@
     {
       "slug": "last-laugh-06",
       "story": "last-laugh",
-      "title": "Occurrence 6",
+      "title": "Noko answers Johnny’s plea for seriousness with a pun",
       "sequence": 6,
       "code": "J1250",
       "motif": "Clever verbal retorts",
@@ -12786,7 +12786,7 @@
     {
       "slug": "last-laugh-07",
       "story": "last-laugh",
-      "title": "Occurrence 7",
+      "title": "Johnny explains how the Jokers became outcasts",
       "sequence": 7,
       "code": "A1650",
       "motif": "The origin of social or professional classes",
@@ -12795,7 +12795,7 @@
     {
       "slug": "last-laugh-08",
       "story": "last-laugh",
-      "title": "Occurrence 8",
+      "title": "The Programmed demolish the Jokers’ shelter by filling it",
       "sequence": 8,
       "code": "H1023",
       "motif": "A task contrary to the nature of the objects involved",
@@ -12811,7 +12811,7 @@
     {
       "slug": "last-laugh-09",
       "story": "last-laugh",
-      "title": "Occurrence 9",
+      "title": "Shudzy makes a pun when Noko loses his head",
       "sequence": 9,
       "code": "J2470",
       "motif": "Metaphors taken literally",
@@ -12827,7 +12827,7 @@
     {
       "slug": "last-laugh-10",
       "story": "last-laugh",
-      "title": "Occurrence 10",
+      "title": "The Programmed leave Molly without food",
       "sequence": 10,
       "code": "F708",
       "motif": "Countries with a conspicuous lack",
@@ -12843,7 +12843,7 @@
     {
       "slug": "last-laugh-11",
       "story": "last-laugh",
-      "title": "Occurrence 11",
+      "title": "Molly kicks Rhetor’s head after helping dismantle him",
       "sequence": 11,
       "code": "J2460",
       "motif": "Literal obedience",
@@ -13006,7 +13006,7 @@
     {
       "slug": "live-it-again-01",
       "story": "live-it-again",
-      "title": "Occurrence 1",
+      "title": "Harry treats hangovers as a practiced skill",
       "sequence": 1,
       "code": "X800",
       "motif": "Humor based on drunkenness",
@@ -13015,7 +13015,7 @@
     {
       "slug": "live-it-again-02",
       "story": "live-it-again",
-      "title": "Occurrence 2",
+      "title": "Carl uses last year’s newspapers to mislead Harry",
       "sequence": 2,
       "code": "K2300",
       "motif": "Other deceptions",
@@ -13024,7 +13024,7 @@
     {
       "slug": "live-it-again-03",
       "story": "live-it-again",
-      "title": "Occurrence 3",
+      "title": "Carl invents an affair between Harry and his secretary",
       "sequence": 3,
       "code": "K2100",
       "motif": "False accusations",
@@ -13033,7 +13033,7 @@
     {
       "slug": "live-it-again-04",
       "story": "live-it-again",
-      "title": "Occurrence 4",
+      "title": "Carl falsely names Harry as his source",
       "sequence": 4,
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
@@ -13042,7 +13042,7 @@
     {
       "slug": "live-it-again-05",
       "story": "live-it-again",
-      "title": "Occurrence 5",
+      "title": "Carl tries to collect a settled football wager again",
       "sequence": 5,
       "code": "K264",
       "motif": "A deceptive wager",
@@ -13058,7 +13058,7 @@
     {
       "slug": "live-it-again-06",
       "story": "live-it-again",
-      "title": "Occurrence 6",
+      "title": "Carl turns Harry’s suppliers against him",
       "sequence": 6,
       "code": "K2100",
       "motif": "False accusations",
@@ -13067,7 +13067,7 @@
     {
       "slug": "live-it-again-07",
       "story": "live-it-again",
-      "title": "Occurrence 7",
+      "title": "Carl tells Harry that Margaret is carrying a gun",
       "sequence": 7,
       "code": "K2100",
       "motif": "False accusations",
@@ -13076,7 +13076,7 @@
     {
       "slug": "live-it-again-08",
       "story": "live-it-again",
-      "title": "Occurrence 8",
+      "title": "Margaret uses Carl’s false date against him",
       "sequence": 8,
       "code": "K1600",
       "motif": "The deceiver falls into his own trap",
@@ -15335,7 +15335,7 @@
     {
       "slug": "milly-01",
       "story": "milly",
-      "title": "Occurrence 1",
+      "title": "Dugglesby finds Milly dead while tracing a verse",
       "sequence": 1,
       "code": "N610",
       "motif": "Accidental discovery of a crime",
@@ -15344,7 +15344,7 @@
     {
       "slug": "milly-02",
       "story": "milly",
-      "title": "Occurrence 2",
+      "title": "Dugglesby answers a question about Milly’s mood literally",
       "sequence": 2,
       "code": "J2470",
       "motif": "Metaphors taken literally",
@@ -15353,7 +15353,7 @@
     {
       "slug": "milly-03",
       "story": "milly",
-      "title": "Occurrence 3",
+      "title": "Dugglesby mistakes the friends’ screams for a greeting",
       "sequence": 3,
       "code": "J2214",
       "motif": "An absurd generalization from a particular case",
@@ -15362,7 +15362,7 @@
     {
       "slug": "milly-04",
       "story": "milly",
-      "title": "Occurrence 4",
+      "title": "Spoormand tries to pin the murder on Dugglesby",
       "sequence": 4,
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
@@ -15371,7 +15371,7 @@
     {
       "slug": "milly-05",
       "story": "milly",
-      "title": "Occurrence 5",
+      "title": "Dugglesby asks when the police ever call an anthropologist",
       "sequence": 5,
       "code": "J1291",
       "motif": "A question answered by an absurd counterquestion",
@@ -15380,7 +15380,7 @@
     {
       "slug": "milly-06",
       "story": "milly",
-      "title": "Occurrence 6",
+      "title": "Dugglesby is slow to recognize Wrackman’s threat",
       "sequence": 6,
       "code": "J2450",
       "motif": "The literal-minded fool",
@@ -15389,7 +15389,7 @@
     {
       "slug": "milly-07",
       "story": "milly",
-      "title": "Occurrence 7",
+      "title": "Milly’s cards make Spoormand fear a forced marriage",
       "sequence": 7,
       "code": "N334",
       "motif": "A game or joke ends in an accidental death",
@@ -15398,7 +15398,7 @@
     {
       "slug": "milly-08",
       "story": "milly",
-      "title": "Occurrence 8",
+      "title": "Dugglesby spots the flaw in Spoormand’s detective work",
       "sequence": 8,
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
@@ -15407,7 +15407,7 @@
     {
       "slug": "milly-09",
       "story": "milly",
-      "title": "Occurrence 9",
+      "title": "Spoormand admits he copied Dugglesby’s address",
       "sequence": 9,
       "code": "N271",
       "motif": "Murder will out",

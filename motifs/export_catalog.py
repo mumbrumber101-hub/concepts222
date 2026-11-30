@@ -20,6 +20,7 @@ from urllib.parse import urlsplit
 
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+GENERIC_HEADING = re.compile(r"(?:occurrence|scene|incident|entry)(?:[\s#]*\d+)?", re.I)
 MOTIF = re.compile(r"[A-HJ-NP-XZ][0-9]+(?:\.[0-9]+)*\*?(?:\([a-z]+\))*")
 PAGE = re.compile(r"([1-9][0-9]*)(?:[-–]([0-9]+))?")
 NUMBER_RANGE = r"[0-9]+(?:\s*[-–—]\s*[0-9]+)?"
@@ -110,6 +111,8 @@ def public_occurrence(data, story_id):
                  note=data.get("note") or "", sequence=integer(data, "sequence"))
     if not isinstance(entry["note"], str):
         raise ValueError("note must be text")
+    if "publicOccurrenceHeading" in data:
+        entry["publicOccurrenceHeading"] = data["publicOccurrenceHeading"]
     page_number(entry["pages"], "story")
     parallels = related_motifs(data.get("relatedMotifs") or "")
     if parallels:
@@ -183,8 +186,15 @@ def public_catalog(catalog):
         entry = pick(row, ("slug", "story", "title", "sequence", *reference_keys))
         if row.get("parallels"):
             entry["parallels"] = [pick(ref, reference_keys) for ref in row["parallels"]]
-        if row["story"] in unpublished:
-            entry["title"] = f"Occurrence {row['sequence']}"
+        if (row["story"] in unpublished or "publicOccurrenceHeading" in row
+                or GENERIC_HEADING.fullmatch(row["title"])):
+            heading = row.get("publicOccurrenceHeading")
+            if (not isinstance(heading, str) or not heading.strip()
+                    or len(heading) > 64 or len(heading.split()) > 10
+                    or not re.fullmatch(r"[\w ’‘“”'(),./:?!–-]+", heading)
+                    or GENERIC_HEADING.fullmatch(heading.strip())):
+                raise ValueError(f"{row['slug']} needs a short publicOccurrenceHeading describing the event")
+            entry["title"] = heading.strip()
         entries.append(entry)
     return checked_public({"stories": stories, "occurrences": entries})
 
