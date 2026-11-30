@@ -13366,6 +13366,849 @@
           "codes": []
         }
       ]
+    },
+    "haruspex": {
+      "scenes": [
+        {
+          "event": "Organs for a beginner",
+          "decision": "accepted",
+          "codes": [
+            "D1311",
+            "B147",
+            "D1311.10.1"
+          ]
+        },
+        {
+          "event": "The loose fence panel",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The two men on the road",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The comparison to poker",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Conquerors on World",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "What the raiders read",
+          "decision": "accepted",
+          "codes": [
+            "B147",
+            "D1311"
+          ]
+        },
+        {
+          "event": "The orbital prisoners",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "Pressure on the delegation",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "The number under pressure",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The volunteer substitutes",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "The nephews in their hats",
+          "decision": "accepted",
+          "codes": [
+            "D1712",
+            "D1311"
+          ]
+        },
+        {
+          "event": "The two closed loops",
+          "decision": "accepted",
+          "codes": [
+            "D1310",
+            "D1311"
+          ]
+        },
+        {
+          "event": "The negatives in the darkroom",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The delegation calls the bluff",
+          "decision": "accepted",
+          "codes": [
+            "J2214"
+          ]
+        },
+        {
+          "event": "A recess and a balm",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cecelia in Executive Alley",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "A second specimen",
+          "decision": "accepted",
+          "codes": [
+            "D1311",
+            "J2214"
+          ]
+        },
+        {
+          "event": "A report of release",
+          "decision": "accepted",
+          "codes": [
+            "R100"
+          ]
+        },
+        {
+          "event": "The leader and his nephews",
+          "decision": "accepted",
+          "codes": [
+            "Q582"
+          ]
+        },
+        {
+          "event": "The interval between salvations",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The canary at home",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        }
+      ]
+    },
+    "heart-grow-fonder": {
+      "scenes": [
+        {
+          "event": "The new neighbors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The books on the curb",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The noon walk",
+          "decision": "accepted",
+          "codes": [
+            "D621"
+          ]
+        },
+        {
+          "event": "The visit Simon cannot remember",
+          "decision": "accepted",
+          "codes": [
+            "K1910",
+            "K1500"
+          ]
+        },
+        {
+          "event": "Five calling cards",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The jowls and the mirror",
+          "decision": "accepted",
+          "codes": [
+            "D621"
+          ]
+        },
+        {
+          "event": "The figurine on the desk",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The journey accounts",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The man at Simon’s door",
+          "decision": "accepted",
+          "codes": [
+            "K1910",
+            "K1500"
+          ]
+        },
+        {
+          "event": "Jean asks to guess",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Simon sets his own terms",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Strangers to fate",
+          "decision": "accepted",
+          "codes": [
+            "K2371"
+          ]
+        },
+        {
+          "event": "Baalbek names a science",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A book missing from the chancery",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The clients and their counterparts",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The borrowed signature",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The three-mile test",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Secrets for each husband",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jean describes two escapes",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The dream of burial",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two swollen accounts",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Two snakes in prospect",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The transfer at the bank",
+          "decision": "accepted",
+          "codes": [
+            "D621",
+            "K1810"
+          ]
+        },
+        {
+          "event": "The smell persists",
+          "decision": "accepted",
+          "codes": [
+            "G303.4.8.1"
+          ]
+        },
+        {
+          "event": "An hour that runs over",
+          "decision": "accepted",
+          "codes": [
+            "D621"
+          ]
+        },
+        {
+          "event": "The gun nobody notices",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "Swag names a former client",
+          "decision": "accepted",
+          "codes": [
+            "G303.4.8.1"
+          ]
+        },
+        {
+          "event": "The face beneath the scarf",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "K1699*(j)"
+          ]
+        },
+        {
+          "event": "The prisoner called Gaspar",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "The women at the gate",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Hilda stays",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        }
+      ]
+    },
+    "heart-of-stone-dear": {
+      "scenes": [
+        {
+          "event": "An encyclopedia entry for Trislan",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The name of the stone",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The wrestler prepares",
+          "decision": "accepted",
+          "codes": [
+            "H1562.2"
+          ]
+        },
+        {
+          "event": "Admission to the shrine",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The pretended spell",
+          "decision": "accepted",
+          "codes": [
+            "K100",
+            "K1860"
+          ]
+        },
+        {
+          "event": "The marked egg",
+          "decision": "accepted",
+          "codes": [
+            "B576.2.6*"
+          ]
+        },
+        {
+          "event": "The stages of the escape",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Breaking the crystalline stone",
+          "decision": "accepted",
+          "codes": [
+            "F800"
+          ]
+        },
+        {
+          "event": "The stones call their collector",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The fossil and the transparent layers",
+          "decision": "accepted",
+          "codes": [
+            "F800"
+          ]
+        },
+        {
+          "event": "Catherine’s demand for diamonds",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "In the closed museum",
+          "decision": "accepted",
+          "codes": [
+            "D1550"
+          ]
+        },
+        {
+          "event": "The red-haired visitor",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Seven years in a bottle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "What the catch amounts to",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Every fragment speaks",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F800"
+          ]
+        },
+        {
+          "event": "What the natural stone confers",
+          "decision": "accepted",
+          "codes": [
+            "D1502",
+            "D1350"
+          ]
+        },
+        {
+          "event": "An element that can be copied",
+          "decision": "accepted",
+          "codes": [
+            "D1502",
+            "D1350"
+          ]
+        },
+        {
+          "event": "A presentiment of wings",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "A flight sustained by livestock",
+          "decision": "accepted",
+          "codes": [
+            "X1250",
+            "B576.2.6*"
+          ]
+        },
+        {
+          "event": "The polished garnet",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3",
+            "D1323"
+          ]
+        },
+        {
+          "event": "A diamond in the morning paper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Beyond the count",
+          "decision": "accepted",
+          "codes": [
+            "D1654.1(a)"
+          ]
+        },
+        {
+          "event": "One remaining manifestation",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The final exchange",
+          "decision": "accepted",
+          "codes": [
+            "J2080",
+            "X1250"
+          ]
+        },
+        {
+          "event": "Catherine’s heart",
+          "decision": "open",
+          "codes": [
+            "D231"
+          ]
+        }
+      ]
+    },
+    "the-hellaceous-rocket-of-harry-odonovan": {
+      "scenes": [
+        {
+          "event": "The four-piece riddle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Barnaby counts to four",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The old rockets",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A birthplace for the candidate",
+          "decision": "accepted",
+          "codes": [
+            "X911(b)",
+            "X599.1*"
+          ]
+        },
+        {
+          "event": "The bargain on the lot",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "A speechwriter at work",
+          "decision": "accepted",
+          "codes": [
+            "X599.1*"
+          ]
+        },
+        {
+          "event": "Hardhandle’s folded slip",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Hungerman names his price",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The campaign stalls",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "A study cleared for visitors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The stranger in the black hat",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.1",
+            "G303.5"
+          ]
+        },
+        {
+          "event": "Mary leaves the room",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The flash of darkness",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "Three men leave together",
+          "decision": "accepted",
+          "codes": [
+            "E728"
+          ]
+        },
+        {
+          "event": "The primary victory",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "Opposition from the old guard",
+          "decision": "accepted",
+          "codes": [
+            "X599.1*"
+          ]
+        },
+        {
+          "event": "Who owns the senator",
+          "decision": "accepted",
+          "codes": [
+            "M210"
+          ]
+        },
+        {
+          "event": "A last visit before the vote",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cris and Austro intervene",
+          "decision": "accepted",
+          "codes": [
+            "G303.16.14",
+            "E728.1"
+          ]
+        },
+        {
+          "event": "The diminutive stranger",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.2.3"
+          ]
+        },
+        {
+          "event": "Concourse back on the lot",
+          "decision": "accepted",
+          "codes": [
+            "M218"
+          ]
+        },
+        {
+          "event": "Mary’s question about life",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Harry chooses another face",
+          "decision": "accepted",
+          "codes": [
+            "X599.1*"
+          ]
+        }
+      ]
+    },
+    "holy-woman": {
+      "scenes": [
+        {
+          "event": "The missal and the scratched nose",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A port built for conversation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A basket at the convent gate",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The brigand’s round",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "Jack wins a wife",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Names for Jack",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "A dog to guide a blind man",
+          "decision": "accepted",
+          "codes": [
+            "K130"
+          ]
+        },
+        {
+          "event": "Jack’s trade in relics",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Martha proposes gin rummy",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Martha keeps the household",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Children for the household",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Two proposals for conversion",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "Warrants for the assessment",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "The cough and the docks",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Two Americans arrive",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The promised surprise",
+          "decision": "accepted",
+          "codes": [
+            "K710",
+            "R10"
+          ]
+        },
+        {
+          "event": "Martha guards the prisoner",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "The borrowed cabinet",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tommy’s transatlantic row",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        },
+        {
+          "event": "The peanut crop",
+          "decision": "accepted",
+          "codes": [
+            "J1732"
+          ]
+        },
+        {
+          "event": "The initiation at Mombasa",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An offer to play",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Martha recognizes the mistake",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The example of the caliph",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The currency of the ransom",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "One hotel and one clerk",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "The finger lost seven years ago",
+          "decision": "accepted",
+          "codes": [
+            "J1155.1.1*"
+          ]
+        }
+      ]
     }
   }
 }

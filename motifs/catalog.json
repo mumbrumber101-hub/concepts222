@@ -743,6 +743,36 @@
       "source": "https://archive.org/details/amazingstoriesan00moha"
     },
     {
+      "id": "haruspex",
+      "title": "Haruspex",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/haruspex-1974",
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "heart-grow-fonder",
+      "title": "Heart Grow Fonder",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/heart-grow-fonder-1973-1975",
+      "edition": "First published in Future Corruption, edited by Roger Elwood (Warner Paperback Library, 1975).",
+      "source": "https://archive.org/details/bwb_W9-DBM-067"
+    },
+    {
+      "id": "heart-of-stone-dear",
+      "title": "Heart of Stone, Dear",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/heart-of-stone-dear-1980-1983",
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The Hellaceous Rocket of Harry O'Donovan",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/the-four-green-stories-1972-1973",
+      "edition": "First published as the third story in “Four Sides of Infinity,” in Frontiers 2: The New Mind, edited by Roger Elwood (Collier Books, a division of Macmillan, 1973).",
+      "source": "https://archive.org/details/newmind0000unse"
+    },
+    {
       "id": "hog-belly-honey",
       "title": "Hog-Belly Honey",
       "year": 1965,
@@ -756,6 +786,13 @@
       "year": 1967,
       "commentary": "https://www.arriveateasterwine.com/post/the-hole-on-the-corner-1965-1967",
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Orbit 2, edited by Damon Knight (G. P. Putnam’s Sons, 1967)."
+    },
+    {
+      "id": "holy-woman",
+      "title": "Holy Woman",
+      "year": 1990,
+      "commentary": "https://www.arriveateasterwine.com/post/holy-woman-1958",
+      "edition": "First published as a supplement to the signed, numbered edition of Dotty (United Mythologies Press, 1990)."
     },
     {
       "id": "how-they-gave-it-back",
@@ -8550,6 +8587,507 @@
       ]
     },
     {
+      "slug": "haruspex-01",
+      "story": "haruspex",
+      "title": "Which entrails a beginner can read",
+      "sequence": 1,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B147",
+          "motif": "Animals furnish omens",
+          "degree": "Analogue"
+        },
+        {
+          "code": "D1311.10.1",
+          "motif": "Divination by the shoulder bone of a sheep",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "haruspex-02",
+      "story": "haruspex",
+      "title": "The captives from the orbital stations",
+      "sequence": 2,
+      "code": "R10",
+      "motif": "Abduction",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "haruspex-03",
+      "story": "haruspex",
+      "title": "Concessions at the conference table",
+      "sequence": 3,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "haruspex-04",
+      "story": "haruspex",
+      "title": "The volunteers stay with the prisoners",
+      "sequence": 4,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "haruspex-05",
+      "story": "haruspex",
+      "title": "The nephews read Jimpson",
+      "sequence": 5,
+      "code": "D1712",
+      "motif": "A soothsayer or oracle",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1310",
+          "motif": "An object gives supernatural information",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "D1311",
+          "motif": "An object is used for divination",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "haruspex-06",
+      "story": "haruspex",
+      "title": "Cecelia gives her testimony",
+      "sequence": 6,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1311",
+          "motif": "An object is used for divination",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "haruspex-07",
+      "story": "haruspex",
+      "title": "The second reading corrects the first",
+      "sequence": 7,
+      "code": "J2214",
+      "motif": "An absurd generalization from a particular case",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "haruspex-08",
+      "story": "haruspex",
+      "title": "The captors release both groups",
+      "sequence": 8,
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "haruspex-09",
+      "story": "haruspex",
+      "title": "Edel demands the Hazh-Bazh",
+      "sequence": 9,
+      "code": "Q582",
+      "motif": "A fitting death as punishment",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "haruspex-10",
+      "story": "haruspex",
+      "title": "The canary and the beginner",
+      "sequence": 10,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-grow-fonder-01",
+      "story": "heart-grow-fonder",
+      "title": "The change at noon",
+      "sequence": 1,
+      "code": "D621",
+      "motif": "Daily transformation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-grow-fonder-02",
+      "story": "heart-grow-fonder",
+      "title": "Norah’s midday visitor",
+      "sequence": 2,
+      "code": "K1910",
+      "motif": "Marital impostors",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1500",
+          "motif": "Deception connected with adultery",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "heart-grow-fonder-03",
+      "story": "heart-grow-fonder",
+      "title": "The strangers hidden from fate",
+      "sequence": 3,
+      "code": "K2371",
+      "motif": "Deceiving a higher power or fate",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-grow-fonder-04",
+      "story": "heart-grow-fonder",
+      "title": "Swag’s stand-ins",
+      "sequence": 4,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-grow-fonder-05",
+      "story": "heart-grow-fonder",
+      "title": "Checks signed with Swag’s hand",
+      "sequence": 5,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-grow-fonder-06",
+      "story": "heart-grow-fonder",
+      "title": "The taxi ride beyond reach",
+      "sequence": 6,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-grow-fonder-07",
+      "story": "heart-grow-fonder",
+      "title": "Jean’s place among the replacements",
+      "sequence": 7,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-grow-fonder-08",
+      "story": "heart-grow-fonder",
+      "title": "The smell of the borrowed body",
+      "sequence": 8,
+      "code": "G303.4.8.1",
+      "motif": "The devil has a sulphurous odor",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-grow-fonder-09",
+      "story": "heart-grow-fonder",
+      "title": "The gun in the crowded corridor",
+      "sequence": 9,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-grow-fonder-10",
+      "story": "heart-grow-fonder",
+      "title": "The third man at the exchange",
+      "sequence": 10,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1699*(j)",
+          "motif": "A trickster outwits the person trying to catch him",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "heart-grow-fonder-11",
+      "story": "heart-grow-fonder",
+      "title": "Gaspar named to the police",
+      "sequence": 11,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-of-stone-dear-01",
+      "story": "heart-of-stone-dear",
+      "title": "The unnamed sacred stone",
+      "sequence": 1,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-of-stone-dear-02",
+      "story": "heart-of-stone-dear",
+      "title": "The fee for putting the guards to sleep",
+      "sequence": 2,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K1860",
+          "motif": "Deception by feigned death",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "heart-of-stone-dear-03",
+      "story": "heart-of-stone-dear",
+      "title": "The one-handed lift",
+      "sequence": 3,
+      "code": "H1562.2",
+      "motif": "Strength tested by lifting a stone",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-of-stone-dear-04",
+      "story": "heart-of-stone-dear",
+      "title": "Alfred hears the stones",
+      "sequence": 4,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-of-stone-dear-05",
+      "story": "heart-of-stone-dear",
+      "title": "The whole stone in each fragment",
+      "sequence": 5,
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-of-stone-dear-06",
+      "story": "heart-of-stone-dear",
+      "title": "The key for the museum cases",
+      "sequence": 6,
+      "code": "D1550",
+      "motif": "A magic object miraculously opens and closes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-of-stone-dear-07",
+      "story": "heart-of-stone-dear",
+      "title": "The catch in letting Alfred go",
+      "sequence": 7,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-of-stone-dear-08",
+      "story": "heart-of-stone-dear",
+      "title": "The powers missing from synthetic Trislan",
+      "sequence": 8,
+      "code": "D1502",
+      "motif": "A magic object cures particular diseases",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1350",
+          "motif": "A magic object changes a person’s disposition",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "heart-of-stone-dear-09",
+      "story": "heart-of-stone-dear",
+      "title": "The owner who foresees the wings",
+      "sequence": 9,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "heart-of-stone-dear-10",
+      "story": "heart-of-stone-dear",
+      "title": "The bird feeds before its flights",
+      "sequence": 10,
+      "code": "X1250",
+      "motif": "Tall tales about birds",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "heart-of-stone-dear-11",
+      "story": "heart-of-stone-dear",
+      "title": "The bird retrieves the scattered treasure",
+      "sequence": 11,
+      "code": "B576.2.6*",
+      "motif": "A bird guards treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-of-stone-dear-12",
+      "story": "heart-of-stone-dear",
+      "title": "The scent of the original thief",
+      "sequence": 12,
+      "code": "D1654.1(a)",
+      "motif": "Disturbing a stone brings misfortune until it is put back",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "heart-of-stone-dear-13",
+      "story": "heart-of-stone-dear",
+      "title": "Selim looks for the bird",
+      "sequence": 13,
+      "code": "D1821.3.7.3",
+      "motif": "Crystal gazing",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1323",
+          "motif": "A magic object gives clairvoyance",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "heart-of-stone-dear-14",
+      "story": "heart-of-stone-dear",
+      "title": "The price of the O’Toole diamond",
+      "sequence": 14,
+      "code": "J2080",
+      "motif": "Foolish bargains",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "barnabys-forecast-for-the-rocket",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "Barnaby forecasts the fall",
+      "sequence": 1,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "concourse-and-the-sod-house",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The birthplace on Coyote Trail",
+      "sequence": 2,
+      "code": "X911(b)",
+      "motif": "A tall tale about the hero’s birthplace",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X599.1*",
+          "motif": "Jokes on politicians",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-used-car-lot-bargain",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The bargain Harry came to find",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hardhandle-demonstrates-the-pitch",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "Hardhandle demonstrates the pitch",
+      "sequence": 4,
+      "code": "X599.1*",
+      "motif": "Jokes on politicians",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-hangman-at-the-painted-door",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The stranger at the painted door",
+      "sequence": 5,
+      "code": "G303.3.1",
+      "motif": "The Devil in human form",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "G303.5",
+          "motif": "How the devil is dressed",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "black-lightning-in-the-study",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "Black lightning in the study",
+      "sequence": 6,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-three-campaigners-under-one-power",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The three campaigners under one power",
+      "sequence": 7,
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "harrys-public-opposition",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "Harry denounces his own candidate",
+      "sequence": 8,
+      "code": "X599.1*",
+      "motif": "Jokes on politicians",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-two-rites-before-midnight",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The two rites before midnight",
+      "sequence": 9,
+      "code": "G303.16.14",
+      "motif": "The Devil is exorcised",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E728.1",
+          "motif": "An evil spirit is cast out of a person",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-visitor-in-miniature",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The visitor in miniature",
+      "sequence": 10,
+      "code": "G303.3.2.3",
+      "motif": "The Devil appears as a dwarf",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-election-after-the-bargain",
+      "story": "the-hellaceous-rocket-of-harry-odonovan",
+      "title": "The election after the bargain",
+      "sequence": 11,
+      "code": "M218",
+      "motif": "The contract with the Devil is broken",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "joe-spades-friendly-slap",
       "story": "hog-belly-honey",
       "title": "Joe greets his new partner",
@@ -8655,6 +9193,139 @@
       "sequence": 4,
       "code": "X1293*(a)",
       "motif": "A giant spider",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-brigands-visit-to-the-orphanage",
+      "story": "holy-woman",
+      "title": "The brigand’s visit to the orphanage",
+      "sequence": 1,
+      "code": "R10",
+      "motif": "Abduction",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "jack-wins-martha",
+      "story": "holy-woman",
+      "title": "Jack wins Martha",
+      "sequence": 2,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "sour-john-searches-for-a-word",
+      "story": "holy-woman",
+      "title": "The word for Jack",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-blind-mans-guide-dog",
+      "story": "holy-woman",
+      "title": "The blind man’s guide dog",
+      "sequence": 4,
+      "code": "K130",
+      "motif": "A worthless animal is sold",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "martha-wins-her-freedom",
+      "story": "holy-woman",
+      "title": "Martha wins her freedom at cards",
+      "sequence": 5,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "jacks-reasons-for-converting",
+      "story": "holy-woman",
+      "title": "Jack’s reasons for converting",
+      "sequence": 6,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jacks-special-assessment",
+      "story": "holy-woman",
+      "title": "Jack’s special assessment",
+      "sequence": 7,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-wrong-guest-at-jebel-shah",
+      "story": "holy-woman",
+      "title": "The wrong guest at the hotel",
+      "sequence": 8,
+      "code": "K710",
+      "motif": "A victim is enticed into captivity or helplessness",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R10",
+          "motif": "Abduction",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-crossing-to-dingle",
+      "story": "holy-woman",
+      "title": "The crossing to Dingle",
+      "sequence": 9,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "sour-john-waits-for-peanuts",
+      "story": "holy-woman",
+      "title": "Sour John waits for peanuts",
+      "sequence": 10,
+      "code": "J1732",
+      "motif": "Ignorance of certain foods",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-caliphs-ransom-token",
+      "story": "holy-woman",
+      "title": "The caliph’s ransom token",
+      "sequence": 11,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-thousand-in-which-currency",
+      "story": "holy-woman",
+      "title": "A thousand in which currency",
+      "sequence": 12,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sour-john-pays-his-own-ransom",
+      "story": "holy-woman",
+      "title": "Sour John pays his own ransom",
+      "sequence": 13,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-listener-remembers-the-windlass",
+      "story": "holy-woman",
+      "title": "The listener remembers the windlass",
+      "sequence": 14,
+      "code": "J1155.1.1*",
+      "motif": "A braggart changes his story",
       "degree": "Analogue"
     },
     {
