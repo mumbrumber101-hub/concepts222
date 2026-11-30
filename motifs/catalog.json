@@ -1068,6 +1068,43 @@
       "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, September 1984)."
     },
     {
+      "id": "the-man-who-never-was",
+      "title": "The Man Who Never Was",
+      "year": 1967,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-who-never-was-1961-64-1967",
+      "edition": "First published in Magazine of Horror, vol. 3, no. 4 (Summer 1967).",
+      "source": "https://archive.org/details/Magazine_of_Horror_16v03n04_1967-Summer_cape1736"
+    },
+    {
+      "id": "the-man-who-walked-through-cracks",
+      "title": "The Man Who Walked Through Cracks",
+      "year": 1978,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-who-walked-through-cracks-1974-1978",
+      "edition": "First published in Chrysalis 3, edited by Roy Torgeson (Zebra Books, December 1978)."
+    },
+    {
+      "id": "the-man-with-the-aura",
+      "title": "The Man with the Aura",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-with-the-aura-1961-1974",
+      "edition": "First published in Witchcraft & Sorcery, no. 10 (1974)."
+    },
+    {
+      "id": "the-man-with-the-speckled-eyes",
+      "title": "The Man with the Speckled Eyes",
+      "year": 1964,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-with-the-speckled-eyes-1964",
+      "edition": "First published in The Magazine of Fantasy and Science Fiction, vol. 27, no. 6 (December 1964).",
+      "source": "https://archive.org/details/Fantasy_Science_Fiction_v027n06_1964-12_PDF"
+    },
+    {
+      "id": "marsilia-v",
+      "title": "Marsilia V",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/marsilia-v-and-iconographic-insetting",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
       "id": "name-of-the-snake",
       "title": "Name of the Snake",
       "year": 1964,
@@ -14226,6 +14263,625 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "the-man-who-never-was-01",
+      "story": "the-man-who-never-was",
+      "title": "Lado describes his powers",
+      "sequence": 1,
+      "code": "D1710",
+      "motif": "Possession of magic powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-never-was-02",
+      "story": "the-man-who-never-was",
+      "title": "The cow with four drinks",
+      "sequence": 2,
+      "code": "X1235(e)",
+      "motif": "Tall tales about remarkable cows",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-never-was-03",
+      "story": "the-man-who-never-was",
+      "title": "The pinto that recites Homer",
+      "sequence": 3,
+      "code": "B211.1.3",
+      "motif": "A speaking horse",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-never-was-04",
+      "story": "the-man-who-never-was",
+      "title": "Mack introduces himself to cattle",
+      "sequence": 4,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-never-was-05",
+      "story": "the-man-who-never-was",
+      "title": "The runt sold as a calf",
+      "sequence": 5,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2031",
+          "motif": "Magic illusion",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-never-was-06",
+      "story": "the-man-who-never-was",
+      "title": "Bets on the disappearance",
+      "sequence": 6,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-never-was-07",
+      "story": "the-man-who-never-was",
+      "title": "Jessie Pidd casts no shadow",
+      "sequence": 7,
+      "code": "X924(aa)",
+      "motif": "A person casts no shadow",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X924",
+          "motif": "Tall tales about remarkably thin people",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-never-was-08",
+      "story": "the-man-who-never-was",
+      "title": "Jessie fades before the watchers",
+      "sequence": 8,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-never-was-09",
+      "story": "the-man-who-never-was",
+      "title": "Lado gives Runkis his word",
+      "sequence": 9,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-never-was-10",
+      "story": "the-man-who-never-was",
+      "title": "Cards for cash and kitchen matches",
+      "sequence": 10,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-never-was-11",
+      "story": "the-man-who-never-was",
+      "title": "The paper trail for Jessie",
+      "sequence": 11,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-never-was-12",
+      "story": "the-man-who-never-was",
+      "title": "The town erases Lado",
+      "sequence": 12,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-never-was-13",
+      "story": "the-man-who-never-was",
+      "title": "The town denies knowing Lado",
+      "sequence": 13,
+      "code": "K500",
+      "motif": "Escape from death or danger by deception",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1700",
+          "motif": "Deception by bluffing",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-01",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "What Cromwell hears",
+      "sequence": 1,
+      "code": "D1922",
+      "motif": "Magic power of hearing",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-02",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Time inside a crack",
+      "sequence": 2,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-03",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Ghosts on fresh film",
+      "sequence": 3,
+      "code": "E532(c)",
+      "motif": "A ghost appears in a photograph",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-04",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The silent flute",
+      "sequence": 4,
+      "code": "D1400",
+      "motif": "A magic object overcomes a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-05",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The unreadable arrival date",
+      "sequence": 5,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D902.1",
+          "motif": "Magic mist",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-06",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The students breach the buildings",
+      "sequence": 6,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-07",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Catherine outside the dock",
+      "sequence": 7,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-08",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Tom outside the locked room",
+      "sequence": 8,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-09",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Dorothy in two places",
+      "sequence": 9,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-10",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The dean opens two vials",
+      "sequence": 10,
+      "code": "D1242",
+      "motif": "A magic fluid",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-11",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Through cracks in the air",
+      "sequence": 11,
+      "code": "D2120",
+      "motif": "Magical transportation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-12",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Boats and cars from the horn",
+      "sequence": 12,
+      "code": "D1470",
+      "motif": "A magic object acts as a provider",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-13",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The horn draws blood",
+      "sequence": 13,
+      "code": "D2060",
+      "motif": "Death or bodily injury by magic",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-14",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Provisions for two feasts",
+      "sequence": 14,
+      "code": "D1472",
+      "motif": "Food and drink from a magic object",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-15",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The boy in the pavement crack",
+      "sequence": 15,
+      "code": "F92",
+      "motif": "A pit or hole gives access to the lower world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-16",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The train comes through the lounge",
+      "sequence": 16,
+      "code": "D2121",
+      "motif": "Magical journey",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-17",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "Hamelin’s company follows the pipers",
+      "sequence": 17,
+      "code": "D1427.1",
+      "motif": "A magic pipe compels someone to follow",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-18",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The wardens bottle the travelers",
+      "sequence": 18,
+      "code": "E464",
+      "motif": "A returning spirit is tricked into a bottle and corked inside",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-19",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The pipers break the bottle",
+      "sequence": 19,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2050",
+          "motif": "Destructive magic power",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-20",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The wardens recognize themselves",
+      "sequence": 20,
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-21",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The meadows beyond the glass",
+      "sequence": 21,
+      "code": "F111",
+      "motif": "Journey to an earthly paradise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-walked-through-cracks-22",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The wardens’ nights in glass",
+      "sequence": 22,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-national-figure",
+      "story": "the-man-with-the-aura",
+      "title": "A public figure of unquestioned integrity",
+      "sequence": 1,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-portrait-sales",
+      "story": "the-man-with-the-aura",
+      "title": "Portraits sold on the strength of samples",
+      "sequence": 2,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-forged-checks",
+      "story": "the-man-with-the-aura",
+      "title": "Five forged checks pass the test",
+      "sequence": 3,
+      "code": "K362",
+      "motif": "Theft by presenting a false order to a guardian",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N130",
+          "motif": "A change of luck or fate",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-with-the-aura-first-wife",
+      "story": "the-man-with-the-aura",
+      "title": "The first wife’s insurance",
+      "sequence": 4,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-warehouse-claim",
+      "story": "the-man-with-the-aura",
+      "title": "The warehouse insurance claim",
+      "sequence": 5,
+      "code": "K440",
+      "motif": "Other cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-with-the-aura-mirror",
+      "story": "the-man-with-the-aura",
+      "title": "The inventor sees his own projection",
+      "sequence": 6,
+      "code": "K1870",
+      "motif": "Illusions",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-second-wife",
+      "story": "the-man-with-the-aura",
+      "title": "The second wife’s settlement",
+      "sequence": 7,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-aura-government-buildings",
+      "story": "the-man-with-the-aura",
+      "title": "Insurance on the government buildings",
+      "sequence": 8,
+      "code": "K440",
+      "motif": "Other cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-with-the-aura-investment-case",
+      "story": "the-man-with-the-aura",
+      "title": "The investor case goes to court",
+      "sequence": 9,
+      "code": "K400",
+      "motif": "The thief escapes detection",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-with-the-aura-anonymous-donor",
+      "story": "the-man-with-the-aura",
+      "title": "Credit for the anonymous donation",
+      "sequence": 10,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K2100",
+          "motif": "False accusations",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-with-the-aura-poisoned-brandy",
+      "story": "the-man-with-the-aura",
+      "title": "Madigan accepts the poisoned brandy",
+      "sequence": 11,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K910",
+          "motif": "Murder by strategy",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-with-the-aura-aura-machine",
+      "story": "the-man-with-the-aura",
+      "title": "The machine manufactures an honorable face",
+      "sequence": 12,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2031",
+          "motif": "Magic illusion",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-with-the-aura-filtered-camera",
+      "story": "the-man-with-the-aura",
+      "title": "A camera sees through the aura",
+      "sequence": 13,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-with-the-aura-doctor",
+      "story": "the-man-with-the-aura",
+      "title": "Castlereagh and the doctor’s death",
+      "sequence": 14,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K500",
+          "motif": "Escape from death or danger by deception",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-with-the-speckled-eyes-01",
+      "story": "the-man-with-the-speckled-eyes",
+      "title": "Haycock recalls the first four demonstrations",
+      "sequence": 1,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-with-the-speckled-eyes-02",
+      "story": "the-man-with-the-speckled-eyes",
+      "title": "The demonstration aimed at Umholtz",
+      "sequence": 2,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-with-the-speckled-eyes-03",
+      "story": "the-man-with-the-speckled-eyes",
+      "title": "The elm that holds Umholtz down",
+      "sequence": 3,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-with-the-speckled-eyes-04",
+      "story": "the-man-with-the-speckled-eyes",
+      "title": "Umholtz falls into the sky",
+      "sequence": 4,
+      "code": "D2135.0.1(b)",
+      "motif": "A witch carries someone through the air against their will as punishment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "marsilia-v-01",
+      "story": "marsilia-v",
+      "title": "The barefaced lieutenant",
+      "sequence": 1,
+      "code": "L100",
+      "motif": "The unpromising hero",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "marsilia-v-02",
+      "story": "marsilia-v",
+      "title": "The four-lobed water fern",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "marsilia-v-03",
+      "story": "marsilia-v",
+      "title": "An insult answered in French",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "marsilia-v-04",
+      "story": "marsilia-v",
+      "title": "The crow in the field glasses",
+      "sequence": 4,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "marsilia-v-05",
+      "story": "marsilia-v",
+      "title": "The lieutenant claims his command",
+      "sequence": 5,
+      "code": "L140",
+      "motif": "The unpromising surpasses the promising",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "marsilia-v-06",
+      "story": "marsilia-v",
+      "title": "The men disappear into the earth",
+      "sequence": 6,
+      "code": "F942",
+      "motif": "A man sinks into the earth",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "marsilia-v-07",
+      "story": "marsilia-v",
+      "title": "The fern closes over the ground",
+      "sequence": 7,
+      "code": "F970",
+      "motif": "Extraordinary behavior of trees and plants",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "marsilia-v-08",
+      "story": "marsilia-v",
+      "title": "Rand understands the warning",
+      "sequence": 8,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Close parallel"
     },
     {
       "slug": "landmaster-calls-the-killing-of-children-selection",

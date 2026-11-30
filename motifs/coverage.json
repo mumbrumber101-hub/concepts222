@@ -20017,6 +20017,740 @@
           "codes": []
         }
       ]
+    },
+    "the-man-who-never-was": {
+      "scenes": [
+        {
+          "event": "A gift without instructions",
+          "decision": "accepted",
+          "codes": [
+            "D1710"
+          ]
+        },
+        {
+          "event": "The educated calf",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Four drinks from one cow",
+          "decision": "accepted",
+          "codes": [
+            "X1235(e)"
+          ]
+        },
+        {
+          "event": "The pinto and Homer",
+          "decision": "accepted",
+          "codes": [
+            "B211.1.3"
+          ]
+        },
+        {
+          "event": "Mack among the cattle",
+          "decision": "accepted",
+          "codes": [
+            "D1960"
+          ]
+        },
+        {
+          "event": "A calf with a long tail",
+          "decision": "accepted",
+          "codes": [
+            "K100",
+            "D2031"
+          ]
+        },
+        {
+          "event": "The choice of Jessie Pidd",
+          "decision": "accepted",
+          "codes": [
+            "K264"
+          ]
+        },
+        {
+          "event": "A thin man without a shadow",
+          "decision": "accepted",
+          "codes": [
+            "X924",
+            "X924(aa)"
+          ]
+        },
+        {
+          "event": "Maudie at the bank",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The locked house and its watchers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The oath about Jessie",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Cards and kitchen matches",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "The last of the smile",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The hearing opens",
+          "decision": "accepted",
+          "codes": [
+            "D2031",
+            "D1710"
+          ]
+        },
+        {
+          "event": "Descriptions and missing records",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "The demand for a body",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The hanging and the town records",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        },
+        {
+          "event": "A commissioner in the wrong town",
+          "decision": "accepted",
+          "codes": [
+            "K500",
+            "K1700"
+          ]
+        },
+        {
+          "event": "The man beyond the barrier",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "the-man-with-the-aura": {
+      "scenes": [
+        {
+          "event": "The doctor’s warning",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A national figure",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Madigan looks for a case",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The portrait business",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "The first test",
+          "decision": "accepted",
+          "codes": [
+            "K362",
+            "N130"
+          ]
+        },
+        {
+          "event": "The first insurance policy",
+          "decision": "accepted",
+          "codes": [
+            "K910"
+          ]
+        },
+        {
+          "event": "The first business",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The warehouse claim",
+          "decision": "accepted",
+          "codes": [
+            "K440"
+          ]
+        },
+        {
+          "event": "The face in the mirror",
+          "decision": "accepted",
+          "codes": [
+            "K1870"
+          ]
+        },
+        {
+          "event": "The second wife’s fortune",
+          "decision": "accepted",
+          "codes": [
+            "K910"
+          ]
+        },
+        {
+          "event": "The second fire",
+          "decision": "accepted",
+          "codes": [
+            "K440"
+          ]
+        },
+        {
+          "event": "The court experiment",
+          "decision": "accepted",
+          "codes": [
+            "K400"
+          ]
+        },
+        {
+          "event": "The anonymous donation",
+          "decision": "accepted",
+          "codes": [
+            "K1900",
+            "K2100"
+          ]
+        },
+        {
+          "event": "The doctor finds the implant",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The special brandy",
+          "decision": "accepted",
+          "codes": [
+            "K810",
+            "K910"
+          ]
+        },
+        {
+          "event": "Making the respectable face",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "D2031"
+          ]
+        },
+        {
+          "event": "The filtered camera",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "The beneficiaries",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Madigan’s last answer",
+          "decision": "accepted",
+          "codes": [
+            "K810"
+          ]
+        },
+        {
+          "event": "The doctor’s murder",
+          "decision": "accepted",
+          "codes": [
+            "K910",
+            "K500"
+          ]
+        },
+        {
+          "event": "The public condolence",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-man-who-walked-through-cracks": {
+      "scenes": [
+        {
+          "event": "The guards at Hamelin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gaps in the scale",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The absent buzz-saw",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "What Cromwell hears",
+          "decision": "accepted",
+          "codes": [
+            "D1922"
+          ]
+        },
+        {
+          "event": "Catherine’s petition",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Time inside a crack",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "Two glass worlds",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ghosts on fresh film",
+          "decision": "accepted",
+          "codes": [
+            "E532(c)"
+          ]
+        },
+        {
+          "event": "An unmarked exit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The silent flute",
+          "decision": "accepted",
+          "codes": [
+            "D1400"
+          ]
+        },
+        {
+          "event": "His own students",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A hearing before the accused arrive",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bottles in the mind",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The unreadable arrival date",
+          "decision": "accepted",
+          "codes": [
+            "D1960",
+            "D902.1"
+          ]
+        },
+        {
+          "event": "Inside or outside the bottle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The students breach the buildings",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "Catherine outside the dock",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Tom outside the locked room",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "A sentence extending into the past",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Dorothy in two places",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "The dean opens two vials",
+          "decision": "accepted",
+          "codes": [
+            "D1242"
+          ]
+        },
+        {
+          "event": "The students’ siren",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Through cracks in the air",
+          "decision": "accepted",
+          "codes": [
+            "D2120"
+          ]
+        },
+        {
+          "event": "The old charge to the wardens",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Names for the horn",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Boats and cars from the horn",
+          "decision": "accepted",
+          "codes": [
+            "D1470"
+          ]
+        },
+        {
+          "event": "The horn draws blood",
+          "decision": "accepted",
+          "codes": [
+            "D2060"
+          ]
+        },
+        {
+          "event": "Provisions for two feasts",
+          "decision": "accepted",
+          "codes": [
+            "D1472"
+          ]
+        },
+        {
+          "event": "The boy in the pavement crack",
+          "decision": "accepted",
+          "codes": [
+            "F92"
+          ]
+        },
+        {
+          "event": "The train comes through the lounge",
+          "decision": "accepted",
+          "codes": [
+            "D2121"
+          ]
+        },
+        {
+          "event": "Hamelin’s company follows the pipers",
+          "decision": "accepted",
+          "codes": [
+            "D1427.1"
+          ]
+        },
+        {
+          "event": "The wardens bottle the travelers",
+          "decision": "accepted",
+          "codes": [
+            "E464"
+          ]
+        },
+        {
+          "event": "The pipers break the bottle",
+          "decision": "accepted",
+          "codes": [
+            "R200",
+            "D2050"
+          ]
+        },
+        {
+          "event": "The wardens recognize themselves",
+          "decision": "accepted",
+          "codes": [
+            "E723.1"
+          ]
+        },
+        {
+          "event": "The meadows beyond the glass",
+          "decision": "accepted",
+          "codes": [
+            "F111"
+          ]
+        },
+        {
+          "event": "The wardens’ nights in glass",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        }
+      ]
+    },
+    "the-man-with-the-speckled-eyes": {
+      "scenes": [
+        {
+          "event": "Four missing brokers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The witnesses to the first two disappearances",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The other witnesses under questioning",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The kidnapping headline",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Shartel admits the last caller",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Haycock recalls the four refusals",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        },
+        {
+          "event": "The four-second test",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The incomplete equations",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Umholtz laughs at the machine",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        },
+        {
+          "event": "The authorities take Haycock away",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Umholtz counts his opportunities",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Umholtz clings to the elm",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "Shartel falls back",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The last branch breaks",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.1(b)"
+          ]
+        },
+        {
+          "event": "What the two aides will tell",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Haycock visits Easter",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "marsilia-v": {
+      "scenes": [
+        {
+          "event": "The barefaced lieutenant",
+          "decision": "accepted",
+          "codes": [
+            "L100"
+          ]
+        },
+        {
+          "event": "Redwolf’s moustache",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The whistles at the pool",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The four-lobed water fern",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "An insult answered in French",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The suspected gold stash",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A call and an old feather",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The captain assigns a patrol",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The glow in the woods",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The crow in the field glasses",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Rand takes charge",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Meadows finds the sketcher",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The purple-green meadow",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The many-headed snake",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rand remembers an old captain",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The lieutenant claims his command",
+          "decision": "accepted",
+          "codes": [
+            "L140"
+          ]
+        },
+        {
+          "event": "Eighteen graves imagined",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A wound and a slowing clock",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The men disappear into the earth",
+          "decision": "accepted",
+          "codes": [
+            "F942"
+          ]
+        },
+        {
+          "event": "The witnesses pray",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The fern closes over the ground",
+          "decision": "accepted",
+          "codes": [
+            "F970"
+          ]
+        },
+        {
+          "event": "Rand understands the warning",
+          "decision": "accepted",
+          "codes": [
+            "L160"
+          ]
+        },
+        {
+          "event": "The last sketch of the crow",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
