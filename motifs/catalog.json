@@ -133,8 +133,8 @@
       "title": "And Name My Name",
       "year": 1974,
       "edition": "Orbit 13, edited by Damon Knight (Berkley Medallion, November 1974). First published in Orbit 13 (G. P. Putnam’s Sons, 1974).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%2013.pdf#page=52",
-      "commentary": "https://www.arriveateasterwine.com/post/and-name-my-name-1972-1974"
+      "commentary": "https://www.arriveateasterwine.com/post/and-name-my-name-1972-1974",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%2013.pdf#page=52"
     },
     {
       "id": "and-read-the-flesh-between-the-lines",
@@ -149,6 +149,43 @@
       "year": 1979,
       "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
       "commentary": "https://www.arriveateasterwine.com/post/and-some-in-velvet-gowns-1974-1984"
+    },
+    {
+      "id": "and-walk-now-gently-through-the-fire",
+      "title": "And Walk Now Gently Through the Fire",
+      "year": 1972,
+      "edition": "And Walk Now Gently Through the Fire and Other Science Fiction Stories, edited by Roger Elwood (Chilton Book Company, 1972).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/E/Elwood_ed%20-%20And%20Walk%20Now%20Gently%20Through%20the%20Fire.pdf#page=43",
+      "commentary": "https://www.arriveateasterwine.com/post/and-walk-now-genlty-through-the-fire-1971-1972"
+    },
+    {
+      "id": "and-you-did-not-wail",
+      "title": "And You Did Not Wail",
+      "year": 1983,
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "commentary": "https://www.arriveateasterwine.com/post/and-you-did-not-wail-1974-1984"
+    },
+    {
+      "id": "animal-fair",
+      "title": "Animal Fair",
+      "year": 1974,
+      "edition": "First published in New Dimensions IV, edited by Robert Silverberg (Signet/New American Library, October 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand), PDF.",
+      "commentary": "https://www.arriveateasterwine.com/post/animal-fair-1972-1974"
+    },
+    {
+      "id": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Apocryphal Passage of the Last Night of Count Finnegan on Galveston Island",
+      "year": 1990,
+      "edition": "First published in Episodes of the Argo (United Mythologies Press, 1990). The editor identifies this passage as the intended ending of The Devil Is Dead. It reached Avon too late for inclusion in the novel.",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Episodes%20of%20the%20Argo.pdf#page=57",
+      "commentary": "https://www.arriveateasterwine.com/post/apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island"
+    },
+    {
+      "id": "assault-on-fat-mountain",
+      "title": "Assault on Fat Mountain",
+      "year": 1976,
+      "edition": "Private reading copy of Assault on Fat Mountain. First published in Beyond Time, edited by Sandra Ley (Pocket Books, October 1976).",
+      "commentary": "https://www.arriveateasterwine.com/post/interurban-queen-1968-1970-and-assault-on-fat-mountain-1973-1976"
     },
     {
       "id": "configuration-of-the-north-shore",
@@ -1811,6 +1848,494 @@
       "motif": "Impostures",
       "degree": "Broad heading",
       "note": "The shift from prisoner to presiding officer is apparent in the judge’s use of the first-person plural. The narrator now qualifies both Madras’s identity and his. The judgment and the events inside the vesting room remain offstage.",
+      "sequence": 7
+    },
+    {
+      "slug": "judys-bulls-keep-guard",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Judy’s bulls keep guard",
+      "incident": "Judy Thatcher can travel hidden inside a moving herd. Her ordered bulls screen the family and escort a stranger down to the valley. The next morning a feint draws the guards away. They turn on the raiders too late to save Judy and Trumpet, then open their ranks to Levi.",
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Close parallel",
+      "note": "The bulls distinguish a visitor from an enemy and keep watch under Judy’s direction. Their failure to prevent the murders is part of what the guarding episode tells.",
+      "sequence": 1
+    },
+    {
+      "slug": "azazel-gets-back-into-his-cow",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Azazel gets back into his cow",
+      "incident": "A white-eyed cow stops on the ridge as Azazel appears beside Gregory. After the temptations, Gregory tells the devil to get back into his vehicle. Azazel disappears into the motionless cow. She whistles, dances cross-legged and bounds away.",
+      "code": "G303.3.3.1.4",
+      "motif": "Devil in the form of a calf",
+      "degree": "Analogue",
+      "note": "A Welsh account gives the devil a calf’s form. In Lafferty the cow remains standing like an empty skin while the devil is outside her. She moves again when he returns.",
+      "sequence": 2
+    },
+    {
+      "slug": "judy-shares-the-small-bread-with-amphirropos",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Judy shares the small bread with Amphirropos",
+      "incident": "Gregory bakes two kinds of bread. Judy brings the smaller, unleavened one to the flat stone with wine and water. She speaks the prescribed words, performs the rite, and shares it with both children and their guest, even though she suspects he may betray her. The large loaf goes with the meal that follows.",
+      "code": "D1031.1.1",
+      "motif": "Consecrated bread as a magic object",
+      "degree": "Analogue",
+      "note": "Baughman places consecrated bread among objects used in magic. Lafferty shows its sacramental use at the stone. The two loaves make it possible to follow the distinction at this particular meal.",
+      "sequence": 3
+    },
+    {
+      "slug": "judy-knows-she-will-miss-the-gathering",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Judy knows she will die before the gathering",
+      "incident": "In her letter to the scattered church at Omaha, Judy says the sabbatical is at hand and she will not live to see its day. Asked later whether she will be at the gathering, she again says she will be dead. She is killed before Levi and Gregory travel north.",
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Close parallel",
+      "note": "Judy reads the prediction aloud in her own lifetime. Baughman’s D1812.0.1 concerns foreknowledge of the hour of death. Judy names the occasion she will miss and gives no hour.",
+      "sequence": 4
+    },
+    {
+      "slug": "john-thatcher-lays-his-hands-on-judy",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "John Thatcher lays his hands on Judy",
+      "incident": "Gregory remembers his father’s death. Judy thought the raiders had broken the succession of the Twelve. John spoke, laid his hands on her and made her one of them. When Judy is killed two years later she does not speak again. Levi arrives and lays his hands on Gregory.",
+      "code": "D1751",
+      "motif": "Magic passes from one person to another",
+      "degree": "Analogue",
+      "note": "The laying on of hands passes on an office with powers of its own. Gregory begins naming people he has never met, with the insight the narrator says both his parents had. Levi remains one of the Twelve.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "E1",
+          "motif": "A person comes to life",
+          "degree": "Analogue",
+          "note": "Gregory believes the attack had already killed his father and that John came back for the one thing he had forgotten. John himself tells Judy he is still alive."
+        }
+      ]
+    },
+    {
+      "slug": "gregory-and-his-horse-are-cast-asleep",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Gregory and his horse are cast asleep",
+      "incident": "Just before dawn on his watch night, Gregory falls deeply asleep in the saddle. His horse goes to sleep too, still standing with its head down. The narrator says the sleep was imposed on Gregory. He is still in it when the bulls first respond to the attack.",
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Close parallel",
+      "note": "Gregory feels no guilt for losing the watch. The narration rules out a failure on his part and leaves the agent of the sleep unnamed.",
+      "sequence": 6
+    },
+    {
+      "slug": "levi-and-gregory-outpace-a-horse-on-foot",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Levi and Gregory would be slower on horseback",
+      "incident": "Levi and Gregory set out north on foot. They move with an easy, unhurried gait, yet Levi says horses would only slow them down. Gregory can keep up while he is with Levi and knows he could not travel that way on his own.",
+      "code": "D2122",
+      "motif": "A journey at magical speed",
+      "degree": "Close parallel",
+      "note": "Their quick passage on foot is witnessed. When Gregory asks how Levi crossed the sea, Levi suggests walking on water, a passage in a whale, or another conveyance. He leaves the sea crossing unexplained.",
+      "sequence": 7
+    },
+    {
+      "slug": "tom-culpa-answers-gregorys-unspoken-thought",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "Tom Culpa answers Gregory’s unspoken thought",
+      "incident": "Gregory feels that he has seen some of the people gathering in the Dakotas before. Tom Culpa explains why they seem familiar. The narrator identifies this speech as an answer to Gregory’s thought. Gregory knows Tom’s name without an introduction.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "note": "Tom’s reply marks the moment one person knows what another is thinking. Gregory’s own growing insight also lets him recognize Jim Alpha and the others.",
+      "sequence": 8
+    },
+    {
+      "slug": "the-bees-bring-wax-to-the-candle-makers",
+      "story": "and-walk-now-gently-through-the-fire",
+      "title": "The bees bring wax to the candle makers",
+      "incident": "Bees arrive by the thousands for the gathering. Jim Alpha says they are bringing wax and some honey. Bees attend every candle maker as the white night approaches. Even ten million bees, the narrator says, have not brought all the wax for the acre of fire.",
+      "code": "X1282(e)",
+      "motif": "Bees swarm and carry beeswax from their old hive",
+      "degree": "Analogue",
+      "note": "Baughman’s Missouri bees carry their own wax when they swarm. Lafferty gives the bearers a destination and a use for their load. The candle makers receive it at the gathering.",
+      "sequence": 9,
+      "parallels": [
+        {
+          "code": "B251",
+          "motif": "Animals praise or worship",
+          "degree": "Broad heading",
+          "note": "Jim Alpha says bees were the first creatures to adore, even before humans were made. Their delivery of the wax places them in the present celebration too."
+        }
+      ]
+    },
+    {
+      "slug": "the-girl-excuses-the-spider-that-bit-her",
+      "story": "and-you-did-not-wail",
+      "title": "The girl excuses the spider that bit her",
+      "incident": "An office girl asks Basil to spare the spider on his neck. She talks to it tenderly and it bites her. She says the spider was frightened. The narrator says it meant to bite her, and a little sound of laughter comes from it.",
+      "code": "J1818",
+      "motif": "A person misunderstands an animal’s action",
+      "degree": "Broad heading",
+      "note": "Baughman includes a rider who sees a donkey’s foot caught in the stirrup and thinks the animal wants to mount. The girl is just as sure she knows why the spider acted. The laugh lets the reader hear what she has missed.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-girls-order-mixed-up-engineers",
+      "story": "and-you-did-not-wail",
+      "title": "The office girls order mixed-up engineers",
+      "incident": "Basil asks O’Malley’s for twenty-five engineers and says he wants a mixture of specialties. His office staff repeat the order on twelve telephones, asking the agency to send people who are themselves mixed up.",
+      "code": "J2259*(p)",
+      "motif": "A fool acts on a pun",
+      "degree": "Close parallel",
+      "note": "Baughman’s examples turn a second meaning of a word into an action, as when a fool brings bread to a traffic jam. Here the shift in the word “mix” happens while an order for staff passes from employer to agency.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-horn-player-selects-his-listener",
+      "story": "and-you-did-not-wail",
+      "title": "A horn player chooses who will follow him",
+      "incident": "Leased Engineer Seven says that he used to single out one person in an audience with a blast of his horn. He claims the listener became one of the band’s people. He describes the change as blowing out one particular candle in that person’s head.",
+      "code": "D1427.1",
+      "motif": "A magic pipe compels someone to follow",
+      "degree": "Analogue",
+      "note": "Baughman identifies the Pied Piper of Hamelin under this number. The horn player claims power over a listener’s allegiance. Another contributor to the project later names the dances of Hamelin among the precedents for the movement.",
+      "sequence": 3
+    },
+    {
+      "slug": "eratosthenes-makes-fourteen-people",
+      "story": "and-you-did-not-wail",
+      "title": "Eratosthenes makes fourteen people who celebrate being human",
+      "incident": "Engineer Six attributes the first fully human behavior to seven mechanical men and seven mechanical women made by Eratosthenes at Alexandria. In his account the fourteen dance, embrace, have nosebleeds and take up the arts. Their maker eventually destroys them.",
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Broad heading",
+      "note": "The report credits manufactured bodies with a whole range of human appetites and uses their behavior as the standard for judging people of flesh and blood. It leaves the inventor’s reason for destroying them unexplained.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-garbage-collector-identifies-the-fault",
+      "story": "and-you-did-not-wail",
+      "title": "The garbage collector supplies the diagnosis",
+      "incident": "Engineer Sixteen compares the frenzy to an engine racing with a broken governor. Basil singles him out as the only one who found the fault. Asked about his qualifications, Sixteen says he collects garbage and often lands among engineers because of his job title. He has no remedy for Basil.",
+      "code": "H561.2",
+      "motif": "A herdsman takes an abbot’s place and answers the king’s riddles",
+      "degree": "Analogue",
+      "note": "Baughman’s herdsman supplies the answers expected of the abbot. One of the related tellings puts a shoemaker in a professor’s place. Sixteen gets an expert’s assignment through his job title and answers a question the other engineers missed. He identifies himself when Basil asks.",
+      "sequence": 5
+    },
+    {
+      "slug": "the-expert-sets-aside-two-afternoons-for-the-dead",
+      "story": "and-you-did-not-wail",
+      "title": "An expert sets aside two afternoons for the dead",
+      "incident": "Basil phones the experts to ask whether the damaged human condition can be restored. One tells him that they bring dead men back to life on Mondays and Wednesdays. What Basil wants is beyond them.",
+      "code": "E1",
+      "motif": "A person comes to life",
+      "degree": "Broad heading",
+      "note": "Baughman records the return of a dead person to life. The expert presents that feat as part of his weekly routine to give Basil a measure of the difficulty. Nobody is brought back during the call.",
+      "sequence": 6
+    },
+    {
+      "slug": "king-cardinal-is-as-big-as-a-turkey",
+      "story": "animal-fair",
+      "title": "King Cardinal is as big as a turkey",
+      "incident": "Barnaby catches sight of a red bird slipping behind the trees. It is a cardinal the size of a tom turkey. Chiara recognizes King Cardinal as a delegate and tells Barnaby to look again at the size of the visiting buck and buffalo.",
+      "code": "B870",
+      "motif": "Giant animals",
+      "degree": "Broad heading",
+      "note": "The size of a familiar bird gives Barnaby a way to recognize what is extraordinary about this gathering. Chiara treats the immense visitors as individuals she already knows.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-seedman-cannot-see-mary",
+      "story": "animal-fair",
+      "title": "The Seedman cannot see Mary Mondo",
+      "incident": "Mary suggests how Barnaby might provide for the visiting creatures. The Seedman hears Barnaby addressing her but asks where she is. After Barnaby calls his eyes incomplete, the Seedman says he can just make her out.",
+      "code": "E421.1",
+      "motif": "Invisible ghosts",
+      "degree": "Analogue",
+      "note": "The story has introduced Mary as the surviving ghost of a girl who died. Here she can take part in a conversation while remaining invisible to one participant, whose sight then partly returns.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-cartoon-witch-loses-her-last-straw",
+      "story": "animal-fair",
+      "title": "The cartoon witch loses her last straw",
+      "incident": "Mrs. Bagby complains that Austro has drawn an insulting picture of her. His cartoon shows a flying witch going into a tailspin as her broom wears out. Chiara can read the witch’s words in Austro’s otherwise unreadable balloon. The broom has lost its last straw.",
+      "code": "G242.1",
+      "motif": "A witch flies on a broomstick",
+      "degree": "Close parallel",
+      "note": "The familiar conveyance makes the joke possible. The flight and its mechanical failure both take place inside Austro’s cartoon, which Mrs. Bagby recognizes as a caricature.",
+      "sequence": 3
+    },
+    {
+      "slug": "a-wildcat-ends-the-debate",
+      "story": "animal-fair",
+      "title": "A wildcat ends the debate",
+      "incident": "Austro records the speeches of the animals assembling behind Barnaby’s house. The Seedman identifies a belching buffalo as an accomplished orator. A rabbit and a wildcat lie down together and present opposing positions. The wildcat then eats the rabbit.",
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "note": "Oratory, debate and minute-taking make this an animal parliament. The animals use their own sounds, and the wildcat settles a parliamentary disagreement as a predator.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-children-find-animals-in-the-brush",
+      "story": "animal-fair",
+      "title": "The children find animals in the brush",
+      "incident": "Harry remembers playing Animal Crackers with his sisters. By concentrating on the shapes of bushes, trees or rocks they could bring animals into view. Most faded, but Harry says one dog stayed with him for years. Austro’s drawings revive the game for him.",
+      "code": "D2031.23*",
+      "motif": "A piece of brush produces an illusion of sheep",
+      "degree": "Analogue",
+      "note": "In Baughman’s New Jersey account a piece of brush supplies the material for an apparent animal. Harry explains the children’s game as group hypnosis. The continued existence he claims for his dog complicates that explanation.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "X1788.2*",
+          "motif": "A painted animal acts as if it were alive",
+          "degree": "Analogue",
+          "note": "Austro draws on stone or paper. Harry says the people who look again can smell the animals and feel the heat of their bodies. Baughman’s animated animal pictures likewise escape the ordinary limits of an image."
+        }
+      ]
+    },
+    {
+      "slug": "loretta-sheds-sawdust-when-she-winks",
+      "story": "animal-fair",
+      "title": "Loretta sheds sawdust when she winks",
+      "incident": "Loretta sits up and winks while Barnaby puzzles over the animal-feed bills. Sawdust comes out of her eye. Later she holds a finger to her lips and sheds more sawdust. The Seedman tells Laff what this says about the house itself.",
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "note": "The gestures are a daughter’s. The material they dislodge is the stuffing of the life-sized doll Barnaby calls his daughter.",
+      "sequence": 6,
+      "parallels": [
+        {
+          "code": "F480",
+          "motif": "House spirits",
+          "degree": "Close parallel",
+          "note": "The Seedman identifies Loretta as the spirit of Barnaby’s house. What happens to the timbers shows in her body. The termites are turning the house into sawdust."
+        }
+      ]
+    },
+    {
+      "slug": "the-boy-pulls-at-the-roots-of-the-world",
+      "story": "animal-fair",
+      "title": "The boy pulls at the roots of the world",
+      "incident": "Cris retells a parable that his daughter Chiara has reshaped from Chesterton. A boy tugs at what looks like a desert weed. Its roots reach orchards, fields and rivers that collapse as he pulls. When he recognizes the plant and lets it be, the world begins to mend.",
+      "code": "D1654.1(a)",
+      "motif": "Disturbing a stone brings misfortune until it is put back",
+      "degree": "Analogue",
+      "note": "In Baughman’s accounts a mover or his property suffers after a stone is disturbed. Restoring the stone usually restores prosperity. Chiara’s plant stays rooted, but the damage caused by meddling with it likewise starts to heal when the interference stops.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-beaver-describes-a-restored-brook",
+      "story": "animal-fair",
+      "title": "A beaver offers to help restore the brook",
+      "incident": "Barnaby says a beaver has ideas for restoring the polluted stream. Someone shows him the pond and waterfall that could replace it, though he is unsure who showed them to him. He credits the beaver with reminding him that each feature has a spirit, then insists that he has never talked to a beaver.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "note": "Barnaby reports the beaver’s offer and its account of the spirits in streams and trees. His alarm at having said so is part of the episode.",
+      "sequence": 8
+    },
+    {
+      "slug": "mary-pours-lethe-for-both-houses",
+      "story": "animal-fair",
+      "title": "Mary pours Lethe for both houses",
+      "incident": "Mary Mondo slips an additive into the men’s drinks. They lose track of a night and a day, then fall asleep as the Seedman addresses them. Laff tastes the additive and recognizes Lethe. At the end Austro says the animals have received it in the brook. He and Laff knowingly drink it too.",
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel",
+      "note": "Mary explains that the message must be buried like a seed so it can grow. The recipients will have to work out the decision without remembering the fair.",
+      "sequence": 9,
+      "parallels": [
+        {
+          "code": "D1960",
+          "motif": "Magic sleep",
+          "degree": "Close parallel",
+          "note": "The four men go to sleep one after another after Mary tends their drinks. Laff can stay awake to watch, but the sleepers understand the Seedman’s address more deeply than he does."
+        }
+      ]
+    },
+    {
+      "slug": "the-seedman-comes-through-the-wall",
+      "story": "animal-fair",
+      "title": "The Seedman comes through the wall",
+      "incident": "When Austro and the Seedman enter the study, only Austro uses the door. Barnaby later says he has seen the visitor walk through a wall. After delivering the animals’ decision, the Seedman leaves without using the door either.",
+      "code": "E572",
+      "motif": "A ghost walks through solid matter",
+      "degree": "Analogue",
+      "note": "Cris calls the visitor a wraith. Seminator describes himself as a sower who returns every few centuries. Whatever his nature, Barnaby credits him with the same way of entering a room as Baughman’s ghosts.",
+      "sequence": 10
+    },
+    {
+      "slug": "the-drawn-balance-moves",
+      "story": "animal-fair",
+      "title": "The drawn balance moves",
+      "incident": "After drawing the Shaper’s hand for Laff, Austro takes a red pencil to the wall. He draws humanity on one pan of a balance and tongues of fire on the other. Laff sees the beam shift. Austro can tell him the result will be close, and the drawn beam seems to move once more.",
+      "code": "X1788.3*",
+      "motif": "A painting behaves like the thing it depicts",
+      "degree": "Analogue",
+      "note": "Baughman’s pictures can do what their subjects do, as when a painted stove heats the space around it. Austro’s drawn scales can weigh. Their movement leaves the outcome of the judgment undecided.",
+      "sequence": 11
+    },
+    {
+      "slug": "finnegan-recognizes-doll-by-her-gait",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Finnegan recognizes Doll by her gait",
+      "incident": "As they cross the graves and hurry down the alleys, Doll moves with the same sudden, lithe speed as Finnegan. In that instant he recognizes her as one of his own kind. Doll never suspects it.",
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue",
+      "note": "Doll’s movement gives her away. Baughman’s heading covers physical signs of identity. Here a gait reveals kinship with a whole group whose name the narrator withholds.",
+      "sequence": 1
+    },
+    {
+      "slug": "dotty-plays-what-the-dancers-are-thinking",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Dotty plays what the dancers are thinking",
+      "incident": "While Doll and Finnegan dance at Murdock’s Pavilion, the pianist reads their thoughts and moods and plays for the two of them. When the music stops, they keep dancing to its echo. The pianist comes across the floor to greet them. Finnegan knows her as Dotty. Doll is meeting her for the first time.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "note": "The narrator says the pianist can read the dancers’ minds. The music lets Doll and Finnegan hear what Dotty picks up from them.",
+      "sequence": 2
+    },
+    {
+      "slug": "dotty-foretells-a-killing-that-night",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Dotty foretells a killing that night",
+      "incident": "Before Finnegan receives the summons, Dotty tells him he will kill a man that night. She says the man will set a pursuer on him who will eventually kill him too. Finnegan does kill Saxon Seaworthy that night.",
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Close parallel",
+      "note": "When Doll asks how Dotty knows, Dotty claims to know everything. The encounter with Saxon bears out her first prediction. At the end of the passage, Finnegan is still alive and hears someone following him.",
+      "sequence": 3
+    },
+    {
+      "slug": "lagrume-the-drifting-tree-saves-finnegan",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Lagrume the drifting tree saves Finnegan",
+      "incident": "Finnegan names a drifting tree Lagrume, addresses it as a companion from Haiti, and lets it follow him. The tree senses danger before he does. It dips under the surface and bumps Saxon’s boat at the instant that saves Finnegan’s life. Then it drifts on.",
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "note": "Lagrume appears to understand danger and act on it. The narrator calls the tree a person in the legend even while describing its intervention as almost unwitting.",
+      "sequence": 4
+    },
+    {
+      "slug": "finnegan-asks-saxon-for-one-last-quip",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Finnegan asks Saxon for one last quip",
+      "incident": "With his life in danger, Finnegan plays on Saxon’s taste for the theatrical by asking him for a parting quip. Saxon answers. In the moment he has gained, Lagrume catches up to them.",
+      "code": "K551",
+      "motif": "Respite from death granted until a particular act is performed",
+      "degree": "Analogue",
+      "note": "Finnegan makes the request expressly to gain time. Saxon gives him the last words he asks for, although he makes no promise of a reprieve.",
+      "sequence": 5
+    },
+    {
+      "slug": "saxon-seaworthy-feigns-death",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Saxon Seaworthy feigns death",
+      "incident": "As the two men struggle underwater, Saxon goes limp. He wants Finnegan to think him dead and loosen his hold. A moment later Saxon makes a fresh attempt to escape, but Finnegan holds him.",
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel",
+      "note": "The sudden return to life is a deliberate ruse. Finnegan kills Saxon only after this attempt fails.",
+      "sequence": 6
+    },
+    {
+      "slug": "club-footed-steps-follow-finnegan-across-the-water",
+      "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
+      "title": "Club-footed steps follow Finnegan across the water",
+      "incident": "While Saxon is still alive, Finnegan hears a splashing tread underneath Dotty’s distant music. After Saxon dies, Finnegan can distinguish the heavy left step of an unseen pursuer. It follows him through deep water with the sound of a man wading in the shallows.",
+      "code": "E402.1.2",
+      "motif": "Footsteps of an invisible ghost are heard",
+      "degree": "Analogue",
+      "note": "Baughman identifies the unseen walker as a ghost. Finnegan identifies his by gait and believes him to be Saxon’s stalker. The footsteps are audible even before Saxon dies.",
+      "sequence": 7,
+      "parallels": [
+        {
+          "code": "D2125.1",
+          "motif": "Magic power to walk on water",
+          "degree": "Analogue",
+          "note": "The sound follows a swimmer across the open Gulf, as though someone could walk there. Finnegan never sees feet touch the water."
+        }
+      ]
+    },
+    {
+      "slug": "sevier-flips-a-spanish-dollar-for-franklin",
+      "story": "assault-on-fat-mountain",
+      "title": "Sevier flips a Spanish dollar for the future of Franklin",
+      "incident": "The opening asks what would have happened if a Spanish dollar had landed shields in 1788. The children’s history then tells the story from the world where it did. Governor Sevier assigns crowns to a return to North Carolina and shields to independence. Shields wins. The Frankliners face down the troops sent against them.",
+      "code": "N100",
+      "motif": "The nature of luck and fate",
+      "degree": "Broad heading",
+      "note": "Sevier lets chance decide which side he will take. The children’s historian traces the fortunes of an entire nation back to that choice. The toss commits Sevier to act and the men still have to stand their ground.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-joketeller-makes-his-listener-the-united-statser-punchline",
+      "story": "assault-on-fat-mountain",
+      "title": "The joke about United-Statsers catches its listener",
+      "incident": "A teller starts a joke about two lowlanders. His listener interrupts to say he is a United-Statser himself. The teller offers to slow down for him. That answer supplies the insult before the story about the two lowlanders ever gets told.",
+      "code": "X640*",
+      "motif": "Jokes about Americans",
+      "degree": "Broad heading",
+      "note": "Baughman groups jokes by the nationality of their targets. The little Watauga joke book lets an Appalachian audience treat citizens of the United States as the neighboring people who take longer to understand a joke.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-boston-speaker-sets-appalachias-table-before-his-listeners",
+      "story": "assault-on-fat-mountain",
+      "title": "A Boston speaker makes Appalachia’s plenty a reason to invade",
+      "incident": "The speaker compares the grits Boston receives by rail with what Appalachian hogs eat. He names grapes, breads, game, grains and nuts, then asks why his listeners should have to wait for any of it. He announces that some of the money their neighbor sent them has already been diverted to prepare an invasion.",
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Broad heading",
+      "note": "The speaker measures his country against its prosperous neighbor and concludes it should seize what it envies. His own comparison to Big Rock Candy Mountain turns the farms and workshops he has just described into a legendary land of plenty.",
+      "sequence": 3
+    },
+    {
+      "slug": "pittsburgh-receives-the-free-train-by-kicking-the-trainmen",
+      "story": "assault-on-fat-mountain",
+      "title": "Pittsburgh greets its free train by kicking the trainmen",
+      "incident": "When the daily Appalachian relief train reaches Pittsburgh, the townspeople spit before it has even stopped. They insist that the crew unload the gifts and kick some of the trainmen. When one trainman punches a shin-kicker in the nose, the state demands his execution and a hundred billion dollars in damages.",
+      "code": "W154",
+      "motif": "Ingratitude",
+      "degree": "Broad heading",
+      "note": "The dispute begins over who should unload a gift. The trainmen bring food, clothing, tools and appliances free of charge. Their recipients treat having to carry these things away as a fresh injury.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-red-river-speaker-charges-the-neighbors-with-christmas-apples",
+      "story": "assault-on-fat-mountain",
+      "title": "The Red River speaker accuses his neighbors of picking Christmas apples",
+      "incident": "During his indictment of Appalachian farming, the speaker asks whether his listeners know that the people across the border have worked on their trees until there are apples to pick on Christmas.",
+      "code": "F971.5.2",
+      "motif": "Apples at Christmas",
+      "degree": "Close parallel",
+      "note": "The fruit and the feast day coincide exactly. The speaker credits this winter crop to the growers’ interference with their trees. His accusation preserves the familiar marvel while supplying an agricultural explanation.",
+      "sequence": 5
+    },
+    {
+      "slug": "nine-cuttings-of-clover-in-an-appalachian-year",
+      "story": "assault-on-fat-mountain",
+      "title": "One Appalachian hayfield yields nine cuttings of clover",
+      "incident": "The same speaker claims Appalachia can grow six potatoes for every one grown in his country. Its farmers can also cut their clover nine times in a single year. These feats are meant to make a case against the neighbors who accomplish them.",
+      "code": "X1452*(b)",
+      "motif": "Alfalfa yields twelve cuttings in one year",
+      "degree": "Analogue",
+      "note": "Baughman records an Arkansas boast about getting twelve cuttings of alfalfa. The speaker changes the forage crop to clover and the figure to nine. The measure of extraordinary fertility is how often a farmer can bring the hay in.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-red-river-speaker-complains-about-half-shares",
+      "story": "assault-on-fat-mountain",
+      "title": "The Red River speaker complains that a gift is only a half share",
+      "incident": "The Red River speaker says Appalachia gives the Union half shares when it asks for equality. He then boasts that his own state has been setting aside half of what the Appalachians send so it can arm itself against them.",
+      "code": "W154.32*",
+      "motif": "A man given a quarter pound of tobacco remarks that he usually gets a pound",
+      "degree": "Analogue",
+      "note": "The Vermont recipient in Baughman answers a gift by naming the larger quantity he says he usually gets. The speaker names the share he thinks his country deserves. In each case arithmetic supplies the recipient’s answer to generosity.",
       "sequence": 7
     },
     {

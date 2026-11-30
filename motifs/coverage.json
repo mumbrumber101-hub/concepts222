@@ -4014,6 +4014,378 @@
         }
       ],
       "secondRead": "Thelma recognizes the change in Caleb partly by his newfound vocabulary. Later Madras says her apparent clothes are paint. The judge claims he can function again, and the narrator leaves the identity of the speaker in doubt."
+    },
+    "and-walk-now-gently-through-the-fire": {
+      "edition": "And Walk Now Gently Through the Fire and Other Science Fiction Stories, edited by Roger Elwood (Chilton Book Company, 1972).",
+      "scenes": [
+        {
+          "event": "The Putty Dwarf describes the Ichthyans as plague carriers who must be exterminated. The narrative shifts to Judy and the children traveling separately under cover of cattle.",
+          "decision": "open",
+          "reason": "The fish mark comes from a hostile account of how the Ichthyans are recognized. No one transforms into a fish. Judy’s two eyes outside her head turn out to be her two children scouting the ridges."
+        },
+        {
+          "event": "Judy directs whole droves around her and keeps hundreds of horned bulls for protection. Gregory scans the country from the western ridge.",
+          "decision": "accepted",
+          "reason": "B576 fits the work the animals do. Their later response to visitors, the feint and the real attack shows the limits of their protection."
+        },
+        {
+          "event": "A white-eyed cow approaches Gregory. When she stops, a minor devil called Azazel appears. He sets out to tempt Gregory at the age when the boy has been expecting an encounter of this kind.",
+          "decision": "accepted",
+          "reason": "G303.3.3.1.4 records a devil in bovine form. The cow here serves as Azazel’s vehicle, a distinction made visible when he leaves it standing empty."
+        },
+        {
+          "event": "Azazel challenges Gregory to turn stones to bread, throw himself down and take the world. Gregory replies with ways of using the stones as querns and says the ridge would make a poor precipice. He dismisses the devil’s later visions with a nervous laugh. Azazel gets back into the cow. Birds answer Gregory’s whistle, and the bulls escort a visitor.",
+          "decision": "rejected",
+          "reason": "The offered marvels are tests Gregory declines. He never turns a stone into food or concludes a bargain with Azazel. The birds call back without delivering any intelligible verbal message."
+        },
+        {
+          "event": "The Coprophilous Monkey boasts that the human race has been unmade. Brother Amphirropos arrives injured, requests a letter and makes the fish sign awkwardly. Trumpet rides out to look for followers and returns his saddlebag.",
+          "decision": "open",
+          "reason": "His injuries do not establish who hurt him or why. Finding the saddlebag undermines his apparent arrival on foot. It does not tell the family precisely what he has done or will do."
+        },
+        {
+          "event": "Gregory prepares fine unleavened bread and a larger leavened loaf. Trumpet digs a roasting pit in the shape of a grave to unsettle the stranger. Judy offers him a chance to speak before sharing the small bread and wine at the flat rock.",
+          "decision": "accepted",
+          "reason": "D1031.1.1 concerns consecrated bread. Judy performs the ordered rite before she or the others eat it. The large bread is reserved for the feast."
+        },
+        {
+          "event": "A young bull settles before Gregory and supplies the feast. Two coyotes come to beg for cooked meat. Trumpet prepares food for the visitor’s journey. Judy finishes the letter and Gregory supplies a horse to replace the one Trumpet killed.",
+          "decision": "rejected",
+          "reason": "The narrator observes that cattle naturally go down on their foreknees. B251.1.2.3 specifically concerns Christmas Eve kneeling. The coyotes receive food and promise no service in return."
+        },
+        {
+          "event": "Judy writes that the sabbatical is near and she knows she will not be alive for its day. After the visitor leaves, she tells her children she expects Levi, then says she will die before the gathering. The Jester King’s account of an unmaking by degrees intervenes.",
+          "decision": "accepted",
+          "reason": "M341 fits the two statements about her own death. She does not tell her children the hour or issue instructions for what they should do afterward."
+        },
+        {
+          "event": "The family leaves fires burning and moves a short distance. Gregory rides out on watch. He recalls the history of the Great Copout, when people stopped working, and his mother’s confidence that the diminished community would grow again.",
+          "decision": "rejected",
+          "reason": "The alleged end of the world is disputed within the story. The loss of institutions took place over time, and Judy’s promise of eventual growth is still awaiting its outcome."
+        },
+        {
+          "event": "Gregory recalls that a visitor once requested a letter and sacrament from his father. Raiders killed John the next morning. Hearing Judy mourn the broken succession, he laid his hands on her and made her one of the Twelve.",
+          "decision": "accepted",
+          "reason": "D1751 fits the transfer of an office with supernatural insight. E1 reflects Gregory’s belief about his father returning briefly to do it. John says he is not quite dead."
+        },
+        {
+          "event": "While Gregory rides his watch, a deep sleep comes over boy and horse. A diversion draws off the guarding bulls. Gregory wakes to find his horse killed and his mother and sister dead. The bulls then turn on the real raiders.",
+          "decision": "accepted",
+          "reason": "D1960 fits the sleep imposed on both rider and mount. The narrator does not say who imposed it. We hear Trumpet’s cry, but the raiders are never individually identified."
+        },
+        {
+          "event": "The bulls open a path for Levi. He lays his hands on Gregory, keeping the Twelve complete. An extract attributed to the Silver Demon then claims that beings made of fire have unmade the human race and themselves.",
+          "decision": "open",
+          "reason": "Levi’s act completes the family succession. The Silver Demon supplies the account of the Unmakers’ origin. The narrative gives it as their testimony."
+        },
+        {
+          "event": "After burying the two women, Levi and Gregory walk toward the Dakotas more quickly than they could ride. Asked how he reached America, Levi mentions walking on water and a three-day journey inside a whale.",
+          "decision": "accepted",
+          "reason": "D2122 fits the journey the two actually make together. Levi offers several accounts of the sea crossing and commits himself to none of them."
+        },
+        {
+          "event": "Gregory knows Jim Alpha before being introduced. As people gather, he feels a familiarity he cannot explain. Tom Culpa answers the thought directly, and Gregory recognizes him in turn.",
+          "decision": "accepted",
+          "reason": "D1785 fits Tom’s reply to an unspoken thought. It gives the reader more evidence than familiarity alone would supply."
+        },
+        {
+          "event": "The Twelve assemble with the Seventy-Two, the hundreds and the Other Sheep. Peter Johnson, a boy Gregory’s age, is acknowledged as their leader. Swarming bees supply the candle makers with wax, and Jim Alpha describes bees as the first worshippers.",
+          "decision": "accepted",
+          "reason": "X1282(e) offers a comparison for the swarming bees carrying wax. B251 fits the separate claim Jim makes about their worship."
+        },
+        {
+          "event": "The white night turns to white dawn. People enter the acre of fire and the Master walks among them. The narrator says that this moment recurs, remains one moment and sustains them through less certain times.",
+          "decision": "rejected",
+          "reason": "The company enters a benevolent fire together. Nobody submits to an ordeal to establish innocence, and the narrator expressly declines to identify the gathering as the last morning of the world."
+        }
+      ],
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/E/Elwood_ed%20-%20And%20Walk%20Now%20Gently%20Through%20the%20Fire.pdf#page=43",
+      "secondRead": "Gregory remembers his father speaking after the first attack and laying hands on Judy. Gregory believes his father had already died once. When Judy is killed, Gregory waits for her to speak. The bulls lower their horns to let Levi pass, and Levi lays hands on Gregory."
+    },
+    "and-you-did-not-wail": {
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "scenes": [
+        {
+          "event": "The epigraph asks why the hearers did not dance or wail. Andrew notices a spider on Basil’s neck. An office girl speaks to it as a fellow creature, is bitten and excuses the bite. Its eyes and its faint laugh tell a different story.",
+          "decision": "accepted",
+          "reason": "J1818 fits the girl’s mistaken reading of an animal’s action. Basil jokes that the spider signals a personal plot by the devil. The narrator confirms the spider’s malice and leaves the devil out of it."
+        },
+        {
+          "event": "Giro remembers a milder outbreak in his grandfather’s day, denounces the present outbreak and begins to weep himself. Basil proposes an engineering study. Joy and grief become hard to distinguish in the arts. People amplify their voices, wear bells and exchange vials of blood collected during nosebleeds.",
+          "decision": "open",
+          "reason": "M201.1 concerns a contract written or signed in blood. The celebrants exchange their own blood as expressions of friendship. Giro’s proposed explanation for the recurring outbreaks remains his own."
+        },
+        {
+          "event": "Giro fears the movement has gone too far to reverse. Basil orders engineers with a mix of qualifications. The girls at the phones ask the agency to send mixed-up people. They also complain that Basil wears his hair too short for them to chew.",
+          "decision": "accepted",
+          "reason": "The office girls act on a second sense of Basil’s words when they place his order. J2259*(p) groups jokes in which a pun changes what someone does."
+        },
+        {
+          "event": "The first report denies that there is a disease and calls dissenters abnormal. The second praises human self-adoration and singles out Basil as an offender. Basil sends both writers back. The office girls defend the first man’s nudity and tell Basil to open himself to the second man’s message.",
+          "decision": "rejected",
+          "reason": "The girls freely acknowledge the first engineer’s nudity. K445 requires pressure on witnesses to profess a belief about what they see. Basil dismisses the writers for the contents of their reports."
+        },
+        {
+          "event": "The third writer recalls using his horn to pick one person out of a crowd and win that listener for his band. He pictures the distinguishing quality of a person as a candle his horn can blow out. Basil dismisses him, and the girls urge Basil to take off his shoes on holy ground.",
+          "decision": "accepted",
+          "reason": "D1427.1 supplies the comparison for the claimed power of a wind instrument over its hearer. The player offers the candle as one way of describing the loss of an individual quality. K551.9 concerns an actual candle on which the speaker’s lifetime depends."
+        },
+        {
+          "event": "The fourth writer tells how Eratosthenes made fourteen mechanical people who celebrated their humanity and how he later destroyed them. The writer also reports offspring of modern mechanical people and flesh-and-blood people, and predicts those offspring will be fertile. Basil sends him back.",
+          "decision": "accepted",
+          "reason": "F990 covers the manufactured figures behaving like living people. The writer offers the ancient story as history. His claim about existing children and his expectation about their future are distinct."
+        },
+        {
+          "event": "The office girls give Basil a little cake with a burning candle in it. They say the cake is made from their tongue scrapings and ask him to contribute some of his. He says he does not save them.",
+          "decision": "open",
+          "reason": "This candle burns on a physical gift. The girls attach social importance to the proposed exchange. The story shows no transfer of a power or quality through the material."
+        },
+        {
+          "event": "The fifth writer claims the dances of Hamelin and earlier dancing manias as precedents for contemporary ecstasy. Basil orders him sent back, even if it takes a stake through the heart. The office girls hail staking as the newest fashion and recommend a song about it.",
+          "decision": "rejected",
+          "reason": "The Hamelin reference clarifies the earlier horn player’s boast. Here it is historical name-dropping. E431.16.2 concerns staking a corpse to prevent its return. No one stakes the engineer or identifies him as a revenant."
+        },
+        {
+          "event": "The sixth writer likens the trouble to failure of the governor that keeps an engine from running too fast. He suggests a repair shop. After a bishop’s call for gibberish around the altar, Basil requests an interview with the writer. The office girls turn up the music and berate him for failing to cry.",
+          "decision": "accepted",
+          "reason": "This report begins the comparison with H561.2. The proposed visit to a governor repair shop goes no further. Basil still withstands the girls’ urging to cry to their music."
+        },
+        {
+          "event": "Basil learns that Sixteen is a garbage collector habitually sent out with engineers. He praises the diagnosis. Sixteen credits his nose for garbage, has no practical answer and suggests that a murder might be a matter for the police. Basil turns to the experts.",
+          "decision": "accepted",
+          "reason": "The late disclosure of the diagnostician’s trade completes the comparison with H561.2. His unexpected authority extends to identifying the fault. He makes no claim to be able to restore the patients."
+        },
+        {
+          "event": "One expert tells Basil that his colleagues routinely restore dead men to life two afternoons a week. None of the experts he calls knows how to restore the human condition. Basil reads the note beneath his company motto and calls Brain McClain.",
+          "decision": "accepted",
+          "reason": "E1 identifies the feat the expert claims for his colleagues. The story gives no individual patient or procedure. The boast measures the scale of the problem Basil actually asked about."
+        },
+        {
+          "event": "Brain’s only workable proposal is to start again with a pair of lemur-like animals. He estimates at least eighty million years. Basil enters the noisy anteroom, reads the girls’ demand that he wail and tries to grasp the length of time. Then he wails.",
+          "decision": "open",
+          "reason": "Brain offers a plan and no one starts it. Basil’s final response fulfills the words the girls are shouting while answering the prospect Brain has just put before him. The narrator gives his thought as well as the sound of the band."
+        }
+      ],
+      "secondRead": "The garbage collector diagnoses a broken governor and suggests an engine repair shop. Basil gets the estimate of eighty million years from Brain McClain. In the anteroom he can read the girls’ lips over the music. His wail comes as he tries to take in that span of time."
+    },
+    "animal-fair": {
+      "edition": "First published in New Dimensions IV, edited by Robert Silverberg (Signet/New American Library, October 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand), PDF.",
+      "scenes": [
+        {
+          "event": "Mrs. Bagby says Austro’s gaze spoils her garden; Barnaby and Laff find it conspicuously vigorous. Chiara says her way of looking also changes how the vegetation appears.",
+          "decision": "open",
+          "reason": "D2157 concerns magical control of soil and crops. No crop is raised here, and the witnesses disagree even about what the change amounts to."
+        },
+        {
+          "event": "Chiara requests hospitality for Austro’s delegates. A buck and buffalo appear in the draw. Barnaby then sees the enormous cardinal.",
+          "decision": "accepted",
+          "reason": "B870 fits animals large for their known kind. Chiara names the bird King Cardinal, but the story gives no account of his election or rule over the other species."
+        },
+        {
+          "event": "The brook runs in nearly as sewage and runs out clear. Neighbors hear unfamiliar animals. Drakos argues that how people see the world can help to shape it.",
+          "decision": "open",
+          "reason": "The change in the water is visible to Barnaby, while the discussion leaves open how Chiara’s attention affects it. No one performs an identifiable rite to purify a stream."
+        },
+        {
+          "event": "Mary asks who among three passing men knew a woman. The rider supplies a pun on horse manure, which the assembled animals will need. The Seedman cannot see whom Barnaby has been addressing until he looks again.",
+          "decision": "accepted",
+          "reason": "E421.1 fits Mary’s initial invisibility to the newcomer. J2259*(p) concerns a fool acting upon a pun. Here a teller intentionally poses a riddle."
+        },
+        {
+          "event": "The Men Who Knew Everything are asked to sit as the Upper House. The Seedman and Austro join the animals. Mary returns to report that the horses have solved the hospitality problem. Some visitors to the ravine see animals and others only rubbish.",
+          "decision": "open",
+          "reason": "The contrasting perceptions matter to the whole story, but there is no salve, test or special vantage point that lets a visitor see the fair. Animals have already begun to provide for one another."
+        },
+        {
+          "event": "Barnaby buys hay, pet food and fish food. The animals laugh at his choices, and the predators eat neighborhood pets. The narrow ravine appears to contain sweeping vistas that Chiara and the others help to sustain.",
+          "decision": "open",
+          "reason": "The changes in the ravine’s dimensions are specific. No independently verified entry describes a landscape maintained at a different scale by the creatures looking at it."
+        },
+        {
+          "event": "Mrs. Bagby recognizes a cartoon witch as herself. Chiara reads the witch’s remark about the worn-out broom.",
+          "decision": "accepted",
+          "reason": "G242.1 identifies the mode of flight depicted in the cartoon. The neighbors do not see Mrs. Bagby herself flying."
+        },
+        {
+          "event": "Austro draws the buffalo’s oratory and the clash of views between a wildcat and a rabbit. The wildcat makes a meal of the opposition.",
+          "decision": "accepted",
+          "reason": "B200 fits the animals’ parliamentary conduct. Their grunting, snorting and belching remain animal sounds, which Austro can interpret."
+        },
+        {
+          "event": "Harry recalls a game that brings animals out of the shapes of rocks and shrubs. Austro’s drawings let him share the experience. Harry thinks Chiara drew a lynx incorrectly until Drakos identifies a local wildcat.",
+          "decision": "accepted",
+          "reason": "D2031.23* supplies a close material parallel for the game’s use of brush to suggest an animal. X1788.2* supplies a separate comparison for the bodily heat, smell and movement apparent in Austro’s drawings."
+        },
+        {
+          "event": "While Barnaby puzzles over his purchases, Loretta winks and sheds sawdust. She later gestures for silence. Seminator eventually explains why the sawdust matters to the house.",
+          "decision": "accepted",
+          "reason": "F990 fits a doll acting on her own. F480 fits Seminator’s identification of Loretta as the house’s spirit. Her sawdust is also a warning about termites."
+        },
+        {
+          "event": "In Chiara’s retelling of Chesterton, a boy’s effort to uproot a small desert plant brings distant landscapes down and upsets the whole earth. The damage begins to heal when he lets it alone.",
+          "decision": "accepted",
+          "reason": "D1654.1(a) offers the two-part parallel of damage caused by disturbing a natural object and recovery once the disturbance is remedied. Chesterton is the literary source named in the story."
+        },
+        {
+          "event": "Barnaby says a beaver has discussed restoring the stream and the spirits of its features. He then repudiates his own memory of speaking to a beaver.",
+          "decision": "accepted",
+          "reason": "B211 fits the reported conversation. The account establishes Barnaby’s conflicting testimony rather than a witnessed, completed restoration project."
+        },
+        {
+          "event": "Mary adds something to one drink after another. The dimming men lose time, the doll motions for quiet, and Laff identifies the drink by taste.",
+          "decision": "accepted",
+          "reason": "D2000 and D1960 fit the loss of memory and the sleep. Both effects matter to the message later given to the unconscious men."
+        },
+        {
+          "event": "Austro uses the door when he enters the study. The Seedman arrives another way, and Barnaby later describes having watched him pass through a wall.",
+          "decision": "accepted",
+          "reason": "E572 fits the manner of entry. The men dispute whether the visitor is a wraith, and his own account gives him a recurring errand."
+        },
+        {
+          "event": "The men voice ideas the apparently unheard Seedman has just explained. He names the three nymphs, describes resources in what has been discarded, and instructs the four men while they sleep. Mary tells Laff why their knowledge must be buried.",
+          "decision": "open",
+          "reason": "The reception of advice during sleep is clear. This is not a forecast obtained in a dream. The identity of Loretta as house spirit and the action of Lethe are included in their own records."
+        },
+        {
+          "event": "Austro takes down the animals’ verdict. The Seedman reads out the warning that humanity’s tenure as the Upper House can be reviewed daily. He leaves without using the door.",
+          "decision": "accepted",
+          "reason": "The verdict completes the B200 assembly, and the departure repeats the movement compared with E572. Austro points to himself when he hears of a possible human replacement; no replacement takes place."
+        },
+        {
+          "event": "Austro draws the Shaper’s enormous hand. He then draws the balance on the wall, where its beam seems to shift as Laff watches.",
+          "decision": "accepted",
+          "reason": "X1788.3* fits the drawing acting like the instrument it depicts. H234 tests a suspected witch against a Bible. Here humanity is on the scale and the decision remains pending."
+        },
+        {
+          "event": "Austro tells Laff the animals are already forgetting because they drank from the brook. The two scribes drink Lethe together and toast one another.",
+          "decision": "accepted",
+          "reason": "This extends D2000 from the human delegates to the animals and finally to both scribes. It closes the story on their own decision to drink."
+        }
+      ],
+      "secondRead": "Laff sees the beam move in the scales Austro has drawn on the wall. When Laff asks whether they have been found wanting, Austro writes his answer in English. The drawing leaves the outcome in doubt."
+    },
+    "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island": {
+      "edition": "First published in Episodes of the Argo (United Mythologies Press, 1990). The editor identifies this passage as the intended ending of The Devil Is Dead. It reached Avon too late for inclusion in the novel.",
+      "scenes": [
+        {
+          "event": "X, a former vaudeville escape artist, gets free.",
+          "decision": "rejected",
+          "reason": "The escape has already happened when the narrator mentions it. The reader never learns what held X or how he got loose."
+        },
+        {
+          "event": "Doll’s gait gives away a kinship she does not suspect.",
+          "decision": "accepted",
+          "reason": "H50 fits Finnegan’s recognition of Doll by the way she moves. He recognizes her as one of his own kind without explaining who they are."
+        },
+        {
+          "event": "Doll and Finnegan swim the surf. Later Finnegan strikes out alone into the Gulf.",
+          "decision": "open",
+          "reason": "X964 concerns the remarkable swimmer of tall tales. The narrator calls Finnegan unrivalled and describes his bursts of tireless strength, but the distances and high surf leave room for an accomplished swimmer. None of Baughman’s distinctive feats occurs."
+        },
+        {
+          "event": "The pianist reads the dancers’ minds and shapes the music to them.",
+          "decision": "accepted",
+          "reason": "D1785 fits the narrator’s explicit account of how the music is made. Doll and Finnegan willingly continue dancing after the piano stops. There is no enchantment that forces them to dance."
+        },
+        {
+          "event": "Dotty predicts both the killing that night and a longer pursuit.",
+          "decision": "accepted",
+          "reason": "D1812 applies to the specific event foretold before the summons arrives. The ending leaves Finnegan’s own eventual death in the future."
+        },
+        {
+          "event": "A boy brings a summons to a street corner. Finnegan leaves by sea.",
+          "decision": "rejected",
+          "reason": "Finnegan correctly anticipates the boy’s note and guesses at Saxon’s arrangements. The text does not establish how much of Finnegan’s route Saxon actually foresaw."
+        },
+        {
+          "event": "Lagrume keeps company with Finnegan and saves his life.",
+          "decision": "accepted",
+          "reason": "F990 fits the perception and purposeful movement attributed to the driftwood. Finnegan survives through the tree’s intervention. Lagrume leaves without waiting for him."
+        },
+        {
+          "event": "A star seems to go out as Finnegan swims toward it.",
+          "decision": "rejected",
+          "reason": "Saxon’s small boat blocks Finnegan’s view of Vega. The star is visible again after their encounter."
+        },
+        {
+          "event": "Finnegan asks Saxon for a quip and Saxon answers.",
+          "decision": "accepted",
+          "reason": "K551 supplies an analogue for the request that buys a little time before a threatened death. Saxon never formally agrees to wait."
+        },
+        {
+          "event": "Saxon goes limp and then renews the struggle.",
+          "decision": "accepted",
+          "reason": "K1860 fits Saxon’s deliberate feint to make Finnegan let go."
+        },
+        {
+          "event": "Finnegan kills Saxon and the narrator insists that Saxon will stay dead.",
+          "decision": "rejected",
+          "reason": "The passage never depicts Saxon’s return as a revenant or gives him an external soul. What survives him is a pursuit."
+        },
+        {
+          "event": "Splashing steps first enter Dotty’s music and follow Finnegan after Saxon dies.",
+          "decision": "accepted",
+          "reason": "E402.1.2 matches the sound of an unseen walker, and D2125.1 the impression that someone walks across open water. The steps belong, in Finnegan’s account, to the stalker. E231.5(cb), the murdered man’s own footsteps, would assign them to Saxon."
+        },
+        {
+          "event": "Finnegan expects the stalker to go on receiving instructions from Saxon.",
+          "decision": "open",
+          "reason": "Finnegan recalls the warnings given by Dotty and X. He believes Saxon will be the cause of his eventual death. The passage closes with the steps still following him, before any later command or killing occurs."
+        }
+      ],
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Episodes%20of%20the%20Argo.pdf#page=57",
+      "secondRead": "Finnegan recalls that both Dotty and X warned him Saxon could set a pursuer on him after death. In the last lines he hears footsteps even on the water."
+    },
+    "assault-on-fat-mountain": {
+      "edition": "Private reading copy of Assault on Fat Mountain. First published in Beyond Time, edited by Sandra Ley (Pocket Books, October 1976).",
+      "scenes": [
+        {
+          "event": "The opening imagines the other face of a Spanish dollar. Arutinov compares political rivals with two acorns competing to take root and predicts the eventual revolt of the loser.",
+          "decision": "accepted",
+          "reason": "N100 fits the story’s question about the share chance has in national fortunes. The competing acorns serve Arutinov as a comparison. They never speak or compete as actors in an animal or plant tale."
+        },
+        {
+          "event": "A joke book from Watauga catches a United-Statser in his own objection to a joke about lowlanders.",
+          "decision": "accepted",
+          "reason": "X640* covers the national target of the joke. Its internal teller turns the listener’s protest into the punchline by offering to speak more slowly."
+        },
+        {
+          "event": "In Boston a speaker lists Appalachian foods and manufactures, calls the country a Big Rock Candy Mountain, and admits that some of the recipient nation’s aid has financed weapons for an invasion.",
+          "decision": "accepted",
+          "reason": "W181 fits the envy that turns recognition of the other nation’s prosperity into a proposed seizure. Baughman’s Schlaraffenland is tale type 1930. Its edible landscape is a comparison for the speech, while Appalachian food here comes from farms and trades."
+        },
+        {
+          "event": "The Child’s History of Appalachia credits twelve frontiersmen with pushing Governor Sevier to defend Franklin. He tosses a Spanish dollar, the party stands up to troops twenty times its strength, and the history celebrates the new nation’s thirteen states and its relief trains.",
+          "decision": "accepted",
+          "reason": "N100 reaches its decisive instance when the dollar lands shields. Sevier announces what each face will mean before he tosses it. The text grants the twelve men courage without making them twelve magical helpers or showing them kill their opponents."
+        },
+        {
+          "event": "A free relief train reaches Pittsburgh. The locals spit and several kick the crew when the trainmen decline to unload the gifts. One trainman punches a shin-kicker in the nose. The state demands his death and damages.",
+          "decision": "accepted",
+          "reason": "W154 describes the recipients’ treatment of the donors. The punch is a response to the kicking, a detail the later political account leaves out."
+        },
+        {
+          "event": "A Port Chicago speaker presents the bloody nose as a national outrage. He praises the wealth he wants seized and promises recruits both loot and Appalachian girls.",
+          "decision": "rejected",
+          "reason": "The listeners hear promises of taking captives. No capture or forced marriage occurs. The inflated grievance develops the Pittsburgh episode without supplying a new act of revenge."
+        },
+        {
+          "event": "At Red River Narrow State a speaker describes the neighbors’ olives, citrus, honey and abundant potatoes, the manipulation of apple trees for a Christmas harvest, and nine cuttings from one clover field in a year.",
+          "decision": "accepted",
+          "reason": "F971.5.2 fits the Christmas apples and X1452*(b) supplies the specific forage-crop comparison. X1532(d) also records the twelve annual cuttings of Arkansas alfalfa, together with its height. Both entries draw on the same Arkansas report."
+        },
+        {
+          "event": "The Red River speaker blames Appalachian good fortune on the Devil, objects to the size of the relief shares, and boasts about withholding part of the aid to buy weapons. He promises conquest and spoils.",
+          "decision": "accepted",
+          "reason": "W154.32* supplies the complaint about how much was given. The Devil is the speaker’s explanation for his neighbors’ prosperity. The narrative shows no visit, bargain or payment to the Devil."
+        },
+        {
+          "event": "The Union invaders are footsore, hungry and lost before they reach their own border. They need help within half a day. The narration rejects a cruel response and returns to Arutinov’s prediction of embarrassment and compassion.",
+          "decision": "open",
+          "reason": "The threatened conquest never becomes a battle. No rescue, punishment or bargain is carried out in the closing sentences. The reversal is specific to the invasion’s collapse, and a matching Baughman entry for it remains open."
+        }
+      ],
+      "secondRead": "The opening supposes that the Spanish dollar came up crowns. The schoolbook of the Free Nation of Appalachia tells its children that it came up shields. The Christmas apples and the nine cuttings of clover occur later, in a recruiting speech delivered in Red River Narrow State."
     }
   }
 }
