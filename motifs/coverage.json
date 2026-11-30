@@ -14209,6 +14209,1053 @@
           ]
         }
       ]
+    },
+    "hooligs": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "open",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "H1023"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "X310"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "X1005(a)"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "D1652.5"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "J1539.2",
+            "H1023"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "J1539.2"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 15",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "D1652",
+            "F770"
+          ]
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "D1652",
+            "F770",
+            "X1035",
+            "X1005(a)"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 19",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "horns-on-their-heads": {
+      "scenes": [
+        {
+          "event": "The four in the opening verse",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Order in the street",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "D1717"
+          ]
+        },
+        {
+          "event": "Annina’s horns and shoes",
+          "decision": "open",
+          "codes": [
+            "G303.4.5.4"
+          ]
+        },
+        {
+          "event": "Annina’s verse",
+          "decision": "accepted",
+          "codes": [
+            "D1717",
+            "D1427.1"
+          ]
+        },
+        {
+          "event": "Daniel’s chant",
+          "decision": "accepted",
+          "codes": [
+            "D2072"
+          ]
+        },
+        {
+          "event": "Uncertain identities",
+          "decision": "accepted",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "Mick’s interruption",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Houses in new streets",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.2"
+          ]
+        },
+        {
+          "event": "Foxes under the pavement",
+          "decision": "accepted",
+          "codes": [
+            "D1717"
+          ]
+        },
+        {
+          "event": "The whale on the high ground",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The informer’s promise",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The survivor in the collar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The iron fact",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The time and weight of the arrest",
+          "decision": "accepted",
+          "codes": [
+            "D1654"
+          ]
+        },
+        {
+          "event": "The selective storm",
+          "decision": "accepted",
+          "codes": [
+            "D2143.1",
+            "D2149.1.1"
+          ]
+        },
+        {
+          "event": "A noise like thunder",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Hills and streams",
+          "decision": "accepted",
+          "codes": [
+            "D1641.2"
+          ]
+        },
+        {
+          "event": "Judgment on the pads",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "Four postures of adoration",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The children are lifted",
+          "decision": "accepted",
+          "codes": [
+            "D1654"
+          ]
+        },
+        {
+          "event": "Shoes off and on",
+          "decision": "accepted",
+          "codes": [
+            "H210",
+            "G303.4.5.3.1",
+            "G303.4.5.4"
+          ]
+        },
+        {
+          "event": "Two sorts of bush",
+          "decision": "accepted",
+          "codes": [
+            "K2310",
+            "D2050"
+          ]
+        },
+        {
+          "event": "The forbidden signs of conformity",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The father’s name",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The feet and the horns",
+          "decision": "accepted",
+          "codes": [
+            "G303.4.5.4",
+            "G303.4.1.6",
+            "V222"
+          ]
+        },
+        {
+          "event": "Daniel and the Lion-Men",
+          "decision": "open",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "The furnace and the retreat",
+          "decision": "accepted",
+          "codes": [
+            "H220"
+          ]
+        }
+      ]
+    },
+    "hound-dogs-ear": {
+      "scenes": [
+        {
+          "event": "The archive catches a signature",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The ten landings",
+          "decision": "accepted",
+          "codes": [
+            "F800"
+          ]
+        },
+        {
+          "event": "Nemhead classifies the arrivals",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Nemhead’s headless giant",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.1.4"
+          ]
+        },
+        {
+          "event": "Lí Ban invokes an earlier fast",
+          "decision": "accepted",
+          "codes": [
+            "E0"
+          ]
+        },
+        {
+          "event": "Roadstrum breaks through",
+          "decision": "accepted",
+          "codes": [
+            "F800"
+          ]
+        },
+        {
+          "event": "One eye in his pocket",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "F540"
+          ]
+        },
+        {
+          "event": "The recognition that Fergus refuses",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The boy giant emerges",
+          "decision": "accepted",
+          "codes": [
+            "F800",
+            "X937(a)"
+          ]
+        },
+        {
+          "event": "Roadstrum makes a turn for luck",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The two animal signs",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "Finn distinguishes two kinds of giants",
+          "decision": "accepted",
+          "codes": [
+            "F531.2"
+          ]
+        },
+        {
+          "event": "Explosions audible at supper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Whole bulls at the small table",
+          "decision": "accepted",
+          "codes": [
+            "X931(e)",
+            "X931(b)"
+          ]
+        },
+        {
+          "event": "Rules of the Newswriters Guild",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The hammers and the orbiting hull",
+          "decision": "accepted",
+          "codes": [
+            "X982"
+          ]
+        },
+        {
+          "event": "The pillars that move",
+          "decision": "accepted",
+          "codes": [
+            "F531.2"
+          ]
+        },
+        {
+          "event": "The eye confirms the view",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "F540",
+            "D1331.1"
+          ]
+        },
+        {
+          "event": "The captain explains the stones",
+          "decision": "accepted",
+          "codes": [
+            "F800",
+            "F531.2"
+          ]
+        },
+        {
+          "event": "The ghost in the sealed core",
+          "decision": "rejected",
+          "codes": [
+            "E572"
+          ]
+        },
+        {
+          "event": "The giant and his spear",
+          "decision": "accepted",
+          "codes": [
+            "F531.3.2",
+            "F531.5.1"
+          ]
+        },
+        {
+          "event": "The two professions of belief",
+          "decision": "accepted",
+          "codes": [
+            "F531.5.1"
+          ]
+        },
+        {
+          "event": "Survival ruled impossible",
+          "decision": "accepted",
+          "codes": [
+            "J2259*",
+            "F800"
+          ]
+        },
+        {
+          "event": "The reporter sees no one",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The reporter’s explanations",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The request for a hundred men",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "Earlier adventures cited as evidence",
+          "decision": "accepted",
+          "codes": [
+            "E0",
+            "F540"
+          ]
+        },
+        {
+          "event": "The captain’s great winnings",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Accounts of being eaten",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Aeaea’s transformations",
+          "decision": "accepted",
+          "codes": [
+            "D100"
+          ]
+        },
+        {
+          "event": "The return from Hellpepper",
+          "decision": "accepted",
+          "codes": [
+            "F0"
+          ]
+        },
+        {
+          "event": "Finn testifies about the meal",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "The runner delivers the sign",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "The crows settle on the ten",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "The chase to Razor Back Hill",
+          "decision": "accepted",
+          "codes": [
+            "R200",
+            "F531.5.1"
+          ]
+        },
+        {
+          "event": "The signal and the launch",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "F540",
+            "D1331.1",
+            "F531.3.2",
+            "R100"
+          ]
+        },
+        {
+          "event": "The answer in the final verse",
+          "decision": "accepted",
+          "codes": [
+            "R200",
+            "X982"
+          ]
+        }
+      ]
+    },
+    "how-many-miles-to-babylon": {
+      "scenes": [
+        {
+          "event": "The doctor’s letter",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stein’s rival explanations",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A portrait made ahead of its time",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Hilton leaves the painting in New Orleans",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The opening in the cave",
+          "decision": "accepted",
+          "codes": [
+            "E0",
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "Angela’s account of the visits",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The hunters on the shore",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Where the islands came from",
+          "decision": "accepted",
+          "codes": [
+            "A955"
+          ]
+        },
+        {
+          "event": "The mint and the missing king",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The pursuers’ rowboats",
+          "decision": "accepted",
+          "codes": [
+            "X1781(a)"
+          ]
+        },
+        {
+          "event": "The three bells hold out",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The final conclave announced",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The head at the Spanish Steps",
+          "decision": "accepted",
+          "codes": [
+            "V229.22"
+          ]
+        },
+        {
+          "event": "The festival consumes Paul’s remains",
+          "decision": "accepted",
+          "codes": [
+            "G10"
+          ]
+        },
+        {
+          "event": "Voltaire is wakened for the spectacle",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "The death of Hiram",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Offerings before the doors close",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "Smoke from the straw man",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "X answers the demand for his weapon",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The Mogul names a cardinal",
+          "decision": "accepted",
+          "codes": [
+            "H1020",
+            "N0"
+          ]
+        },
+        {
+          "event": "Whose voice answered the telephone",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The bells below the water",
+          "decision": "accepted",
+          "codes": [
+            "F993"
+          ]
+        },
+        {
+          "event": "A well and garden on the rock",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The bronze from the wreck",
+          "decision": "accepted",
+          "codes": [
+            "E533.2"
+          ]
+        },
+        {
+          "event": "The Argo brings the Peter-Bell",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "The combings of the Fleece",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "The skipping rhymes count down",
+          "decision": "accepted",
+          "codes": [
+            "M341"
+          ]
+        },
+        {
+          "event": "Entries in the public contest",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The wrestler at the arranged meeting",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The broaching of the wine",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A cardinal dressed as his double",
+          "decision": "accepted",
+          "codes": [
+            "K520"
+          ]
+        },
+        {
+          "event": "The pilot beneath the golden mask",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.4",
+            "E545"
+          ]
+        },
+        {
+          "event": "The marks on Gilberto’s skin",
+          "decision": "open",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The student joins the Argo",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The travelers pose as archaeologists",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The Pyramid Lords insist on an answer",
+          "decision": "accepted",
+          "codes": [
+            "Q551.3.4"
+          ]
+        },
+        {
+          "event": "The dolphin speaks of the Covenant",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "The red-flecked grass returns",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Collins passes the bounty hunters",
+          "decision": "accepted",
+          "codes": [
+            "K500"
+          ]
+        },
+        {
+          "event": "The fingers in the conclave room",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The rock rises above the new land",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Finnegan abstains",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Emma Collins laughs",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The private appointment",
+          "decision": "open",
+          "codes": [
+            "V225"
+          ]
+        },
+        {
+          "event": "The Pope of Bells and Bay",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        }
+      ]
+    },
+    "i-dont-care-who-keeps-the-cows": {
+      "scenes": [
+        {
+          "event": "The forgotten origins",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Three clans and one spare ear",
+          "decision": "accepted",
+          "codes": [
+            "X916(a)"
+          ]
+        },
+        {
+          "event": "The newspaper advertisement",
+          "decision": "accepted",
+          "codes": [
+            "X1010",
+            "X1011"
+          ]
+        },
+        {
+          "event": "Blackfoot declines his treatment",
+          "decision": "accepted",
+          "codes": [
+            "X1011"
+          ]
+        },
+        {
+          "event": "Impressing a body of knowledge",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "The new hierarchy",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A fee for the fleet",
+          "decision": "accepted",
+          "codes": [
+            "K440"
+          ]
+        },
+        {
+          "event": "Kate names her price",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The second clan’s necklaces",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "The wagon behind the thinker",
+          "decision": "accepted",
+          "codes": [
+            "X1010"
+          ]
+        },
+        {
+          "event": "A movement against the dissenters",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The lost countries",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "The admonition-module",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Half of Blackfoot’s brains",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The first cup and the burnt fritter",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The neighbor’s newspaper",
+          "decision": "accepted",
+          "codes": [
+            "K400"
+          ]
+        },
+        {
+          "event": "Containers for the walk",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Milk and a missing dog",
+          "decision": "accepted",
+          "codes": [
+            "K300",
+            "K440"
+          ]
+        },
+        {
+          "event": "Weather by agreement",
+          "decision": "accepted",
+          "codes": [
+            "D2143.1",
+            "D2142.1"
+          ]
+        },
+        {
+          "event": "The painter and the thinker",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Courtship among the clans",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Chess and music",
+          "decision": "accepted",
+          "codes": [
+            "X1010"
+          ]
+        },
+        {
+          "event": "Ramrod pronounces on jokes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The congress asks about the threads",
+          "decision": "open",
+          "codes": [
+            "E765.3"
+          ]
+        },
+        {
+          "event": "An expedition to the Row",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Thor cuts off an ear",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Who keeps the cows",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A return for the milk",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The first laugh",
+          "decision": "accepted",
+          "codes": [
+            "D702"
+          ]
+        }
+      ]
     }
   }
 }

@@ -795,12 +795,47 @@
       "edition": "First published as a supplement to the signed, numbered edition of Dotty (United Mythologies Press, 1990)."
     },
     {
+      "id": "hooligs",
+      "title": "Hooligs",
+      "commentary": "https://www.arriveateasterwine.com/post/hooligs",
+      "edition": ""
+    },
+    {
+      "id": "horns-on-their-heads",
+      "title": "Horns on Their Heads",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/horns-on-their-heads",
+      "edition": "First published as a chapbook by Pendragon Press (1976)."
+    },
+    {
+      "id": "hound-dogs-ear",
+      "title": "Hound Dog's Ear",
+      "year": 1991,
+      "commentary": "https://www.arriveateasterwine.com/post/hound-dog-s-ear-1973-1991",
+      "edition": "First published in Strange Plasma, no. 4 (1991)."
+    },
+    {
+      "id": "how-many-miles-to-babylon",
+      "title": "How Many Miles to Babylon?",
+      "year": 1989,
+      "commentary": "https://www.arriveateasterwine.com/post/babylon-thoughts",
+      "edition": "First published in full as How Many Miles to Babylon (United Mythologies Press, 1989). The opening letter appeared as “Interglossia to Devil Is Dead” in IS Magazine, no. 5 (1972)."
+    },
+    {
       "id": "how-they-gave-it-back",
       "title": "How They Gave It Back",
       "year": 1968,
       "commentary": "https://www.arriveateasterwine.com/post/how-they-gave-it-back-1968",
       "edition": "First published in Galaxy 26, no. 3 (February 1968). An earlier title was “Give It Back.”",
       "source": "https://archive.org/details/Galaxy_v26n03_1968-02_modified"
+    },
+    {
+      "id": "i-dont-care-who-keeps-the-cows",
+      "title": "I Don't Care Who Keeps the Cows",
+      "year": 1994,
+      "commentary": "https://www.arriveateasterwine.com/post/i-don-t-care-who-keeps-the-cows-1976-1994",
+      "edition": "First published in Crank!, no. 4 (fall 1994), edited by Bryan Cholfin.",
+      "source": "https://archive.org/details/crank-n-04-1994-fall"
     },
     {
       "id": "in-our-block",
@@ -9329,6 +9364,706 @@
       "degree": "Analogue"
     },
     {
+      "slug": "hooligs-01",
+      "story": "hooligs",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hooligs-02",
+      "story": "hooligs",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "X310",
+      "motif": "Jokes about lawyers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hooligs-03",
+      "story": "hooligs",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "X1005(a)",
+      "motif": "Tall tales about a skillful cook",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hooligs-04",
+      "story": "hooligs",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "D1652.5",
+      "motif": "Inexhaustible vessel",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hooligs-05",
+      "story": "hooligs",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "H1023",
+      "motif": "A task contrary to the nature of the objects involved",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hooligs-06",
+      "story": "hooligs",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "J1539.2",
+      "motif": "A scholar who counts two eggs as three is given the third egg",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hooligs-07",
+      "story": "hooligs",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F770",
+          "motif": "Extraordinary buildings and furnishings",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "X1035",
+          "motif": "Tall tales about a remarkable hotel",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-01",
+      "story": "horns-on-their-heads",
+      "title": "The garbage cans straighten up",
+      "sequence": 1,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1717",
+          "motif": "Magic power of children",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-02",
+      "story": "horns-on-their-heads",
+      "title": "Annina calls the bushes after her",
+      "sequence": 2,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1427.1",
+          "motif": "A magic pipe compels someone to follow",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-03",
+      "story": "horns-on-their-heads",
+      "title": "Daniel stops the Lions",
+      "sequence": 3,
+      "code": "D2072",
+      "motif": "Magic paralysis",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-04",
+      "story": "horns-on-their-heads",
+      "title": "The exchange of identity glasses",
+      "sequence": 4,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-05",
+      "story": "horns-on-their-heads",
+      "title": "Zorro moves the houses",
+      "sequence": 5,
+      "code": "D2135.0.2",
+      "motif": "A witch makes an object rise into the air and defy gravity",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "horns-on-their-heads-06",
+      "story": "horns-on-their-heads",
+      "title": "The philosopher answers the Lion",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-07",
+      "story": "horns-on-their-heads",
+      "title": "Rain on the disfavored",
+      "sequence": 7,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2149.1.1",
+          "motif": "A witch produces lightning",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-08",
+      "story": "horns-on-their-heads",
+      "title": "The rocks and the hills move",
+      "sequence": 8,
+      "code": "D1641.2",
+      "motif": "Stones move of their own accord",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-09",
+      "story": "horns-on-their-heads",
+      "title": "The last passage through the pads",
+      "sequence": 9,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "horns-on-their-heads-10",
+      "story": "horns-on-their-heads",
+      "title": "Azorro holds the sun still",
+      "sequence": 10,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-11",
+      "story": "horns-on-their-heads",
+      "title": "Lifting the children from the flint",
+      "sequence": 11,
+      "code": "D1654",
+      "motif": "An immovable object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "horns-on-their-heads-12",
+      "story": "horns-on-their-heads",
+      "title": "The shoe test at the furnaces",
+      "sequence": 12,
+      "code": "G303.4.5.3.1",
+      "motif": "The Devil is detected by his hoofs",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "G303.4.5.4",
+          "motif": "The Devil has a cloven goat hoof",
+          "degree": "Analogue"
+        },
+        {
+          "code": "H210",
+          "motif": "Test of guilt or innocence",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-13",
+      "story": "horns-on-their-heads",
+      "title": "The burning bush at the hearing",
+      "sequence": 13,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2050",
+          "motif": "Destructive magic power",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-14",
+      "story": "horns-on-their-heads",
+      "title": "The name the judge demands",
+      "sequence": 14,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "horns-on-their-heads-15",
+      "story": "horns-on-their-heads",
+      "title": "The white horns",
+      "sequence": 15,
+      "code": "V222",
+      "motif": "A miraculous sign reveals a saint",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "G303.4.1.6",
+          "motif": "The Devil has horns",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "horns-on-their-heads-16",
+      "story": "horns-on-their-heads",
+      "title": "The three enter the furnace",
+      "sequence": 16,
+      "code": "H220",
+      "motif": "Ordeals",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hound-dogs-ear-01",
+      "story": "hound-dogs-ear",
+      "title": "The giant who carried his head away",
+      "sequence": 1,
+      "code": "E422.1.1.4",
+      "motif": "A headless ghost carries its head under its arm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hound-dogs-ear-02",
+      "story": "hound-dogs-ear",
+      "title": "The earlier fast against Fergus",
+      "sequence": 2,
+      "code": "E0",
+      "motif": "Resuscitation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-03",
+      "story": "hound-dogs-ear",
+      "title": "The glassy cores of the asteroids",
+      "sequence": 3,
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-04",
+      "story": "hound-dogs-ear",
+      "title": "The eye that goes aloft",
+      "sequence": 4,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F540",
+          "motif": "Remarkable physical organs",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "D1331.1",
+          "motif": "Object gives magic sight",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "hound-dogs-ear-05",
+      "story": "hound-dogs-ear",
+      "title": "The shout that splits other rocks",
+      "sequence": 5,
+      "code": "X937(a)",
+      "motif": "An extraordinarily loud voice",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-06",
+      "story": "hound-dogs-ear",
+      "title": "The hound’s single twitch",
+      "sequence": 6,
+      "code": "B147",
+      "motif": "Animals furnish omens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-07",
+      "story": "hound-dogs-ear",
+      "title": "Morrígan’s hooded crows",
+      "sequence": 7,
+      "code": "B147",
+      "motif": "Animals furnish omens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-08",
+      "story": "hound-dogs-ear",
+      "title": "The legs of the high table",
+      "sequence": 8,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-09",
+      "story": "hound-dogs-ear",
+      "title": "Three bulls for the first course",
+      "sequence": 9,
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X931(b)",
+          "motif": "A person eats two oxen at one sitting",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "hound-dogs-ear-10",
+      "story": "hound-dogs-ear",
+      "title": "Hondstarfer’s seven stone hammers",
+      "sequence": 10,
+      "code": "X982",
+      "motif": "The remarkable smith of tall tales",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hound-dogs-ear-11",
+      "story": "hound-dogs-ear",
+      "title": "Rocks thrown from a spear blade",
+      "sequence": 11,
+      "code": "F531.3.2",
+      "motif": "A giant throws a great rock",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-12",
+      "story": "hound-dogs-ear",
+      "title": "The extraordinary giant keeps his promise",
+      "sequence": 12,
+      "code": "F531.5.1",
+      "motif": "A giant is friendly to people",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "hound-dogs-ear-13",
+      "story": "hound-dogs-ear",
+      "title": "The court orders the destruction of the nonexistent",
+      "sequence": 13,
+      "code": "J2259*",
+      "motif": "Absurd lack of logic",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-14",
+      "story": "hound-dogs-ear",
+      "title": "Roadstrum offers to fix the reporter’s eyes",
+      "sequence": 14,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-15",
+      "story": "hound-dogs-ear",
+      "title": "The return to life on Lamas",
+      "sequence": 15,
+      "code": "E0",
+      "motif": "Resuscitation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-16",
+      "story": "hound-dogs-ear",
+      "title": "Roadstrum’s gambling winnings",
+      "sequence": 16,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-17",
+      "story": "hound-dogs-ear",
+      "title": "The captain as a pet monkey",
+      "sequence": 17,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hound-dogs-ear-18",
+      "story": "hound-dogs-ear",
+      "title": "The crew recalls its escape from Hell",
+      "sequence": 18,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hound-dogs-ear-19",
+      "story": "hound-dogs-ear",
+      "title": "Finn runs as the eleventh crewman",
+      "sequence": 19,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "finnegans-portrait-anticipates-the-conclave",
+      "story": "how-many-miles-to-babylon",
+      "title": "A portrait made ahead of its time",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-fissure-opens-over-finnegans-cave",
+      "story": "how-many-miles-to-babylon",
+      "title": "The opening in the cave",
+      "sequence": 2,
+      "code": "E0",
+      "motif": "Resuscitation",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1960.1",
+          "motif": "An enchanted sleep lasts for years",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-hurricane-bird-and-the-islands",
+      "story": "how-many-miles-to-babylon",
+      "title": "Where the islands came from",
+      "sequence": 3,
+      "code": "A955",
+      "motif": "Origin of islands",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rowboats-in-the-ghost-shoals",
+      "story": "how-many-miles-to-babylon",
+      "title": "The pursuers’ rowboats",
+      "sequence": 4,
+      "code": "X1781(a)",
+      "motif": "A ship sails on dew",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pauls-head-answers-the-crowd",
+      "story": "how-many-miles-to-babylon",
+      "title": "The head at the Spanish Steps",
+      "sequence": 5,
+      "code": "V229.22",
+      "motif": "A saint’s severed head calls to the people searching for it",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-festival-eats-the-last-pontiffs-remains",
+      "story": "how-many-miles-to-babylon",
+      "title": "The festival consumes Paul’s remains",
+      "sequence": 6,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "voltaire-wakes-for-the-festival",
+      "story": "how-many-miles-to-babylon",
+      "title": "Voltaire is wakened for the spectacle",
+      "sequence": 7,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "offerings-before-the-last-conclave",
+      "story": "how-many-miles-to-babylon",
+      "title": "Offerings before the doors close",
+      "sequence": 8,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "x-answers-hackenschmidt",
+      "story": "how-many-miles-to-babylon",
+      "title": "X answers the demand for his weapon",
+      "sequence": 9,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-moguls-choice-of-runosake",
+      "story": "how-many-miles-to-babylon",
+      "title": "The Mogul names a cardinal",
+      "sequence": 10,
+      "code": "H1020",
+      "motif": "Tasks contrary to the laws of nature",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-bells-of-the-sunken-ships",
+      "story": "how-many-miles-to-babylon",
+      "title": "The bells below the water",
+      "sequence": 11,
+      "code": "F993",
+      "motif": "A sunken bell sounds",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-martyr-bell-warns-the-island",
+      "story": "how-many-miles-to-babylon",
+      "title": "The bronze from the wreck",
+      "sequence": 12,
+      "code": "E533.2",
+      "motif": "A bell tolls by itself",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-argo-sails-against-both-winds",
+      "story": "how-many-miles-to-babylon",
+      "title": "The Argo brings the Peter-Bell",
+      "sequence": 13,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-fleece-that-yields-its-gold",
+      "story": "how-many-miles-to-babylon",
+      "title": "The combings of the Fleece",
+      "sequence": 14,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-moguls-skipping-rhymes",
+      "story": "how-many-miles-to-babylon",
+      "title": "The skipping rhymes count down",
+      "sequence": 15,
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "a-prince-in-the-role-of-his-double",
+      "story": "how-many-miles-to-babylon",
+      "title": "A cardinal dressed as his double",
+      "sequence": 16,
+      "code": "K520",
+      "motif": "Death escaped through disguise, shamming or substitution",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-skeletal-pilot-of-the-argo",
+      "story": "how-many-miles-to-babylon",
+      "title": "The pilot beneath the golden mask",
+      "sequence": 17,
+      "code": "E422.1.11.4",
+      "motif": "A revenant appears as a skeleton",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E545",
+          "motif": "The dead speak",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-three-travelers-pose-as-archaeologists",
+      "story": "how-many-miles-to-babylon",
+      "title": "The travelers pose as archaeologists",
+      "sequence": 18,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-pyramid-lords-are-turned-to-stone",
+      "story": "how-many-miles-to-babylon",
+      "title": "The Pyramid Lords insist on an answer",
+      "sequence": 19,
+      "code": "Q551.3.4",
+      "motif": "Transformation into stone as punishment",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-dolphins-account-of-the-covenant",
+      "story": "how-many-miles-to-babylon",
+      "title": "The dolphin speaks of the Covenant",
+      "sequence": 20,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "collins-passes-the-bounty-hunters",
+      "story": "how-many-miles-to-babylon",
+      "title": "Collins passes the bounty hunters",
+      "sequence": 21,
+      "code": "K500",
+      "motif": "Escape from death or danger by deception",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-moguls-fingers-in-the-conclave-room",
+      "story": "how-many-miles-to-babylon",
+      "title": "The fingers in the conclave room",
+      "sequence": 22,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "emma-collins-breaks-character",
+      "story": "how-many-miles-to-babylon",
+      "title": "Emma Collins laughs",
+      "sequence": 23,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-prophecy-of-the-pope-of-bells",
+      "story": "how-many-miles-to-babylon",
+      "title": "The Pope of Bells and Bay",
+      "sequence": 24,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "how-they-gave-it-back-01",
       "story": "how-they-gave-it-back",
       "title": "The mayor bound to his desk",
@@ -9379,6 +10114,146 @@
       "code": "D1600",
       "motif": "An object acts automatically",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "the-heads-of-the-scar-tissue-clan",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The heads of the Scar-Tissue Clan",
+      "sequence": 1,
+      "code": "X916(a)",
+      "motif": "A tall tale about a remarkable head",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-quacksalvers-truck-clinics",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The quacksalvers’ truck clinics",
+      "sequence": 2,
+      "code": "X1010",
+      "motif": "A tall tale about remarkable mental powers",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1011",
+          "motif": "The great inventor of tall tales",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-shape-modules",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The shape-modules",
+      "sequence": 3,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "payment-for-the-missing-trucks",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Payment for the missing trucks",
+      "sequence": 4,
+      "code": "K440",
+      "motif": "Other cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "kate-klunks-couplers",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Kate Klunk’s couplers",
+      "sequence": 5,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "lands-lost-to-the-exhibitionists",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Lands lost to the exhibitionists",
+      "sequence": 6,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "half-of-blackfoots-brains",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Half of Blackfoot’s brains",
+      "sequence": 7,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-coupons-in-the-morning-paper",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The coupons in the morning paper",
+      "sequence": 8,
+      "code": "K400",
+      "motif": "The thief escapes detection",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "blackfoots-jug-of-milk",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Blackfoot’s jug of milk",
+      "sequence": 9,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-reward-for-the-missing-dog",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The reward for the missing dog",
+      "sequence": 10,
+      "code": "K440",
+      "motif": "Other cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "rain-and-the-south-wind",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Rain and the south wind",
+      "sequence": 11,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2142.1",
+          "motif": "Wind produced by magic",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-congress-leaders-deaf-ear",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "The congress leader’s deaf ear",
+      "sequence": 12,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "blackfoots-last-condition",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Blackfoot’s threatened departure",
+      "sequence": 13,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "laughter-on-quacksalver-row",
+      "story": "i-dont-care-who-keeps-the-cows",
+      "title": "Laughter on Quacksalver Row",
+      "sequence": 14,
+      "code": "D702",
+      "motif": "Partial disenchantment",
+      "degree": "Analogue"
     },
     {
       "slug": "the-stenographer-sends-her-customers-outside",
