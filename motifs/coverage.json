@@ -12661,6 +12661,711 @@
           "codes": []
         }
       ]
+    },
+    "hand-of-the-potter-an-idyll": {
+      "scenes": [
+        {
+          "event": "Footsteps outside the shop",
+          "decision": "accepted",
+          "codes": [
+            "D1922"
+          ]
+        },
+        {
+          "event": "The signer’s left hand",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "One shilling",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A prophecy for the square",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Dealers assemble at the shop",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The head on display",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F473"
+          ]
+        },
+        {
+          "event": "A walk at noon",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.1"
+          ]
+        },
+        {
+          "event": "The Queen of Sheba signs",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The blood test",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The wrestlers’ display",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Three pieces of wall",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Letters of fire",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Old Lad names a second price",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A second view of the walker",
+          "decision": "accepted",
+          "codes": [
+            "D1821",
+            "F531.2"
+          ]
+        },
+        {
+          "event": "The scarlet tanagers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "John’s-Head identifies the visitor",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.1"
+          ]
+        },
+        {
+          "event": "The stick comes alive",
+          "decision": "accepted",
+          "codes": [
+            "D440"
+          ]
+        },
+        {
+          "event": "The fatal bite",
+          "decision": "accepted",
+          "codes": [
+            "X1321.4.6*",
+            "E0"
+          ]
+        },
+        {
+          "event": "The head faces the snake",
+          "decision": "accepted",
+          "codes": [
+            "D440"
+          ]
+        },
+        {
+          "event": "A meal for the head",
+          "decision": "accepted",
+          "codes": [
+            "X931(e)"
+          ]
+        },
+        {
+          "event": "A trace of an accent",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The price and the soul",
+          "decision": "accepted",
+          "codes": [
+            "M211.11*"
+          ]
+        },
+        {
+          "event": "The carpenters at work",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "Two signatures and seven buyers",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.1"
+          ]
+        },
+        {
+          "event": "The attendant’s inquiry",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The warning about Trenton",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        }
+      ]
+    },
+    "the-hand-with-one-hundred-fingers": {
+      "scenes": [
+        {
+          "event": "Julius buys a public voice",
+          "decision": "accepted",
+          "codes": [
+            "D1782"
+          ]
+        },
+        {
+          "event": "The audience recognizes Alice",
+          "decision": "accepted",
+          "codes": [
+            "D1782"
+          ]
+        },
+        {
+          "event": "Bierce forecasts further projections",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Babcock children",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The monthly maintenance fee",
+          "decision": "open",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "A view inside the judge",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "Baluster’s hidden money",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A clerk acts during the night",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "Two names for the newspaper",
+          "decision": "accepted",
+          "codes": [
+            "D1350"
+          ]
+        },
+        {
+          "event": "The neighbor and the worm",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "How the old posters look",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "Households in the sly hall",
+          "decision": "accepted",
+          "codes": [
+            "R300"
+          ]
+        },
+        {
+          "event": "The loss of Wintergreen",
+          "decision": "accepted",
+          "codes": [
+            "R300"
+          ]
+        },
+        {
+          "event": "The company agrees on a victim",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "Can the new signal carry smell",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The first and second waves",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The third wave",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "The length of the pole",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Their childhood telephone",
+          "decision": "accepted",
+          "codes": [
+            "D702"
+          ]
+        },
+        {
+          "event": "Hatred arrives before death",
+          "decision": "accepted",
+          "codes": [
+            "D2061"
+          ]
+        }
+      ]
+    },
+    "handful-of-fire": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "K1870"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K1887",
+            "R10"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "K1682"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "hands-of-the-man": {
+      "scenes": [
+        {
+          "event": "Hodl at the bar",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The two palms",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "A beer brings the stone into view",
+          "decision": "accepted",
+          "codes": [
+            "K341"
+          ]
+        },
+        {
+          "event": "Henry describes the diamond",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The dealer examines the ring",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "A question about the diamond",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An offer of a gift",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "An examiner arrives",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The damaged examiner",
+          "decision": "accepted",
+          "codes": [
+            "X951"
+          ]
+        },
+        {
+          "event": "The marked parcel and the tight ring",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The counterman brings the basin",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The exchange under guard",
+          "decision": "accepted",
+          "codes": [
+            "K341",
+            "K476"
+          ]
+        },
+        {
+          "event": "David counts the bills",
+          "decision": "accepted",
+          "codes": [
+            "K476"
+          ]
+        },
+        {
+          "event": "The gun forestalls the guards",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Hodl’s disclaimer",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "The coney’s foot",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The two partners divide the roles",
+          "decision": "accepted",
+          "codes": [
+            "K341",
+            "K476",
+            "J1510"
+          ]
+        },
+        {
+          "event": "Too much heat and soap",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "happening-in-chosky-bottoms": {
+      "scenes": [
+        {
+          "event": "An all-win season",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Who lives in the Bottoms",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Aunt Ronda’s pupil",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Chalky joins the team",
+          "decision": "accepted",
+          "codes": [
+            "X1796.2.1*"
+          ]
+        },
+        {
+          "event": "A perfect passing record",
+          "decision": "accepted",
+          "codes": [
+            "X1739.3*"
+          ]
+        },
+        {
+          "event": "The way through a wall",
+          "decision": "accepted",
+          "codes": [
+            "E572"
+          ]
+        },
+        {
+          "event": "Hair at the gate of paradise",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The invisible settlement",
+          "decision": "accepted",
+          "codes": [
+            "E421.1",
+            "F721"
+          ]
+        },
+        {
+          "event": "The ko-el and its victims",
+          "decision": "accepted",
+          "codes": [
+            "F420.5.2",
+            "G10"
+          ]
+        },
+        {
+          "event": "The dead speak from the bog",
+          "decision": "accepted",
+          "codes": [
+            "E545"
+          ]
+        },
+        {
+          "event": "Light from the slough",
+          "decision": "accepted",
+          "codes": [
+            "E421.3"
+          ]
+        },
+        {
+          "event": "The anthropologist’s examination",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The two masks",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Crescent at the masquerade",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Back to the Bottoms",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The hound at the edge of the Bottoms",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "The two corral posts",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The trail photographs",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "K2150"
+          ]
+        },
+        {
+          "event": "The Saturday-night photograph",
+          "decision": "accepted",
+          "codes": [
+            "E532(c)",
+            "E421.3"
+          ]
+        },
+        {
+          "event": "The children and the crowd",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Chalky goes to meet them",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "The stirring of the bog",
+          "decision": "accepted",
+          "codes": [
+            "B147"
+          ]
+        },
+        {
+          "event": "Malcom sees the returning figure",
+          "decision": "accepted",
+          "codes": [
+            "N384",
+            "J1782",
+            "N271"
+          ]
+        },
+        {
+          "event": "What roused Chalky",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "J1782"
+          ]
+        },
+        {
+          "event": "Crescent knows the hiding place",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "N271"
+          ]
+        },
+        {
+          "event": "What the hiding place contains",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "K2150",
+            "J50",
+            "N271"
+          ]
+        },
+        {
+          "event": "A possible source of the glow",
+          "decision": "accepted",
+          "codes": [
+            "E532(c)"
+          ]
+        },
+        {
+          "event": "What they will do next",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }

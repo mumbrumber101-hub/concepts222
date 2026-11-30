@@ -706,6 +706,43 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Worlds of If 15, no. 5 (May 1965)."
     },
     {
+      "id": "hand-of-the-potter-an-idyll",
+      "title": "Hand of the Potter: An Idyll",
+      "year": 2020,
+      "commentary": "https://www.arriveateasterwine.com/post/the-hand-of-the-potter-an-idyll-1984-2020",
+      "edition": "First published as “The Hand of the Potter: An Idyll” in the print edition of Feast of Laughter, vol. 5 (Ktistec Press, 2020)."
+    },
+    {
+      "id": "the-hand-with-one-hundred-fingers",
+      "title": "The Hand With One-Hundred Fingers",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/the-hand-with-one-hundred-fingers-1974-1976",
+      "edition": "First published as “The Hand with One Hundred Fingers” in Orbit 18, edited by Damon Knight (Harper & Row, 1976).",
+      "source": "https://archive.org/details/orbiteighteen00damo"
+    },
+    {
+      "id": "handful-of-fire",
+      "title": "Handful of Fire",
+      "commentary": "https://www.arriveateasterwine.com/post/the-wiloughbys-tom-myra-clarence-clarissa-clementine-harold-corine-jimmy-cyril",
+      "edition": ""
+    },
+    {
+      "id": "hands-of-the-man",
+      "title": "Hands of the Man",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/hands-of-the-man-1957-1972",
+      "edition": "First published in Infinity One, edited by Robert Hoskins (Lancer Books, 1970).",
+      "source": "https://archive.org/details/Infinity_01_Infinity_One_1970_siPDF"
+    },
+    {
+      "id": "happening-in-chosky-bottoms",
+      "title": "Happening in Chosky Bottoms",
+      "year": 1995,
+      "commentary": "https://www.arriveateasterwine.com/post/happening-at-chosky-bottoms-1977",
+      "edition": "First published in Amazing Stories: The Anthology, edited by Kim Mohan (Tor Books, May 1995).",
+      "source": "https://archive.org/details/amazingstoriesan00moha"
+    },
+    {
       "id": "hog-belly-honey",
       "title": "Hog-Belly Honey",
       "year": 1965,
@@ -7982,6 +8019,535 @@
       "code": "X1238.1*(da)",
       "motif": "Buffalo pass the wagons for a week before the main herd arrives",
       "degree": "Analogue"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-01",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Patrick hears the boy coming",
+      "sequence": 1,
+      "code": "D1922",
+      "motif": "Magic power of hearing",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-02",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The autograph signed with the left hand",
+      "sequence": 2,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-03",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The warning about Old-York Square",
+      "sequence": 3,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-04",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "John’s-Head joins the conversation",
+      "sequence": 4,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F473",
+          "motif": "Poltergeist",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-05",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The walker above the pavement",
+      "sequence": 5,
+      "code": "D2135.0.1",
+      "motif": "Levitation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-06",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Three claimants at the autograph tables",
+      "sequence": 6,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-07",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The seller of the third wall",
+      "sequence": 7,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-08",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Lad looks back between his legs",
+      "sequence": 8,
+      "code": "D1821",
+      "motif": "Means of acquiring magic sight",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F531.2",
+          "motif": "The size of a giant",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-09",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The visitor at the dealers’ table",
+      "sequence": 9,
+      "code": "G303.3.1",
+      "motif": "The Devil in human form",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-10",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Jim Jam’s walking stick",
+      "sequence": 10,
+      "code": "D440",
+      "motif": "An object changes into an animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-11",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The snake bites Jim Jam",
+      "sequence": 11,
+      "code": "X1321.4.6*",
+      "motif": "A snake bites someone or something more poisonous than itself",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E0",
+          "motif": "Resuscitation",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-12",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The appetite of John’s-Head",
+      "sequence": 12,
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-13",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "What Patrick gave the buyers",
+      "sequence": 13,
+      "code": "M211.11*",
+      "motif": "A man sells his soul to the Devil for riches",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hand-of-the-potter-an-idyll-14",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Dugan recalls the warning about Trenton",
+      "sequence": 14,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-01",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The electronic likeness and its living original",
+      "sequence": 1,
+      "code": "D1782",
+      "motif": "Sympathetic magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-02",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "Baluster’s threatened transparency",
+      "sequence": 2,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-03",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The night order for Silvester Sureman",
+      "sequence": 3,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-04",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "Conchita’s old posters",
+      "sequence": 4,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-05",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The refuge in the sly halls",
+      "sequence": 5,
+      "code": "R300",
+      "motif": "Refuges and recapture",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-06",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The first wave changes the hall",
+      "sequence": 6,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-07",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The choice of two scapegoats",
+      "sequence": 7,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-08",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The ten-foot pole",
+      "sequence": 8,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-09",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The children’s telephone",
+      "sequence": 9,
+      "code": "D702",
+      "motif": "Partial disenchantment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hand-with-one-hundred-fingers-10",
+      "story": "the-hand-with-one-hundred-fingers",
+      "title": "The fourth wave",
+      "sequence": 10,
+      "code": "D2061",
+      "motif": "Magic murder",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "handful-of-fire-01",
+      "story": "handful-of-fire",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "R10",
+      "motif": "Abduction",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "handful-of-fire-02",
+      "story": "handful-of-fire",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "handful-of-fire-03",
+      "story": "handful-of-fire",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "handful-of-fire-04",
+      "story": "handful-of-fire",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K1870",
+      "motif": "Illusions",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K1887",
+          "motif": "Illusory sounds",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "handful-of-fire-05",
+      "story": "handful-of-fire",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "K1682",
+      "motif": "A disguised trickster is beaten by the person he tries to frighten",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "hodl-reads-his-life-line",
+      "story": "hands-of-the-man",
+      "title": "Hodl reads his life line",
+      "sequence": 1,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "daumiers-estimate-of-hens-eggs",
+      "story": "hands-of-the-man",
+      "title": "Daumier’s estimate of hens’ eggs",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hodl-identifies-the-diamond-dealer",
+      "story": "hands-of-the-man",
+      "title": "Hodl identifies the diamond dealer",
+      "sequence": 3,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-price-of-hodls-gift",
+      "story": "hands-of-the-man",
+      "title": "The price of Hodl’s gift",
+      "sequence": 4,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "hodls-grip-on-the-iron-probe",
+      "story": "hands-of-the-man",
+      "title": "Hodl’s grip on the iron probe",
+      "sequence": 5,
+      "code": "X951",
+      "motif": "A strong man with a remarkable grip",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "willy-brings-the-basin",
+      "story": "hands-of-the-man",
+      "title": "Willy brings the basin",
+      "sequence": 6,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-switch-at-the-counter",
+      "story": "hands-of-the-man",
+      "title": "The switch at the counter",
+      "sequence": 7,
+      "code": "K341",
+      "motif": "Goods are stolen while the owner’s attention is elsewhere",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K476",
+          "motif": "A cheat substitutes worthless goods for valuable ones",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "hodl-submits-to-a-search",
+      "story": "hands-of-the-man",
+      "title": "Hodl submits to a search",
+      "sequence": 8,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-taker-in-wreckville",
+      "story": "hands-of-the-man",
+      "title": "The taker in Wreckville",
+      "sequence": 9,
+      "code": "J1510",
+      "motif": "The cheater is cheated",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "chalky-on-the-football-field",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky on the football field",
+      "sequence": 1,
+      "code": "X1796.2.1*",
+      "motif": "A tall tale about an exceptionally fast ballplayer",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-reach-of-chalkys-catch",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The reach of Chalky’s catch",
+      "sequence": 2,
+      "code": "X1739.3*",
+      "motif": "A man’s body stretches",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "chalkys-story-about-walls",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky’s story about walls",
+      "sequence": 3,
+      "code": "E572",
+      "motif": "A ghost walks through solid matter",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-town-under-the-quicksand",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The town under the quicksand",
+      "sequence": 4,
+      "code": "E421.1",
+      "motif": "Invisible ghosts",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F721",
+          "motif": "A subterranean world",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "chalkys-account-of-the-ko-el",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky’s account of the ko-el",
+      "sequence": 5,
+      "code": "F420.5.2",
+      "motif": "Malevolent water spirits",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "G10",
+          "motif": "Cannibalism",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "voices-above-the-quicksand-graves",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Voices above the quicksand graves",
+      "sequence": 6,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-saturday-night-specter",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The Saturday Night Specter",
+      "sequence": 7,
+      "code": "E421.3",
+      "motif": "Luminous ghosts",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E532(c)",
+          "motif": "A ghost appears in a photograph",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "malcom-in-the-chalky-mask",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Malcom in the Chalky mask",
+      "sequence": 8,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-accusation-against-chalky",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The accusation against Chalky",
+      "sequence": 9,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-great-beaver-omen",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The great beaver omen",
+      "sequence": 10,
+      "code": "B147",
+      "motif": "Animals furnish omens",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "malcom-sees-chalky-return",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Malcom sees Chalky return",
+      "sequence": 11,
+      "code": "N384",
+      "motif": "Death from fright",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1782",
+          "motif": "Things mistaken for ghosts",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-voice-that-rouses-chalky",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The voice that rouses Chalky",
+      "sequence": 12,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-marks-on-the-corral-posts",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The marks on the corral posts",
+      "sequence": 13,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "N271",
+          "motif": "Murder will out",
+          "degree": "Broad heading"
+        }
+      ]
     },
     {
       "slug": "joe-spades-friendly-slap",
