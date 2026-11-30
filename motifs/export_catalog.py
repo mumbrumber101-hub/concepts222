@@ -190,7 +190,7 @@ def public_catalog(catalog):
 
 
 def public_coverage(register):
-    """Publish chronological decisions and reasons, leaving editorial checks private."""
+    """Publish short scene headings, decision categories, and validated motif codes."""
     result = pick(register, ("inventorySource", "inventoryAsOf"))
     result["inventory"] = [pick(item, ("id", "title", "url")) for item in register["inventory"]]
     collection = register["collection"]
@@ -215,9 +215,10 @@ def public_coverage(register):
             if row["decision"] not in {"accepted", "open", "rejected"}:
                 raise ValueError("invalid scene decision")
             codes = list(dict.fromkeys(code_in_text.findall(row["reason"])))
-            reason = "Motif codes considered: " + ", ".join(codes) + "." if codes else ""
-            scenes.append({"event": event, "decision": row["decision"], "reason": reason})
-        result["reviews"][slug] = {"edition": edition, "scenes": scenes}
+            if not all(MOTIF.fullmatch(code) for code in codes):
+                raise ValueError("invalid public motif code")
+            scenes.append({"event": event, "decision": row["decision"], "codes": codes})
+        result["reviews"][slug] = {"scenes": scenes}
     return checked_public(result)
 
 

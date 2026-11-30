@@ -361,11 +361,40 @@
       "edition": ""
     },
     {
+      "id": "company-in-the-wings",
+      "title": "Company in the Wings",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/company-in-the-wings-1960-1983",
+      "edition": "First published in English in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983). Reprinted in The Year’s Best Science Fiction: Second Annual Collection, edited by Gardner Dozois (Bluejay Books, 1985).",
+      "source": "https://archive.org/details/yearsbestscience0000gard_t1m2"
+    },
+    {
+      "id": "condillacs-statue",
+      "title": "Condillac's Statue",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/condilliac-s-statue-1968-1970",
+      "edition": "First published as “Condillac’s Statue, or Wrens in His Head” in Alchemy and Academe, edited by Anne McCaffrey (Doubleday, 1970)."
+    },
+    {
+      "id": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Condition Quick: A Dialog for Two Dia-Persons",
+      "commentary": "https://www.arriveateasterwine.com/post/condition-quick-a-dialog-for-two-dia-persons-1982",
+      "edition": ""
+    },
+    {
       "id": "configuration-of-the-north-shore",
       "title": "Configuration of the North Shore",
       "year": 1969,
       "commentary": "https://www.arriveateasterwine.com/post/configuration-of-the-north-shore-19671969-and-the-oceanic-novels",
       "edition": "Feast of Laughter: An Appreciation of R. A. Lafferty, vol. 3, edited by Kevin Cheek (Ktistec Press, 2015)."
+    },
+    {
+      "id": "continued-on-next-rock",
+      "title": "Continued on Next Rock",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/continued-on-next-rock-1970",
+      "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in Orbit 7, edited by Damon Knight (G. P. Putnam’s Sons, 1970).",
+      "source": "https://archive.org/details/strangedoings00laff"
     },
     {
       "id": "frog-on-the-mountain",
@@ -3695,6 +3724,166 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "fairbridge-forgets-his-nightly-visits",
+      "story": "company-in-the-wings",
+      "title": "Fairbridge forgets his nightly visits",
+      "sequence": 1,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "simon-lifts-the-passage-coin-from-paper",
+      "story": "company-in-the-wings",
+      "title": "Simon lifts the passage coin from paper",
+      "sequence": 2,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "simons-grin-speaks-on-its-own",
+      "story": "company-in-the-wings",
+      "title": "Simon’s grin speaks on its own",
+      "sequence": 3,
+      "code": "E545.20",
+      "motif": "Part of a ghost speaks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-extra-door-on-oswald-lane",
+      "story": "company-in-the-wings",
+      "title": "The extra door on Oswald Lane",
+      "sequence": 4,
+      "code": "F211.1",
+      "motif": "Entrance to fairyland through a door in a knoll",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "whole-lifetimes-in-one-night",
+      "story": "company-in-the-wings",
+      "title": "Whole lifetimes in one night",
+      "sequence": 5,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-child-who-knows-the-crossing",
+      "story": "company-in-the-wings",
+      "title": "The child who knows the crossing",
+      "sequence": 6,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-unborn-visitor-at-the-trefoil-lectures",
+      "story": "company-in-the-wings",
+      "title": "The unborn visitor at the Trefoil lectures",
+      "sequence": 7,
+      "code": "F103*",
+      "motif": "Inhabitants of the lower world visit people on the surface",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "benny-brings-back-the-tunes",
+      "story": "company-in-the-wings",
+      "title": "Benny brings back the tunes",
+      "sequence": 8,
+      "code": "F262",
+      "motif": "Fairies make music",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rock-head-laughs-before-he-can-speak",
+      "story": "condillacs-statue",
+      "title": "Rock-Head laughs before he can speak",
+      "sequence": 1,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rock-head-houses-a-family-of-wrens",
+      "story": "condillacs-statue",
+      "title": "Rock-Head houses a family of wrens",
+      "sequence": 2,
+      "code": "H793",
+      "motif": "Seven tongues in one head",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-womans-confidence-gets-an-audience",
+      "story": "condillacs-statue",
+      "title": "The woman’s confidence gets an audience",
+      "sequence": 3,
+      "code": "D1612",
+      "motif": "Tell-tale magic objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jouhandeau-makes-revolutionaries-for-rock-head",
+      "story": "condillacs-statue",
+      "title": "Jouhandeau makes revolutionaries for Rock-Head",
+      "sequence": 4,
+      "code": "X599.1*(a)",
+      "motif": "Person lacking brain runs for office",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-wrens-pay-the-shrikes",
+      "story": "condillacs-statue",
+      "title": "The wrens pay the shrikes",
+      "sequence": 5,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ss-and-vw-receive-thoughts-through-the-network",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "vw-recalls-a-first-sight-of-the-ocean",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "J1810",
+      "motif": "Misunderstanding a physical phenomenon",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ss-plans-a-magazine-around-a-pun",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "J2259*(p)",
+      "motif": "A fool acts on a pun",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "vw-classifies-the-prospective-readership",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "miller-walks-the-water",
       "story": "configuration-of-the-north-shore",
       "title": "Miller walks beyond the edge of the world",
@@ -3720,6 +3909,198 @@
       "code": "F0",
       "motif": "Journey to other world",
       "degree": "Broad heading"
+    },
+    {
+      "slug": "miller-fills-the-boat-from-his-fishing-line",
+      "story": "configuration-of-the-north-shore",
+      "title": "Miller fills his boat from a fishing line",
+      "sequence": 4,
+      "code": "X1150.1",
+      "motif": "A tall tale about an extraordinary catch of fish",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-turtle-shares-a-smoke-with-miller",
+      "story": "configuration-of-the-north-shore",
+      "title": "A turtle shares a smoke with Miller",
+      "sequence": 5,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1322.1*",
+          "motif": "A giant turtle",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "a-dead-sailor-answers-rousse",
+      "story": "configuration-of-the-north-shore",
+      "title": "A dead sailor answers Rousse",
+      "sequence": 6,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ginger-speaks-from-beneath-the-water",
+      "story": "configuration-of-the-north-shore",
+      "title": "Ginger speaks from beneath the water",
+      "sequence": 7,
+      "code": "F420.5.2.1.1",
+      "motif": "A water maiden attracts a man and draws him underwater",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "miller-tears-the-map-at-the-worlds-edge",
+      "story": "configuration-of-the-north-shore",
+      "title": "Miller tears the map at the world’s edge",
+      "sequence": 8,
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rousse-reads-the-shore-in-the-dream-sky",
+      "story": "configuration-of-the-north-shore",
+      "title": "Rousse reads the shore in the dream sky",
+      "sequence": 9,
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "miller-reaches-the-analysts-office-in-his-dream",
+      "story": "configuration-of-the-north-shore",
+      "title": "Miller reaches the analyst’s office inside his dream",
+      "sequence": 10,
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-leviathan-accuses-rousse",
+      "story": "configuration-of-the-north-shore",
+      "title": "The leviathan challenges Rousse’s claim to the launch",
+      "sequence": 11,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B61",
+          "motif": "The leviathan, a giant fish",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "magdalen-locates-the-buck",
+      "story": "continued-on-next-rock",
+      "title": "Magdalen locates the hidden buck",
+      "sequence": 1,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1825.2(b)",
+          "motif": "A seer describes a sick animal in a distant stable",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "magdalen-brings-back-the-buck",
+      "story": "continued-on-next-rock",
+      "title": "Magdalen brings back the buck",
+      "sequence": 2,
+      "code": "X942(aa)",
+      "motif": "A strong man carries a cow across his shoulders",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "anteros-eats-the-deer-he-says-he-was",
+      "story": "continued-on-next-rock",
+      "title": "Anteros eats the deer he says he was",
+      "sequence": 3,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "anteros-identifies-the-buried-finds",
+      "story": "continued-on-next-rock",
+      "title": "Anteros identifies the finds before digging",
+      "sequence": 4,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "magdalen-refuses-the-stone-courtship",
+      "story": "continued-on-next-rock",
+      "title": "Magdalen refuses the courtship on the stones",
+      "sequence": 5,
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-bead-spitter-accounts-for-the-beads",
+      "story": "continued-on-next-rock",
+      "title": "The Bead-spitter accounts for the glass beads",
+      "sequence": 6,
+      "code": "D1454",
+      "motif": "Parts of the human body furnish treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "robert-foresees-the-badger",
+      "story": "continued-on-next-rock",
+      "title": "Robert anticipates the badger",
+      "sequence": 7,
+      "code": "D1825.7",
+      "motif": "A person sees an incident before it happens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-kiowa-stone-sets-the-morning",
+      "story": "continued-on-next-rock",
+      "title": "The third inscription names the morning",
+      "sequence": 8,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-fog-erases-the-camps-memories",
+      "story": "continued-on-next-rock",
+      "title": "The fog takes the diggers’ memories",
+      "sequence": 9,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-diggers-uncover-anteros-in-basalt",
+      "story": "continued-on-next-rock",
+      "title": "The diggers uncover Anteros in basalt",
+      "sequence": 10,
+      "code": "D231",
+      "motif": "A person turns to stone",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "steinleser-reads-the-future-rock",
+      "story": "continued-on-next-rock",
+      "title": "Steinleser reads the future rock",
+      "sequence": 11,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Analogue"
     },
     {
       "slug": "allyn-names-ocras",
