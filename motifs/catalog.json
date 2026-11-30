@@ -326,6 +326,41 @@
       "edition": ""
     },
     {
+      "id": "claudius-and-charles",
+      "title": "Claudius and Charles",
+      "commentary": "https://www.arriveateasterwine.com/post/claudius-and-charles-1983",
+      "edition": ""
+    },
+    {
+      "id": "the-cliff-climbers",
+      "title": "The Cliff Climbers",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/the-cliff-climbers-1970",
+      "edition": "First published in Quark/1, edited by Samuel R. Delany and Marilyn Hacker (Paperback Library, November 1970). Reprinted in The Mammoth Book of Extreme Fantasy, edited by Mike Ashley (Running Press, 2008).",
+      "source": "https://archive.org/details/isbn_9780762433834"
+    },
+    {
+      "id": "cliffs-that-laughed",
+      "title": "Cliffs That Laughed",
+      "year": 1969,
+      "commentary": "https://www.arriveateasterwine.com/post/the-cliffs-that-laughed-1966-1968",
+      "edition": "Magazine of Horror 5, no. 2, whole no. 26 (March 1969).",
+      "source": "https://archive.org/details/MagazineOfHorror26V05n02196903"
+    },
+    {
+      "id": "club-mentiros",
+      "title": "Club Mentiros",
+      "year": 2019,
+      "commentary": "https://www.arriveateasterwine.com/post/club-mentiros-1958",
+      "edition": "First published in Russian as Клуб «Ментирос», translated by M. A. Litvinova, in Погребенное в периодике. Из архива писателя (Полдень XXII, June 2019)."
+    },
+    {
+      "id": "communion-of-saints",
+      "title": "Communion of Saints",
+      "commentary": "https://www.arriveateasterwine.com/post/communion-of-saints-1959",
+      "edition": ""
+    },
+    {
       "id": "configuration-of-the-north-shore",
       "title": "Configuration of the North Shore",
       "year": 1969,
@@ -3350,6 +3385,313 @@
       "sequence": 7,
       "code": "K341",
       "motif": "Goods are stolen while the owner’s attention is elsewhere",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "atrox-writes-the-lives-of-people-yet-to-come",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-crystal-insects-fall",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "V236",
+      "motif": "Fallen angels",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-devils-view-through-the-earth",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ptolemy-agrees-to-write-the-almagest",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "darwins-promised-noontime-stars",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "M210",
+      "motif": "Bargain with the devil",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "alexandria-compared-with-hell",
+      "story": "claudius-and-charles",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "X686*",
+      "motif": "Town likened to hell",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-fish-and-a-horse-in-the-same-carving",
+      "story": "the-cliff-climbers",
+      "title": "A fish and a horse in the same carving",
+      "sequence": 1,
+      "code": "H607.2.1(a)",
+      "motif": "A professor and a miller give the same signs different meanings",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-last-stallions-soul-in-the-dirge",
+      "story": "the-cliff-climbers",
+      "title": "The last stallion’s soul in the dirge",
+      "sequence": 2,
+      "code": "E722.1",
+      "motif": "Form of the soul as it leaves the body at death",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "bo-mccoy-climbs-above-the-limit",
+      "story": "the-cliff-climbers",
+      "title": "Bo McCoy climbs above the limit",
+      "sequence": 3,
+      "code": "X968*",
+      "motif": "A remarkable climber",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "galli-teaches-the-narrator-how-to-frame-a-tale",
+      "story": "cliffs-that-laughed",
+      "title": "Galli teaches the narrator how to frame a tale",
+      "sequence": 1,
+      "code": "Z10",
+      "motif": "A formula frames the telling of a tale",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "margaret-throws-three-boarders-overboard",
+      "story": "cliffs-that-laughed",
+      "title": "Margaret throws three boarders overboard",
+      "sequence": 2,
+      "code": "X943(b)",
+      "motif": "A strong person throws another person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "margarets-golem-explains-who-made-him",
+      "story": "cliffs-that-laughed",
+      "title": "The golem explains who made him",
+      "sequence": 3,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "willy-cannot-tell-his-wife-from-his-daughter",
+      "story": "cliffs-that-laughed",
+      "title": "Willy cannot tell his wife from his daughter",
+      "sequence": 4,
+      "code": "T410.1",
+      "motif": "A man learns that the woman he wants to marry is a close relative",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E221",
+          "motif": "A dead spouse returns with hostile intent",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "margarets-dead-daughter-grows-up",
+      "story": "cliffs-that-laughed",
+      "title": "Margaret’s dead daughter grows up",
+      "sequence": 5,
+      "code": "E425.3",
+      "motif": "A revenant appears as a child",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-margarets-take-the-besok-nut",
+      "story": "cliffs-that-laughed",
+      "title": "The Margarets time their doses of the besok nut",
+      "sequence": 6,
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "willy-eats-bark-to-keep-his-anger",
+      "story": "cliffs-that-laughed",
+      "title": "Willy eats bark to keep his anger",
+      "sequence": 7,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-margarets-draw-visitors-to-the-house",
+      "story": "cliffs-that-laughed",
+      "title": "The Margarets draw visitors to the house",
+      "sequence": 8,
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-third-soldier-falls-into-the-middle-land",
+      "story": "cliffs-that-laughed",
+      "title": "The third soldier falls into the middle land",
+      "sequence": 9,
+      "code": "F92",
+      "motif": "A pit or hole gives access to the lower world",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F0",
+          "motif": "Journey to other world",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "a-cat-sized-spider-presides-over-the-club",
+      "story": "club-mentiros",
+      "title": "A cat-sized spider presides over the club",
+      "sequence": 1,
+      "code": "X1293*(a)",
+      "motif": "A giant spider",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "english-shakes-down-his-cell-walls",
+      "story": "club-mentiros",
+      "title": "English shakes down his cell walls",
+      "sequence": 2,
+      "code": "X946",
+      "motif": "A strong man boasts of breaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "english-throws-the-money-and-bottle-a-mile",
+      "story": "club-mentiros",
+      "title": "English throws the money and bottle a mile",
+      "sequence": 3,
+      "code": "X943",
+      "motif": "A tall tale about a remarkable thrower",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "english-weighs-anchor-with-his-hands",
+      "story": "club-mentiros",
+      "title": "English weighs anchor with his hands",
+      "sequence": 4,
+      "code": "X942(bi)",
+      "motif": "A strong man carries a four-ton anchor",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-storytellers-vouch-for-one-another",
+      "story": "club-mentiros",
+      "title": "The storytellers vouch for one another",
+      "sequence": 5,
+      "code": "X907.1",
+      "motif": "A second liar corroborates the first liar’s tale",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sachen-pours-liquor-down-his-baitfish",
+      "story": "club-mentiros",
+      "title": "Sachen pours liquor down his baitfish",
+      "sequence": 6,
+      "code": "X1314*(a)",
+      "motif": "A minnow dosed with liquor catches a great sea bass",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sachens-catch-tows-him-for-months",
+      "story": "club-mentiros",
+      "title": "Sachen’s catch tows him for months",
+      "sequence": 7,
+      "code": "X1303.1",
+      "motif": "A big fish pulls a man or boat",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-bottle-and-money-reach-gudges-windowsill",
+      "story": "club-mentiros",
+      "title": "The bottle and money reach Gudge’s windowsill",
+      "sequence": 8,
+      "code": "N400",
+      "motif": "A lucky accident",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-serpent-on-the-wall-wakes-at-sunrise",
+      "story": "club-mentiros",
+      "title": "The serpent on the wall stirs at sunrise",
+      "sequence": 9,
+      "code": "B91.5",
+      "motif": "Sea serpent",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1396.1",
+          "motif": "A tall tale about a sea serpent",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "felicity-defends-timothy",
+      "story": "communion-of-saints",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "browning-answers-from-beyond-the-grave",
+      "story": "communion-of-saints",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "E557",
+      "motif": "A dead person writes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-barroom-scholars-return-journeys",
+      "story": "communion-of-saints",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "F90",
+      "motif": "Access to the lower world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "timothy-makes-a-case-for-a-drink",
+      "story": "communion-of-saints",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
       "degree": "Close parallel"
     },
     {

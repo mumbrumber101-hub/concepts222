@@ -5553,6 +5553,331 @@
           "reason": "Motif codes considered: K341."
         }
       ]
+    },
+    "claudius-and-charles": {
+      "edition": "",
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1812."
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "reason": "Motif codes considered: V236."
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1825.4."
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "reason": "Motif codes considered: M210."
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "reason": "Motif codes considered: M210."
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X686*."
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "reason": ""
+        }
+      ]
+    },
+    "the-cliff-climbers": {
+      "edition": "First published in Quark/1, edited by Samuel R. Delany and Marilyn Hacker (Paperback Library, November 1970). Reprinted in The Mammoth Book of Extreme Fantasy, edited by Mike Ashley (Running Press, 2008).",
+      "scenes": [
+        {
+          "event": "Chalk marks on the school wall",
+          "decision": "rejected",
+          "reason": "Motif codes considered: X967(d)."
+        },
+        {
+          "event": "Potter reads the first carving",
+          "decision": "accepted",
+          "reason": "Motif codes considered: H607.2.1(a)."
+        },
+        {
+          "event": "Nine horses in the royal keep",
+          "decision": "open",
+          "reason": "Motif codes considered: C920."
+        },
+        {
+          "event": "The last ride and its dirge",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E722.1, H607.2.1(a), W154.27."
+        },
+        {
+          "event": "A river three days away",
+          "decision": "open",
+          "reason": "Motif codes considered: X921(w)."
+        },
+        {
+          "event": "A Spanish date and three seniors",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Bo McCoy’s impossible reach",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X968*."
+        },
+        {
+          "event": "Gad and Aurora prepare the climb",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "A hymn from Aurora’s shoulders",
+          "decision": "open",
+          "reason": ""
+        }
+      ]
+    },
+    "cliffs-that-laughed": {
+      "edition": "Magazine of Horror 5, no. 2, whole no. 26 (March 1969).",
+      "scenes": [
+        {
+          "event": "Three missing soldiers",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Galli’s price for a lesson",
+          "decision": "accepted",
+          "reason": "Motif codes considered: Z10, Z13."
+        },
+        {
+          "event": "The capture of the Dutch ship",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Margaret and the three seamen",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X943(b)."
+        },
+        {
+          "event": "Willy’s three courtship songs",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The return of Willy’s crew",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The patrol at the Big House",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1355."
+        },
+        {
+          "event": "The golem’s account of his body",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F990."
+        },
+        {
+          "event": "Willy at Margaret’s grave",
+          "decision": "accepted",
+          "reason": "Motif codes considered: T410.1, E221."
+        },
+        {
+          "event": "The daughter’s life after death",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E425.3."
+        },
+        {
+          "event": "Two doses of the besok nut",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1030, D1338."
+        },
+        {
+          "event": "The bark and the house of skulls",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1350."
+        },
+        {
+          "event": "The Margarets’ invitation",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1355."
+        },
+        {
+          "event": "A way through the middle land",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F92, F0."
+        },
+        {
+          "event": "The traveler’s return journey",
+          "decision": "accepted",
+          "reason": "Motif codes considered: D1355, Z10."
+        }
+      ]
+    },
+    "club-mentiros": {
+      "edition": "First published in Russian as Клуб «Ментирос», translated by M. A. Litvinova, in Погребенное в периодике. Из архива писателя (Полдень XXII, June 2019).",
+      "scenes": [
+        {
+          "event": "The club president",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1293*(a)."
+        },
+        {
+          "event": "The evening gathering",
+          "decision": "rejected",
+          "reason": "Motif codes considered: X905."
+        },
+        {
+          "event": "A visit to the mainland",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The substitute drummer",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "The stone cell",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X946."
+        },
+        {
+          "event": "Two throws from the beach",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X943."
+        },
+        {
+          "event": "A ship without its crew",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X942(bi)."
+        },
+        {
+          "event": "The serpent at the first tale",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Sachen supplies a witness",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X907.1."
+        },
+        {
+          "event": "Liquor for the baitfish",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1314*(a)."
+        },
+        {
+          "event": "The long tow",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X1303.1, X1154.1.1."
+        },
+        {
+          "event": "Gudge at the window",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Two catches and a new fortune",
+          "decision": "accepted",
+          "reason": "Motif codes considered: N400, N0."
+        },
+        {
+          "event": "Gudge buys the distillery",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "The serpent at sunrise",
+          "decision": "accepted",
+          "reason": "Motif codes considered: B91.5, X1396.1."
+        }
+      ]
+    },
+    "communion-of-saints": {
+      "edition": "",
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "reason": "Motif codes considered: X800."
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "reason": "Motif codes considered: E322.6."
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "reason": "Motif codes considered: E780."
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "reason": "Motif codes considered: E557."
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "reason": "Motif codes considered: F90."
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "reason": "Motif codes considered: D1273.1.6."
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "reason": ""
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "reason": "Motif codes considered: J1262."
+        },
+        {
+          "event": "Scene 10",
+          "decision": "rejected",
+          "reason": ""
+        },
+        {
+          "event": "Scene 11",
+          "decision": "open",
+          "reason": ""
+        }
+      ]
     }
   }
 }
