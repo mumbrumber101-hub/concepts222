@@ -544,6 +544,45 @@
       "edition": ""
     },
     {
+      "id": "flaming-arrow",
+      "title": "Flaming Arrow",
+      "year": 1985,
+      "commentary": "https://www.arriveateasterwine.com/post/flaming-arrow-1982-1985",
+      "edition": "First published as “Flaming-Arrow” in Magic in Ithkar 2, edited by Andre Norton and Robert Adams (Tor Books, December 1985). The linked edition is the 1988 reprint.",
+      "source": "https://archive.org/details/magicinithkar20000unse"
+    },
+    {
+      "id": "flaming-ducks-and-giant-bread",
+      "title": "Flaming Ducks and Giant Bread",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/flaming-ducks-and-giant-bread-1973-1974",
+      "edition": "First published in Orbit 15, edited by Damon Knight (Harper & Row, 1974).",
+      "source": "https://archive.org/details/orbit1500knig"
+    },
+    {
+      "id": "fog-in-my-throat",
+      "title": "Fog in My Throat",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/fog-in-my-throat-1974-1976",
+      "edition": "First published in Superhorror, edited by Ramsey Campbell (W. H. Allen, 1976)."
+    },
+    {
+      "id": "for-all-poor-folks-at-picketwire",
+      "title": "For All Poor Folks at Picketwire",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/for-all-the-poor-folks-at-picketwire-1975",
+      "edition": "First published in Epoch, edited by Roger Elwood and Robert Silverberg (Berkley Publishing Corporation, distributed by G. P. Putnam’s Sons, 1975).",
+      "source": "https://archive.org/details/epochsilv00silv"
+    },
+    {
+      "id": "the-forty-seventh-island",
+      "title": "The Forty-Seventh Island",
+      "year": 1980,
+      "commentary": "https://www.arriveateasterwine.com/post/forty-seventh-island-1977-1980",
+      "edition": "First published in Basilisk, edited by Ellen Kushner (Ace Books, 1980).",
+      "source": "https://archive.org/details/basilisk0000unse"
+    },
+    {
       "id": "frog-on-the-mountain",
       "title": "Frog on the Mountain",
       "year": 1970,
@@ -5815,6 +5854,581 @@
       "code": "F440",
       "motif": "Vegetation spirits",
       "degree": "Broad heading"
+    },
+    {
+      "slug": "peters-noose-shaped-birthmark",
+      "story": "flaming-arrow",
+      "title": "The mark around Peter’s neck",
+      "sequence": 1,
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "draois-crow-takes-his-place",
+      "story": "flaming-arrow",
+      "title": "Draoi’s crow takes his place",
+      "sequence": 2,
+      "code": "G225.7(d)",
+      "motif": "A bird serves as a witch’s familiar",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "asarlai-cannot-spend-his-gold",
+      "story": "flaming-arrow",
+      "title": "Asarlaí offers a coin in payment",
+      "sequence": 3,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "asarlai-sends-the-kite",
+      "story": "flaming-arrow",
+      "title": "Asarlaí sends his kite to the island",
+      "sequence": 4,
+      "code": "G225.7(d)",
+      "motif": "A bird serves as a witch’s familiar",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "peter-and-the-mouse-make-their-covenant",
+      "story": "flaming-arrow",
+      "title": "The mouse assents to the covenant",
+      "sequence": 5,
+      "code": "G225.7",
+      "motif": "Other animals as a witch’s familiar",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-skull-from-the-future-names-the-glider",
+      "story": "flaming-arrow",
+      "title": "The skull from the future names the glider",
+      "sequence": 6,
+      "code": "E545.20",
+      "motif": "Part of a ghost speaks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jasher-foretells-the-mouses-thunder",
+      "story": "flaming-arrow",
+      "title": "Jasher foretells the mouse’s thunder",
+      "sequence": 7,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "peter-reads-the-coppertone-eagle",
+      "story": "flaming-arrow",
+      "title": "Peter reads the eagle’s entrails",
+      "sequence": 8,
+      "code": "D1812.5",
+      "motif": "The future is learned through omens",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M341.1",
+          "motif": "Prophecy: death at certain time",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-dead-eagle-encourages-peter",
+      "story": "flaming-arrow",
+      "title": "The dead eagle encourages Peter",
+      "sequence": 9,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "peter-lands-on-the-floating-island",
+      "story": "flaming-arrow",
+      "title": "Peter lands on the Floating Island",
+      "sequence": 10,
+      "code": "F50",
+      "motif": "Access to the upper world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-islands-bronze-thunder",
+      "story": "flaming-arrow",
+      "title": "The island’s bronze thunder",
+      "sequence": 11,
+      "code": "K1970",
+      "motif": "Sham miracles",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "peter-sees-with-his-death-eyes",
+      "story": "flaming-arrow",
+      "title": "Peter recognizes his own death",
+      "sequence": 12,
+      "code": "E545.3",
+      "motif": "The dead announce their own death",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "peters-wound-reaches-the-mouse",
+      "story": "flaming-arrow",
+      "title": "Peter’s wound reaches the mouse",
+      "sequence": 13,
+      "code": "E760",
+      "motif": "Corresponding changes in a person and a linked animal or object",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "shortlegss-rifle-hits-the-glider",
+      "story": "flaming-arrow",
+      "title": "Shortlegs’s rifle hits the glider",
+      "sequence": 14,
+      "code": "X1121",
+      "motif": "Tall tale of a marksman’s remarkable gun",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-islands-voice-condemns-peter",
+      "story": "flaming-arrow",
+      "title": "A voice condemns Peter from the island",
+      "sequence": 15,
+      "code": "K1971",
+      "motif": "Man behind statue (tree) speaks and pretends to be God (spirit)",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K2150",
+          "motif": "An innocent person is made to appear guilty",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "valery-and-the-falling-flesh",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "Flesh falls at Valery’s feet",
+      "sequence": 1,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-april-newborns",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The April newborns",
+      "sequence": 2,
+      "code": "X912(i)",
+      "motif": "Extraordinary deeds of a precocious child",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "T550.2",
+          "motif": "A child born in unusual circumstances has extraordinary powers",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "cogsworth-directs-the-cow",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "Cogsworth directs the cow",
+      "sequence": 3,
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-riverboat-on-fourteenth-street",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The riverboat on Fourteenth Street",
+      "sequence": 4,
+      "code": "X1781(a)",
+      "motif": "A ship sails on dew",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-ducks-on-the-institute-roof",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The ducks on the Institute roof",
+      "sequence": 5,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-moving-pape-jaune-cards",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "Valery’s moving cards",
+      "sequence": 6,
+      "code": "X1788.3*",
+      "motif": "A painting behaves like the thing it depicts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-devil-in-motley",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The Devil in motley",
+      "sequence": 7,
+      "code": "G303.5",
+      "motif": "How the devil is dressed",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-many-years-inside-one",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The many years inside one",
+      "sequence": 8,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "joan-leaves-home",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "Joan leaves home",
+      "sequence": 9,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-meals-at-joans-court",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The meals at Joan’s court",
+      "sequence": 10,
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "sparky-brings-the-lightning",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "Sparky brings the lightning",
+      "sequence": 11,
+      "code": "X1617*",
+      "motif": "Remarkable lightning",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-instruments-play-on",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The instruments play on",
+      "sequence": 12,
+      "code": "D1601.18",
+      "motif": "Self-playing musical instruments",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-pipers-son-at-the-reservoir",
+      "story": "flaming-ducks-and-giant-bread",
+      "title": "The piper’s son at the reservoir",
+      "sequence": 13,
+      "code": "D1427.1",
+      "motif": "A magic pipe compels someone to follow",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "job-at-the-glass-harp",
+      "story": "fog-in-my-throat",
+      "title": "Job at the glass harp",
+      "sequence": 1,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "flammus-foresees-two-deaths",
+      "story": "fog-in-my-throat",
+      "title": "Flammus foresees two deaths",
+      "sequence": 2,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-animals-bring-bright-objects",
+      "story": "fog-in-my-throat",
+      "title": "The animals bring bright objects",
+      "sequence": 3,
+      "code": "B251",
+      "motif": "Animals praise or worship",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rudisijl-explains-the-animals-music",
+      "story": "fog-in-my-throat",
+      "title": "Rudisijl explains the animals’ music",
+      "sequence": 4,
+      "code": "J1818",
+      "motif": "A person misunderstands an animal’s action",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "gretchen-finds-the-hamster",
+      "story": "fog-in-my-throat",
+      "title": "Gretchen finds the hamster",
+      "sequence": 5,
+      "code": "N384",
+      "motif": "Death from fright",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rudisijl-asks-for-the-specific",
+      "story": "fog-in-my-throat",
+      "title": "Rudisijl asks for the specific",
+      "sequence": 6,
+      "code": "W137",
+      "motif": "Curiosity",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "rudisijls-last-minutes",
+      "story": "fog-in-my-throat",
+      "title": "Rudisijl’s last minutes",
+      "sequence": 7,
+      "code": "N384.0.1",
+      "motif": "Madness from fright",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jasher-offers-lemuel-a-workshop",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Jasher offers Lemuel a workshop",
+      "sequence": 1,
+      "code": "E363",
+      "motif": "A ghost returns to help the living",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-sibyl-consults-her-python",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "The sibyl consults her python",
+      "sequence": 2,
+      "code": "D1712",
+      "motif": "A soothsayer or oracle",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-three-animals-at-picketwire",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Three animals speak at Picketwire",
+      "sequence": 3,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "griselda-enters-the-workshop-country",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Griselda enters the workshop country",
+      "sequence": 4,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "bright-eyes-explains-his-bent-back",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Bright-eyes explains his bent back",
+      "sequence": 5,
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F251.2",
+          "motif": "Fairies are souls of the departed",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-workers-at-the-orichalcum-deposits",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "The workers making orichalcum",
+      "sequence": 6,
+      "code": "F456",
+      "motif": "Mine spirits",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F456.4.1",
+          "motif": "Fairies operate a coal mine",
+          "degree": "Analogue"
+        },
+        {
+          "code": "E547",
+          "motif": "The dead wail",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "lemuel-asks-for-his-red-sweater",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Lemuel asks for his red sweater",
+      "sequence": 7,
+      "code": "E419.10",
+      "motif": "A ghost takes an interest in possessions from its lifetime",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "griselda-chooses-the-paris-exit",
+      "story": "for-all-poor-folks-at-picketwire",
+      "title": "Griselda chooses the Paris exit",
+      "sequence": 8,
+      "code": "D2122.3",
+      "motif": "A magic journey as swift as thought",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-phelan-snakes-play-the-pipes",
+      "story": "the-forty-seventh-island",
+      "title": "The Phelan snakes play the pipes",
+      "sequence": 1,
+      "code": "X1321",
+      "motif": "Extraordinary snakes",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "hugo-tells-of-the-first-serpent",
+      "story": "the-forty-seventh-island",
+      "title": "Hugo tells of the first serpent",
+      "sequence": 2,
+      "code": "G303.3.3.6.1",
+      "motif": "The devil appears in the form of a snake",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-snake-seizes-hugos-hand",
+      "story": "the-forty-seventh-island",
+      "title": "A snake seizes Hugo’s hand",
+      "sequence": 3,
+      "code": "X1321.4.1*",
+      "motif": "A ferocious snake",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "faces-in-the-earth-night-cloud",
+      "story": "the-forty-seventh-island",
+      "title": "Faces in the Earth Night cloud",
+      "sequence": 4,
+      "code": "D1825.1.2",
+      "motif": "A person sees a future lover",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1825.1.2(h)",
+          "motif": "A girl sees her future husband and his house in a crystal",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-medlars-in-the-mirage",
+      "story": "the-forty-seventh-island",
+      "title": "The medlars in the mirage",
+      "sequence": 5,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "shadow-moses-speaks-first",
+      "story": "the-forty-seventh-island",
+      "title": "Shadow-Moses speaks first",
+      "sequence": 6,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "frederik-names-the-hidden-planets",
+      "story": "the-forty-seventh-island",
+      "title": "Frederik names the hidden planets",
+      "sequence": 7,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-mother-ship-below-the-horizon",
+      "story": "the-forty-seventh-island",
+      "title": "The Mother Ship below the horizon",
+      "sequence": 8,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-shadow-man-returns-to-the-wall",
+      "story": "the-forty-seventh-island",
+      "title": "The Shadow-Man returns to the wall",
+      "sequence": 9,
+      "code": "E422.1.10.1",
+      "motif": "A dismembered corpse reassembles",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "antoinette-dresses-frederiks-wounds",
+      "story": "the-forty-seventh-island",
+      "title": "Antoinette dresses Frederik’s wounds",
+      "sequence": 10,
+      "code": "B784.1.3",
+      "motif": "A person swallows a snake egg or semen with watercress",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "frederiks-farewell-promise",
+      "story": "the-forty-seventh-island",
+      "title": "Frederik’s farewell promise",
+      "sequence": 11,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Analogue"
     },
     {
       "slug": "allyn-names-ocras",

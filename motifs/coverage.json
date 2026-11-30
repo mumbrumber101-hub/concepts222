@@ -9841,6 +9841,768 @@
           ]
         }
       ]
+    },
+    "flaming-arrow": {
+      "scenes": [
+        {
+          "event": "The fletcher and the guilds",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The mark and the red mask",
+          "decision": "accepted",
+          "codes": [
+            "M341"
+          ]
+        },
+        {
+          "event": "The journey up the Ith",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Talk under the open sky",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Draoi and the crow",
+          "decision": "accepted",
+          "codes": [
+            "G225.7(d)",
+            "B211"
+          ]
+        },
+        {
+          "event": "The year of the Golden Plover",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The two skies",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A visitor to Peter’s pocket",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The coins that refuse payment",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The kite returns from spying",
+          "decision": "accepted",
+          "codes": [
+            "G225.7(d)",
+            "B211"
+          ]
+        },
+        {
+          "event": "Three magicians confirm a pact",
+          "decision": "accepted",
+          "codes": [
+            "G225.7"
+          ]
+        },
+        {
+          "event": "The rulers consult a future skull",
+          "decision": "accepted",
+          "codes": [
+            "E545.20"
+          ]
+        },
+        {
+          "event": "A legend ordered in advance",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Jasher and the waiting mouse",
+          "decision": "accepted",
+          "codes": [
+            "M300",
+            "G225.7"
+          ]
+        },
+        {
+          "event": "The fletcher reads his fortune",
+          "decision": "accepted",
+          "codes": [
+            "D1812.5",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The dead bird’s advice",
+          "decision": "accepted",
+          "codes": [
+            "E545",
+            "B211"
+          ]
+        },
+        {
+          "event": "Flight to the lower sky",
+          "decision": "accepted",
+          "codes": [
+            "F50"
+          ]
+        },
+        {
+          "event": "What makes the thunder",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "Six skeletons behind the gallows",
+          "decision": "accepted",
+          "codes": [
+            "M341",
+            "E545.3"
+          ]
+        },
+        {
+          "event": "The mouse below the gallows",
+          "decision": "accepted",
+          "codes": [
+            "E760",
+            "D1812.5"
+          ]
+        },
+        {
+          "event": "The shot at the glider",
+          "decision": "accepted",
+          "codes": [
+            "X1121"
+          ]
+        },
+        {
+          "event": "The voice above the fair",
+          "decision": "accepted",
+          "codes": [
+            "K1971",
+            "K2150"
+          ]
+        },
+        {
+          "event": "The ashes and the second eagle",
+          "decision": "accepted",
+          "codes": [
+            "E760",
+            "D1812.5"
+          ]
+        },
+        {
+          "event": "The mouse practices thunder",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        }
+      ]
+    },
+    "flaming-ducks-and-giant-bread": {
+      "scenes": [
+        {
+          "event": "The fall on the first of April",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "News from the lying-in shop",
+          "decision": "accepted",
+          "codes": [
+            "X912(i)",
+            "T550.2"
+          ]
+        },
+        {
+          "event": "The cow behind Charles",
+          "decision": "accepted",
+          "codes": [
+            "B210",
+            "B211"
+          ]
+        },
+        {
+          "event": "A ship in Glasser’s way",
+          "decision": "accepted",
+          "codes": [
+            "X1781(a)"
+          ]
+        },
+        {
+          "event": "The duck at Shiplap’s feet",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "A missing year and a missing floor",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Queen of Wands",
+          "decision": "accepted",
+          "codes": [
+            "X1788.3*"
+          ]
+        },
+        {
+          "event": "Polydore’s letter and the Tom Fool",
+          "decision": "accepted",
+          "codes": [
+            "G303.5"
+          ]
+        },
+        {
+          "event": "The numbered children",
+          "decision": "accepted",
+          "codes": [
+            "T550.2",
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "Repsky’s contrary images",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ducks on the roof and a letter about Amor",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "A warning and a turn of the wheel",
+          "decision": "accepted",
+          "codes": [
+            "X1788.3*"
+          ]
+        },
+        {
+          "event": "The researchers go outdoors",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "Epikt projects Amor",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "The attempted baptism",
+          "decision": "accepted",
+          "codes": [
+            "X912(i)",
+            "T550.2"
+          ]
+        },
+        {
+          "event": "The afternoon journey",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "The court’s provisions",
+          "decision": "accepted",
+          "codes": [
+            "G10",
+            "F960"
+          ]
+        },
+        {
+          "event": "The imitation city",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The bells in the groves",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The ears and the broadcasts",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Outlets fed by lightning",
+          "decision": "accepted",
+          "codes": [
+            "X1617*"
+          ]
+        },
+        {
+          "event": "The sound that outlasts the players",
+          "decision": "accepted",
+          "codes": [
+            "D1601.18"
+          ]
+        },
+        {
+          "event": "Steamboats and clown cars",
+          "decision": "accepted",
+          "codes": [
+            "X1781(a)"
+          ]
+        },
+        {
+          "event": "Joan’s court of love",
+          "decision": "accepted",
+          "codes": [
+            "G303.5"
+          ]
+        },
+        {
+          "event": "People climb the walls",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "Lunch at the Institute",
+          "decision": "accepted",
+          "codes": [
+            "G10",
+            "F960"
+          ]
+        },
+        {
+          "event": "The boat, the cows and the piper",
+          "decision": "accepted",
+          "codes": [
+            "X1781(a)",
+            "B210",
+            "B211",
+            "D1427.1"
+          ]
+        },
+        {
+          "event": "The new officials and the stranger",
+          "decision": "accepted",
+          "codes": [
+            "G303.5",
+            "X912(i)",
+            "T550.2",
+            "F960"
+          ]
+        }
+      ]
+    },
+    "fog-in-my-throat": {
+      "scenes": [
+        {
+          "event": "Two epigraphs and a disagreement",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Music from the clinic",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Flammus prepares for the day",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Rudisijl’s medical cases",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The photograph from the ledge",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The clinic’s claim for the specific",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The first dead rat",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A disagreement about clarity",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gretchen’s letter home",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Gretchen’s ordinary pleasures",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rita describes the animals’ work",
+          "decision": "accepted",
+          "codes": [
+            "B200",
+            "B251"
+          ]
+        },
+        {
+          "event": "Two readings of the music",
+          "decision": "accepted",
+          "codes": [
+            "J1818"
+          ]
+        },
+        {
+          "event": "Gretchen finds another animal",
+          "decision": "accepted",
+          "codes": [
+            "N384"
+          ]
+        },
+        {
+          "event": "A visitor at noon",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Gretchen loses her fear",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Flammus faces his own death",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first human trial",
+          "decision": "accepted",
+          "codes": [
+            "W137"
+          ]
+        },
+        {
+          "event": "The doctors as gods",
+          "decision": "accepted",
+          "codes": [
+            "B251",
+            "J1818"
+          ]
+        },
+        {
+          "event": "The last minutes of Rudisijl",
+          "decision": "accepted",
+          "codes": [
+            "N384.0.1",
+            "M341.1"
+          ]
+        }
+      ]
+    },
+    "for-all-poor-folks-at-picketwire": {
+      "scenes": [
+        {
+          "event": "The inventor’s foresight",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Griselda sets a half-hour deadline",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The conditions for a workshop",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The deed to a Colorado creek",
+          "decision": "accepted",
+          "codes": [
+            "E363"
+          ]
+        },
+        {
+          "event": "The children grow up",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jasher explains his commission",
+          "decision": "accepted",
+          "codes": [
+            "E363"
+          ]
+        },
+        {
+          "event": "Lemuel qualifies for the workshop",
+          "decision": "accepted",
+          "codes": [
+            "E363"
+          ]
+        },
+        {
+          "event": "Arutinov revises the history of mineral deposits",
+          "decision": "accepted",
+          "codes": [
+            "F456"
+          ]
+        },
+        {
+          "event": "The companies discover edible clay",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The temptation Griselda imagines",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The python reads the address",
+          "decision": "accepted",
+          "codes": [
+            "D1712",
+            "B211"
+          ]
+        },
+        {
+          "event": "The warnings at the creek",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Dinner with Bright-eyes",
+          "decision": "accepted",
+          "codes": [
+            "F0"
+          ]
+        },
+        {
+          "event": "The two vertebrae",
+          "decision": "accepted",
+          "codes": [
+            "D447",
+            "F251.2"
+          ]
+        },
+        {
+          "event": "The work behind the groaning",
+          "decision": "accepted",
+          "codes": [
+            "F456",
+            "F456.4.1",
+            "E547"
+          ]
+        },
+        {
+          "event": "Griselda recognizes Lemuel",
+          "decision": "accepted",
+          "codes": [
+            "F251.2",
+            "E363"
+          ]
+        },
+        {
+          "event": "The red sweater",
+          "decision": "accepted",
+          "codes": [
+            "E419.10"
+          ]
+        },
+        {
+          "event": "The Rue de Purgatoire",
+          "decision": "accepted",
+          "codes": [
+            "D2122.3"
+          ]
+        }
+      ]
+    },
+    "the-forty-seventh-island": {
+      "scenes": [
+        {
+          "event": "The snakes in the girls’ room",
+          "decision": "accepted",
+          "codes": [
+            "X1321",
+            "B200"
+          ]
+        },
+        {
+          "event": "The commander’s quarantine",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first serpent on Earth",
+          "decision": "accepted",
+          "codes": [
+            "G303.3.3.6.1"
+          ]
+        },
+        {
+          "event": "Hugo’s injured hand",
+          "decision": "accepted",
+          "codes": [
+            "X1321.4.1*"
+          ]
+        },
+        {
+          "event": "The four families and their stores",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Who runs Robinsonnade",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Earth Night and its calendar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The clear clouds",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Faces in the clear cloud",
+          "decision": "accepted",
+          "codes": [
+            "D1825.1.2",
+            "D1825.1.2(h)"
+          ]
+        },
+        {
+          "event": "Prospects for strangers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Places that come and go",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "Three sightings",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The shows at the White Rock",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Hugo breaks the showman",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.10.1"
+          ]
+        },
+        {
+          "event": "The stomp dances",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Frederik’s instruction",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Naming the planets",
+          "decision": "accepted",
+          "codes": [
+            "D1825.2"
+          ]
+        },
+        {
+          "event": "A home for the couple",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Arrival below the horizon",
+          "decision": "accepted",
+          "codes": [
+            "D1825.2"
+          ]
+        },
+        {
+          "event": "Two rival shows",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.10.1"
+          ]
+        },
+        {
+          "event": "The list of twelve",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The farewell dressing",
+          "decision": "accepted",
+          "codes": [
+            "B784.1.3"
+          ]
+        },
+        {
+          "event": "The promise and the last comedy",
+          "decision": "accepted",
+          "codes": [
+            "K2310",
+            "E422.1.10.1"
+          ]
+        }
+      ]
     }
   }
 }
