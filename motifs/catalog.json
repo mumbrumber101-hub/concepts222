@@ -881,6 +881,44 @@
       "source": "https://archive.org/details/tomorrowsalterna00elwo"
     },
     {
+      "id": "in-the-garden",
+      "title": "In the Garden",
+      "year": 1961,
+      "commentary": "https://www.arriveateasterwine.com/post/in-the-garden-1961",
+      "edition": "First published in Worlds of If Science Fiction, vol. 11, no. 1 (March 1961).",
+      "source": "https://archive.org/details/1961-03_IF"
+    },
+    {
+      "id": "in-the-turpentine-trees",
+      "title": "In the Turpentine Trees",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/kabbala-and-in-the-turpentine-trees-1982-1983",
+      "edition": "First published in Four Stories, Drumm Booklet no. 7 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "incased-in-ancient-rind",
+      "title": "Incased in Ancient Rind",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/encased-in-ancient-rind-1971",
+      "edition": "First published in Quark/3, edited by Samuel R. Delany and Marilyn Hacker (Paperback Library, 1971), and reviewed at the time as “Encased in Ancient Rind.”",
+      "source": "https://archive.org/details/quark30000samu"
+    },
+    {
+      "id": "interurban-queen",
+      "title": "Interurban Queen",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/interurban-queen-1968-1970-and-assault-on-fat-mountain-1973-1976",
+      "edition": "First published in Orbit 8, edited by Damon Knight (G. P. Putnam’s Sons, 1970)."
+    },
+    {
+      "id": "inventions-bright-and-new",
+      "title": "Inventions Bright and New",
+      "year": 1986,
+      "commentary": "https://www.arriveateasterwine.com/post/inventions-bright-and-new-1986",
+      "edition": "First published in Isaac Asimov’s Science Fiction Magazine, vol. 10, no. 5 (May 1986).",
+      "source": "https://archive.org/details/Asimovs_v10n05_1986-05"
+    },
+    {
       "id": "land-of-the-great-horses",
       "title": "Land of the Great Horses",
       "year": 1967,
@@ -10862,6 +10900,570 @@
       "code": "D231",
       "motif": "A person turns to stone",
       "degree": "Analogue"
+    },
+    {
+      "slug": "eppel-answers-its-inventor",
+      "story": "in-the-garden",
+      "title": "Eppel answers its inventor",
+      "sequence": 1,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "landing-in-the-garden",
+      "story": "in-the-garden",
+      "title": "Landing in the garden",
+      "sequence": 2,
+      "code": "F111",
+      "motif": "Journey to an earthly paradise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ha-adamah-names-the-visitors",
+      "story": "in-the-garden",
+      "title": "Ha-Adamah names the visitors",
+      "sequence": 3,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-pomegranate-in-the-garden",
+      "story": "in-the-garden",
+      "title": "The pomegranate tree",
+      "sequence": 4,
+      "code": "C200",
+      "motif": "A prohibition against eating",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-game-ha-adamah-refuses",
+      "story": "in-the-garden",
+      "title": "The game Ha-Adamah refuses",
+      "sequence": 5,
+      "code": "K1950",
+      "motif": "Sham prowess",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-serpent-in-the-great-cave",
+      "story": "in-the-garden",
+      "title": "The serpent in the great cave",
+      "sequence": 6,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skeptics-of-eden-acres",
+      "story": "in-the-garden",
+      "title": "The skeptics of Eden Acres",
+      "sequence": 7,
+      "code": "J2300",
+      "motif": "Gullible fools",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-stripped-ships-in-the-cave",
+      "story": "in-the-garden",
+      "title": "The stripped ships in the cave",
+      "sequence": 8,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K300",
+          "motif": "Thefts and cheats",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "bowser-and-the-lamb",
+      "story": "in-the-garden",
+      "title": "Bowser and the lamb",
+      "sequence": 9,
+      "code": "K1870",
+      "motif": "Illusions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-shining-paint",
+      "story": "in-the-garden",
+      "title": "The shining paint",
+      "sequence": 10,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "father-briton-advises-an-escort",
+      "story": "in-the-garden",
+      "title": "Father Briton advises an escort",
+      "sequence": 11,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J50",
+          "motif": "Knowledge acquired from observation",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "in-the-turpentine-trees-01",
+      "story": "in-the-turpentine-trees",
+      "title": "The lunar tram lines",
+      "sequence": 1,
+      "code": "X1815",
+      "motif": "Tall tales about remarkable railroads",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "in-the-turpentine-trees-02",
+      "story": "in-the-turpentine-trees",
+      "title": "The wives answer for themselves",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-03",
+      "story": "in-the-turpentine-trees",
+      "title": "Cinderella and the closing doors",
+      "sequence": 3,
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-04",
+      "story": "in-the-turpentine-trees",
+      "title": "The unscheduled destination",
+      "sequence": 4,
+      "code": "E535.4",
+      "motif": "A phantom railway train",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-05",
+      "story": "in-the-turpentine-trees",
+      "title": "Pandora and the missing button",
+      "sequence": 5,
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-06",
+      "story": "in-the-turpentine-trees",
+      "title": "The cost of the book",
+      "sequence": 6,
+      "code": "J163",
+      "motif": "Wisdom purchased",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-07",
+      "story": "in-the-turpentine-trees",
+      "title": "Shamus reads the Ladino book",
+      "sequence": 7,
+      "code": "D1300",
+      "motif": "A magic object gives extraordinary wisdom",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M341",
+          "motif": "Death prophesied",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "in-the-turpentine-trees-08",
+      "story": "in-the-turpentine-trees",
+      "title": "The two figures in the penthouse",
+      "sequence": 8,
+      "code": "E599.3",
+      "motif": "A ghost watches its own corpse",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E722",
+          "motif": "The soul leaves the body at death",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "in-the-turpentine-trees-09",
+      "story": "in-the-turpentine-trees",
+      "title": "The revenues from the right of way",
+      "sequence": 9,
+      "code": "E419.10",
+      "motif": "A ghost takes an interest in possessions from its lifetime",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-10",
+      "story": "in-the-turpentine-trees",
+      "title": "Pandora knows his question",
+      "sequence": 10,
+      "code": "D1810",
+      "motif": "Magic knowledge",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "in-the-turpentine-trees-11",
+      "story": "in-the-turpentine-trees",
+      "title": "The device Shamus could never build",
+      "sequence": 11,
+      "code": "H1020",
+      "motif": "Tasks contrary to the laws of nature",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-12",
+      "story": "in-the-turpentine-trees",
+      "title": "The divided journey",
+      "sequence": 12,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "in-the-turpentine-trees-13",
+      "story": "in-the-turpentine-trees",
+      "title": "Five seconds of reentrant time",
+      "sequence": 13,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "incased-in-ancient-rind-01",
+      "story": "incased-in-ancient-rind",
+      "title": "Two meanings of a dying man",
+      "sequence": 1,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "incased-in-ancient-rind-02",
+      "story": "incased-in-ancient-rind",
+      "title": "Harry’s brow and swollen hands",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "incased-in-ancient-rind-03",
+      "story": "incased-in-ancient-rind",
+      "title": "A Wednesday a century away",
+      "sequence": 3,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "incased-in-ancient-rind-04",
+      "story": "incased-in-ancient-rind",
+      "title": "A world that has lost its wind and colors",
+      "sequence": 4,
+      "code": "F708",
+      "motif": "Countries with a conspicuous lack",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "incased-in-ancient-rind-05",
+      "story": "incased-in-ancient-rind",
+      "title": "Turtles with centuries left to grow",
+      "sequence": 5,
+      "code": "X1322.1*",
+      "motif": "A giant turtle",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "incased-in-ancient-rind-06",
+      "story": "incased-in-ancient-rind",
+      "title": "Sally comes of age at a hundred and seventeen",
+      "sequence": 6,
+      "code": "F560",
+      "motif": "Unusual manner of life",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "incased-in-ancient-rind-07",
+      "story": "incased-in-ancient-rind",
+      "title": "An ocean almost walkable on fish",
+      "sequence": 7,
+      "code": "X1317.1*",
+      "motif": "Fish are so thick that people cross the stream on their backs",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "incased-in-ancient-rind-08",
+      "story": "incased-in-ancient-rind",
+      "title": "The colors an aviator can still see",
+      "sequence": 8,
+      "code": "A660",
+      "motif": "Nature of the upper world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "incased-in-ancient-rind-09",
+      "story": "incased-in-ancient-rind",
+      "title": "The horse that resembles a vanished beast",
+      "sequence": 9,
+      "code": "X1241.1",
+      "motif": "The great horse",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "incased-in-ancient-rind-10",
+      "story": "incased-in-ancient-rind",
+      "title": "The lizard that looks like a brontosaurus",
+      "sequence": 10,
+      "code": "B875",
+      "motif": "Giant reptiles",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "incased-in-ancient-rind-11",
+      "story": "incased-in-ancient-rind",
+      "title": "A law against remembering the clear sky aloud",
+      "sequence": 11,
+      "code": "C490",
+      "motif": "Other prohibitions on speaking",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "incased-in-ancient-rind-12",
+      "story": "incased-in-ancient-rind",
+      "title": "Two fliers get past twenty guards",
+      "sequence": 12,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "incased-in-ancient-rind-13",
+      "story": "incased-in-ancient-rind",
+      "title": "Charles’s tears barely move",
+      "sequence": 13,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "three-men-recommend-the-interurban",
+      "story": "interurban-queen",
+      "title": "Three men recommend the interurban",
+      "sequence": 1,
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "bigheart-on-horseback",
+      "story": "interurban-queen",
+      "title": "Bigheart on horseback",
+      "sequence": 2,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "bighearts-forecast-for-the-motorcar",
+      "story": "interurban-queen",
+      "title": "Bigheart’s forecast for the motorcar",
+      "sequence": 3,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "angela-counts-herself-among-the-results",
+      "story": "interurban-queen",
+      "title": "Angela counts herself among the results",
+      "sequence": 4,
+      "code": "N100",
+      "motif": "The nature of luck and fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-conductor-stops-the-interurban",
+      "story": "interurban-queen",
+      "title": "The conductor stops the interurban",
+      "sequence": 5,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "angela-asks-for-a-trial",
+      "story": "interurban-queen",
+      "title": "Angela asks for a trial",
+      "sequence": 6,
+      "code": "Q210",
+      "motif": "Crimes are punished",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mad-man-gudge-goes-over-the-wall",
+      "story": "interurban-queen",
+      "title": "Mad Man Gudge goes over the wall",
+      "sequence": 7,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-robbery-of-the-cheesemakers",
+      "story": "interurban-queen",
+      "title": "The robbery of the cheesemakers",
+      "sequence": 8,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-drivers-last-curse",
+      "story": "interurban-queen",
+      "title": "The driver’s last curse",
+      "sequence": 9,
+      "code": "M411.3",
+      "motif": "A dying man’s curse",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-driver-and-his-wreck",
+      "story": "interurban-queen",
+      "title": "The driver and his wreck",
+      "sequence": 10,
+      "code": "Q582",
+      "motif": "A fitting death as punishment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "charles-revalues-his-loss",
+      "story": "interurban-queen",
+      "title": "Charles revalues his loss",
+      "sequence": 11,
+      "code": "J215",
+      "motif": "A present evil is preferred to a change for the worse",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "inventions-bright-and-new-01",
+      "story": "inventions-bright-and-new",
+      "title": "Mary dispels the extra eyes",
+      "sequence": 1,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "inventions-bright-and-new-02",
+      "story": "inventions-bright-and-new",
+      "title": "The passenger who preferred two eyes",
+      "sequence": 2,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "inventions-bright-and-new-03",
+      "story": "inventions-bright-and-new",
+      "title": "The calendar in the cards",
+      "sequence": 3,
+      "code": "H603",
+      "motif": "Symbolic interpretation of playing cards",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "inventions-bright-and-new-04",
+      "story": "inventions-bright-and-new",
+      "title": "Andrew questions the size of creation",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "inventions-bright-and-new-05",
+      "story": "inventions-bright-and-new",
+      "title": "The buffalo gun records the claim",
+      "sequence": 5,
+      "code": "X1121",
+      "motif": "Tall tale of a marksman’s remarkable gun",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "inventions-bright-and-new-06",
+      "story": "inventions-bright-and-new",
+      "title": "Andrew advances the clocks",
+      "sequence": 6,
+      "code": "X1011(be)",
+      "motif": "Paul Bunyan invents a thirty-hour clock to fit three shifts into a day",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "inventions-bright-and-new-07",
+      "story": "inventions-bright-and-new",
+      "title": "The lawyer who would sue the world",
+      "sequence": 7,
+      "code": "X310",
+      "motif": "Jokes about lawyers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "inventions-bright-and-new-08",
+      "story": "inventions-bright-and-new",
+      "title": "The militia explains its ruling",
+      "sequence": 8,
+      "code": "J2259*",
+      "motif": "Absurd lack of logic",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "inventions-bright-and-new-09",
+      "story": "inventions-bright-and-new",
+      "title": "Anna receives her own invention",
+      "sequence": 9,
+      "code": "Q582",
+      "motif": "A fitting death as punishment",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "inventions-bright-and-new-10",
+      "story": "inventions-bright-and-new",
+      "title": "Anna explains the wandering soul",
+      "sequence": 10,
+      "code": "E750.1",
+      "motif": "Souls wander after death",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E722",
+          "motif": "The soul leaves the body at death",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "the-carnival-worker-smells-that-the-land-has-returned",

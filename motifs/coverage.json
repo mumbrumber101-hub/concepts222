@@ -16072,6 +16072,772 @@
           ]
         }
       ]
+    },
+    "in-the-garden": {
+      "scenes": [
+        {
+          "event": "Signals over the moon",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Glaser and his machine",
+          "decision": "accepted",
+          "codes": [
+            "J1250",
+            "D1610"
+          ]
+        },
+        {
+          "event": "The worm among billions",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The orange light",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Four streams in a meadow",
+          "decision": "accepted",
+          "codes": [
+            "F111"
+          ]
+        },
+        {
+          "event": "One tongue for every listener",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A drink from the fountain",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Names for the visitors",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The animals and the rocks",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fruit sampled by the captain",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The forbidden pomegranate",
+          "decision": "accepted",
+          "codes": [
+            "C200"
+          ]
+        },
+        {
+          "event": "Life before the fall",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Briton offers the first move",
+          "decision": "accepted",
+          "codes": [
+            "K1950"
+          ]
+        },
+        {
+          "event": "The cave the crew avoids",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Praise from the skeptics",
+          "decision": "accepted",
+          "codes": [
+            "J2300"
+          ]
+        },
+        {
+          "event": "Eden Acres for sale",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sam’s earlier settlers",
+          "decision": "accepted",
+          "codes": [
+            "K810",
+            "K300"
+          ]
+        },
+        {
+          "event": "Revisions to the script",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The aging lion",
+          "decision": "accepted",
+          "codes": [
+            "K1870"
+          ]
+        },
+        {
+          "event": "The itching paint",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Briton’s warning",
+          "decision": "accepted",
+          "codes": [
+            "J1140",
+            "J50"
+          ]
+        },
+        {
+          "event": "Steiner’s last word",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "in-the-turpentine-trees": {
+      "scenes": [
+        {
+          "event": "What Abraham heard",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Time for questions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The streetcars reach the Moon",
+          "decision": "accepted",
+          "codes": [
+            "X1815"
+          ]
+        },
+        {
+          "event": "An apprentice god",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The substitute population",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Reading the letters",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The institute’s files",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The safety doors",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "A former god offers lessons",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Fellow investigators",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Passengers cross the lines",
+          "decision": "accepted",
+          "codes": [
+            "E535.4"
+          ]
+        },
+        {
+          "event": "The sound in every car",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The override controls",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "The promised consequence",
+          "decision": "accepted",
+          "codes": [
+            "M341"
+          ]
+        },
+        {
+          "event": "Payment for the book",
+          "decision": "accepted",
+          "codes": [
+            "J163"
+          ]
+        },
+        {
+          "event": "The language lesson",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The groves of Mamre",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "The figures at home",
+          "decision": "accepted",
+          "codes": [
+            "E599.3",
+            "E722"
+          ]
+        },
+        {
+          "event": "The special tram",
+          "decision": "accepted",
+          "codes": [
+            "F0",
+            "E722"
+          ]
+        },
+        {
+          "event": "The day’s receipts",
+          "decision": "accepted",
+          "codes": [
+            "E419.10"
+          ]
+        },
+        {
+          "event": "Knowledge of particulars",
+          "decision": "accepted",
+          "codes": [
+            "D1810"
+          ]
+        },
+        {
+          "event": "The engineering challenge",
+          "decision": "accepted",
+          "codes": [
+            "H1020"
+          ]
+        },
+        {
+          "event": "The game with four players",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Passengers going different ways",
+          "decision": "accepted",
+          "codes": [
+            "F0",
+            "H1020"
+          ]
+        },
+        {
+          "event": "Seconds and aeons",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "The vacant succession",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "incased-in-ancient-rind": {
+      "scenes": [
+        {
+          "event": "The masks and the mountain club",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Fewer bodies in the heaps",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sally answers Harry",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Charles examines Harry",
+          "decision": "accepted",
+          "codes": [
+            "J50",
+            "M300"
+          ]
+        },
+        {
+          "event": "Sally hears the Psalmist",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The appointment on a Wednesday",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Carbon reaches the threshold",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A forest grows without ordinary rain",
+          "decision": "accepted",
+          "codes": [
+            "F708"
+          ]
+        },
+        {
+          "event": "Lizards emerge and the turtles grow",
+          "decision": "accepted",
+          "codes": [
+            "B875",
+            "X1322.1*"
+          ]
+        },
+        {
+          "event": "New teeth and ancient fragments",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "All four keep the appointment",
+          "decision": "accepted",
+          "codes": [
+            "M300",
+            "F560"
+          ]
+        },
+        {
+          "event": "Clement remembers full color",
+          "decision": "accepted",
+          "codes": [
+            "F708",
+            "A660"
+          ]
+        },
+        {
+          "event": "Clement describes the fish",
+          "decision": "accepted",
+          "codes": [
+            "X1317.1*"
+          ]
+        },
+        {
+          "event": "The club debates the buried suns",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sally announces her marriage",
+          "decision": "accepted",
+          "codes": [
+            "F560"
+          ]
+        },
+        {
+          "event": "Sally describes her first flights",
+          "decision": "accepted",
+          "codes": [
+            "A660"
+          ]
+        },
+        {
+          "event": "They agree to a second reunion",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "A horse takes to the swamps",
+          "decision": "accepted",
+          "codes": [
+            "X1241.1"
+          ]
+        },
+        {
+          "event": "A lizard and the older animals",
+          "decision": "accepted",
+          "codes": [
+            "B875"
+          ]
+        },
+        {
+          "event": "Eyes that could still see colors",
+          "decision": "accepted",
+          "codes": [
+            "F708"
+          ]
+        },
+        {
+          "event": "A husband at the second supper",
+          "decision": "accepted",
+          "codes": [
+            "F560",
+            "M300"
+          ]
+        },
+        {
+          "event": "A rainbow above the canopy",
+          "decision": "accepted",
+          "codes": [
+            "A660"
+          ]
+        },
+        {
+          "event": "Harry asks for the riddle’s answer",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Charles and Harry dispute the sky",
+          "decision": "accepted",
+          "codes": [
+            "C490"
+          ]
+        },
+        {
+          "event": "The two men leave the table",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The fliers escape through the window",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Charles stays in his chair",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        }
+      ]
+    },
+    "interurban-queen": {
+      "scenes": [
+        {
+          "event": "An inheritance in the statehood year",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rubber and interurban shares",
+          "decision": "open",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "The banker’s changing policy",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "Cattle and the saddle",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "A forecast of private motoring",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "An oilman’s three cars",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "The entire inheritance",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Angela’s reckoning",
+          "decision": "accepted",
+          "codes": [
+            "N100"
+          ]
+        },
+        {
+          "event": "The shares he passed over",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "The earlier killing",
+          "decision": "accepted",
+          "codes": [
+            "Q210"
+          ]
+        },
+        {
+          "event": "Food along the roadway",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A sound in daylight",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "The search parties",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Angela asks about the courts",
+          "decision": "accepted",
+          "codes": [
+            "Q210"
+          ]
+        },
+        {
+          "event": "Gudge’s escape",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "The cooperative’s money",
+          "decision": "accepted",
+          "codes": [
+            "K300",
+            "R200"
+          ]
+        },
+        {
+          "event": "A place for the drivers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The burning car",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "A curse from the wheel",
+          "decision": "accepted",
+          "codes": [
+            "M411.3"
+          ]
+        },
+        {
+          "event": "The surviving parts",
+          "decision": "accepted",
+          "codes": [
+            "Q582"
+          ]
+        },
+        {
+          "event": "The future he once backed",
+          "decision": "accepted",
+          "codes": [
+            "J215"
+          ]
+        },
+        {
+          "event": "The Excursion City and the short lines",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "inventions-bright-and-new": {
+      "scenes": [
+        {
+          "event": "The jolt on the train",
+          "decision": "open",
+          "codes": [
+            "T550.2"
+          ]
+        },
+        {
+          "event": "Anna names her price",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The clan cards",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The traveler who meets himself",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Numbers and ideas come round",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mary dispels the extra eyes",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The passenger who preferred two eyes",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Anna promises a different execution",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The calendar in the cards",
+          "decision": "accepted",
+          "codes": [
+            "H603"
+          ]
+        },
+        {
+          "event": "Two tables in parallel cars",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Poker with one pair of eyes",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Andrew questions the size of creation",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The buffalo gun records the claim",
+          "decision": "accepted",
+          "codes": [
+            "X1121"
+          ]
+        },
+        {
+          "event": "Andrew advances the clocks",
+          "decision": "accepted",
+          "codes": [
+            "X1011(be)"
+          ]
+        },
+        {
+          "event": "The lawyer who would sue the world",
+          "decision": "accepted",
+          "codes": [
+            "X310"
+          ]
+        },
+        {
+          "event": "A tail for the comet",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The militia explains its ruling",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "Anna receives her own invention",
+          "decision": "accepted",
+          "codes": [
+            "Q582"
+          ]
+        },
+        {
+          "event": "Anna explains the wandering soul",
+          "decision": "accepted",
+          "codes": [
+            "E750.1",
+            "E722"
+          ]
+        },
+        {
+          "event": "The morning commuters go to work",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
     }
   }
 }
