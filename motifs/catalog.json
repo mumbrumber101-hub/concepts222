@@ -1528,11 +1528,46 @@
       "source": "https://archive.org/details/bwb_S0-DQB-362"
     },
     {
+      "id": "sex-sorcery",
+      "title": "Sex & Sorcery",
+      "commentary": "https://www.arriveateasterwine.com/post/sex-sorcery-1973",
+      "edition": ""
+    },
+    {
+      "id": "the-shape-were-in",
+      "title": "The Shape We're In",
+      "commentary": "https://www.arriveateasterwine.com/post/why-epiktistes",
+      "edition": ""
+    },
+    {
       "id": "the-six-fingers-of-time",
       "title": "The Six Fingers of Time",
       "year": 1960,
       "commentary": "https://www.arriveateasterwine.com/post/the-six-fingers-of-time-1959-1960",
       "edition": "If 10, no. 4 (September 1960)."
+    },
+    {
+      "id": "six-leagues-from-lop",
+      "title": "Six Leagues from Lop",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/six-leagues-from-lop-1980-1988",
+      "edition": "First published in German as “Sechs Meilen von Lop entfernt” in Pilger durch Raum und Zeit, edited by Peter Wilfert (Goldmann, 1982). First English publication in The Back Door of History (United Mythologies Press, 1988)."
+    },
+    {
+      "id": "the-skinny-people-of-leptophlebo-street",
+      "title": "The Skinny People of Leptophlebo Street",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/the-skinny-people-of-leptophlebo-street-1975",
+      "edition": "First published in Orbit 16, edited by Damon Knight (Harper & Row, 1975). The longer ending appeared in Lafferty in Orbit (Broken Mirrors Press, 1991).",
+      "source": "https://archive.org/details/orbit1600knig"
+    },
+    {
+      "id": "sky",
+      "title": "Sky",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/sky-1969-1971",
+      "edition": "First published in New Dimensions 1: Fourteen Original Science Fiction Stories, edited by Robert Silverberg (Doubleday, 1971).",
+      "source": "https://archive.org/details/bwb_Y0-AGH-732"
     },
     {
       "id": "slow-tuesday-night",
@@ -21107,6 +21142,257 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "sex-sorcery-01",
+      "story": "sex-sorcery",
+      "title": "Jeb threatens to expose the men choosing the crew",
+      "sequence": 1,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-02",
+      "story": "sex-sorcery",
+      "title": "Six travelers reach the future in a box of haze",
+      "sequence": 2,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-03",
+      "story": "sex-sorcery",
+      "title": "A host compares Jeb’s smell to a fish market",
+      "sequence": 3,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sex-sorcery-04",
+      "story": "sex-sorcery",
+      "title": "A smoky frame carries the visitors through town",
+      "sequence": 4,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-05",
+      "story": "sex-sorcery",
+      "title": "A host mocks Jeb’s choice of a sensor site",
+      "sequence": 5,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sex-sorcery-06",
+      "story": "sex-sorcery",
+      "title": "Jeb turns up the music by thought",
+      "sequence": 6,
+      "code": "D1922",
+      "motif": "Magic power of hearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-07",
+      "story": "sex-sorcery",
+      "title": "Jeb applies a political metaphor to a pendulum clock",
+      "sequence": 7,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-08",
+      "story": "sex-sorcery",
+      "title": "Jeb says the play borrows its lines from thoughts",
+      "sequence": 8,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-09",
+      "story": "sex-sorcery",
+      "title": "Musicians turn Jeb’s interruptions into comic cues",
+      "sequence": 9,
+      "code": "L430",
+      "motif": "Arrogance repaid",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sex-sorcery-10",
+      "story": "sex-sorcery",
+      "title": "Jeb fears his hosts’ meal may keep him captive",
+      "sequence": 10,
+      "code": "C211",
+      "motif": "Taboo on eating in the otherworld",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "C262",
+          "motif": "Taboo on drinking in the otherworld",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "sex-sorcery-11",
+      "story": "sex-sorcery",
+      "title": "Jeb welcomes a wax portrait in a pathology museum",
+      "sequence": 11,
+      "code": "L430",
+      "motif": "Arrogance repaid",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-shape-were-in-01",
+      "story": "the-shape-were-in",
+      "title": "Glasser searches snake bellies for the universe’s shape",
+      "sequence": 1,
+      "code": "H1300",
+      "motif": "A quest for something unique",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-shape-were-in-02",
+      "story": "the-shape-were-in",
+      "title": "Epikt startles Glasser with a mechanical snake",
+      "sequence": 2,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-shape-were-in-03",
+      "story": "the-shape-were-in",
+      "title": "Valery imagines a foal that frightens Pan",
+      "sequence": 3,
+      "code": "B10",
+      "motif": "Mythical beasts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-shape-were-in-04",
+      "story": "the-shape-were-in",
+      "title": "Epikt knocks Valery down with a many-horned ram",
+      "sequence": 4,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-shape-were-in-05",
+      "story": "the-shape-were-in",
+      "title": "Valery and Glasser find maps in a badger’s marrow",
+      "sequence": 5,
+      "code": "D1311.10.1",
+      "motif": "Divination by the shoulder bone of a sheep",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E780",
+          "motif": "A bodily organ lives independently of the body",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-shape-were-in-06",
+      "story": "the-shape-were-in",
+      "title": "Aloysius cuts open Epikt’s imitation flying fish",
+      "sequence": 6,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1600",
+          "motif": "The deceiver falls into his own trap",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-shape-were-in-07",
+      "story": "the-shape-were-in",
+      "title": "Gregory locates cigar stubs with his cane",
+      "sequence": 7,
+      "code": "D1314",
+      "motif": "A magic object indicates the place sought",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-shape-were-in-08",
+      "story": "the-shape-were-in",
+      "title": "Gregory recalls Cecil’s conditional promise to return",
+      "sequence": 8,
+      "code": "M252",
+      "motif": "A dying person promises news from the other world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-shape-were-in-09",
+      "story": "the-shape-were-in",
+      "title": "Aloysius and Epikt keep the Institute afloat through swindles",
+      "sequence": 9,
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-shape-were-in-10",
+      "story": "the-shape-were-in",
+      "title": "Epikt shows the Institute a rotten apple",
+      "sequence": 10,
+      "code": "D1331.1",
+      "motif": "Object gives magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-shape-were-in-11",
+      "story": "the-shape-were-in",
+      "title": "Epikt lets the researchers see through his eyes",
+      "sequence": 11,
+      "code": "D1331.1",
+      "motif": "Object gives magic sight",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1825.4",
+          "motif": "Magic power to see concealed things",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-shape-were-in-12",
+      "story": "the-shape-were-in",
+      "title": "The researchers drive Gregory out with insults",
+      "sequence": 12,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-shape-were-in-13",
+      "story": "the-shape-were-in",
+      "title": "Epikt restores the view as the group reconsiders the holes",
+      "sequence": 13,
+      "code": "D1331.1",
+      "motif": "Object gives magic sight",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "H1300",
+          "motif": "A quest for something unique",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
       "slug": "the-cabdrivers-ghost",
       "story": "the-six-fingers-of-time",
       "title": "The cabdriver’s ghost",
@@ -21202,6 +21488,295 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "six-leagues-from-lop-01",
+      "story": "six-leagues-from-lop",
+      "title": "Marco and his donkey stride across Leapers Plain",
+      "sequence": 1,
+      "code": "D1521.1",
+      "motif": "Seven-league boots",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "six-leagues-from-lop-02",
+      "story": "six-leagues-from-lop",
+      "title": "The third eye reveals the hovering ships",
+      "sequence": 2,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "six-leagues-from-lop-03",
+      "story": "six-leagues-from-lop",
+      "title": "The captain takes Marco beyond the sun",
+      "sequence": 3,
+      "code": "D1521.2",
+      "motif": "A ship travels with miraculous speed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "six-leagues-from-lop-04",
+      "story": "six-leagues-from-lop",
+      "title": "The shoes lead the narrator to the port",
+      "sequence": 4,
+      "code": "D1314",
+      "motif": "A magic object indicates the place sought",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1521.1",
+          "motif": "Seven-league boots",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "six-leagues-from-lop-05",
+      "story": "six-leagues-from-lop",
+      "title": "The narrator builds a fortune from a broken knife",
+      "sequence": 5,
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-01",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Canute mistakes Hoxie for a young man",
+      "sequence": 1,
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B300",
+          "motif": "Helpful animal",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-02",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Hiram watches Canute before approving his loan",
+      "sequence": 2,
+      "code": "H1550",
+      "motif": "Tests of character",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-03",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "The monkeys trade fruit and write to the merchants",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-04",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Effie salvages the ink from a borrower’s note",
+      "sequence": 4,
+      "code": "W152.14",
+      "motif": "A man insists on using everything that is useful",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-05",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Effie answers Canute’s unspoken thought about her ribs",
+      "sequence": 5,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-06",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Hiram lends gold from beneath the paving stones",
+      "sequence": 6,
+      "code": "N511",
+      "motif": "Treasure in the ground",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-07",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Hiram tells of gold nuggets that breed",
+      "sequence": 7,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-08",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Hiram tells how keeping gold made men monkeys",
+      "sequence": 8,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-09",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Hiram recounts the street’s trade in human flesh",
+      "sequence": 9,
+      "code": "D1454",
+      "motif": "Parts of the human body furnish treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-10",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Canute accepts Hiram’s loan without knowing its full price",
+      "sequence": 10,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-11",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Crispin catches Canute’s tear for his mother",
+      "sequence": 11,
+      "code": "W152.14",
+      "motif": "A man insists on using everything that is useful",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-12",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "The grackle brings Canute the mirror in the 1991 ending",
+      "sequence": 12,
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-13",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Canute recognizes his skeletal reflection in the 1991 ending",
+      "sequence": 13,
+      "code": "J2010",
+      "motif": "Uncertainty about one’s own identity",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X924",
+          "motif": "Tall tales about remarkably thin people",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-skinny-people-of-leptophlebo-street-14",
+      "story": "the-skinny-people-of-leptophlebo-street",
+      "title": "Boys salvage the mirror and tears in the 1991 ending",
+      "sequence": 14,
+      "code": "W152.14",
+      "motif": "A man insists on using everything that is useful",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sky-01",
+      "story": "sky",
+      "title": "Shrike carries its divers above breathable air",
+      "sequence": 1,
+      "code": "D2135",
+      "motif": "A magical journey through the air",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-02",
+      "story": "sky",
+      "title": "Welkin steps out and rises above Shrike",
+      "sequence": 2,
+      "code": "D2135.0.1",
+      "motif": "Levitation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sky-03",
+      "story": "sky",
+      "title": "The divers fall through seasons into one lasting moment",
+      "sequence": 3,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-04",
+      "story": "sky",
+      "title": "Welkin lands with no parachute at all",
+      "sequence": 4,
+      "code": "X1731.1",
+      "motif": "A person falls a great distance without injury",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sky-05",
+      "story": "sky",
+      "title": "Welkin finds the seller gathering Sky beneath the Rocks",
+      "sequence": 5,
+      "code": "F721",
+      "motif": "A subterranean world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-06",
+      "story": "sky",
+      "title": "The seller predicts Welkin will return once",
+      "sequence": 6,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-07",
+      "story": "sky",
+      "title": "The newly named plane tells Ronald it will mate",
+      "sequence": 7,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "sky-08",
+      "story": "sky",
+      "title": "Welkin orders all the flies dead",
+      "sequence": 8,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-09",
+      "story": "sky",
+      "title": "The divers grow large enough to eat asteroids",
+      "sequence": 9,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sky-10",
+      "story": "sky",
+      "title": "Welkin returns on crutches, looking like an old woman",
+      "sequence": 10,
+      "code": "D1896",
+      "motif": "Sudden aging on return from fairyland",
+      "degree": "Analogue"
     },
     {
       "slug": "mousers-machine-composes-a-work-of-philosophy",

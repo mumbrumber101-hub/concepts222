@@ -26762,6 +26762,618 @@
           ]
         }
       ]
+    },
+    "sex-sorcery": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J1350"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "J1350"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "D1922"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "L430"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "C211",
+            "C262"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "accepted",
+          "codes": [
+            "L430"
+          ]
+        },
+        {
+          "event": "Scene 19",
+          "decision": "accepted",
+          "codes": [
+            "L430"
+          ]
+        },
+        {
+          "event": "Scene 20",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Scene 21",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-shape-were-in": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "B10"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "D1311.10.1",
+            "E780"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "K1600"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "D1314"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "M252",
+            "K2300"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1",
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "J1350"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1",
+            "H1300"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "six-leagues-from-lop": {
+      "scenes": [
+        {
+          "event": "The narrator suspects Marco’s scribe of withholding adventures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The narrator copies the romance in Albania",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A captain invites the traveler to a sky port",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Marco and his donkey stride across Leapers Plain",
+          "decision": "accepted",
+          "codes": [
+            "D1521.1"
+          ]
+        },
+        {
+          "event": "The third eye reveals the hovering ships",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "Traders buy Marco’s cargo for distant markets",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The captain takes Marco beyond the sun",
+          "decision": "accepted",
+          "codes": [
+            "D1521.2"
+          ]
+        },
+        {
+          "event": "Machines sweep loose money outside for the poor",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Marco returns in time to rejoin his family",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A shopkeeper sells the narrator metal shoes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The shoes lead the narrator to the port",
+          "decision": "accepted",
+          "codes": [
+            "D1314",
+            "D1521.1"
+          ]
+        },
+        {
+          "event": "A three-eyed woman asks the time",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The narrator builds a fortune from a broken knife",
+          "decision": "accepted",
+          "codes": [
+            "U60"
+          ]
+        },
+        {
+          "event": "The narrator sets his sights on the fountain of youth",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "the-skinny-people-of-leptophlebo-street": {
+      "scenes": [
+        {
+          "event": "Canute seeks a lender on Leptophlebo Street",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Hoxie leads Canute to the nut merchant",
+          "decision": "accepted",
+          "codes": [
+            "J1760",
+            "B300"
+          ]
+        },
+        {
+          "event": "Hiram counts the profit on his nuts",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Piet returns the street’s one pair of shoes",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Hiram gives himself time to judge Canute",
+          "decision": "accepted",
+          "codes": [
+            "H1550"
+          ]
+        },
+        {
+          "event": "The monkeys buy nuts and write their answers",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Effie answers what Canute thinks about her",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "W152.14"
+          ]
+        },
+        {
+          "event": "Effie explains what the street makes from its sweepings",
+          "decision": "accepted",
+          "codes": [
+            "W152.14"
+          ]
+        },
+        {
+          "event": "Three grackles stick to Effie’s hat",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Lean Eagle’s attendants load the gold",
+          "decision": "accepted",
+          "codes": [
+            "N511",
+            "W152.14"
+          ]
+        },
+        {
+          "event": "The sisters invite Canute and Hiram approves the loan",
+          "decision": "accepted",
+          "codes": [
+            "H1550",
+            "N511"
+          ]
+        },
+        {
+          "event": "Hiram says two nuggets bred more gold",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "Hoxie gestures as Hiram describes the monkeys’ gold",
+          "decision": "accepted",
+          "codes": [
+            "D100"
+          ]
+        },
+        {
+          "event": "Hiram tells of guilds that buy flesh",
+          "decision": "accepted",
+          "codes": [
+            "D1454"
+          ]
+        },
+        {
+          "event": "Hiram promises Canute a mark of membership",
+          "decision": "accepted",
+          "codes": [
+            "K100"
+          ]
+        },
+        {
+          "event": "Hoxie writes an invitation and Crispin catches a tear",
+          "decision": "accepted",
+          "codes": [
+            "B200",
+            "W152.14"
+          ]
+        },
+        {
+          "event": "Canute takes the gold and returns for the welcome",
+          "decision": "accepted",
+          "codes": [
+            "K100",
+            "B200"
+          ]
+        },
+        {
+          "event": "Canute wonders how his clothes fit so well",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "In the 1991 ending the grackle delivers the glass",
+          "decision": "accepted",
+          "codes": [
+            "B292"
+          ]
+        },
+        {
+          "event": "In the 1991 ending Canute recognizes his own face",
+          "decision": "accepted",
+          "codes": [
+            "J2010",
+            "X924"
+          ]
+        },
+        {
+          "event": "In the 1991 ending boys save glass and tears",
+          "decision": "accepted",
+          "codes": [
+            "W152.14"
+          ]
+        }
+      ]
+    },
+    "sky": {
+      "scenes": [
+        {
+          "event": "The Sky-Seller flees the approaching dawn",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Shrike carries its divers above breathable air",
+          "decision": "accepted",
+          "codes": [
+            "D2135"
+          ]
+        },
+        {
+          "event": "Welkin steps out and rises above Shrike",
+          "decision": "accepted",
+          "codes": [
+            "D2135.0.1"
+          ]
+        },
+        {
+          "event": "Stopped watches seem to confirm Icarus’s theory",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Icarus recognizes his own parachute packing",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Welkin claims to have switched worlds",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The divers fall through seasons into one lasting moment",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "Welkin lands with no parachute at all",
+          "decision": "accepted",
+          "codes": [
+            "X1731.1"
+          ]
+        },
+        {
+          "event": "Welkin finds the seller gathering Sky beneath the Rocks",
+          "decision": "accepted",
+          "codes": [
+            "F721"
+          ]
+        },
+        {
+          "event": "Welkin disputes what the seller calls Sky",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The seller predicts Welkin will return once",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "The newly named plane tells Ronald it will mate",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F990"
+          ]
+        },
+        {
+          "event": "Welkin orders all the flies dead",
+          "decision": "accepted",
+          "codes": [
+            "D2050"
+          ]
+        },
+        {
+          "event": "The divers grow large enough to eat asteroids",
+          "decision": "accepted",
+          "codes": [
+            "F531.2"
+          ]
+        },
+        {
+          "event": "Ronald and Icarus feel something inside their refuge",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Icarus makes an imperfect copy of the old earth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The pilot and three divers hit the earth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Welkin returns on crutches, looking like an old woman",
+          "decision": "accepted",
+          "codes": [
+            "D1896"
+          ]
+        },
+        {
+          "event": "Welkin hears only her own request",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
