@@ -590,6 +590,35 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in the 1970 Ace edition."
     },
     {
+      "id": "from-the-thunder-colts-mouth",
+      "title": "From the Thunder-Colt's Mouth",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/argo-cycle",
+      "edition": "First published as “From the Thunder Colt’s Mouth” in In the Wake of Man: A Science Fiction Triad, edited by Roger Elwood (Bobbs-Merrill, 1975).",
+      "source": "https://archive.org/details/inwakeofmansc00laff"
+    },
+    {
+      "id": "the-funny-face-murders",
+      "title": "The Funny Face Murders",
+      "year": 1980,
+      "commentary": "https://www.arriveateasterwine.com/post/the-funny-face-murders-1975-1980",
+      "edition": "First published in New Terrors Two, edited by Ramsey Campbell (Pan Books, 1980). The linked US selection, New Terrors 2, was published by Pocket Books in 1984.",
+      "source": "https://archive.org/details/newterrors20000camp"
+    },
+    {
+      "id": "funnyfingers",
+      "title": "Funnyfingers",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/funnyfingers-1973-1976",
+      "edition": "First published in Funnyfingers & Cabrito (Pendragon Press, 1976)."
+    },
+    {
+      "id": "get-off-the-world",
+      "title": "Get off the World",
+      "commentary": "https://www.arriveateasterwine.com/post/get-off-the-world-1958",
+      "edition": ""
+    },
+    {
       "id": "ghost-in-the-corn-crib",
       "title": "Ghost in the Corn Crib",
       "year": 1973,
@@ -6490,6 +6519,551 @@
       "degree": "Broad heading"
     },
     {
+      "slug": "the-fire-drakes-bite",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The fire drake’s bite",
+      "sequence": 1,
+      "code": "B11.6",
+      "motif": "Deeds of a dragon",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "popotovs-missing-neighbors",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Popotov’s missing neighbors",
+      "sequence": 2,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-voices-in-the-broken-effigies",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The voices in the broken effigies",
+      "sequence": 3,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-green-marks-at-duffeys-eyes",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The green marks at Duffey’s eyes",
+      "sequence": 4,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-whiting-on-duffeys-beard",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The whiting on Duffey’s beard",
+      "sequence": 5,
+      "code": "D1890",
+      "motif": "Magic aging",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-back-rooms-of-duffeys-establishment",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The back rooms of Duffey’s establishment",
+      "sequence": 6,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "duffeys-red-peach-rod",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Duffey’s red peach rod",
+      "sequence": 7,
+      "code": "D1817",
+      "motif": "Magic detection of crime",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1314.2.4",
+          "motif": "A divining rod locates the place where a child was drowned",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-stone-in-decatur-street",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The stone in Decatur Street",
+      "sequence": 8,
+      "code": "D1612",
+      "motif": "Tell-tale magic objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-historians-crystal-balls",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The Historians’ crystal balls",
+      "sequence": 9,
+      "code": "D1821.3.7.3",
+      "motif": "Crystal gazing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-family-tables",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Old family tables",
+      "sequence": 10,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-dragon-margaret-feeds",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The dragon Margaret feeds",
+      "sequence": 11,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-thunder-note-on-the-mountain",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The thunder note on the mountain",
+      "sequence": 12,
+      "code": "D1960.1",
+      "motif": "An enchanted sleep lasts for years",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-thunder-axes-on-the-rooftops",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The thunder axes on the rooftops",
+      "sequence": 13,
+      "code": "D2050",
+      "motif": "Destructive magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-deflated-building",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The deflated building",
+      "sequence": 14,
+      "code": "D470",
+      "motif": "The material of an object changes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "duffeys-dinner-invitation",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Duffey’s dinner invitation",
+      "sequence": 15,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-ashes-at-the-opera-door",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The ashes at the opera door",
+      "sequence": 16,
+      "code": "H220",
+      "motif": "Ordeals",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "margarets-rope-of-fire",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Margaret’s rope of fire",
+      "sequence": 17,
+      "code": "D470",
+      "motif": "The material of an object changes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "zabotskis-last-bellow",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Zabotski’s last bellow",
+      "sequence": 18,
+      "code": "E547",
+      "motif": "The dead wail",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-thunder-colt-in-its-egg",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The Thunder Colt in its egg",
+      "sequence": 19,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B10",
+          "motif": "Mythical beasts",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "judys-glass-of-trouble-dissolver",
+      "story": "the-funny-face-murders",
+      "title": "Judy drinks the Trouble-Dissolver",
+      "sequence": 1,
+      "code": "D1242",
+      "motif": "A magic fluid",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "great-heart-harktes-discovery-grass",
+      "story": "the-funny-face-murders",
+      "title": "The grass from Harkte’s heart",
+      "sequence": 2,
+      "code": "E631",
+      "motif": "Reincarnation in a plant growing from the grave",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "edith-recognizes-judys-wrists-and-ankles",
+      "story": "the-funny-face-murders",
+      "title": "Judy at the Mokka-Chokka stand",
+      "sequence": 3,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "austros-rabbit-front-feet",
+      "story": "the-funny-face-murders",
+      "title": "Austro sells front feet",
+      "sequence": 4,
+      "code": "K196",
+      "motif": "A sale turns on taking the bargain literally",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K2310",
+          "motif": "Deception by equivocation",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-faces-grown-by-flahertys-pills",
+      "story": "the-funny-face-murders",
+      "title": "Edith returns with a new face",
+      "sequence": 5,
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-raven-in-gussauds-wax-museum",
+      "story": "the-funny-face-murders",
+      "title": "The questions of the wax raven",
+      "sequence": 6,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "roys-many-voiced-murder-detector",
+      "story": "the-funny-face-murders",
+      "title": "Roy’s murder detector",
+      "sequence": 7,
+      "code": "D1817",
+      "motif": "Magic detection of crime",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-horse-that-sits-down-on-fish",
+      "story": "the-funny-face-murders",
+      "title": "The other fault of the horse",
+      "sequence": 8,
+      "code": "K134(c)",
+      "motif": "A horse trader discloses the second fault after the bargain",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K134.6",
+          "motif": "Selling or trading a balky horse",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "austro-accounts-for-the-souvenir-daggers",
+      "story": "the-funny-face-murders",
+      "title": "Austro accounts for the museum daggers",
+      "sequence": 9,
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "roys-confession-compulsion-machine",
+      "story": "the-funny-face-murders",
+      "title": "The confessions at the agency",
+      "sequence": 10,
+      "code": "D1817",
+      "motif": "Magic detection of crime",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-twelve-nuts-on-the-bush",
+      "story": "the-funny-face-murders",
+      "title": "The nut bush’s picking prize",
+      "sequence": 11,
+      "code": "F815.1",
+      "motif": "Plants reach maturity with extraordinary speed",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1652",
+          "motif": "An inexhaustible object renews itself or expands",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-walking-plants-in-the-museum",
+      "story": "the-funny-face-murders",
+      "title": "The armatures at the wax works",
+      "sequence": 12,
+      "code": "F815",
+      "motif": "Extraordinary plants",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-husbands-and-their-bodily-boxes",
+      "story": "the-funny-face-murders",
+      "title": "The husbands’ hiding place",
+      "sequence": 13,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-rooms-behind-henrys-shop",
+      "story": "funnyfingers",
+      "title": "The rooms behind Henry’s shop",
+      "sequence": 1,
+      "code": "F211",
+      "motif": "Fairyland beneath a hollow hill",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oread-assembles-rusty",
+      "story": "funnyfingers",
+      "title": "Oread assembles Rusty",
+      "sequence": 2,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-iron-boy-at-supper",
+      "story": "funnyfingers",
+      "title": "The iron boy in Oread’s account",
+      "sequence": 3,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "oreads-first-day-at-nine",
+      "story": "funnyfingers",
+      "title": "Oread’s age at school",
+      "sequence": 4,
+      "code": "D1890",
+      "motif": "Magic aging",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oreads-homework-pots",
+      "story": "funnyfingers",
+      "title": "Oread’s homework pots",
+      "sequence": 5,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "henrys-five-hundred-year-valentine",
+      "story": "funnyfingers",
+      "title": "Henry’s five-hundred-year valentine",
+      "sequence": 6,
+      "code": "F300",
+      "motif": "Marriage or liaison with a fairy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "henry-fills-the-parts-order",
+      "story": "funnyfingers",
+      "title": "Henry fills a parts order",
+      "sequence": 7,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sister-mary-dactyl-shows-her-feet",
+      "story": "funnyfingers",
+      "title": "Sister Mary Dactyl shows her feet",
+      "sequence": 8,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F540",
+          "motif": "Remarkable physical organs",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-dactyls-and-the-first-numbers",
+      "story": "funnyfingers",
+      "title": "The Dactyls and the first numbers",
+      "sequence": 9,
+      "code": "X1011(bb)",
+      "motif": "Johnny Inkslinger invents figures so he can see what he thinks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "selim-in-the-dactyls-workshop",
+      "story": "funnyfingers",
+      "title": "Selim visits the mountain workshop",
+      "sequence": 10,
+      "code": "F370",
+      "motif": "Visit to fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "oread-makes-a-symbol-system",
+      "story": "funnyfingers",
+      "title": "Oread makes a symbol system",
+      "sequence": 11,
+      "code": "F271.3",
+      "motif": "Fairies are skilled smiths",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F346",
+          "motif": "A fairy helps a mortal with work",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "get-off-the-world-01",
+      "story": "get-off-the-world",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "K520",
+      "motif": "Death escaped through disguise, shamming or substitution",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1860",
+          "motif": "Deception by feigned death",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "get-off-the-world-02",
+      "story": "get-off-the-world",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "E281.3(e)",
+      "motif": "A ghost frightens someone by appearing over their shoulder in a mirror",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "get-off-the-world-03",
+      "story": "get-off-the-world",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "N384.0.1.1",
+      "motif": "The cadaver arm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "get-off-the-world-04",
+      "story": "get-off-the-world",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K1950",
+      "motif": "Sham prowess",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "get-off-the-world-05",
+      "story": "get-off-the-world",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "get-off-the-world-06",
+      "story": "get-off-the-world",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "K1887",
+      "motif": "Illusory sounds",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "get-off-the-world-07",
+      "story": "get-off-the-world",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "N384",
+      "motif": "Death from fright",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "get-off-the-world-08",
+      "story": "get-off-the-world",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "K341",
+      "motif": "Goods are stolen while the owner’s attention is elsewhere",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K335.0.5",
+          "motif": "The owner is frightened away from goods by apparitions of the dead",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "get-off-the-world-09",
+      "story": "get-off-the-world",
+      "title": "Occurrence 9",
+      "sequence": 9,
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "old-shep-smells-the-ghost",
       "story": "ghost-in-the-corn-crib",
       "title": "Old Shep smells the ghost",
@@ -6514,6 +7088,42 @@
       "sequence": 3,
       "code": "E266.2",
       "motif": "A ghost drives people to suicide",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-midnight-visitor-to-the-tool-room",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The midnight visitor to the tool room",
+      "sequence": 4,
+      "code": "E587.5",
+      "motif": "Ghosts walk at midnight",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-surname-of-the-false-witness",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The surname of the false witness",
+      "sequence": 5,
+      "code": "E233*",
+      "motif": "The dead return to avenge their deaths",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-boys-keep-watch-in-the-tool-room",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The boys keep watch in the tool room",
+      "sequence": 6,
+      "code": "H1411",
+      "motif": "A test of fear by staying in a haunted house",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-name-johnston-must-keep-secret",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The name Johnston must keep secret",
+      "sequence": 7,
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
       "degree": "Close parallel"
     },
     {

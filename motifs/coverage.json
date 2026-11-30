@@ -10603,6 +10603,864 @@
           ]
         }
       ]
+    },
+    "from-the-thunder-colts-mouth": {
+      "scenes": [
+        {
+          "event": "Zabotski before daybreak",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Margaret brings home the program",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The woman at Doyle’s surgery",
+          "decision": "accepted",
+          "codes": [
+            "B11.6"
+          ]
+        },
+        {
+          "event": "The park beside Popotov’s house",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The notice on Duffey’s door",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The effigies outside the shop",
+          "decision": "accepted",
+          "codes": [
+            "D1890",
+            "D2000",
+            "D200"
+          ]
+        },
+        {
+          "event": "Absalom tries to remember",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The green seasons",
+          "decision": "accepted",
+          "codes": [
+            "H50",
+            "D1890"
+          ]
+        },
+        {
+          "event": "Duffey counts the rooms",
+          "decision": "accepted",
+          "codes": [
+            "D1652",
+            "D2000"
+          ]
+        },
+        {
+          "event": "The opening lecturer’s stones",
+          "decision": "accepted",
+          "codes": [
+            "D1612"
+          ]
+        },
+        {
+          "event": "The rod and the violet light",
+          "decision": "accepted",
+          "codes": [
+            "D1817",
+            "D1314.2.4",
+            "D1652"
+          ]
+        },
+        {
+          "event": "A vacancy in heaven",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The opera house and the street stone",
+          "decision": "accepted",
+          "codes": [
+            "D1612"
+          ]
+        },
+        {
+          "event": "Crystals and family wood",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3",
+            "D1610"
+          ]
+        },
+        {
+          "event": "The park around the corner",
+          "decision": "accepted",
+          "codes": [
+            "D200",
+            "D2000",
+            "D100"
+          ]
+        },
+        {
+          "event": "The city’s iron and stone",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Margaret feeds the dragon",
+          "decision": "accepted",
+          "codes": [
+            "D100",
+            "D200"
+          ]
+        },
+        {
+          "event": "Stein’s account of the sleepers",
+          "decision": "accepted",
+          "codes": [
+            "D1960.1"
+          ]
+        },
+        {
+          "event": "The child at the fountain",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The shrinking Black Sea reports",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "Roundhead’s old capitals",
+          "decision": "accepted",
+          "codes": [
+            "D1612"
+          ]
+        },
+        {
+          "event": "The rooftop expedition",
+          "decision": "accepted",
+          "codes": [
+            "D2050",
+            "D470",
+            "D2000"
+          ]
+        },
+        {
+          "event": "The people who resist",
+          "decision": "accepted",
+          "codes": [
+            "D100",
+            "D200",
+            "D2050"
+          ]
+        },
+        {
+          "event": "Three men consider an explanation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Zabotski claims the dream",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The child in Mary Virginia’s arms",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Duffey’s recollections and the young painter",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Dinner before the opera",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "D100",
+            "D200"
+          ]
+        },
+        {
+          "event": "The guests at Girardeau’s",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "Zabotski at the basin",
+          "decision": "accepted",
+          "codes": [
+            "H220"
+          ]
+        },
+        {
+          "event": "The painter volunteers",
+          "decision": "accepted",
+          "codes": [
+            "H220"
+          ]
+        },
+        {
+          "event": "Margaret at the animal entrance",
+          "decision": "accepted",
+          "codes": [
+            "H220",
+            "D470"
+          ]
+        },
+        {
+          "event": "Zabotski and the bull",
+          "decision": "accepted",
+          "codes": [
+            "E547",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The bears and the interlude",
+          "decision": "accepted",
+          "codes": [
+            "B11.6"
+          ]
+        },
+        {
+          "event": "The egg in the arena",
+          "decision": "accepted",
+          "codes": [
+            "S260",
+            "B10"
+          ]
+        },
+        {
+          "event": "The painter and Margaret in the arena",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "B10"
+          ]
+        }
+      ]
+    },
+    "the-funny-face-murders": {
+      "scenes": [
+        {
+          "event": "The morning purchase",
+          "decision": "accepted",
+          "codes": [
+            "D1242"
+          ]
+        },
+        {
+          "event": "Roy and Austro arrive",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Harkte’s invention",
+          "decision": "accepted",
+          "codes": [
+            "E631"
+          ]
+        },
+        {
+          "event": "The dream streets and their notices",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Judy’s friends look at her",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "A finger writes on the wall",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Front feet for sale",
+          "decision": "accepted",
+          "codes": [
+            "K196",
+            "K2310"
+          ]
+        },
+        {
+          "event": "The trade in temporary faces",
+          "decision": "accepted",
+          "codes": [
+            "D447"
+          ]
+        },
+        {
+          "event": "Seven missing husbands",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Judy invests and visits Flaherty",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The raven among the wax figures",
+          "decision": "accepted",
+          "codes": [
+            "D1610",
+            "F990"
+          ]
+        },
+        {
+          "event": "The fallen figure",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The machine sounds again",
+          "decision": "accepted",
+          "codes": [
+            "D1817"
+          ]
+        },
+        {
+          "event": "A horse dealer’s second disclosure",
+          "decision": "accepted",
+          "codes": [
+            "K134(c)",
+            "K134.6"
+          ]
+        },
+        {
+          "event": "The museum substitution",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The gift of second sight",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The souvenir basket",
+          "decision": "accepted",
+          "codes": [
+            "J1140"
+          ]
+        },
+        {
+          "event": "The corporation articles",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "D1610"
+          ]
+        },
+        {
+          "event": "Cornelia’s purchase and the invention kit",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Judy makes her statement",
+          "decision": "accepted",
+          "codes": [
+            "D1817",
+            "D1610",
+            "F990"
+          ]
+        },
+        {
+          "event": "The nut bush",
+          "decision": "accepted",
+          "codes": [
+            "F815.1",
+            "D1652"
+          ]
+        },
+        {
+          "event": "The plant workshop",
+          "decision": "accepted",
+          "codes": [
+            "F815"
+          ]
+        },
+        {
+          "event": "Edith and Ophelia confess",
+          "decision": "accepted",
+          "codes": [
+            "D1817"
+          ]
+        },
+        {
+          "event": "The rival representatives",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The detectives take the pair apart",
+          "decision": "accepted",
+          "codes": [
+            "E720"
+          ]
+        },
+        {
+          "event": "The interrupted lunch",
+          "decision": "accepted",
+          "codes": [
+            "E720"
+          ]
+        },
+        {
+          "event": "Two new professors",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "funnyfingers": {
+      "scenes": [
+        {
+          "event": "Frances explains the adoption",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Through the parts rooms",
+          "decision": "accepted",
+          "codes": [
+            "F211"
+          ]
+        },
+        {
+          "event": "An ear for Rusty",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Kelmis has an afternoon free",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The boy Oread made",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Starting school",
+          "decision": "accepted",
+          "codes": [
+            "D1890"
+          ]
+        },
+        {
+          "event": "How the homework is done",
+          "decision": "accepted",
+          "codes": [
+            "D1310",
+            "D1273"
+          ]
+        },
+        {
+          "event": "The iron valentine",
+          "decision": "accepted",
+          "codes": [
+            "F300"
+          ]
+        },
+        {
+          "event": "Hot parts for Henry’s customers",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "Selim proposes in sixth grade",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The art teacher’s fingers and toes",
+          "decision": "accepted",
+          "codes": [
+            "H50",
+            "F540"
+          ]
+        },
+        {
+          "event": "Ironwork in high school and college",
+          "decision": "accepted",
+          "codes": [
+            "D1890"
+          ]
+        },
+        {
+          "event": "A class needs a new concept",
+          "decision": "accepted",
+          "codes": [
+            "X1011(bb)"
+          ]
+        },
+        {
+          "event": "The Dactyls in the reference books",
+          "decision": "accepted",
+          "codes": [
+            "X1011(bb)",
+            "F271.3"
+          ]
+        },
+        {
+          "event": "The wax figures at the museum",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Who will watch the museum",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Oread’s account of the Sinai commission",
+          "decision": "accepted",
+          "codes": [
+            "F271.3"
+          ]
+        },
+        {
+          "event": "The country beneath the mountains",
+          "decision": "accepted",
+          "codes": [
+            "F370",
+            "F211"
+          ]
+        },
+        {
+          "event": "White-hot pieces for the new notation",
+          "decision": "accepted",
+          "codes": [
+            "F271.3",
+            "F346"
+          ]
+        },
+        {
+          "event": "Selim’s wish on the star",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Frances answers her daughter",
+          "decision": "accepted",
+          "codes": [
+            "F300"
+          ]
+        },
+        {
+          "event": "Sister Mary gives her age",
+          "decision": "accepted",
+          "codes": [
+            "D1890"
+          ]
+        },
+        {
+          "event": "Oread answers Selim",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "get-off-the-world": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K520",
+            "K1860"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K520",
+            "K1950"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K1860"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "E281.3(e)"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "N384.0.1.1"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "K1860"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K1950"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "K1887"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "N384",
+            "K1887"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "K1887",
+            "N384.0.1.1"
+          ]
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "K341"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "accepted",
+          "codes": [
+            "E281.3(e)",
+            "K341",
+            "K335.0.5"
+          ]
+        },
+        {
+          "event": "Scene 19",
+          "decision": "accepted",
+          "codes": [
+            "N384.0.1.1"
+          ]
+        },
+        {
+          "event": "Scene 20",
+          "decision": "accepted",
+          "codes": [
+            "K520",
+            "K1860",
+            "K341",
+            "L160"
+          ]
+        }
+      ]
+    },
+    "ghost-in-the-corn-crib": {
+      "scenes": [
+        {
+          "event": "Old Shep in the shade",
+          "decision": "accepted",
+          "codes": [
+            "B733"
+          ]
+        },
+        {
+          "event": "The ghost’s regular hour",
+          "decision": "accepted",
+          "codes": [
+            "E587.5"
+          ]
+        },
+        {
+          "event": "The boy who disappeared",
+          "decision": "open",
+          "codes": [
+            "N384"
+          ]
+        },
+        {
+          "event": "A hired hand and a saddle pony",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The stable horses at night",
+          "decision": "accepted",
+          "codes": [
+            "F473.4.1"
+          ]
+        },
+        {
+          "event": "The tinker’s candle",
+          "decision": "accepted",
+          "codes": [
+            "E587.5"
+          ]
+        },
+        {
+          "event": "The harvest hand and the rope",
+          "decision": "accepted",
+          "codes": [
+            "E266.2"
+          ]
+        },
+        {
+          "event": "The false accusation",
+          "decision": "accepted",
+          "codes": [
+            "E233*",
+            "E266.2"
+          ]
+        },
+        {
+          "event": "The broken log chain",
+          "decision": "accepted",
+          "codes": [
+            "B733"
+          ]
+        },
+        {
+          "event": "The grave by the hammock",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The swimming hole and the threshers",
+          "decision": "open",
+          "codes": [
+            "E266.1.1"
+          ]
+        },
+        {
+          "event": "The dare after bedtime",
+          "decision": "accepted",
+          "codes": [
+            "H1411",
+            "E587.5"
+          ]
+        },
+        {
+          "event": "The last minutes on the ladder",
+          "decision": "accepted",
+          "codes": [
+            "H1411",
+            "B733"
+          ]
+        },
+        {
+          "event": "Two accounts of the retreat",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Johnston tries on the noose",
+          "decision": "accepted",
+          "codes": [
+            "E266.2",
+            "E233*"
+          ]
+        },
+        {
+          "event": "The forbidden surname",
+          "decision": "accepted",
+          "codes": [
+            "C420"
+          ]
+        },
+        {
+          "event": "Old Shep’s verdict",
+          "decision": "accepted",
+          "codes": [
+            "B733"
+          ]
+        }
+      ]
     }
   }
 }
