@@ -1,97 +1,6 @@
 {
   "inventorySource": "https://www.arriveateasterwine.com/works",
   "inventoryAsOf": "2026-11-29",
-  "collection": {
-    "title": "Nine Hundred Grandmothers",
-    "edition": "Ace Books, 1970. Contents checked against the January 1982 Ace printing.",
-    "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf",
-    "queue": [
-      {
-        "id": "nine-hundred-grandmothers",
-        "title": "Nine Hundred Grandmothers"
-      },
-      {
-        "id": "land-of-the-great-horses",
-        "title": "Land of the Great Horses"
-      },
-      {
-        "id": "ginny-wrapped-in-the-sun",
-        "title": "Ginny Wrapped in the Sun"
-      },
-      {
-        "id": "the-six-fingers-of-time",
-        "title": "The Six Fingers of Time"
-      },
-      {
-        "id": "frog-on-the-mountain",
-        "title": "Frog on the Mountain"
-      },
-      {
-        "id": "all-the-people",
-        "title": "All the People"
-      },
-      {
-        "id": "primary-education-of-the-camiroi",
-        "title": "Primary Education of the Camiroi"
-      },
-      {
-        "id": "slow-tuesday-night",
-        "title": "Slow Tuesday Night"
-      },
-      {
-        "id": "snuffles",
-        "title": "Snuffles"
-      },
-      {
-        "id": "thus-we-frustrate-charlemagne",
-        "title": "Thus We Frustrate Charlemagne"
-      },
-      {
-        "id": "name-of-the-snake",
-        "title": "Name of the Snake"
-      },
-      {
-        "id": "narrow-valley",
-        "title": "Narrow Valley"
-      },
-      {
-        "id": "polity-and-custom-of-the-camiroi",
-        "title": "Polity and Custom of the Camiroi"
-      },
-      {
-        "id": "in-our-block",
-        "title": "In Our Block"
-      },
-      {
-        "id": "hog-belly-honey",
-        "title": "Hog-Belly Honey"
-      },
-      {
-        "id": "seven-day-terror",
-        "title": "Seven-Day Terror"
-      },
-      {
-        "id": "the-hole-on-the-corner",
-        "title": "The Hole on the Corner"
-      },
-      {
-        "id": "whats-the-name-of-that-town",
-        "title": "What’s the Name of That Town?"
-      },
-      {
-        "id": "through-other-eyes",
-        "title": "Through Other Eyes"
-      },
-      {
-        "id": "one-at-a-time",
-        "title": "One at a Time"
-      },
-      {
-        "id": "guesting-time",
-        "title": "Guesting Time"
-      }
-    ]
-  },
   "inventory": [
     {
       "id": "the-99th-cubicle",
@@ -1419,10 +1328,99 @@
       "url": "https://www.arriveateasterwine.com/post/you-can-t-go-back-1981"
     }
   ],
+  "collection": {
+    "title": "Nine Hundred Grandmothers",
+    "edition": "Ace Books, 1970. Contents",
+    "queue": [
+      {
+        "id": "nine-hundred-grandmothers",
+        "title": "Nine Hundred Grandmothers"
+      },
+      {
+        "id": "land-of-the-great-horses",
+        "title": "Land of the Great Horses"
+      },
+      {
+        "id": "ginny-wrapped-in-the-sun",
+        "title": "Ginny Wrapped in the Sun"
+      },
+      {
+        "id": "the-six-fingers-of-time",
+        "title": "The Six Fingers of Time"
+      },
+      {
+        "id": "frog-on-the-mountain",
+        "title": "Frog on the Mountain"
+      },
+      {
+        "id": "all-the-people",
+        "title": "All the People"
+      },
+      {
+        "id": "primary-education-of-the-camiroi",
+        "title": "Primary Education of the Camiroi"
+      },
+      {
+        "id": "slow-tuesday-night",
+        "title": "Slow Tuesday Night"
+      },
+      {
+        "id": "snuffles",
+        "title": "Snuffles"
+      },
+      {
+        "id": "thus-we-frustrate-charlemagne",
+        "title": "Thus We Frustrate Charlemagne"
+      },
+      {
+        "id": "name-of-the-snake",
+        "title": "Name of the Snake"
+      },
+      {
+        "id": "narrow-valley",
+        "title": "Narrow Valley"
+      },
+      {
+        "id": "polity-and-custom-of-the-camiroi",
+        "title": "Polity and Custom of the Camiroi"
+      },
+      {
+        "id": "in-our-block",
+        "title": "In Our Block"
+      },
+      {
+        "id": "hog-belly-honey",
+        "title": "Hog-Belly Honey"
+      },
+      {
+        "id": "seven-day-terror",
+        "title": "Seven-Day Terror"
+      },
+      {
+        "id": "the-hole-on-the-corner",
+        "title": "The Hole on the Corner"
+      },
+      {
+        "id": "whats-the-name-of-that-town",
+        "title": "What’s the Name of That Town?"
+      },
+      {
+        "id": "through-other-eyes",
+        "title": "Through Other Eyes"
+      },
+      {
+        "id": "one-at-a-time",
+        "title": "One at a Time"
+      },
+      {
+        "id": "guesting-time",
+        "title": "Guesting Time"
+      }
+    ]
+  },
   "reviews": {
     "land-of-the-great-horses": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=22",
       "scenes": [
         {
           "event": "A people remember losing their country. Thunder and rain reach the Thar, and Smith knows the name of an unfamiliar draw.",
@@ -1484,12 +1482,10 @@
           "decision": "rejected",
           "reason": "The encyclopedia turns familiar local practices into puzzles for a future outsider. No character travels to a supernatural paradise or wanders under sentence. The closing lament repeats the city’s displacement."
         }
-      ],
-      "secondRead": "A second reading from the surveyors’ arrival through the encyclopedia entry checked the displaced town, Smith’s recognition of the plateau and the horseshoe on the lintel. The story gives the horseshoe no explicit power."
+      ]
     },
     "ginny-wrapped-in-the-sun": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=31",
       "scenes": [
         {
           "event": "Minden fears his colleagues’ laughter. Ginny comes down the mountain howling, and both scientists laugh. She explains that she beat Susanna Shonk in an hour-long shouting contest.",
@@ -1545,7 +1541,6 @@
     },
     "frog-on-the-mountain": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=76",
       "scenes": [
         {
           "event": "Garamask arranges to sleep through his arrival and wake in the mountains.",
@@ -1611,7 +1606,6 @@
     },
     "primary-education-of-the-camiroi": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=121",
       "scenes": [
         {
           "event": "The Dubuque delegation asks for a PTA. Philoxenus has passersby arrested to make one and recalls serving one week as planetary president.",
@@ -1688,12 +1682,10 @@
           "decision": "rejected",
           "reason": "The comparisons are hypothetical and the recommendations prospective. No child constructs the dog here, no abductee is taken, and no books are burned in the frame narrative."
         }
-      ],
-      "secondRead": "A separate check of the recitation and the graduation claims distinguished the pupil who repeats the book from the graduate who could, in principle, kill a tiger. Only the recitation enters the index."
+      ]
     },
     "thus-we-frustrate-charlemagne": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=173",
       "scenes": [
         {
           "event": "A cable carries Epikt’s dragon head into the lounge. Eight people and one machine assemble. Willy has a seeing finger from a planet of Kapteyn’s Star.",
@@ -1749,7 +1741,6 @@
     },
     "name-of-the-snake": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=187",
       "scenes": [
         {
           "event": "A pope extends the missionary command to other worlds. Barnaby reaches Analos, where the inhabitants have a slight tail but skeletons that would be taken for human.",
@@ -1806,12 +1797,10 @@
           "decision": "accepted",
           "reason": "G10 supplies an analogue for the missionary cartoon that the Analoi knowingly reenact. The priest is a human visitor, and whether his hosts count as human is left unsettled."
         }
-      ],
-      "secondRead": "A second reading distinguished the cannibal chief in Landmaster’s joke from the Analoi who actually eat Barnaby. It also checked the missionary’s admission that he drew two cartoons of the fate that now befalls him."
+      ]
     },
     "polity-and-custom-of-the-camiroi": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=214",
       "scenes": [
         {
           "event": "Chosky speaks to the post at the Sky-Port. Its familiar voice assembles three hosts and apparently volunteers to join them. Diayggeia then steps up behind the visitors.",
@@ -1887,7 +1876,6 @@
     },
     "in-our-block": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=230",
       "scenes": [
         {
           "event": "Art watches a seven-foot shack fill a forty-foot trailer with cartons. Jim measures the building and sees daylight under it. The proprietor pulls a new tape measure out of a drawer that Art thinks was never there.",
@@ -1934,12 +1922,10 @@
           "decision": "rejected",
           "reason": "J2199.2 concerns builders who make a wheelbarrow too big to get out of their shed. The pipe comes out readily. The puzzle is how anything that long could have been inside in the first place."
         }
-      ],
-      "secondRead": "An independent reading found the camp bookkeeper’s split pencil, X1006*(d), as a comparison for the stenographer’s two tongues. Art and Jim see her letter. How she made the carbon is her own account."
+      ]
     },
     "the-hole-on-the-corner": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=256",
       "scenes": [
         {
           "event": "The dog bristles at the first Homer, then welcomes his familiar scent. Regina calls him a monster. While he has her head in his mouth, she still tells Robert how many apples he may take.",
@@ -1995,7 +1981,6 @@
     },
     "whats-the-name-of-that-town": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=271",
       "scenes": [
         {
           "event": "Epikt hints that he and Smirnov are investigating something big. Valery promises discretion and has the Institute staff asking Smirnov about the project the next day.",
@@ -2041,7 +2026,6 @@
     },
     "through-other-eyes": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=284",
       "scenes": [
         {
           "event": "Smirnov and Cogsworth recall their time machine. They found the Battle of Hastings by trial and error, listened to Sappho discuss her cat and watched Tristram struggle to tune his harp while Isolde talked about hair grease.",
@@ -2103,12 +2087,10 @@
           "decision": "rejected",
           "reason": "Their reconciliation follows the exchange of perspectives. The attachment modifies the intensity of an existing effect, and the narrator describes its sale as a future possibility."
         }
-      ],
-      "secondRead": "A second reading checked Valery’s hearing against the tale of the mouse on St. Paul’s steeple. It also distinguished Cogsworth’s remark about seeing through the eyes of a pig from Smirnov’s account of actually using the scanner on a pig."
+      ]
     },
     "guesting-time": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=312",
       "scenes": [
         {
           "event": "People who call themselves Skandias appear behind the immigration fence. The guard separates them into groups and watches the number in each rise. The fences give way, and the arrivals spread to other ports.",
@@ -2160,12 +2142,10 @@
           "decision": "accepted",
           "reason": "X1238.1*(da) turns seven days of buffalo into a prelude to the main herd. The corresponding seven-day visit actually ends, and the Skandias’ promise supplies the punch line. The promised return is not narrated."
         }
-      ],
-      "secondRead": "A second reading followed Truman from the park to the gap where he can get down. The visitors cheer the gunfire as fireworks. The story ends after they announce their departure and promise to return with their children."
+      ]
     },
     "nine-hundred-grandmothers": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=9",
       "scenes": [
         {
           "event": "Ceran keeps his birth name at the expedition’s naming. The narrator credits George Blood’s new name and chest-hair graft with changing him. Manbreaker asks Ceran to find a saleable cultural discovery.",
@@ -2241,7 +2221,6 @@
     },
     "the-six-fingers-of-time": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=45",
       "scenes": [
         {
           "event": "The alarm booms, the shower hangs in the air, and the fire cannot heat breakfast. By watching a clock long enough Vincent finally sees that the hand has moved.",
@@ -2327,7 +2306,6 @@
     },
     "all-the-people": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=108",
       "scenes": [
         {
           "event": "Mike Delado tells Trotz that he probably recognizes a hundred thousand faces and has never forgotten anyone he knew.",
@@ -2383,7 +2361,6 @@
     },
     "slow-tuesday-night": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=136",
       "scenes": [
         {
           "event": "A young couple lend Basil a thousand dollars after recalling he repaid their previous loan tenfold. He asks Ildefonsa to marry him. She declines but welcomes another gift.",
@@ -2444,7 +2421,6 @@
     },
     "snuffles": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=145",
       "scenes": [
         {
           "event": "Brian calls Bellota a world made for fun. Phelan regards its surprising gravity and short days as evidence for his theory. The party catalogs the edible thorns and rinds, stinging butterflies, honey-producing lizards, soda-water lakes and incessant thunderstorms.",
@@ -2526,12 +2502,10 @@
           "decision": "accepted",
           "reason": "The killings complete Q221. The last sentence verifies the maker’s account where the report could only speculate. It gives a particular improvement to a second creation but supplies no distinct numbered prototype for successive worlds."
         }
-      ],
-      "secondRead": "The surviving Galaxy scan places two spreads out of order. Following the printed sequence restores the break in the sentence about Georgina carrying Brian. Snuffles explains the birds’ hair and demands praise before Brian and Georgina discuss the sharp grass and their way around the planet."
+      ]
     },
     "narrow-valley": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=198",
       "scenes": [
         {
           "event": "Clarence Big-Saddle burns cedar bark and jack-oak leaves on his allotment. He invents a word to finish the chant that will make his valley narrow to intruders. Lightning answers.",
@@ -2598,12 +2572,10 @@
           "decision": "accepted",
           "reason": "X1611.1.1*(e) gives a Texas precedent for a flattened person recovering his shape. X1521(d) offers a narrower comparison for the landscape itself, a valley said to have produced the razorback hog. A fat hog gets stuck there. The proposed experiment with plastic stays a joke about the next attempt."
         }
-      ],
-      "secondRead": "A second reading traced the Texas tale about a wind that flattens a man and later blows him back into shape. When the Ramparts drive out of the valley, their camper begins to widen. Little-Saddle expects the family to regain its shape by the main road. The story ends before they get there."
+      ]
     },
     "hog-belly-honey": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=238",
       "scenes": [
         {
           "event": "Joe fills out the psychologist’s card for him and takes a remark about being single as a compliment. Advised that a man should not be alone, he goes looking for a business partner.",
@@ -2659,7 +2631,6 @@
     },
     "seven-day-terror": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=248",
       "scenes": [
         {
           "event": "Nine-year-old Clarence tries his homemade disappearer on the neighbor’s cat after deciding his mother’s dishes cost too much to risk.",
@@ -2721,8 +2692,7 @@
           "decision": "rejected",
           "reason": "The Ace text calls the attempted device a thirteen-year model. In the magazine it is a thirteen-day model. Cyril’s crying interrupts her, and neither edition shows a working longer-duration device. The last answers expose the props used for K1970."
         }
-      ],
-      "secondRead": "A second reading checked the order of Clarissa’s demonstrations. The cat reappears as she brings down the hammer. The first hydrant returns before she announces the seven-day interval. The grocer’s return is never shown individually."
+      ]
     },
     "one-at-a-time": {
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
@@ -2782,9 +2752,7 @@
           "decision": "accepted",
           "reason": "In K426 an attempt to take a valuable from a grave interrupts the occupant’s burial. McSkee insists on the difference between death and suspended animation. D1960, magic sleep, would obscure the distinction that ends the story."
         }
-      ],
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=299",
-      "secondRead": "The new rope waiting for McSkee at his hanging also turns up in “Hog-Belly Honey,” where Joe Spade calls it an old joke. McSkee saves himself first by prolonging his last meal and then by dying before the hangman can take him. When Sour John later uncovers him, McSkee asks to be buried again."
+      ]
     },
     "the-99th-cubicle": {
       "edition": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
@@ -2835,8 +2803,7 @@
           "reason": "K714 concerns a trick into entering a box or prison. Here the booth starts, but no concealed plan, act of confinement, escape or human killing is narrated. The magazine leaves the condition unresolved."
         }
       ],
-      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas/page/n37/mode/1up",
-      "secondRead": "Jane identifies the victims in Ogres Orange as simulations. Simpson then opens a different booth, Garish Orange, with the two keys. The last sentence makes his getting out a condition. The story ends without showing whether he leaves the booth or harms anyone outside it."
+      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas"
     },
     "about-a-secret-crocodile": {
       "edition": "Galaxy Magazine 30, no. 5 (August–September 1970).",
@@ -2892,7 +2859,7 @@
           "reason": "The closing lines allow for a future confrontation with the Crocodile. The story ends before that group takes action against it."
         }
       ],
-      "source": "https://archive.org/details/Galaxy_v30n05_1970-08-09/page/n74/mode/1up"
+      "source": "https://archive.org/details/Galaxy_v30n05_1970-08-09"
     },
     "adam-had-three-brothers": {
       "edition": "New Mexico Quarterly 30, no. 3 (autumn 1960).",
@@ -2948,10 +2915,10 @@
           "reason": "The wish to do honest work resolves the question of Mazuma’s ancestry within the tale. The impossible Greek constructions are a comparison for the irretrievable marriage. Nobody assigns or attempts a formal impossible task. The loss of the daughter’s prophetic gift completes the dream occurrence."
         }
       ],
-      "source": "https://archive.org/details/sim_new-mexico-quarterly_autumn-1960_30_3/page/n57/mode/1up"
+      "source": "https://archive.org/details/sim_new-mexico-quarterly_autumn-1960_30_3"
     },
     "ahoy-the-whale": {
-      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), unpublished English text, research transcription in five sections. Completed in July 1977. M. A. Litvinova’s Russian translation appeared in two privately printed collections in 2019, one bearing a 2014 imprint.",
+      "edition": "",
       "scenes": [
         {
           "event": "Vida spots a whale above Launchers Institute. Mose authorized its flight, and Hadrian reads the tag identifying it as a declaration of a coup. Its hinged jaws close and what looks like blood runs down its sides.",
@@ -3059,11 +3026,10 @@
           "reason": "W225 fits the taciturn speaker whom the President notices and whom we hear once more in conversation with Valery. The narrower W225.1 turns on a rebuke for breaking silence. No one delivers such a rebuke here."
         }
       ],
-      "source": "https://archive.org/details/Galaxy_v32n01_1971-07/page/n111/mode/1up",
-      "secondRead": "Smirnov sees Albert on Energine’s finger before he understands what he is seeing. Later, Albert finishes the epic Gilmish in thirty hours. It is the press conference that continues after the Institute turns it over to Enfield’s Automations."
+      "source": "https://archive.org/details/Galaxy_v32n01_1971-07"
     },
     "all-hollow-though-you-be": {
-      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985). Text checked in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985).",
       "scenes": [
         {
           "event": "Valery anticipates Epikt’s visitors. Lake Yahola suddenly drains. Houses in Donner’s Pasture fall through fresh holes, and Epikt identifies a navigation error by the visitors coming from below.",
@@ -3115,8 +3081,7 @@
           "decision": "accepted",
           "reason": "Z11.1 offers the formal parallel of an immense operation narrated one tiny installment at a time. H1023.2 requires a sieve. The carriers have sound buckets, and the story leaves the eventual outcome undetermined."
         }
-      ],
-      "secondRead": "The visitors fill the holes in Donner’s pasture. Smirnov asks them to leave the opening in the rose garden as a sign that he could be wrong. At Lake Yahola the court order still stands. The last lines show the buckets arriving and leave the water level in doubt."
+      ]
     },
     "all-pieces-of-a-river-shore": {
       "edition": "Orbit 8, edited by Damon Knight (Berkley Medallion, March 1971). First published in Orbit 8 (G. P. Putnam’s Sons, 1970).",
@@ -3176,8 +3141,7 @@
           "decision": "accepted",
           "reason": "A972(ca) reads giant finger marks from physical traces left by handling an object. The stone in the English legends becomes a strip carrying an image of a landscape. Its unknown maker is never shown."
         }
-      ],
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%208.pdf#page=72"
+      ]
     },
     "the-all-at-once-man": {
       "edition": "Galaxy 30, no. 4 (July 1970).",
@@ -3233,10 +3197,10 @@
           "reason": "The closing scene establishes the continuing household for E321.2. No unseen player is identified for E402.1.3, no person is shown changing into a wolf, and the language of alchemy does not describe anyone making a stone. The magazine ends with Laff’s admission. The additional closing couplet in the commentary animation belongs to that presentation."
         }
       ],
-      "source": "https://archive.org/details/Galaxy_v30n04_1970-07/page/n76/mode/1up"
+      "source": "https://archive.org/details/Galaxy_v30n04_1970-07"
     },
     "the-all-star-series": {
-      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription in three parts. Lafferty completed the story on September 6, 1958. The University of Tulsa holds the typescript and its submission record. No publication has been identified.",
+      "edition": "",
       "scenes": [
         {
           "event": "Red and Skeet look down from the press box as the last All-Star Series is about to start. Both credit strict rulings with preserving the game and expect a strict ruling to end it.",
@@ -3298,11 +3262,10 @@
           "decision": "rejected",
           "reason": "The ceremonial throw supplies the last joke. Baughman’s X943(db) requires a baseball thrown a quarter of a mile. Lafferty describes no feat of distance and closes before the game proper begins."
         }
-      ],
-      "secondRead": "The reporters call Sammy a snake, though one recalls that he was a legless lizard or perhaps an annelid. His advantage on the base paths depends on his length. The rule about legs bars him but allows octopuses to play. The separate rule about horsehide threatens the game itself. Nell is still alive when the Imperator throws the first pitch."
+      ]
     },
     "almost-perfect": {
-      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Who Done It?, edited by Alice Laurance and Isaac Asimov (Houghton Mifflin, 1980).",
+      "edition": "First published in Who Done It?, edited by Alice Laurance and Isaac Asimov (Houghton Mifflin, 1980).",
       "scenes": [
         {
           "event": "Grimoire grins at Dalton and kills him, confident that townspeople will come to see the body and never suspect him. The narrator introduces Dalton’s four sons, his honest granddaughter Betty-Jo, and the many trades Grimoire plies to pay Dalton rent and interest.",
@@ -3359,8 +3322,7 @@
           "decision": "rejected",
           "reason": "The final bet is hypothetical. The hanging supplies the ending to the doctor’s second estimate and to the first wager’s joke. The story supplies no prediction of the hanging itself."
         }
-      ],
-      "secondRead": "Grimoire collects the whiskey when Dalton is certified dead. After midnight Dalton sits up, wheezes and reaches out his hand. Grimoire realizes Doctor Land has won the wager after all. The doctor never learns this from him that night."
+      ]
     },
     "along-the-san-pennatus-fault": {
       "edition": "Amazing Stories 61, no. 2 (July 1986).",
@@ -3446,8 +3408,7 @@
           "reason": "The song has an audience and a comic title. No lyrics or listener’s catch question are given. The siege remains unresolved."
         }
       ],
-      "source": "https://archive.org/details/Amazing_Stories_v61n02_1986-07_EXciter-dtsg0318/page/n86/mode/1up",
-      "secondRead": "Roxanna catches Anatole inventing the African hyena. He admits it on the spot. At the end Maryethyl thinks Titus’s elbows are becoming wing pinions. The narrator still leaves that point unsettled when the singing begins."
+      "source": "https://archive.org/details/Amazing_Stories_v61n02_1986-07_EXciter-dtsg0318"
     },
     "aloys": {
       "edition": "Galaxy Magazine 19, no. 6 (August 1961).",
@@ -3493,8 +3454,7 @@
           "reason": "Aloys volunteers after recognizing what the group is. The narrator explains the recruitment policy but gives no further account of how Aloys identified the group’s birthplace or what he does as a recruit."
         }
       ],
-      "source": "https://archive.org/details/Galaxy_v19n06_1961-08/page/n29/mode/1up",
-      "secondRead": "Aloys writes the formula on the check before he knows what the check is worth. At the ceremony Willy asks Maecenas to cash it. The scholars copying the formula have found something of Aloys’s after all."
+      "source": "https://archive.org/details/Galaxy_v19n06_1961-08"
     },
     "among-the-hairy-earthmen": {
       "edition": "Galaxy 24, no. 6 (August 1966).",
@@ -3575,11 +3535,10 @@
           "reason": "The narrator proposes both renewed outside interference and the possibility that humans have become like their visitors. Neither explanation is established as a fresh event."
         }
       ],
-      "source": "https://archive.org/details/Galaxy_v24n06_1966-08/page/n88/mode/1up",
-      "secondRead": "The historian introduces the last report about Hobble as a theory. In that account the maker and his creature toss a coin. One leaves and one stays. The story gives no means of telling which remained."
+      "source": "https://archive.org/details/Galaxy_v24n06_1966-08"
     },
     "anamnesis": {
-      "edition": "First published by United Mythologies Press in Weston, Ontario, in 1992 as a separate chapbook accompanying the limited edition of Tales of Midnight. Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "edition": "First published by United Mythologies Press in Weston, Ontario, in 1992 as a separate chapbook accompanying the limited edition of Tales of Midnight.",
       "scenes": [
         {
           "event": "A doggerel verse heralds the Duffeys. Dotty throws firecrackers, Marie shoots a cap pistol and gives Hans a shoulder ride, and other women imitate her.",
@@ -3666,11 +3625,10 @@
           "decision": "accepted",
           "reason": "Z13 describes the catch in which a question invites the storyteller’s surprising answer. Here the narrator scripts the questions and hands the final joke to the reader."
         }
-      ],
-      "secondRead": "Finnegan and Teresa can both recall the oilcloth on the kitchen table and the broken back step. Their memories agree. The story leaves open where their twelve years together fit. At the Oyster House, Finnegan has help finishing the hundred oysters. The wheel-sized oysters belong to the labor Duffey recalls."
+      ]
     },
     "and-all-the-skies-are-full-of-fish": {
-      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Universe 10, edited by Terry Carr (Doubleday, September 1980).",
+      "edition": "First published in Universe 10, edited by Terry Carr (Doubleday, September 1980).",
       "scenes": [
         {
           "event": "Chiara and Ivan turn thirteen and nominate younger replacements. Austro proposes his dog for the place of a boy expelled for cowardice. The promise of having the world’s biggest dog on the rolls wins Dog a place.",
@@ -3732,11 +3690,10 @@
           "decision": "accepted",
           "reason": "X1654.4*(a) supplies a comparison for fish inhabiting rainy air. The Ohio yarn lets fish swim where lake and rain run together. The pool Austro describes lies a mile above the diners."
         }
-      ],
-      "secondRead": "Roy fetches a truck to carry the fallen fish. At the fish fry, Barnaby asks Austro where Dog found them. His answer puts the pool a mile overhead."
+      ]
     },
     "and-mad-undancing-bears": {
-      "edition": "First published in The Berserkers, edited by Roger Elwood (Trident Press, 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "edition": "First published in The Berserkers, edited by Roger Elwood (Trident Press, 1974).",
       "scenes": [
         {
           "event": "An asylum inmate asks who can distinguish mad people from their keepers. The first ballad introduces the pilgrims, who emerge after forty years in the desert.",
@@ -3813,8 +3770,7 @@
           "decision": "accepted",
           "reason": "B241 fits the bear king’s exercise of authority. Q582 also fits the director’s death at the hands of animals in his own arena. The narrator does not specify whether the bear uses audible human words."
         }
-      ],
-      "secondRead": "Domitilla silences the roar boxes before the bears intervene. The cats still approach the prisoners after the sound dies. It is the bears that stand between them. The bears later kill Medved."
+      ]
     },
     "and-name-my-name": {
       "edition": "Orbit 13, edited by Damon Knight (Berkley Medallion, November 1974). First published in Orbit 13 (G. P. Putnam’s Sons, 1974).",
@@ -3874,12 +3830,10 @@
           "decision": "accepted",
           "reason": "The ending completes the comparison with A1715.2. The man says these delegates had never constituted a distinct species. The story describes their loss of language and thought without describing their bodies growing fur or changing shape."
         }
-      ],
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%2013.pdf#page=52",
-      "secondRead": "The man calls the first delegation of apes by name. They give up their robes and leave. The seven who boast of cities and space travel receive a separate judgment at the end. The last name the man gives them is “Secondary Ape.”"
+      ]
     },
     "and-read-the-flesh-between-the-lines": {
-      "edition": "Private reading copy with the longer Rocky McCrocky ending. First published in Universe 4, edited by Terry Carr (Random House, March 1974).",
+      "edition": "First published in Universe 4, edited by Terry Carr (Random House, March 1974).",
       "scenes": [
         {
           "event": "A friendly rumble in the room above the garages troubles Barnaby. The friends inspect the old hayloft, crowded with stable gear, specimens, electronics and comics left from their incompatible boyhoods.",
@@ -3941,11 +3895,10 @@
           "decision": "accepted",
           "reason": "Harry’s recognition completes E723.1 and his partial recovery of lost boyhoods completes D2000. Loretta’s fallen motto extends the speaking-object comparison. Austro’s weekly strip belongs to this longer ending. The story identifies Austro with the character John drew but leaves unresolved how the two identities came together."
         }
-      ],
-      "secondRead": "Barnaby describes the bound Devil within his account of the missing millennium. The explosion over the garages happens in front of the party. Harry recognizes one of his lost boyhoods in what comes out of the room."
+      ]
     },
     "and-some-in-velvet-gowns": {
-      "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984).",
       "scenes": [
         {
           "event": "A verse promises a method for finding aliens. The hearing opens with six prisoners apparently in irons and six witnesses whom the judge blames for overlooking the newcomers.",
@@ -4012,8 +3965,7 @@
           "decision": "accepted",
           "reason": "K1900 covers the culminating imposture in the judge’s office. His announcement ends the story before any verdict or subsequent fate for the town is given."
         }
-      ],
-      "secondRead": "Thelma recognizes the change in Caleb partly by his newfound vocabulary. Later Madras says her apparent clothes are paint. The judge claims he can function again, and the narrator leaves the identity of the speaker in doubt."
+      ]
     },
     "and-walk-now-gently-through-the-fire": {
       "edition": "And Walk Now Gently Through the Fire and Other Science Fiction Stories, edited by Roger Elwood (Chilton Book Company, 1972).",
@@ -4098,12 +4050,10 @@
           "decision": "rejected",
           "reason": "The company enters a benevolent fire together. Nobody submits to an ordeal to establish innocence, and the narrator expressly declines to identify the gathering as the last morning of the world."
         }
-      ],
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/E/Elwood_ed%20-%20And%20Walk%20Now%20Gently%20Through%20the%20Fire.pdf#page=43",
-      "secondRead": "Gregory remembers his father speaking after the first attack and laying hands on Judy. Gregory believes his father had already died once. When Judy is killed, Gregory waits for her to speak. The bulls lower their horns to let Levi pass, and Levi lays hands on Gregory."
+      ]
     },
     "and-you-did-not-wail": {
-      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983).",
       "scenes": [
         {
           "event": "The epigraph asks why the hearers did not dance or wail. Andrew notices a spider on Basil’s neck. An office girl speaks to it as a fellow creature, is bitten and excuses the bite. Its eyes and its faint laugh tell a different story.",
@@ -4165,11 +4115,10 @@
           "decision": "open",
           "reason": "Brain offers a plan and no one starts it. Basil’s final response fulfills the words the girls are shouting while answering the prospect Brain has just put before him. The narrator gives his thought as well as the sound of the band."
         }
-      ],
-      "secondRead": "The garbage collector diagnoses a broken governor and suggests an engine repair shop. Basil gets the estimate of eighty million years from Brain McClain. In the anteroom he can read the girls’ lips over the music. His wail comes as he tries to take in that span of time."
+      ]
     },
     "animal-fair": {
-      "edition": "First published in New Dimensions IV, edited by Robert Silverberg (Signet/New American Library, October 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand), PDF.",
+      "edition": "First published in New Dimensions IV, edited by Robert Silverberg (Signet/New American Library, October 1974).",
       "scenes": [
         {
           "event": "Mrs. Bagby says Austro’s gaze spoils her garden; Barnaby and Laff find it conspicuously vigorous. Chiara says her way of looking also changes how the vegetation appears.",
@@ -4261,8 +4210,7 @@
           "decision": "accepted",
           "reason": "This extends D2000 from the human delegates to the animals and finally to both scribes. It closes the story on their own decision to drink."
         }
-      ],
-      "secondRead": "Laff sees the beam move in the scales Austro has drawn on the wall. When Laff asks whether they have been found wanting, Austro writes his answer in English. The drawing leaves the outcome in doubt."
+      ]
     },
     "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island": {
       "edition": "First published in Episodes of the Argo (United Mythologies Press, 1990). The editor identifies this passage as the intended ending of The Devil Is Dead. It reached Avon too late for inclusion in the novel.",
@@ -4332,12 +4280,10 @@
           "decision": "open",
           "reason": "Finnegan recalls the warnings given by Dotty and X. He believes Saxon will be the cause of his eventual death. The passage closes with the steps still following him, before any later command or killing occurs."
         }
-      ],
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Episodes%20of%20the%20Argo.pdf#page=57",
-      "secondRead": "Finnegan recalls that both Dotty and X warned him Saxon could set a pursuer on him after death. In the last lines he hears footsteps even on the water."
+      ]
     },
     "assault-on-fat-mountain": {
-      "edition": "Private reading copy of Assault on Fat Mountain. First published in Beyond Time, edited by Sandra Ley (Pocket Books, October 1976).",
+      "edition": "First published in Beyond Time, edited by Sandra Ley (Pocket Books, October 1976).",
       "scenes": [
         {
           "event": "The opening imagines the other face of a Spanish dollar. Arutinov compares political rivals with two acorns competing to take root and predicts the eventual revolt of the loser.",
@@ -4384,8 +4330,327 @@
           "decision": "open",
           "reason": "The threatened conquest never becomes a battle. No rescue, punishment or bargain is carried out in the closing sentences. The reversal is specific to the invasion’s collapse, and a matching Baughman entry for it remains open."
         }
-      ],
-      "secondRead": "The opening supposes that the Spanish dollar came up crowns. The schoolbook of the Free Nation of Appalachia tells its children that it came up shields. The Christmas apples and the nine cuttings of clover occur later, in a recruiting speech delivered in Red River Narrow State."
+      ]
+    },
+    "bank-and-shoal-of-time": {
+      "edition": "First published in A Spadeful of Spacetime, edited by Fred Saberhagen (Ace Books, February 1981).",
+      "scenes": [
+        {
+          "event": "Five researchers accept an invitation to Moonwick. Their cabs approach by different routes. The drivers remember ruins on the site of the mansion. Luna collects the five in a remarkably quiet truck.",
+          "decision": "rejected",
+          "reason": "The invitation goes out by courier, and the truck later proves to be an electric Walker. Its approach sounds ghostly to the guests, but it has a living driver."
+        },
+        {
+          "event": "The visitors compare apparently stopped watches. Luna explains that they are still moving. His guests can live through hours between ticks.",
+          "decision": "accepted",
+          "reason": "F377 compares time experienced on a visit with the time that elapses outside. Moonwick reverses the familiar direction of the discrepancy."
+        },
+        {
+          "event": "The company debates how far a traveler can go. Luna says nobody can evade death by traveling into the future or physically occupy the same portion of a lifetime twice.",
+          "decision": "rejected",
+          "reason": "Luna is laying out the conditions of his experiment. Nobody meets a double or makes an attempted escape into the future here."
+        },
+        {
+          "event": "Luna describes an unborn child’s spirit leaving the womb, traveling into the past and returning to the child’s body.",
+          "decision": "accepted",
+          "reason": "E721 fits the reported departure and return. In Luna’s account the mother notices the absence while the child’s body stays with her."
+        },
+        {
+          "event": "Some children later recognize strangers and claim to have been their dead child. Luna thinks early visits to the past might also explain why his guests became time researchers.",
+          "decision": "rejected",
+          "reason": "E600 would treat these as new lives of the dead child. Luna says the traveler identified with a child encountered in the past. His suggestion about the five guests remains a guess."
+        },
+        {
+          "event": "Jacques Claxon returns with Jemima and finds rubble where he saw a mansion. Another driver approaches.",
+          "decision": "open",
+          "reason": "V229.21 concerns a house and family appearing overnight to shelter stranded priests. The drivers glimpse the estate in daylight and receive no hospitality. What made it briefly visible to them remains unexplained."
+        },
+        {
+          "event": "After tennis and a nap in the prolonged noon, Rowena tells the others all nine ghosts she has seen wore clothes.",
+          "decision": "accepted",
+          "reason": "E422.4 indexes the dress of the returning dead. Rowena takes their clothes as evidence that time carries some of the traveler’s surroundings along."
+        },
+        {
+          "event": "Rowena recalls witches who stripped off their clothes and greased their bodies to slip through a narrow place into another time.",
+          "decision": "accepted",
+          "reason": "G224.2 describes witches using a salve to travel through the air. The grease and the extraordinary journey recur in her account, with a different destination and mode of passage."
+        },
+        {
+          "event": "Three guests search the house, cellar and grounds for a machine of the right size. Every space they inspect is accounted for. They have already eaten and slept while scarcely any time has passed.",
+          "decision": "rejected",
+          "reason": "The searchers expect to find a separate machine. The estate itself is the machine, and the first search involves no locked chamber or concealed compartment."
+        },
+        {
+          "event": "Ethan presents his theory of controlling experienced time. Luna has already read a paper the guests know as unpublished.",
+          "decision": "open",
+          "reason": "Luna’s advance knowledge has a later explanation in the deliveries he receives. The paper supplies no instance of prophecy."
+        },
+        {
+          "event": "Eustace brings Ermadine to the ruins. He and Jacques agree that the big house stood there earlier and resolve to report what they saw.",
+          "decision": "open",
+          "reason": "The second driver corroborates Jacques. Neither couple spends the night at an enchanted house, and neither driver learns how to enter the past."
+        },
+        {
+          "event": "Henry has shaved repeatedly in the extended noon. He recognizes the host as the original Peter Luna. Luna recounts how a previous traveler found his recorded death and told him when to expect it.",
+          "decision": "accepted",
+          "reason": "D1812.0.1 fits Luna’s foreknowledge of the hour. The earlier traveler retreats to a private haven, whereas Luna stays for the five guests."
+        },
+        {
+          "event": "Henry describes a body he built that never lived. Abel could touch the dead woman’s body he reconstructed from stone deposits. He describes in detail a squash game he thinks he could reconstruct from the court walls.",
+          "decision": "rejected",
+          "reason": "The woman remains dead, and the squash players are a proposed reconstruction. Neither man brings a dead person to life."
+        },
+        {
+          "event": "Luna recalls sensing five shadows and voices. He explains how the World Courier Service brings publications from other times and guesses that it owns a shuttle.",
+          "decision": "open",
+          "reason": "Luna’s impressions anticipate his visitors, but his knowledge of their writings comes by delivery. The courier’s means of travel remains a supposition."
+        },
+        {
+          "event": "Annabella explains what she means by accumulated dreams, bakes a cake for Luna’s death day and shares the party with him.",
+          "decision": "rejected",
+          "reason": "Luna eats a slice. The cake has no stated power, and the guests perform their departure rite later."
+        },
+        {
+          "event": "Ethan asks whether Luna’s clock will stop at his death. Luna explains the coil he fitted and presently notices the clock switch off.",
+          "decision": "accepted",
+          "reason": "E766.1 fits the clock and its dying owner. It measures whole seconds, which leaves Luna a fraction of a second in which to finish speaking."
+        },
+        {
+          "event": "Abel recalls a witch’s rite involving a cat and a burning hoop. Luna also mentions killing a slave so a traveler could use the dying aura.",
+          "decision": "rejected",
+          "reason": "The men discuss these as old practices. They perform neither killing. The host supplies his own aura as his death approaches."
+        },
+        {
+          "event": "Luna reveals that all five are already in the past. The whole estate is the satellite. Rowena and Ethan remember different outings together, as do Annabella and Henry.",
+          "decision": "rejected",
+          "reason": "Luna says much of what they remember was subjective. These conflicting memories qualify the earlier time-lapse comparison without establishing separate past worlds."
+        },
+        {
+          "event": "Rowena produces her aura amplifier. Luna leaves care of his body to his doctor. The five step through the expanding loop and continue on their way after it goes out.",
+          "decision": "accepted",
+          "reason": "F218* supplies the comparison with a ring crossed on entry to another realm. The guests could already travel into the past and elect to leave by this rite."
+        }
+      ]
+    },
+    "barnabys-clock": {
+      "edition": "First published in Showcase, edited by Roger Elwood (Harper & Row, 1973).",
+      "scenes": [
+        {
+          "event": "In the first false start a boy asks his uncle to date grass, a hill, breakfast cereals, a cloud, saxophones and mice. The uncle ventures an answer every time. He guesses wrong about Billy Dukes, whose age the boy already knows. The narrator discards this opening.",
+          "decision": "open",
+          "reason": "Robert Dan measures his uncle’s learning by the one answer he can check. The exchange has the shape of a joke about a know-all. It gives the boy a genuine question about someone he knows, rather than a riddle or test of a supernatural faculty."
+        },
+        {
+          "event": "In the second false start a cosmologist lists the shortcomings of clocks for dating the earth. His wife keeps answering with the failures of the clocks in their kitchen, living room and bedroom. The bedroom clock runs only while its alarm is sounding. The narrator abandons this opening too.",
+          "decision": "rejected",
+          "reason": "J2470 concerns taking a metaphor literally. Both speakers understand the word “clock”. The cosmologist is trying to date the earth, while his wife would like him to fix the household clocks. Neither acts on a mistaken figure of speech."
+        },
+        {
+          "event": "At the start the narrator finally accepts, Barnaby is late to his own meeting. His watch reads the hour he promised. He says his watches fail to run when he feels bad and wonders whether anger accounts for the discrepancy. A cry comes from the adjoining room.",
+          "decision": "accepted",
+          "reason": "E766.1 fits the watch stopping in sympathy with its owner. Barnaby reports the rule from experience. He treats his anger during these particular forty-five minutes as a question."
+        },
+        {
+          "event": "Barnaby declines to exhibit the speaker behind the partition. He claims the machine can find the age of almost anything and could tell Harry the hour of his death, even by accident. He refuses to give such a reading. When his friends ask to see the clock, he tells them they are in it.",
+          "decision": "accepted",
+          "reason": "X1022(ad) supplies a comparison for an occupied timepiece. M341.1 concerns death foretold for a particular time. Harry receives no date, and the apparent extent of the machinery is challenged during the demonstration."
+        },
+        {
+          "event": "The narrator describes the movable walls, the forbidden sofa and the doll Barnaby calls Loretta. He and the others have known Barnaby since school but remember neither a wife nor a daughter. Mary Mondo, a spirit who is rarely apparent in the room, registers on an instrument.",
+          "decision": "accepted",
+          "reason": "E532(c) compares a ghost revealed by a photograph with Mary’s registering on an apparatus. Barnaby’s claim of kinship with Loretta remains his own."
+        },
+        {
+          "event": "Behind the partition Barnaby praises the hidden learner, who cries out in recognizably different tones. Barnaby brings his guests ice and two bottles. Glass breaks in the adjoining room. Mary tells the narrator that the visitor she earlier foretold has arrived.",
+          "decision": "accepted",
+          "reason": "E545.17 fits Mary’s earlier prediction and her recognition of its fulfillment. The narrator says she chose to give him this information after his efforts to extract answers from her had failed."
+        },
+        {
+          "event": "Barnaby describes a network of machines, dates and calculations. The doll comments on his powers as a speaker, and the others pretend they have heard nothing. The apparatus, Barnaby says, can miss the present moment in the history of an object. Mary claims credit for one of his jokes and Loretta comments again.",
+          "decision": "accepted",
+          "reason": "D1610 fits the remarks attributed to the sawdust figure. Barnaby sets out what a finished machine would need to do. The mouse, the mountain and the proposed trophy hide occur in his account of that design difficulty."
+        },
+        {
+          "event": "Barnaby schedules his public test while Willy McGilly is out of town. The hidden creature bids the friends good night. The narrative advances twenty hours, credits the clock with the advance, and introduces the scientists, journalist and other visitors at the second gathering.",
+          "decision": "open",
+          "reason": "The change of scene takes everyone to the next evening. The guests arrive normally, and their reported experience supplies no independent instance of accelerated aging or travel into the future."
+        },
+        {
+          "event": "The typewriter gives Barnaby’s own age down to seconds. Barnaby says his birth time was among those he programmed. The narrator notices his restless fingers. A false-bottomed case and conveyor let Barnaby inspect a visitor’s valuable coin before the machine types its date and jokes that it dissolved the coin.",
+          "decision": "accepted",
+          "reason": "This begins the trick compared with K1971.8. The narrator can see Barnaby’s fingers and the moving specimens while the visitors watch the typewriter. Barnaby promises that the specimens will be returned."
+        },
+        {
+          "event": "The machine’s estimates for a stone are close enough to satisfy Eimer. More specimens follow. Barnaby objects to one result until a visitor says the date for a trilobite is right. Cris and Harry agree that the impressive circuitry is disconnected. Harry still suspects Barnaby has something worthwhile.",
+          "decision": "open",
+          "reason": "The narrator’s account of the hidden controls explains how the answers reach the typewriter. It does not explain why Barnaby seems surprised by this answer, or establish that a working machine supplied it."
+        },
+        {
+          "event": "A dinosaur bone and a Hemicyon bone receive dates much younger than the visitors expect. The hidden learner sounds amused. The machine identifies a final specimen as an Australopithecus tooth and gives the animal’s age, time of death and Ethiopian homeland. The narrator sees the remote control. The visitors who reject the answers leave.",
+          "decision": "accepted",
+          "reason": "K1971.8 fits the distribution of anger between an object that answers and the human being directing it. The narrator notices the little transmitter in Barnaby’s palm. Vonk stays to meet the concealed creature."
+        },
+        {
+          "event": "Austro emerges in a bartender’s jacket and writes down the drinks orders. The doll asks for a Salty Doll and the spirit wants a Fraidy Lady. Mary credits Austro with helping Loretta regain speech within two days. Barnaby admits that his demonstration was playacting and the clock still exists in his head. Austro serves every drink correctly.",
+          "decision": "accepted",
+          "reason": "E556.1 fits the spirit joining a party’s drinks order. D1610 recurs in the doll’s order. Austro’s arrival confirms the survival of his kind. It leaves the dates typed for the specimens unverified."
+        },
+        {
+          "event": "The narrator calls the living Australopithecus a boy and wonders what he will become. The wall clock has stopped around midnight. Mary announces sunrise because the expected visitor has come. Drakos asks the time of Barnaby’s clock, and Barnaby says it can answer to within days.",
+          "decision": "accepted",
+          "reason": "X1022(aj) compares the number of days involved in getting a timepiece to tell the hour. The narrator recognizes the fulfillment of Mary’s prophecy and tells us that the sun has not literally risen."
+        }
+      ]
+    },
+    "beautiful-dreamer": {
+      "edition": "First published in Shock: The Magazine of Terrifying Tales 1, no. 3 (September 1960).",
+      "scenes": [
+        {
+          "event": "Stephen treats luck, professional skill and his marriage to Vivian as triumphs of logic. He prides himself on analyzing signs below the surface, including the sounds of his wife coming home.",
+          "decision": "rejected",
+          "reason": "The deep geological survey and the comparison of Vivian’s magnetism to an instrument reading on Mars describe his view of the world. No divination or physical influence on a distant planet occurs."
+        },
+        {
+          "event": "A sweep of headlights and the crunch of tires tell Stephen that Vivian has turned into the drive. He later finds no car or tracks.",
+          "decision": "accepted",
+          "reason": "E581.8* supplies a motor-vehicle parallel. Stephen recognizes Vivian’s own car by light and sound; the story supplies no passing driver who picks up a stranger."
+        },
+        {
+          "event": "The bird responds to Vivian’s arrival by whistling the song she taught it. Vivian hums along as she climbs the stairs.",
+          "decision": "accepted",
+          "reason": "B733 fits the living animal’s perception of an unseen visitor. The trained whistle is not human speech, and the bird has an established way of greeting this particular person."
+        },
+        {
+          "event": "The police telephone to ask Stephen to come in about his wife just as he believes he hears her. Afterward he identifies her body. The doctor relates his experience to death-instant visitations.",
+          "decision": "accepted",
+          "reason": "E574 fits the recognition of a visitation once word of the death comes by ordinary means. D1827.1.4(h) supplies the more specific English example of footfalls heard when someone dies away from home. Vivian’s reported time of death makes the timing approximate."
+        },
+        {
+          "event": "Stephen checks his house and his doorstep. In the fresh snow only his own older footsteps are visible.",
+          "decision": "accepted",
+          "reason": "E421.2.1 fits the missing evidence of Vivian’s passage. Stephen’s earlier footprints supply the comparison inside the scene."
+        },
+        {
+          "event": "Stephen acknowledges Vivian’s identity, takes little interest in the funeral or the search for her murderer, and tries to explain why anyone might want to mar something perfect.",
+          "decision": "rejected",
+          "reason": "Stephen speculates about a motive. The text supplies neither an identified murderer nor a demand from the dead woman for vengeance."
+        },
+        {
+          "event": "The doctor advises Stephen to rehearse a possible account involving sleep, a gusty night, reflected light and the bird’s response to his anticipation. After the burial Stephen returns home, hears the bird try a few bars and considers what price to ask for the house.",
+          "decision": "rejected",
+          "reason": "The doctor offers a strategy for belief. He expressly admits uncertainty. Stephen’s thought that the piano will remember Vivian is not followed by an instrument playing on its own."
+        },
+        {
+          "event": "On a still night Stephen hears the same car and the bird’s full welcome again. He tries to make the wind explanation fit until he remembers there is no wind.",
+          "decision": "accepted",
+          "reason": "The repeat of E581.8* and B733 tests the explanations offered for the first return. The bird’s earlier, halfhearted rehearsal after the funeral sounded different."
+        },
+        {
+          "event": "Vivian’s key is audible although Stephen knows where it is locked away. She rustles, hums and climbs to the landing.",
+          "decision": "accepted",
+          "reason": "E338(e) matches the woman on the stairs and E402.1.1.4 the song. The impossible sound of the key does not establish that the physical key has gone missing from its box."
+        },
+        {
+          "event": "Stephen barricades his door, insists Vivian is dead, and orders her back. She reaches the door and comes through it. His protest is cut off.",
+          "decision": "accepted",
+          "reason": "E572 fits the passage through the barricaded entrance. E322 offers the returning wife as a comparison. The husband’s terror supplies no evidence that he dies or that she attacks him."
+        }
+      ]
+    },
+    "been-a-long-long-time": {
+      "edition": "First published as “Been a Long, Long Time” in Fantastic, December 1970 (vol. 20, no. 2).",
+      "scenes": [
+        {
+          "event": "Boshel stands between Michael’s host and Helel’s and lets both go without him.",
+          "decision": "accepted",
+          "reason": "F251.11 supplies an analogue for the being left between the two sides. Boshel remains an angel. There is no transformation into a fairy."
+        },
+        {
+          "event": "Michael devises a punishment after finding the monkey-and-typewriter proposition in a book.",
+          "decision": "accepted",
+          "reason": "Q580 fits Michael’s deliberate use of chance and waiting to punish the angel who disrupted time. Q500 fits the tedium Boshel must endure until every character is right."
+        },
+        {
+          "event": "Michael teaches the monkeys to speak and comes to an agreement with them.",
+          "decision": "accepted",
+          "reason": "B211 fits their acquired human speech. The bargain matters later when Pete proposes changing the way they work."
+        },
+        {
+          "event": "A bird sharpens its beak on a stone clock once each millennium. Michael slows its progress by feeding it custard.",
+          "decision": "accepted",
+          "reason": "X1022(a) compares the enormous timepiece with Paul Bunyan’s watches. Grimm’s “The Shepherd Boy” supplies the closer image of a bird wearing down a mountain with its beak. Baughman does not give that image a separate entry."
+        },
+        {
+          "event": "Michael offers to chain Boshel to the stone and send a larger bird to feed on his liver.",
+          "decision": "rejected",
+          "reason": "Michael remembers this punishment from another book. Boshel declines the offer, so the Promethean punishment is proposed and never carried out."
+        },
+        {
+          "event": "The monkeys produce isolated words, then phrases and a sentence. A speck at the edge of the cosmos meets itself. The stars go out, and a new universe begins.",
+          "decision": "open",
+          "reason": "The collapse and renewal recur while the same monkeys continue typing. The bird in Baughman’s tale of the monk makes years seem like moments through its song. Boshel watches actual universes end and begin."
+        },
+        {
+          "event": "Pete reproduces The Tempest and writes a better version. He offers to copy the book if Boshel will lend it to him.",
+          "decision": "accepted",
+          "reason": "B200 covers the monkey’s work as an author and stage critic. Boshel refuses both the improvement and the offer to copy. He suspects an informer among the monkeys, but nobody is exposed."
+        },
+        {
+          "event": "Two angels approve a nearly perfect text. Kitabel starts signing, then goes back to the poem whose sound is bothering him. He finds the sticking g and Pete’s complaint about his machine.",
+          "decision": "rejected",
+          "reason": "Kitabel remembers a disturbance in the verse that his eye passed over. Three readers are required by the verification rule. The story attributes his discovery to rereading and an ear for verse."
+        },
+        {
+          "event": "Boshel weeps. The typing continues into the narrator’s present and the bird has worn away half the stone.",
+          "decision": "accepted",
+          "reason": "Z11 fits the shape of the ending. Each new attempt could give the teller one more episode. The narrator leaves the monkeys with hope of success."
+        }
+      ]
+    },
+    "bequest-of-wings": {
+      "edition": "First published in Rooms of Paradise, edited by Lee Harding (Quartet Books Australia, 1978).",
+      "scenes": [
+        {
+          "event": "Angela asks Potter for money for a gold pick that will spare her pinion bones. He pays, and she heads for Cloudy Joe’s, where wing supplies share the shelves with ordinary drugstore goods. Her parents wonder what holds the shop in the sky.",
+          "decision": "accepted",
+          "reason": "X1741 fits Peggy’s speculation about how the building defies gravity and whether it might fall if the mathematics were forgotten. D2135.0.2 concerns a witch raising an object. Nobody is shown lifting the store."
+        },
+        {
+          "event": "At Ace’s tavern the adults debate the origins of bat wings, young people’s bodily changes and the prospect of clipping. Uncropped flyers have grown clumsy and died young. Ace proposes killing the affected teenagers before the change develops.",
+          "decision": "accepted",
+          "reason": "D447 begins here with parts of adolescent bodies transforming. T551 belongs to the index’s account of extraordinary limbs at birth and misses this timing. The proposal to kill the teenagers remains tavern talk."
+        },
+        {
+          "event": "Angela flies away in tears when her father jokes about her pallor. Her parents discuss the loss of dexterity and beauty of voice after clipping. Her companions meet in high places, sing, share meals caught on the wing and support one another.",
+          "decision": "open",
+          "reason": "Their extraordinary singing belongs to identifiable living teenagers who play their own harps. Baughman’s singing fairies under F262.1 and the disembodied music under E402.4 each introduce beings the story does not identify."
+        },
+        {
+          "event": "The young people work together to overcome their inability to grasp. They assemble wings that fit over their altered limbs. Angela and six companions meet at twilight and fly together during the short interval allowed to them.",
+          "decision": "accepted",
+          "reason": "D447 records the bodily change. D1531 supplies the comparison for a separate object enabling flight. The youths need both the fittings and the bodily change. The change leaves them recognizably human throughout these flights."
+        },
+        {
+          "event": "Hexbird describes the affliction and the risks of clipping. Redstern calls its apparent failures the first stage of a mutation. He expects complete flyers in later stages although the young people who have flown first will have no descendants.",
+          "decision": "open",
+          "reason": "The two published accounts disagree on what is happening to the teenagers. The operation described removes real bone. D2062, maiming by magic, does not account for its means or its place in the flyers’ own understanding of their loss."
+        },
+        {
+          "event": "Angela asks for cloud-grown moss and three wax-bug candles in case she dies. She names her first sky-companion to perform the clipping and describes the part her flight will take. She imagines future flyers whose feathers will make their own harp music.",
+          "decision": "accepted",
+          "reason": "M300 applies to Angela’s prediction about future flight and the sound of feathers. She prepares her parents for either her death or her survival. The candles are purchased for her bedside, without an omen or spell attached to their number."
+        },
+        {
+          "event": "Ace imagines two future populations, one fully birdlike and one content to stay as it is. He then spots six flyers carrying Angela home.",
+          "decision": "rejected",
+          "reason": "His forecast competes with Angela’s. It does not establish a completed transformation into birds or prove that the population will split."
+        },
+        {
+          "event": "The companions lay Angela, bleeding but smiling, on the moss bed. The family receives flowers and lights her candles. Distal feathers ruffle in a descending swoop and sound like wind-harps. Peggy exclaims over it.",
+          "decision": "accepted",
+          "reason": "The sound gives an immediate answer to the promise recorded under M300. The narration leaves Angela’s survival and the identity of the descending flyer unstated. It gives no separate account of a dead soul taking wing."
+        }
+      ]
     }
   }
 }

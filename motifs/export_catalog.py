@@ -117,28 +117,80 @@ def public_occurrence(data, story_id):
     return entry
 
 
+def public_edition(value):
+    """Keep the publication citation and omit information about the reading copy."""
+    value = INLINE_LOCATOR.sub("", PARENTHETICAL_LOCATOR.sub("", value))
+    value = EDITION_LOCATOR.sub("", value).strip()
+    if re.search(r"private|research transcription|The Books of Sand|typescript|unpublished|reading copy|manuscript", value, re.I):
+        published = re.search(r"\bFirst published\b", value, re.I)
+        if not published:
+            return ""
+        value = value[published.start():]
+    return re.split(r"\s+(?:Read in|Text checked in|Checked (?:in|against)|Read from)\b", value, maxsplit=1, flags=re.I)[0].strip()
+
+
+def edition_link(url):
+    """Link to an Archive catalog record without a scan location or access token."""
+    parts = urlsplit(url or "")
+    if parts.scheme == "https" and parts.hostname == "archive.org":
+        match = re.match(r"^/details/([A-Za-z0-9_.%-]+)(?:/|$)", parts.path)
+        if match:
+            return "https://archive.org/details/" + match[1]
+    return None
+
+
+def pick(record, keys):
+    return {key: record[key] for key in keys if key in record}
+
+
 def public_catalog(catalog):
-    """Remove private locators from a verification catalog without reordering it."""
-    def project(value):
-        if isinstance(value, list):
-            return [project(item) for item in value]
-        if not isinstance(value, dict):
-            return value
-        result = {}
-        for key, item in value.items():
-            if key in ("bp", "pages"):
-                continue
-            if key in ("edition", "note"):
-                item = INLINE_LOCATOR.sub("", PARENTHETICAL_LOCATOR.sub("", item)).strip()
-                if key == "edition":
-                    item = EDITION_LOCATOR.sub("", item)
-                else:
-                    item = item.replace("Baughman gives the death-dealing glance on this page.",
-                                        "Baughman also records the death-dealing glance.")
-            result[key] = project(item)
+    """Export the public story and motif fields. Keep evidence fields private."""
+    stories = []
+    for original in catalog["stories"]:
+        story = pick(original, ("id", "title", "year", "commentary"))
+        story["edition"] = public_edition(original.get("edition", ""))
+        source = edition_link(original.get("source"))
+        if source and story["edition"]:
+            story["source"] = source
+        stories.append(story)
+
+    def reference(row):
+        result = pick(row, ("code", "motif", "degree", "note"))
+        if "note" in result:
+            note = INLINE_LOCATOR.sub("", PARENTHETICAL_LOCATOR.sub("", result["note"])).strip()
+            result["note"] = note.replace("Baughman gives the death-dealing glance on this page.",
+                                          "Baughman also records the death-dealing glance.")
         return result
 
-    return {key: project(catalog[key]) for key in ("stories", "occurrences")}
+    entries = []
+    for row in catalog["occurrences"]:
+        entry = pick(row, ("slug", "story", "title", "incident", "sequence"))
+        entry.update(reference(row))
+        if row.get("parallels"):
+            entry["parallels"] = [reference(item) for item in row["parallels"]]
+        entries.append(entry)
+    return {"stories": stories, "occurrences": entries}
+
+
+def public_coverage(register):
+    """Publish chronological decisions and reasons, leaving editorial checks private."""
+    result = pick(register, ("inventorySource", "inventoryAsOf"))
+    result["inventory"] = [pick(item, ("id", "title", "url")) for item in register["inventory"]]
+    collection = register["collection"]
+    result["collection"] = {"title": collection["title"], "edition": public_edition(collection["edition"]),
+                            "queue": [pick(item, ("id", "title")) for item in collection["queue"]]}
+    source = edition_link(collection.get("source"))
+    if source:
+        result["collection"]["source"] = source
+    result["reviews"] = {}
+    for slug, original in register["reviews"].items():
+        review = {"edition": public_edition(original.get("edition", "")),
+                  "scenes": [pick(row, ("event", "decision", "reason")) for row in original["scenes"]]}
+        source = edition_link(original.get("source"))
+        if source and review["edition"]:
+            review["source"] = source
+        result["reviews"][slug] = review
+    return result
 
 
 def export(payload, *, with_locators=False):
@@ -182,9 +234,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Export reviewed Wix motif entries.")
     parser.add_argument("--with-locators", action="store_true",
                         help="include private source pagination for verification")
+    parser.add_argument("--coverage", action="store_true", help="export the public reading register")
     args = parser.parse_args()
+    if args.coverage and args.with_locators:
+        parser.error("--coverage accepts only the public register format")
     try:
-        catalog = export(json.load(sys.stdin), with_locators=args.with_locators)
+        payload = json.load(sys.stdin)
+        catalog = public_coverage(payload) if args.coverage else export(payload, with_locators=args.with_locators)
     except ValueError as exc:
         sys.exit(f"Cannot export catalog: {exc}")
     print(json.dumps(catalog, ensure_ascii=False, indent=2))

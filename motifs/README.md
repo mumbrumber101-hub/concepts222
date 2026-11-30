@@ -1,10 +1,10 @@
 # Publishing a motif index batch
 
-Each completed five-story review goes live under Reference → Motif Index. Publish the reviewed batch as part of the same session.
+Publish each completed five-story reading under Reference → Motif Index before closing the round.
 
-1. Export all Reviewed occurrences with `export_catalog.py` in its default page-free mode. Use the cumulative reading register for the coverage update, preserving previous decisions and story links.
-2. Commit `motifs/catalog.json` and `motifs/coverage.json` together on the Pages publishing branch. Keep verification copies, page citations, and source texts in the editorial workspace.
-3. Wait for the Pages deployment. Open the public index and its Coverage view. Compare the deployed files with the approved exports, check the occurrence, story, review, and scene totals, and open an entry from the new batch.
-4. Report the batch as live after both views show the release. If deployment fails, report the last verified live totals and the pending batch.
+1. Export the Reviewed Wix rows with `python3 export_catalog.py < reviewed.json > catalog.json`. Produce the public register with `python3 export_catalog.py --coverage < editorial-coverage.json > coverage.json`.
+2. Keep bibliographical citations and the site's commentary links. Links to Archive editions open the item's catalog record. Keep primary texts, evidence copies, page references, private source URLs, and internal reading checks in the editorial record.
+3. Verify prior occurrence IDs, story links, scene decisions, and reasons. Publish the two public JSON files together on the Pages branch.
+4. Wait for deployment. Open the index through the site's Reference menu, follow a new entry, and check the live files, whole-story and scene totals before reporting publication.
 
 [Motif Index](https://mumbrumber101-hub.github.io/concepts222/motifs/) · [Coverage](https://mumbrumber101-hub.github.io/concepts222/motifs/coverage.html)
