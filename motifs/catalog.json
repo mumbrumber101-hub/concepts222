@@ -1,6 +1,14 @@
 {
   "stories": [
     {
+      "id": "all-the-people",
+      "title": "All the People",
+      "year": 1961,
+      "edition": "Galaxy Magazine 19, no. 4 (April 1961), 152–62.",
+      "commentary": "https://www.arriveateasterwine.com/post/all-the-people-1960-1961",
+      "source": "https://archive.org/details/Galaxy_v19n04_1961-04/page/n76/mode/1up"
+    },
+    {
       "id": "configuration-of-the-north-shore",
       "title": "Configuration of the North Shore",
       "year": 1969,
@@ -41,6 +49,14 @@
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v031n03_1966-09_PDF/page/n75/mode/1up"
     },
     {
+      "id": "nine-hundred-grandmothers",
+      "title": "Nine Hundred Grandmothers",
+      "year": 1966,
+      "edition": "Worlds of If 16, no. 2 (February 1966), 70–78.",
+      "commentary": "https://www.arriveateasterwine.com/post/nine-hundred-grandmothers-1964-1966",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1966_02.pdf#page=70"
+    },
+    {
       "id": "one-at-a-time",
       "title": "One at a Time",
       "year": 1964,
@@ -65,6 +81,22 @@
       "source": "https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1960_09.pdf"
     },
     {
+      "id": "slow-tuesday-night",
+      "title": "Slow Tuesday Night",
+      "year": 1965,
+      "edition": "Galaxy 23, no. 4 (April 1965), 130–36.",
+      "commentary": "https://www.arriveateasterwine.com/post/slow-tuesday-night-1964-1965",
+      "source": "https://archive.org/details/Galaxy_v23n04_1965-04/page/n130/mode/1up"
+    },
+    {
+      "id": "snuffles",
+      "title": "Snuffles",
+      "year": 1960,
+      "edition": "Galaxy Magazine 19, no. 2 (December 1960), 86–109.",
+      "commentary": "https://www.arriveateasterwine.com/post/snuffles-and-plato",
+      "source": "https://archive.org/details/Galaxy_v19n02_1960-12/page/n43/mode/1up"
+    },
+    {
       "id": "thou-whited-wall",
       "title": "Thou Whited Wall",
       "year": 1977,
@@ -79,9 +111,43 @@
       "edition": "Worlds of Tomorrow 1, no. 6 (February 1964), 125–33.",
       "commentary": "https://www.arriveateasterwine.com/post/the-transcendent-tigers-1962",
       "source": "https://archive.org/details/Worlds_of_Tomorrow_v01n06_1964-02_LennyS-EXciter/page/n132/mode/1up"
+    },
+    {
+      "id": "the-ugly-sea",
+      "title": "The Ugly Sea",
+      "year": 1961,
+      "edition": "Strange Doings (Charles Scribner’s Sons, 1972), 242–59. First published in The Literary Review 5, no. 1 (autumn 1961), 31–43.",
+      "commentary": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Strange%20Doings.pdf#page=251"
     }
   ],
   "occurrences": [
+    {
+      "slug": "trotz-knows-who-is-home-sick",
+      "story": "all-the-people",
+      "title": "Trotz knows who is home sick in Kalamazoo",
+      "incident": "Anthony Trotz tells Adrian that Greta Harandash is home with a cold in Kalamazoo. Later he tells Wellington that a girl in Beirut is just going to bed. His knowledge extends to every birth and death. Seven arrivals without a birth alert him to the invaders.",
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "bp": 116,
+      "pages": "155, 157, 159, 161",
+      "degree": "Analogue",
+      "note": "In Baughman’s adjoining D1813.1, a dream can disclose what is happening elsewhere. Trotz receives his knowledge while awake. His brain is an accumulator at the center that registers the aura of every living person.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-alien-points-at-a-child",
+      "story": "all-the-people",
+      "title": "The alien points at a child",
+      "incident": "Children and dogs have found an apparent stranger to torment outside the center. From above, Trotz recognizes an invader. He sees the stranger kill a child by pointing a finger and refuses to tell Colonel Cooper where the invaders are.",
+      "code": "D2061",
+      "motif": "Magic murder",
+      "bp": 123,
+      "pages": "161–62",
+      "degree": "Broad heading",
+      "note": "Baughman gives the death-dealing glance on this page. Lafferty uses a gesture whose power he leaves unexplained. Thompson’s fuller index lists the precise gesture under D2061.2.3, murder by pointing.",
+      "sequence": 2
+    },
     {
       "slug": "miller-walks-the-water",
       "story": "configuration-of-the-north-shore",
@@ -252,6 +318,32 @@
       "sequence": 2
     },
     {
+      "slug": "who-is-the-oldest-grandmother",
+      "story": "nine-hundred-grandmothers",
+      "title": "Each generation is smaller than the last",
+      "incident": "In Nokoma’s house Ceran asks whether anyone is older. One grandmother calls in smaller elders, then takes him down to the ancestors on the shelves. He continues after she asks him to turn back. One grandmother fits in his palm, another on his fingertip. The oldest is the size of a bee.",
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "bp": 582,
+      "pages": "74–78",
+      "degree": "Broad heading",
+      "note": "Baughman’s tale type 726, The Oldest on the Farm (p. 16), supplies the closer parallel. Stith Thompson calls the repeated referral to an older ancestor F571.2. In the Norwegian tale “The Father of the Family” (George Dasent, trans., Tales from the Fjeld, pp. 176–78), the oldest father fits inside a horn on the wall. He grants lodging to the traveller with ‘Yes, my child.’ Ceran claims kinship to obtain the secret of origins. The ultimate grandmother answers, ‘No, no, you are no child of mine.’",
+      "sequence": 1
+    },
+    {
+      "slug": "a-stranger-might-die-laughing",
+      "story": "nine-hundred-grandmothers",
+      "title": "The risk of telling the joke",
+      "incident": "The ultimate grandmother says she would have a stranger’s death on her conscience if her account of the beginning made him die laughing. Ceran begs to take the risk. The grandmothers keep the joke to themselves, and he leaves in tears and laughter.",
+      "code": "X913(c)",
+      "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
+      "bp": 411,
+      "pages": "78",
+      "degree": "Analogue",
+      "note": "Pecos Bill dies at the sight of the outsider playing cowboy. On Proavitus the outsider himself is mortal, and the grandmother invokes his possible death as a reason to withhold the joke.",
+      "sequence": 2
+    },
+    {
       "slug": "mcskees-breakfast",
       "story": "one-at-a-time",
       "title": "McSkee eats at Barnaby’s Barn",
@@ -339,6 +431,67 @@
       ]
     },
     {
+      "slug": "rebuilding-the-city-three-times",
+      "story": "slow-tuesday-night",
+      "title": "The city is rebuilt three times in one shift",
+      "incident": "The night shift erects hundred-story buildings, occupies them and tears them down as soon as they go out of fashion. In eight hours the city is almost completely rebuilt at least three times.",
+      "code": "X988*(b)",
+      "motif": "Paul Bunyan builds a derrick in one day",
+      "bp": 433,
+      "pages": "135–36",
+      "degree": "Analogue",
+      "note": "A Texas oilfield tale measures Bunyan’s prowess by the time it takes him to put up a derrick. Lafferty makes a whole city capable of the same kind of feat. Each new building goes out of fashion almost as fast as it goes up.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "G303.9.1.4(a)",
+          "motif": "The Devil builds the Roman wall in one night",
+          "bp": 287,
+          "degree": "Analogue",
+          "note": "In the English legend, a single night’s work accounts for a wall later generations can still see. Lafferty gives the work to the night shift. By morning its earliest buildings have already been torn down."
+        }
+      ]
+    },
+    {
+      "slug": "snuffles-speaks-from-a-distance",
+      "story": "snuffles",
+      "title": "Brian answers the voice in his head",
+      "incident": "While Brian and Georgina are fleeing, Brian hears Snuffles ask why he takes him for a bear. Brian answers aloud. Georgina asks what he means, then tells him she too can hear Snuffles.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "bp": 113,
+      "pages": "99–100",
+      "degree": "Close parallel",
+      "note": "The two hear different things. Georgina says Snuffles has offered to spare her if she helps him catch Brian. Brian tries to account for both voices by exhaustion and the fruit they have eaten.",
+      "sequence": 1
+    },
+    {
+      "slug": "why-bellotas-birds-have-hair",
+      "story": "snuffles",
+      "title": "Why Bellota’s birds have hair",
+      "incident": "Snuffles explains to Brian that the birds on Bellota have hair because he did not know how to make feathers. He had no model to work from.",
+      "code": "A2200",
+      "motif": "Origin of an animal characteristic",
+      "bp": 74,
+      "pages": "103",
+      "degree": "Broad heading",
+      "note": "The explanation comes from the maker himself. What looks like an anatomical curiosity to the landing party records the limits of his skill.",
+      "sequence": 2
+    },
+    {
+      "slug": "snuffles-demands-praise",
+      "story": "snuffles",
+      "title": "Snuffles takes offense at the joke",
+      "incident": "Snuffles tells Brian that he waited for the visitors to withdraw their claim that Bellota was made for fun. He says their jeering warrants death. At the supply dump he kills Brian and Georgina.",
+      "code": "Q221",
+      "motif": "A personal offense against a god is punished",
+      "bp": 379,
+      "pages": "103, 109",
+      "degree": "Close parallel",
+      "note": "Snuffles takes the slight personally because he made Bellota. He remembers his mistakes in making it and still expects its visitors to praise him.",
+      "sequence": 3
+    },
+    {
       "slug": "the-rooky-dukes-writing-hand",
       "story": "thou-whited-wall",
       "title": "The Rooky Duke’s writing hand",
@@ -385,6 +538,32 @@
           "note": "In the Devon variant pins pierce a wax image of the victim. Carnadine’s map stands for a city."
         }
       ]
+    },
+    {
+      "slug": "bonny-predicts-polycarps-death",
+      "story": "the-ugly-sea",
+      "title": "Bonny tells Moysha when to come back",
+      "incident": "Moysha hurries back after hearing that Bonny’s first husband has died. She has already married Polycarp Melish. She tells Moysha to come earlier next year, when she expects to be a widow twice over. Polycarp dies in an accident in his ship’s engine room.",
+      "code": "M341",
+      "motif": "Death prophesied",
+      "bp": 368,
+      "pages": "254–55",
+      "degree": "Close parallel",
+      "note": "Bonny says she warned Polycarp of the seamen’s belief about marrying a woman with a disability. He married her anyway. She wants him to live even as she arranges for Moysha to return.",
+      "sequence": 1
+    },
+    {
+      "slug": "moysha-consults-the-talking-bird",
+      "story": "the-ugly-sea",
+      "title": "Moysha consults his bird",
+      "incident": "After Polycarp dies, Moysha asks Sour John and his talking bird whether he should go home to marry Bonny. The bird answers “Sampah,” meaning rubbish. Moysha goes home.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "bp": 82,
+      "pages": "255–56",
+      "degree": "Close parallel",
+      "note": "Sour John can translate the bird’s word. What he cannot tell is whether the bird thinks the superstition is rubbish or thinks marrying Bonny is a foolish way to die.",
+      "sequence": 2
     }
   ]
 }
