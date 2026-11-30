@@ -143,6 +143,24 @@ def pick(record, keys):
     return {key: record[key] for key in keys if key in record}
 
 
+def checked_public(record):
+    """Stop a release if publication text contains an evidence locator or private link."""
+    banned = re.compile(r"(?:\b(?:private reading copy|research transcription|reading witness|library_file_id)\b"
+                        r"|/page/(?:n?\d+)|[#?&]page=\d+|(?:sandbox|file|oai-library):"
+                        r"|https?://(?:drive\.google\.com|chatgpt\.com/library)|" + LABELED_LOCATOR + ")", re.I)
+    def check(value):
+        if isinstance(value, dict):
+            for item in value.values():
+                check(item)
+        elif isinstance(value, list):
+            for item in value:
+                check(item)
+        elif isinstance(value, str) and banned.search(value):
+            raise ValueError("private source or page locator found in the public export")
+    check(record)
+    return record
+
+
 def public_catalog(catalog):
     """Export the public story and motif fields. Keep evidence fields private."""
     stories = []
@@ -169,7 +187,7 @@ def public_catalog(catalog):
         if row.get("parallels"):
             entry["parallels"] = [reference(item) for item in row["parallels"]]
         entries.append(entry)
-    return {"stories": stories, "occurrences": entries}
+    return checked_public({"stories": stories, "occurrences": entries})
 
 
 def public_coverage(register):
@@ -179,18 +197,24 @@ def public_coverage(register):
     collection = register["collection"]
     result["collection"] = {"title": collection["title"], "edition": public_edition(collection["edition"]),
                             "queue": [pick(item, ("id", "title")) for item in collection["queue"]]}
-    source = edition_link(collection.get("source"))
-    if source:
-        result["collection"]["source"] = source
     result["reviews"] = {}
+    code_in_text = re.compile(r"(?<![\w.])" + MOTIF.pattern + r"(?![\w(])")
     for slug, original in register["reviews"].items():
-        review = {"edition": public_edition(original.get("edition", "")),
-                  "scenes": [pick(row, ("event", "decision", "reason")) for row in original["scenes"]]}
-        source = edition_link(original.get("source"))
-        if source and review["edition"]:
-            review["source"] = source
-        result["reviews"][slug] = review
-    return result
+        edition = public_edition(original.get("edition", ""))
+        scenes = []
+        for number, row in enumerate(original["scenes"], 1):
+            # The evidence for a decision belongs in the editorial register.
+            # Publish an event label for a published work, and the tested codes.
+            event = row["event"].strip()
+            if not edition:
+                event = f"Scene {number}"
+            else:
+                event = re.split(r"(?<!\b[A-Z]\.)(?<!\bSt\.)(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.)(?<=[.!?])\s+(?=[A-Z“])", event, maxsplit=1)[0]
+            codes = list(dict.fromkeys(code_in_text.findall(row["reason"])))
+            reason = "Motif codes considered: " + ", ".join(codes) + "." if codes else ""
+            scenes.append({"event": event, "decision": row["decision"], "reason": reason})
+        result["reviews"][slug] = {"edition": edition, "scenes": scenes}
+    return checked_public(result)
 
 
 def export(payload, *, with_locators=False):

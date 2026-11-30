@@ -219,6 +219,40 @@
       "edition": "First published in Rooms of Paradise, edited by Lee Harding (Quartet Books Australia, 1978)."
     },
     {
+      "id": "berryhill",
+      "title": "Berryhill",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/berryhill-1960-1976",
+      "edition": "Whispers, no. 9 (December 1976), edited by Stuart David Schiff."
+    },
+    {
+      "id": "bird-master",
+      "title": "Bird-Master",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes",
+      "edition": "First published in Four Stories, Drumm Booklet no. 7 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "boomer-flats",
+      "title": "Boomer Flats",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/boomer-flats-1971",
+      "edition": "If 20, no. 12 (July–August 1971)."
+    },
+    {
+      "id": "brain-fever-season",
+      "title": "Brain Fever Season",
+      "year": 1977,
+      "commentary": "https://www.arriveateasterwine.com/post/brain-fever-season-1977",
+      "edition": "First published in Universe 7, edited by Terry Carr (Doubleday, 1977)."
+    },
+    {
+      "id": "bridlegoose",
+      "title": "Bridlegoose",
+      "commentary": "https://www.arriveateasterwine.com/post/bridlegoose-1958",
+      "edition": ""
+    },
+    {
       "id": "configuration-of-the-north-shore",
       "title": "Configuration of the North Shore",
       "year": 1969,
@@ -2723,6 +2757,396 @@
       "motif": "Prophecies",
       "degree": "Broad heading",
       "note": "The closing sound answers one precise detail of Angela’s prediction. She also predicts that everyone will fly within half a century. The story ends at her bedside, with that larger claim still ahead of the characters."
+    },
+    {
+      "slug": "three-death-dates-on-the-berryhill-stones",
+      "story": "berryhill",
+      "title": "Three death dates on the Berryhill stones",
+      "incident": "Townspeople say three empty graves have stones bearing the names of the living Berrymans and the dates they will die. One account puts the deaths far in the future. Another puts them within the year. No living witness can say for certain that the stones exist.",
+      "sequence": 1,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Analogue",
+      "note": "The legend gives each sibling a date of death. The supposed readers of the stones are dead, and the narrator never compares the inscriptions with the date of the murders."
+    },
+    {
+      "slug": "the-town-blames-the-berrymans",
+      "story": "berryhill",
+      "title": "The town blames the Berrymans for missing people",
+      "incident": "People who used to pass through town stop coming. No one sees the Berrymans take them. Yet neighbors tell of a feast on a stranger once a year and add a local woman’s disappearance to the story. When Jimmy is invited to supper, Sophronia serves goat.",
+      "sequence": 2,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Broad heading",
+      "note": "The town supplies both the accusation and the supposed victims. Its certainty grows without a witness. G10, cannibalism, describes the charge the neighbors circulate. The narrator calls the three siblings harmless."
+    },
+    {
+      "slug": "murder-takes-possession-of-jimmy",
+      "story": "berryhill",
+      "title": "Murder takes possession of Jimmy",
+      "incident": "Paul tells Jimmy that the devil in him wants him to go to Berryhill. In the cellar evil seems to wait like a servant. When the brothers bow their heads to say grace, Jimmy strikes. The narrator gives Murder a presence of its own and describes Jimmy as completely possessed.",
+      "sequence": 3,
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Analogue",
+      "note": "Lafferty personifies Murder as the boy gives himself over to it. Jimmy brought his own hatchet, had planned to kill all three and is delighted to have them to himself. Possession and premeditation coexist in the telling."
+    },
+    {
+      "slug": "the-whistling-elk-announces-the-night-of-deaths",
+      "story": "bird-master",
+      "title": "The Whistling Elk announces the night of deaths",
+      "incident": "The opening legend says that a ghost elk warns of deaths and signals the autumn migration. Epikt hears the animal call. The Bird-Master distinguishes its preliminary blare from the whistle that comes later. Valery records seven deaths that night.",
+      "sequence": 1,
+      "code": "E574(i)",
+      "motif": "A ghost animal appears as a death omen",
+      "degree": "Close parallel",
+      "note": "Baughman records a ghost dog whose appearance portends death. In Lafferty the omen is an elk, and its different calls matter. The Bird-Master attributes the two children’s deaths to a car and to neighborhood dogs."
+    },
+    {
+      "slug": "the-bird-master-leaves-his-summer-bones",
+      "story": "bird-master",
+      "title": "The Bird-Master leaves his summer bones behind",
+      "incident": "Harry Fire-Island’s account gives the Bird-Master two skeletons. The boy says he can leave his North American bones behind and travel with the birds without tiring. Epikt says that last winter he found those bones in a cave, and the boy asks him to look in on them again.",
+      "sequence": 2,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Analogue",
+      "note": "Baughman records a soul traveling away from a body that stays behind. The Bird-Master describes bones he can shed and another set waiting in Brazil. Epikt has seen the abandoned bones, but he does not accompany the boy to Brazil."
+    },
+    {
+      "slug": "the-bird-master-models-a-giant-for-his-flock",
+      "story": "bird-master",
+      "title": "The Bird-Master models figures for his flock",
+      "incident": "A giant raises its foot over Valery and Epikt. When Aloysius seizes the Bird-Master and makes him dismiss the image, it separates into birds and insects. Aloysius describes how the boy makes such figures. He draws one, takes its posture and gives a signal. The assembled creatures even reproduce the faults in his drawing.",
+      "sequence": 3,
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "degree": "Analogue",
+      "note": "The boy forms the desired figure on paper and with his own body before the flock assembles it in the sky. The raised foot looks dangerous to the witnesses, but the giant breaks up before it strikes anyone."
+    },
+    {
+      "slug": "the-bird-master-negotiates-with-his-shoemakers",
+      "story": "bird-master",
+      "title": "The Bird-Master asks the birds to make more shoes",
+      "incident": "Epikt says the Bird-Master stays ten years old because older people lose the ability to understand birds. When a man wants copies of the boy’s feather shoes, the boy consults their makers. The birds answer that they make shoes only for him, to wear before migration.",
+      "sequence": 4,
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading",
+      "note": "Baughman also lists animal languages as tale type 670. Lafferty gives the gift a specific age limit and puts it to ordinary use. The boy can take the man’s inquiry to the birds and bring back their refusal."
+    },
+    {
+      "slug": "epikt-and-the-bird-master-fish-the-cloud-pond",
+      "story": "bird-master",
+      "title": "Epikt and the Bird-Master fish a cloud pond",
+      "incident": "In his journal Epikt recalls taking an airborne body up to a cloud bank and fishing with the Bird-Master. They pull speckled carp from a pond in a lower cloud. Director Smirnov later tells Epikt that the fishing trip never happened and rebukes him for entering it in the Institute journal.",
+      "sequence": 5,
+      "code": "X1651.3.1*",
+      "motif": "Fish swim in fog",
+      "degree": "Analogue",
+      "note": "Baughman records fish swimming from ordinary water into fog. Epikt places a pond, fish and fishing companions overhead. The earlier legend also describes cloud fishing, but the director explicitly disputes Epikt’s claim to have taken part."
+    },
+    {
+      "slug": "anthony-the-badger-guards-the-cave-bones",
+      "story": "bird-master",
+      "title": "Anthony the badger guards the bones",
+      "incident": "Epikt recalls finding Anthony guarding the Bird-Master’s bones from Gulo, a wolverine that sometimes savaged them. Spectators bet on their fights. At the autumn festival the two are pitted against one another again. Epikt reports that both are badly hurt and Anthony seems to have won.",
+      "sequence": 6,
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Broad heading",
+      "note": "The badger defends the place where the boy’s skeleton lies during his absence. Spectators see a fight to bet on. Epikt alone reports squeezing into the cave and seeing what Anthony guards."
+    },
+    {
+      "slug": "the-magpie-brings-a-stolen-lighter",
+      "story": "bird-master",
+      "title": "The magpie brings a stolen lighter",
+      "incident": "In Epikt’s account of the fishing trip, crows carry up firewood and a magpie brings a cigarette lighter it stole and kept in its nest. The Bird-Master lays the fire, and the pair cook their catch on the cloud.",
+      "sequence": 7,
+      "code": "A1415.2.1",
+      "motif": "A bird steals fire",
+      "degree": "Analogue",
+      "note": "Baughman gives the robin as an English example of a bird stealing fire. Lafferty’s magpie has stolen a portable means of lighting one. Epikt tells this as part of the expedition his director disputes."
+    },
+    {
+      "slug": "gulo-enters-the-bird-master",
+      "story": "bird-master",
+      "title": "The Bird-Master names the spirit that entered him",
+      "incident": "When Valery asks how old he is, the Bird-Master replies that he is less than a day old. He says Gulo, the evil spirit that has been inhabiting the wolverine, has now entered him and taken control. Valery can see through his body as she interviews him.",
+      "sequence": 8,
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Close parallel",
+      "note": "The boy dates his new life from the spirit’s entry. He identifies the possessing devil with the one Epikt has already described leaving the wolverine. The interview records the boy’s testimony and gives no account of an exorcism."
+    },
+    {
+      "slug": "the-cave-bones-bear-the-marks-of-the-fire",
+      "story": "bird-master",
+      "title": "The cave bones bear the marks of the fire",
+      "incident": "Before the Mummers burn the Bird-Master, Epikt finds outlines of bones forming in the cave, some already broken and charred. Sent back after the burning, he finds the bones smoking and broken, then sees them heal. Meanwhile Diogenes has seen the boy wink and vanish from the ashes.",
+      "sequence": 9,
+      "code": "G275.14(a)",
+      "motif": "A witch is kicked into a fire and the feet of her body at home are burned",
+      "degree": "Analogue",
+      "note": "In Baughman’s Illinois account, fire injures a traveling witch and corresponding burns appear on the body left at home. The cave bones likewise bear the injury of a body elsewhere. Here some marks appear before the burning, and the injuries heal."
+    },
+    {
+      "slug": "a-mynah-announces-new-bones-for-old",
+      "story": "bird-master",
+      "title": "A mynah calls out in the cave",
+      "incident": "Epikt reports that the broken summer bones suddenly healed. A mynah then walked into the cave, called out an offer of new bones for old, and walked out again.",
+      "sequence": 10,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "note": "Earlier only the Bird-Master understands the birds’ many dialects. Here Epikt can repeat the mynah’s words to Diogenes. In his telling, the healing has already happened when the bird arrives."
+    },
+    {
+      "slug": "the-elixir-of-boomer-flats",
+      "story": "boomer-flats",
+      "title": "An informant describes the elixir of Boomer Flats",
+      "incident": "A harvest worker tells an anthropology student that his people can live as long as they please. An elixir comes from the Flats, and each person can decide whether to use it.",
+      "sequence": 1,
+      "code": "D1242",
+      "motif": "A magic fluid",
+      "degree": "Broad heading",
+      "note": "The informant attributes his people’s choice over the length of their lives to a local substance. He says nothing about an old person growing young again."
+    },
+    {
+      "slug": "arpads-green-snake-finishes-his-drink",
+      "story": "boomer-flats",
+      "title": "Arpad’s green snake finishes his drink",
+      "incident": "Arpad refuses the cup Crayola brings him. The little green snake in it drinks all the liquor, then vanishes. Crayola says it has gone back to its catfish. The green snakes are catfish spirits taking a walk.",
+      "sequence": 2,
+      "code": "E721",
+      "motif": "Soul journeys from the body",
+      "degree": "Close parallel",
+      "note": "Crayola explains both the spirit’s excursion and its return. Velikof duly crosses a species off his list of animals.",
+      "parallels": [
+        {
+          "code": "E730",
+          "motif": "The soul takes animal form",
+          "degree": "Close parallel",
+          "note": "The catfish spirit has the body of a small green snake while it is away. It can drain an entire cup before that body disappears."
+        }
+      ]
+    },
+    {
+      "slug": "crayolas-bear-shaped-cousin-wins-at-dominoes",
+      "story": "boomer-flats",
+      "title": "Crayola’s bear-shaped cousin wins at dominoes",
+      "incident": "The scientists notice that the domino player in a big black hat is a bear and that he is winning. Crayola identifies him as her cousin. His mother gave him the shape of a bear in infancy for her own amusement.",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Analogue",
+      "note": "The men see a bear playing their game in a man’s clothes. Crayola gives the scene a family history. Her cousin came by the game as an ordinary member of the community and by his appearance through his mother’s joke."
+    },
+    {
+      "slug": "arpad-asks-crayola-where-to-find-her-people",
+      "story": "boomer-flats",
+      "title": "Arpad asks Crayola where to find her people",
+      "incident": "The tape gives Arpad the name Crayola Catfish. When Crayola serves him and gives him that same name, he misses it. He leaves the hotel to look for her people, comes back disappointed, and asks her again whether there are any strange creatures nearby.",
+      "sequence": 4,
+      "code": "J2022",
+      "motif": "A fool cannot find the ass he is riding",
+      "degree": "Analogue",
+      "note": "In the indexed joke, the searcher already has his mount beneath him. Arpad asks a member of the very people he has crossed the world to find for directions to them. Even his companions pointing out the answer cannot help him see it."
+    },
+    {
+      "slug": "the-comet-drives-his-buggy-among-the-stars",
+      "story": "boomer-flats",
+      "title": "The Comet drives his buggy among the stars",
+      "incident": "The gray-bearded pool player tells the scientists that a horse called Pee-gosh and a broken buggy called Harma take him beyond the planets. Boomer Flats is a place to change horses. When the river rises he says he will drive up over it.",
+      "sequence": 5,
+      "code": "D2135",
+      "motif": "A magical journey through the air",
+      "degree": "Broad heading",
+      "note": "The Comet gives his celestial route the everyday business of a carriage journey. The narrator leaves the ascent above the flood as a supposition. Nobody reports seeing what horse and buggy would look like from the ground."
+    },
+    {
+      "slug": "crayola-tells-the-scientists-to-touch-clay",
+      "story": "boomer-flats",
+      "title": "Crayola tells the scientists to touch clay",
+      "incident": "As lightning flashes through the hotel, Crayola tells the three visitors to touch clay. They do. Even the dominoes at hand are made of baked clay.",
+      "sequence": 6,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Broad heading",
+      "note": "The precaution is an action the visitors take at Crayola’s direction. Her words identify lightning as the danger and clay as the material to touch. The storm continues."
+    },
+    {
+      "slug": "the-giants-dig-homes-that-fit-them",
+      "story": "boomer-flats",
+      "title": "The Giants dig homes that fit them",
+      "incident": "A woman gathering clams identifies the high caves in the riverbank as the Giants’ homes. When the Giants come into the hotel, Crayola explains that they are bachelor uncles who grow to about nine feet. They dig their own caves because the roofs of the huts are too low.",
+      "sequence": 7,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Broad heading",
+      "note": "The cave entrances give the scientists a measure of their occupants before they meet them. Crayola even explains why her uncles dig into the bluffs when they could build houses to their own height. They like to do things the familiar way."
+    },
+    {
+      "slug": "the-flats-people-enter-the-river-to-escape-drowning",
+      "story": "boomer-flats",
+      "title": "The Flats people enter the river to escape drowning",
+      "incident": "Crayola leads everyone down to the Cimarron as the flash flood arrives. Arpad runs from her and drowns. The others plug their faces with mud and lie on the riverbed. A giant anchors them with stones and rolls the last stone onto himself. Three days later they all get up.",
+      "sequence": 8,
+      "code": "X1654.4*(b)",
+      "motif": "People jump into a river to keep from drowning",
+      "degree": "Close parallel",
+      "note": "Baughman puts this reversal among tall tales of impossibly thick rain. Lafferty gives it a local explanation. Anyone standing will be swept away, and a weight on the chest holds each person safely on the bottom.",
+      "parallels": [
+        {
+          "code": "X1737",
+          "motif": "A person stays underwater for a long time",
+          "degree": "Close parallel",
+          "note": "The riverbed shelters the group for three days. They rise when the water subsides, roll the stones away and clear the mud from their faces."
+        },
+        {
+          "code": "F531.5.1",
+          "motif": "A giant is friendly to people",
+          "degree": "Close parallel",
+          "note": "One of the bachelor giants helps everyone else into place before taking shelter himself. The scientists whom he helps have just heard why outsiders mistake his bashfulness for fierceness."
+        }
+      ]
+    },
+    {
+      "slug": "roy-cannot-teach-austro-to-forget",
+      "story": "brain-fever-season",
+      "title": "Roy cannot teach Austro to forget",
+      "incident": "Austro says he must get to the laboratory and cut his idea into stone before he forgets it. Barnaby points out that Austro has tablets at home and has never forgotten anything. Roy Mega has even tried to teach him how to forget.",
+      "sequence": 1,
+      "code": "X1014*",
+      "motif": "Lie: remarkable memory",
+      "degree": "Analogue",
+      "note": "Baughman records feats of extraordinary recollection. Lafferty makes forgetting the skill that has to be learned. Barnaby blames Austro’s crowded mind on his failure to learn it."
+    },
+    {
+      "slug": "gippo-demands-a-book-still-being-written",
+      "story": "brain-fever-season",
+      "title": "Gippo demands a book still being written",
+      "incident": "In Singapore, Gippo Sharpface asks for a book by Emanuel Visconti, an author he has never heard of. The shopkeeper wants the same title and has already phoned Visconti in Istanbul. He caught the author half an hour after he started writing it.",
+      "sequence": 2,
+      "code": "D1810",
+      "motif": "Magic knowledge",
+      "degree": "Analogue",
+      "note": "The strangers know the author and title before a copy exists. The story calls this knowledge a shared instinct of the season. Gippo cannot account for how he knew what to ask for."
+    },
+    {
+      "slug": "the-traders-pack-sunlight-into-coffers",
+      "story": "brain-fever-season",
+      "title": "The traders pack sunlight into coffers",
+      "incident": "As the northern hemisphere turns to discovery, a few traders learn how to handle its products. Some put smoke and oddly colored sunlight into coffers. Others rake up brainstorms and compress them into bales. The results can be labeled and sold.",
+      "sequence": 3,
+      "code": "X1765*",
+      "motif": "Sunlight, moonlight or starlight behaves like a material object",
+      "degree": "Close parallel",
+      "note": "Baughman groups tall tales that give beams of light the properties of matter. Here the traders handle and store sunlight along with ideas, then put a price on their harvest.",
+      "parallels": [
+        {
+          "code": "X1521(c)",
+          "motif": "Residents of a narrow valley wheel the moonlight out and the sunlight in",
+          "degree": "Analogue",
+          "note": "Baughman’s valley dwellers move daylight as freight. Lafferty’s traders pack their sunlight for a market."
+        }
+      ]
+    },
+    {
+      "slug": "austros-people-set-up-the-equator",
+      "story": "brain-fever-season",
+      "title": "Austro’s people set up the equator",
+      "incident": "Austro describes two places from which his people used to start the seasons, one north of the equator and the other south. In passing he claims a further achievement for them. They set up the equator itself.",
+      "sequence": 4,
+      "code": "X957*(a)",
+      "motif": "The hero builds the Mason and Dixon Line",
+      "degree": "Analogue",
+      "note": "A Texas tall tale makes a geographic boundary something a hero can build. Austro claims a similar feat for his people on the scale of the whole earth, then puts off telling that story."
+    },
+    {
+      "slug": "austro-knows-what-happened-in-a-kansas-pool-hall",
+      "story": "brain-fever-season",
+      "title": "Austro knows what happened in a Kansas pool hall",
+      "incident": "Asked to find tomorrow’s outstanding talent, Austro names Simon McCoy of Olathe. He says Simon has just broken his pool cue, predicts what mathematical tables he will write if he can find pencil and paper, and gives Drakos the pool hall’s telephone number.",
+      "sequence": 5,
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "degree": "Close parallel",
+      "note": "The broken cue is an event Austro describes as it happens elsewhere. His prediction about the tables is conditional. The story moves on before Simon can confirm it."
+    },
+    {
+      "slug": "austro-explains-a-cluster-of-ancient-novas",
+      "story": "brain-fever-season",
+      "title": "Austro explains a cluster of ancient novas",
+      "incident": "Austro remembers a hot-brain season in the Gunas when his people took up shooting stars and really did shoot them out. He says this accounts for a set of old novas whose simultaneous appearance still puzzles observers.",
+      "sequence": 6,
+      "code": "X956*",
+      "motif": "A hero’s exploits account for natural phenomena",
+      "degree": "Broad heading",
+      "note": "Baughman’s tall-tale heroes explain such things as ocean foam or fog by something they once did. Austro explains an astronomical puzzle by recalling what his group did for fun."
+    },
+    {
+      "slug": "gippos-painted-sun-outshines-the-sun-in-the-sky",
+      "story": "brain-fever-season",
+      "title": "Gippo’s painted sun outshines the sun in the sky",
+      "incident": "Gippo faces the morning sun in dark glasses and paints its portrait wearing dark glasses too. As he works, the sun in his picture becomes brighter than the one overhead. He leaves one final blaze of color, signs the unfinished picture and sets off for Rio.",
+      "sequence": 7,
+      "code": "X1788.3*",
+      "motif": "A painting behaves like the thing it depicts",
+      "degree": "Analogue",
+      "note": "Baughman’s paintings can give off the heat or cold of the subject. The comparison here turns on light. Lafferty measures the brightness of Gippo’s painted sun against the one in the sky."
+    },
+    {
+      "slug": "mary-mondo-sings-cantatas",
+      "story": "brain-fever-season",
+      "title": "Mary Mondo sings cantatas",
+      "incident": "During the burst of art, a voice joins the musicians. Laff identifies it as Mary Mondo, the ghost girl, singing cantatas and other flute-like songs. He suspects she has always been in tune with these seasons.",
+      "sequence": 8,
+      "code": "E402.1.1.4",
+      "motif": "A ghost sings",
+      "degree": "Close parallel",
+      "note": "Laff recognizes the ghost by the singing voice he hears among his friends. Her music is part of the morning’s performances."
+    },
+    {
+      "slug": "the-judges-fear-a-lawsuit",
+      "story": "bridlegoose",
+      "title": "The judges fear becoming defendants",
+      "incident": "Myra asks the bartender Nokomis why Bridlegoose keeps winning. A neighbor’s cooking can land her in court for spoiling the scent of his violets. Nokomis explains that the judges who hear these claims could face lawsuits from Bridlegoose themselves.",
+      "sequence": 1,
+      "code": "X330",
+      "motif": "Jokes about magistrates",
+      "degree": "Broad heading",
+      "note": "The joke has two targets. Bridlegoose can put a price on the smell of a neighbor’s supper, and the judges have a personal reason to take his arithmetic seriously."
+    },
+    {
+      "slug": "myra-learns-law-on-wednesday-evening",
+      "story": "bridlegoose",
+      "title": "Myra learns law on Wednesday evening",
+      "incident": "Myra spends part of a small loan on four secondhand reference books. By Friday she can prepare briefs that impress the judge. She later explains that she spent only part of Wednesday evening on the legal manual because the arithmetic book caught her interest too.",
+      "sequence": 2,
+      "code": "X1010",
+      "motif": "A tall tale about remarkable mental powers",
+      "degree": "Broad heading",
+      "note": "Nokomis measures a legal education in years. Myra gets what she needs in less than an evening and still has a shortcut for dividing by nine to show the judge."
+    },
+    {
+      "slug": "myra-uses-bridlegooses-own-precedents",
+      "story": "bridlegoose",
+      "title": "Myra cites Bridlegoose against himself",
+      "incident": "Myra files thirty-three claims against Bridlegoose. When he protests that the Willoughby children cannot claim damages for being chased from his yard, the judge recalls a case Bridlegoose won after his parrot lost tail feathers while being driven off someone else’s property.",
+      "sequence": 3,
+      "code": "K1655.2*",
+      "motif": "A man uses a lawyer’s objection to an unwritten bargain against him",
+      "degree": "Analogue",
+      "note": "In Baughman’s jest a lawyer evades an agreement because the parties never put it in writing. The other man applies the same objection to an earlier deal that favored the lawyer. Myra finds the grounds for her family’s claims in Bridlegoose’s own victories.",
+      "parallels": [
+        {
+          "code": "J1169",
+          "motif": "Clever pleading",
+          "degree": "Broad heading",
+          "note": "Myra gives the judge a legal reason to hear the children’s claim. Bridlegoose himself established what an injured party could claim for a forcible eviction."
+        }
+      ]
     },
     {
       "slug": "miller-walks-the-water",
