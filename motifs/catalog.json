@@ -838,11 +838,47 @@
       "source": "https://archive.org/details/crank-n-04-1994-fall"
     },
     {
+      "id": "i-dont-like-you",
+      "title": "I Don't Like You",
+      "commentary": "https://www.arriveateasterwine.com/post/i-don-t-like-you",
+      "edition": ""
+    },
+    {
+      "id": "ill-see-it-done-and-then-ill-die",
+      "title": "I'll See It Done and Then I'll Die",
+      "year": 1984,
+      "commentary": "https://www.arriveateasterwine.com/post/i-ll-see-it-done-and-then-i-ll-die-1975-1984",
+      "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, 1984)."
+    },
+    {
+      "id": "ifrit",
+      "title": "Ifrit",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/ifrit-1982-and-janusian-peripetia",
+      "edition": "First published in Perpetual Light, edited by Alan Ryan (Warner Books, 1982).",
+      "source": "https://archive.org/details/perpetuallight00ryan"
+    },
+    {
+      "id": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "In Deepest Glass: An Informal History of Stained Glass Windows",
+      "year": 1981,
+      "commentary": "https://www.arriveateasterwine.com/post/in-deepest-glass-1980-1981",
+      "edition": "First published in The Berkley Showcase: New Writings in Science Fiction and Fantasy, vol. 4, edited by Victoria Schochet and John Silbersack (Berkley Books, 1981)."
+    },
+    {
       "id": "in-our-block",
       "title": "In Our Block",
       "year": 1965,
       "commentary": "https://www.arriveateasterwine.com/post/in-our-block-1965",
       "edition": "Nine Hundred Grandmothers (Ace Books, 1982). First published in If 15, no. 7 (July 1965)."
+    },
+    {
+      "id": "in-outraged-stone",
+      "title": "In Outraged Stone",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/in-outraged-stone-1971-1973",
+      "edition": "First published in Frontiers 1: Tomorrow’s Alternatives, edited by Roger Elwood (Macmillan and Collier Books, 1973).",
+      "source": "https://archive.org/details/tomorrowsalterna00elwo"
     },
     {
       "id": "land-of-the-great-horses",
@@ -10256,6 +10292,415 @@
       "degree": "Analogue"
     },
     {
+      "slug": "i-dont-like-you-01",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "i-dont-like-you-02",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "J1280",
+      "motif": "Repartee with a ruler or judge",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "i-dont-like-you-03",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "i-dont-like-you-04",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "i-dont-like-you-05",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "i-dont-like-you-06",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "i-dont-like-you-07",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "i-dont-like-you-08",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "H210",
+          "motif": "Test of guilt or innocence",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "N610",
+          "motif": "Accidental discovery of a crime",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "i-dont-like-you-09",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 9",
+      "sequence": 9,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "i-dont-like-you-10",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 10",
+      "sequence": 10,
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "i-dont-like-you-11",
+      "story": "i-dont-like-you",
+      "title": "Occurrence 11",
+      "sequence": 11,
+      "code": "N271",
+      "motif": "Murder will out",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-01",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "Rambo’s answer about taste",
+      "sequence": 1,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-02",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "The last space on the wall",
+      "sequence": 2,
+      "code": "E765",
+      "motif": "Life depends on an external object or event",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E765.3",
+          "motif": "A person’s life is bound to an object",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-03",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "Seven faults and seven conditions",
+      "sequence": 3,
+      "code": "D1273.1.3",
+      "motif": "Seven as a magic number",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-04",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "Georgia leaves the room",
+      "sequence": 4,
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-05",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "Gifford turns the hourglass",
+      "sequence": 5,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K2310",
+          "motif": "Deception by equivocation",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-06",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "The two senses of completion",
+      "sequence": 6,
+      "code": "L430",
+      "motif": "Arrogance repaid",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "N384",
+          "motif": "Death from fright",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-07",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "Ten hands on Gifford’s death",
+      "sequence": 7,
+      "code": "N78",
+      "motif": "A ghoulish wager is won",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ill-see-it-done-and-then-ill-die-08",
+      "story": "ill-see-it-done-and-then-ill-die",
+      "title": "The bath as a failed facility",
+      "sequence": 8,
+      "code": "X300",
+      "motif": "Humor about professions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ifrit-01",
+      "story": "ifrit",
+      "title": "The wrestler goes back into his bottle",
+      "sequence": 1,
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ifrit-02",
+      "story": "ifrit",
+      "title": "Four words to enter, three to leave",
+      "sequence": 2,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ifrit-03",
+      "story": "ifrit",
+      "title": "An interview inside the bottle",
+      "sequence": 3,
+      "code": "F370",
+      "motif": "Visit to fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ifrit-04",
+      "story": "ifrit",
+      "title": "A toy piano fit for a concert",
+      "sequence": 4,
+      "code": "D450",
+      "motif": "One object changes into another",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ifrit-05",
+      "story": "ifrit",
+      "title": "Two kinds of giant",
+      "sequence": 5,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "ifrit-06",
+      "story": "ifrit",
+      "title": "A word with eleven syllables still to go",
+      "sequence": 6,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ifrit-07",
+      "story": "ifrit",
+      "title": "Two reckonings for the baby",
+      "sequence": 7,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ifrit-08",
+      "story": "ifrit",
+      "title": "Room to ride in a gallon bottle",
+      "sequence": 8,
+      "code": "D1652",
+      "motif": "An inexhaustible object renews itself or expands",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ifrit-09",
+      "story": "ifrit",
+      "title": "Alligator shoes against the clock",
+      "sequence": 9,
+      "code": "K1870",
+      "motif": "Illusions",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ifrit-10",
+      "story": "ifrit",
+      "title": "The lions above Henry’s estate",
+      "sequence": 10,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-genie-in-the-pane",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "The genie in the pane",
+      "sequence": 1,
+      "code": "E437.6(e)",
+      "motif": "A ghost is laid in a bottle",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "familiar-faces-in-the-frost-glass",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Familiar faces in the frost glass",
+      "sequence": 2,
+      "code": "E532(a)",
+      "motif": "A ghostlike portrait is etched in glass",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dreams-on-the-household-windows",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Dreams on the household windows",
+      "sequence": 3,
+      "code": "D1612",
+      "motif": "Tell-tale magic objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-journey-that-restores-a-memory",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "The journey that restores a memory",
+      "sequence": 4,
+      "code": "D1310",
+      "motif": "An object gives supernatural information",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "seeing-the-invisible-beings",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Seeing the invisible beings",
+      "sequence": 5,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "time-obeys-a-human-command",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Time obeys a human command",
+      "sequence": 6,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-early-human-transmuting-touch",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "The transmuting touch",
+      "sequence": 7,
+      "code": "D470",
+      "motif": "The material of an object changes",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "early-humans-walking-through-rock",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Walking through rock",
+      "sequence": 8,
+      "code": "E572",
+      "motif": "A ghost walks through solid matter",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "flight-in-the-first-age",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Flight in the first age",
+      "sequence": 9,
+      "code": "D670",
+      "motif": "Magic flight",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "early-humans-walking-on-the-water",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Walking on the water",
+      "sequence": 10,
+      "code": "D2125.1",
+      "motif": "Magic power to walk on water",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "conversation-with-the-living-world",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "Conversation with the living world",
+      "sequence": 11,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-eighth-year-anticipates-a-return",
+      "story": "in-deepest-glass-an-informal-history-of-stained-glass-windows",
+      "title": "The eighth year anticipates a return",
+      "sequence": 12,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "the-stenographer-sends-her-customers-outside",
       "story": "in-our-block",
       "title": "The stenographer sends her customers outside",
@@ -10280,6 +10725,142 @@
       "sequence": 3,
       "code": "X1006*(d)",
       "motif": "A bookkeeper’s split pencil makes two entries and charges a customer twice",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-second-helping-for-margaret",
+      "story": "in-outraged-stone",
+      "title": "A second helping for Margaret",
+      "sequence": 1,
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-ogantas-changing-weight",
+      "story": "in-outraged-stone",
+      "title": "A change of weight during leapfrog",
+      "sequence": 2,
+      "code": "F600",
+      "motif": "A person with extraordinary powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-globe-in-georges-hands",
+      "story": "in-outraged-stone",
+      "title": "The globe in George’s hands",
+      "sequence": 3,
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D450",
+          "motif": "One object changes into another",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "blood-for-the-common-bowls",
+      "story": "in-outraged-stone",
+      "title": "Blood for the common bowls",
+      "sequence": 4,
+      "code": "M201.1",
+      "motif": "A covenant signed or written in blood",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-prince-for-bonta",
+      "story": "in-outraged-stone",
+      "title": "Bonta calls for a prince",
+      "sequence": 5,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-psychologists-crystal-record",
+      "story": "in-outraged-stone",
+      "title": "The crystal record",
+      "sequence": 6,
+      "code": "D1821.3.7.3",
+      "motif": "Crystal gazing",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1310",
+          "motif": "An object gives supernatural information",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "bontas-answer-to-philip",
+      "story": "in-outraged-stone",
+      "title": "Bonta answers Philip",
+      "sequence": 7,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "george-turns-a-shard",
+      "story": "in-outraged-stone",
+      "title": "George turns a shard",
+      "sequence": 8,
+      "code": "D1821.3.7.3",
+      "motif": "Crystal gazing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "margarets-master-globes",
+      "story": "in-outraged-stone",
+      "title": "Margaret’s master globes",
+      "sequence": 9,
+      "code": "D1710",
+      "motif": "Possession of magic powers",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1310",
+          "motif": "An object gives supernatural information",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "bontas-rogha",
+      "story": "in-outraged-stone",
+      "title": "Bonta’s Rogha",
+      "sequence": 10,
+      "code": "D700",
+      "motif": "A person is disenchanted",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D300",
+          "motif": "An animal changes into a person",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-speaking-stone-of-the-singling",
+      "story": "in-outraged-stone",
+      "title": "The speaking stone",
+      "sequence": 11,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-comedy-piece-in-the-oganta-collection",
+      "story": "in-outraged-stone",
+      "title": "The comedy piece in the Oganta Collection",
+      "sequence": 12,
+      "code": "D231",
+      "motif": "A person turns to stone",
       "degree": "Analogue"
     },
     {

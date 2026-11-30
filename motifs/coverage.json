@@ -15256,6 +15256,822 @@
           ]
         }
       ]
+    },
+    "i-dont-like-you": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "N0"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J1280"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": [
+            "E233*"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "J1250",
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "H210"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 17",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 18",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 19",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 20",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 21",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 22",
+          "decision": "accepted",
+          "codes": [
+            "J1250",
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 23",
+          "decision": "accepted",
+          "codes": [
+            "H210",
+            "H50",
+            "N610"
+          ]
+        },
+        {
+          "event": "Scene 24",
+          "decision": "accepted",
+          "codes": [
+            "N271",
+            "J50",
+            "T70"
+          ]
+        },
+        {
+          "event": "Scene 25",
+          "decision": "accepted",
+          "codes": [
+            "K2150",
+            "K1900"
+          ]
+        },
+        {
+          "event": "Scene 26",
+          "decision": "accepted",
+          "codes": [
+            "T70",
+            "N271",
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 27",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "ill-see-it-done-and-then-ill-die": {
+      "scenes": [
+        {
+          "event": "One in a million",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The discussion of taste",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "A limit to the pictures",
+          "decision": "accepted",
+          "codes": [
+            "E765",
+            "E765.3"
+          ]
+        },
+        {
+          "event": "The undertaking",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Work and interruptions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The game with Georgia",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The book left unopened",
+          "decision": "accepted",
+          "codes": [
+            "E765.3"
+          ]
+        },
+        {
+          "event": "The delayed web",
+          "decision": "accepted",
+          "codes": [
+            "E765.3"
+          ]
+        },
+        {
+          "event": "The pennant and the series",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Dollar bills and cracks",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The score as protection",
+          "decision": "accepted",
+          "codes": [
+            "E765"
+          ]
+        },
+        {
+          "event": "Gifford counts the faults",
+          "decision": "accepted",
+          "codes": [
+            "D1273.1.3"
+          ]
+        },
+        {
+          "event": "Seven things must agree",
+          "decision": "accepted",
+          "codes": [
+            "D1273.1.3",
+            "E765"
+          ]
+        },
+        {
+          "event": "The invitation and the quarrel",
+          "decision": "accepted",
+          "codes": [
+            "K2300"
+          ]
+        },
+        {
+          "event": "The check of the conditions",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The running sand",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "K2310"
+          ]
+        },
+        {
+          "event": "The end of Gifford’s work",
+          "decision": "accepted",
+          "codes": [
+            "L430",
+            "N384"
+          ]
+        },
+        {
+          "event": "The side game",
+          "decision": "accepted",
+          "codes": [
+            "N78"
+          ]
+        },
+        {
+          "event": "The chair and the bathtub",
+          "decision": "accepted",
+          "codes": [
+            "X300"
+          ]
+        },
+        {
+          "event": "The superintendent and the dice",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "ifrit": {
+      "scenes": [
+        {
+          "event": "A reporter keeps his entire salary",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The editor wants a wrestling special",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Perfume and the polecat’s spray",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Horseshoes and legal papers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The ring entrance and the return",
+          "decision": "accepted",
+          "codes": [
+            "X1739.4*"
+          ]
+        },
+        {
+          "event": "An audience expects a trick",
+          "decision": "rejected",
+          "codes": [
+            "E464"
+          ]
+        },
+        {
+          "event": "A banquet observed through glass",
+          "decision": "accepted",
+          "codes": [
+            "F370"
+          ]
+        },
+        {
+          "event": "Henry tries the manager’s words",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "X1739.4*"
+          ]
+        },
+        {
+          "event": "An interview on the veranda",
+          "decision": "accepted",
+          "codes": [
+            "F370"
+          ]
+        },
+        {
+          "event": "An answer about childbirth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Crude models turn into finished goods",
+          "decision": "accepted",
+          "codes": [
+            "D450"
+          ]
+        },
+        {
+          "event": "A manager, friends and a postal service",
+          "decision": "accepted",
+          "codes": [
+            "F370"
+          ]
+        },
+        {
+          "event": "Giants measured from the bottle",
+          "decision": "accepted",
+          "codes": [
+            "F531.2"
+          ]
+        },
+        {
+          "event": "Ifrit catches himself midword",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "A former gladiator gives his age",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Henry leaves while the manager sleeps",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "The reporter follows the tour",
+          "decision": "accepted",
+          "codes": [
+            "F370"
+          ]
+        },
+        {
+          "event": "A second opinion about the pregnancy",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        },
+        {
+          "event": "The estate grows as it is developed",
+          "decision": "accepted",
+          "codes": [
+            "D1652"
+          ]
+        },
+        {
+          "event": "The shoemaker’s record in the ring",
+          "decision": "accepted",
+          "codes": [
+            "K1870"
+          ]
+        },
+        {
+          "event": "A friend’s warning at parting",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The estate behind the fence",
+          "decision": "accepted",
+          "codes": [
+            "D450",
+            "D1652"
+          ]
+        },
+        {
+          "event": "Seven friends emerge at dawn",
+          "decision": "accepted",
+          "codes": [
+            "M340",
+            "D1273"
+          ]
+        },
+        {
+          "event": "The cat rocks the bottle",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "in-deepest-glass-an-informal-history-of-stained-glass-windows": {
+      "scenes": [
+        {
+          "event": "Makers of the first pictures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The genie in the pane",
+          "decision": "accepted",
+          "codes": [
+            "E437.6(e)"
+          ]
+        },
+        {
+          "event": "Survivors of the first window breaking",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two messages from earlier glass",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Medieval irons and colored sheets",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Familiar faces in the frost glass",
+          "decision": "accepted",
+          "codes": [
+            "E532(a)"
+          ]
+        },
+        {
+          "event": "Dreams on the household windows",
+          "decision": "accepted",
+          "codes": [
+            "D1612"
+          ]
+        },
+        {
+          "event": "Glass that resists the pictures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The computers become tour operators",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The journey that restores a memory",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "Seeing the invisible beings",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "Time obeys a human command",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "The transmuting touch",
+          "decision": "accepted",
+          "codes": [
+            "D470"
+          ]
+        },
+        {
+          "event": "Walking through rock",
+          "decision": "accepted",
+          "codes": [
+            "E572"
+          ]
+        },
+        {
+          "event": "Flight in the first age",
+          "decision": "accepted",
+          "codes": [
+            "D670"
+          ]
+        },
+        {
+          "event": "Walking on the water",
+          "decision": "accepted",
+          "codes": [
+            "D2125.1"
+          ]
+        },
+        {
+          "event": "Conversation with the living world",
+          "decision": "accepted",
+          "codes": [
+            "B211",
+            "D1610"
+          ]
+        },
+        {
+          "event": "The fall and the narrow isthmus",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The campaign against the tour",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The eighth year anticipates a return",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Fiery words on the glass",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The amateurs and the rival historians",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "in-outraged-stone": {
+      "scenes": [
+        {
+          "event": "An exhibit at the Oganta Collection",
+          "decision": "accepted",
+          "codes": [
+            "D231"
+          ]
+        },
+        {
+          "event": "The conditions on Paravata",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The open-air feast",
+          "decision": "accepted",
+          "codes": [
+            "X931(e)"
+          ]
+        },
+        {
+          "event": "The light and heavy ways",
+          "decision": "accepted",
+          "codes": [
+            "F600",
+            "F800"
+          ]
+        },
+        {
+          "event": "Looking sideways at a globe",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3"
+          ]
+        },
+        {
+          "event": "The first ball breaks",
+          "decision": "accepted",
+          "codes": [
+            "F800",
+            "D450"
+          ]
+        },
+        {
+          "event": "An exchange of blood",
+          "decision": "accepted",
+          "codes": [
+            "M201.1"
+          ]
+        },
+        {
+          "event": "A lasting adolescence",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first frog and prince exchange",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Oganta repartee and music",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Leapfrog and the heavy scarf",
+          "decision": "accepted",
+          "codes": [
+            "F600"
+          ]
+        },
+        {
+          "event": "Bullock names the crystal balls",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3"
+          ]
+        },
+        {
+          "event": "Choosing the subjects",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Six names and five visitors",
+          "decision": "rejected",
+          "codes": [
+            "J2031"
+          ]
+        },
+        {
+          "event": "Christopher’s notebook",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3",
+            "D231"
+          ]
+        },
+        {
+          "event": "Anxiety and adulthood",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Watching dreams collect",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3",
+            "D1310"
+          ]
+        },
+        {
+          "event": "George’s broken records",
+          "decision": "accepted",
+          "codes": [
+            "D1821.3.7.3"
+          ]
+        },
+        {
+          "event": "Merging and separating records",
+          "decision": "accepted",
+          "codes": [
+            "D1710",
+            "D1310"
+          ]
+        },
+        {
+          "event": "Dreams richer than waking conduct",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "The cost of the older form",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The cruel subject’s dreams",
+          "decision": "accepted",
+          "codes": [
+            "D1310"
+          ]
+        },
+        {
+          "event": "A little nation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Helen chooses a hiding place",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The old prince stands up",
+          "decision": "accepted",
+          "codes": [
+            "D700",
+            "D300"
+          ]
+        },
+        {
+          "event": "The second feast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "One more globe",
+          "decision": "accepted",
+          "codes": [
+            "F800",
+            "D1610"
+          ]
+        },
+        {
+          "event": "Helen names herself",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Packing the last exhibit",
+          "decision": "accepted",
+          "codes": [
+            "D231"
+          ]
+        }
+      ]
     }
   }
 }
