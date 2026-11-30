@@ -919,6 +919,41 @@
       "source": "https://archive.org/details/Asimovs_v10n05_1986-05"
     },
     {
+      "id": "ishmael-into-the-barrens",
+      "title": "Ishmael Into the Barrens",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/ishmael-into-the-barrens-1969-1971",
+      "edition": "First published in Four Futures: Four Original Novellas of Science Fiction (Hawthorn Books, 1971).",
+      "source": "https://archive.org/details/fourfuturesfouro0000unse"
+    },
+    {
+      "id": "jack-bangs-eyes",
+      "title": "Jack Bang's Eyes",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/jack-bang-s-eyes-1976-1983",
+      "edition": "First published in Snake in His Bosom and Other Stories, Drumm Booklet no. 13 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "john-salt",
+      "title": "John Salt",
+      "year": 1985,
+      "commentary": "https://www.arriveateasterwine.com/post/john-salt-1959-1985",
+      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985)."
+    },
+    {
+      "id": "johnny-crookedhouse",
+      "title": "Johnny Crookedhouse",
+      "commentary": "https://www.arriveateasterwine.com/post/johnny-crookedhouse-1957",
+      "edition": ""
+    },
+    {
+      "id": "junkyard-thoughts",
+      "title": "Junkyard Thoughts",
+      "year": 1986,
+      "commentary": "https://www.arriveateasterwine.com/post/junkyard-thoughts-1983-1986",
+      "edition": "First published in Isaac Asimov’s Science Fiction Magazine, vol. 10, no. 2 (February 1986)."
+    },
+    {
       "id": "land-of-the-great-horses",
       "title": "Land of the Great Horses",
       "year": 1967,
@@ -11464,6 +11499,715 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "janines-flowers-take-sides",
+      "story": "ishmael-into-the-barrens",
+      "title": "Flowers that take sides",
+      "sequence": 1,
+      "code": "F815",
+      "motif": "Extraordinary plants",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "janine-turns-the-inspectors-command",
+      "story": "ishmael-into-the-barrens",
+      "title": "The inspector asks for conformity",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-instigators-proof-of-demons",
+      "story": "ishmael-into-the-barrens",
+      "title": "A demand for proof",
+      "sequence": 3,
+      "code": "J2259*",
+      "motif": "Absurd lack of logic",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-hunters-name-ishmael-in-advance",
+      "story": "ishmael-into-the-barrens",
+      "title": "Hunters know a name in advance",
+      "sequence": 4,
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "morgan-crawls-back-from-the-barrens",
+      "story": "ishmael-into-the-barrens",
+      "title": "An interrupted survey",
+      "sequence": 5,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-condemned-girl-answers-the-instigator",
+      "story": "ishmael-into-the-barrens",
+      "title": "A condemned girl answers back",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "janine-leaves-childbearing-to-morgan",
+      "story": "ishmael-into-the-barrens",
+      "title": "Who will bear the child",
+      "sequence": 7,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "morgan-recognizes-his-last-morning",
+      "story": "ishmael-into-the-barrens",
+      "title": "Morgan’s last morning",
+      "sequence": 8,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "morgan-judges-the-instigator-by-his-fruits",
+      "story": "ishmael-into-the-barrens",
+      "title": "A test by results",
+      "sequence": 9,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "morgan-draws-the-hunt-inward",
+      "story": "ishmael-into-the-barrens",
+      "title": "Morgan draws the hunt the wrong way",
+      "sequence": 10,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "stones-in-the-valley-grieve-for-rome",
+      "story": "ishmael-into-the-barrens",
+      "title": "Rocks grieve for Rome",
+      "sequence": 11,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "pauls-apple-tree-fruits-in-november",
+      "story": "ishmael-into-the-barrens",
+      "title": "Apples in November",
+      "sequence": 12,
+      "code": "F815.1",
+      "motif": "Plants reach maturity with extraordinary speed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-valley-breakfast-and-wine",
+      "story": "ishmael-into-the-barrens",
+      "title": "Breakfast at the stone",
+      "sequence": 13,
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "ishmael-whistles-before-birth",
+      "story": "ishmael-into-the-barrens",
+      "title": "A whistle before birth",
+      "sequence": 14,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X912(i)",
+          "motif": "Extraordinary deeds of a precocious child",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ishmael-passes-for-a-dog",
+      "story": "ishmael-into-the-barrens",
+      "title": "A child who passes for a dog",
+      "sequence": 15,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ishmael-guides-children-to-the-barrens",
+      "story": "ishmael-into-the-barrens",
+      "title": "A three-year-old guides the children out",
+      "sequence": 16,
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X912(i)",
+          "motif": "Extraordinary deeds of a precocious child",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "ishmael-impersonates-peelers-son",
+      "story": "ishmael-into-the-barrens",
+      "title": "Peeler follows his apparent son",
+      "sequence": 17,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2031",
+          "motif": "Magic illusion",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "janine-foresees-her-last-day-with-ishmael",
+      "story": "ishmael-into-the-barrens",
+      "title": "Janine foresees their parting",
+      "sequence": 18,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ishmaels-straight-run",
+      "story": "ishmael-into-the-barrens",
+      "title": "The straight run",
+      "sequence": 19,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "janine-leaves-in-the-sweepers-cart",
+      "story": "ishmael-into-the-barrens",
+      "title": "Janine’s death is entered in error",
+      "sequence": 20,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1875",
+          "motif": "Deception by sham blood",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "jack-bangs-eyes-01",
+      "story": "jack-bangs-eyes",
+      "title": "The guardians of the Venuses",
+      "sequence": 1,
+      "code": "F235.4.1(a)",
+      "motif": "A fairy puts out the eye with which a midwife can see him",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jack-bangs-eyes-02",
+      "story": "jack-bangs-eyes",
+      "title": "The vocabulary Flip gave up",
+      "sequence": 2,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-03",
+      "story": "jack-bangs-eyes",
+      "title": "The penny on the green table",
+      "sequence": 3,
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jack-bangs-eyes-04",
+      "story": "jack-bangs-eyes",
+      "title": "A gardener after working hours",
+      "sequence": 4,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-05",
+      "story": "jack-bangs-eyes",
+      "title": "George enforces his warning",
+      "sequence": 5,
+      "code": "C312.1",
+      "motif": "A prohibition against a man looking at a naked woman",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F235.4.1(a)",
+          "motif": "A fairy puts out the eye with which a midwife can see him",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "jack-bangs-eyes-06",
+      "story": "jack-bangs-eyes",
+      "title": "Two trades acquire finer senses",
+      "sequence": 6,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "jack-bangs-eyes-07",
+      "story": "jack-bangs-eyes",
+      "title": "The cockroaches at the flour",
+      "sequence": 7,
+      "code": "D1827",
+      "motif": "Magic hearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jack-bangs-eyes-08",
+      "story": "jack-bangs-eyes",
+      "title": "The fault in the plate",
+      "sequence": 8,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-09",
+      "story": "jack-bangs-eyes",
+      "title": "The expert identifies himself",
+      "sequence": 9,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-10",
+      "story": "jack-bangs-eyes",
+      "title": "Reading a person by the light around them",
+      "sequence": 10,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jack-bangs-eyes-11",
+      "story": "jack-bangs-eyes",
+      "title": "Katherine seen beneath the skin",
+      "sequence": 11,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-12",
+      "story": "jack-bangs-eyes",
+      "title": "Vonk puts down his microscope",
+      "sequence": 12,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X938(b)",
+          "motif": "A man can see a bee a mile away",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "jack-bangs-eyes-13",
+      "story": "jack-bangs-eyes",
+      "title": "Both sides of the cards",
+      "sequence": 13,
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "jack-bangs-eyes-14",
+      "story": "jack-bangs-eyes",
+      "title": "The race before the finish",
+      "sequence": 14,
+      "code": "D1825.7",
+      "motif": "A person sees an incident before it happens",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "jack-bangs-eyes-15",
+      "story": "jack-bangs-eyes",
+      "title": "Others share the blindness",
+      "sequence": 15,
+      "code": "D1782",
+      "motif": "Sympathetic magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jack-bangs-eyes-16",
+      "story": "jack-bangs-eyes",
+      "title": "What Jack sees without his eyes",
+      "sequence": 16,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "john-salt-01",
+      "story": "john-salt",
+      "title": "The second bull terrier",
+      "sequence": 1,
+      "code": "K1970",
+      "motif": "Sham miracles",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "john-salt-02",
+      "story": "john-salt",
+      "title": "A pitchman among the ancient elect",
+      "sequence": 2,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "john-salt-03",
+      "story": "john-salt",
+      "title": "The absent resurrection partner",
+      "sequence": 3,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1970",
+          "motif": "Sham miracles",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "john-salt-04",
+      "story": "john-salt",
+      "title": "The man who stayed dead",
+      "sequence": 4,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "john-salt-05",
+      "story": "john-salt",
+      "title": "Mary’s hand before the summons",
+      "sequence": 5,
+      "code": "K1970",
+      "motif": "Sham miracles",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1870",
+          "motif": "Illusions",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "john-salt-06",
+      "story": "john-salt",
+      "title": "Three deaths before morning",
+      "sequence": 6,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "john-salt-07",
+      "story": "john-salt",
+      "title": "The men who look twice",
+      "sequence": 7,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "john-salt-08",
+      "story": "john-salt",
+      "title": "Mary returns the question",
+      "sequence": 8,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "john-salt-09",
+      "story": "john-salt",
+      "title": "The healing that undoes the healer",
+      "sequence": 9,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "Q552",
+          "motif": "A prodigy as punishment",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "john-salt-10",
+      "story": "john-salt",
+      "title": "Mary at the Coffee Corner",
+      "sequence": 10,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "johnny-crookedhouse-01",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "johnny-crookedhouse-02",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "johnny-crookedhouse-03",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "johnny-crookedhouse-04",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K330",
+      "motif": "Deceiving the guardian or owner",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "johnny-crookedhouse-05",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "N384",
+      "motif": "Death from fright",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "johnny-crookedhouse-06",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "K310",
+      "motif": "Means of entering a house or treasury",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "johnny-crookedhouse-07",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "johnny-crookedhouse-08",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "K301",
+      "motif": "The master thief steals closely guarded goods",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "johnny-crookedhouse-09",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 9",
+      "sequence": 9,
+      "code": "J1392",
+      "motif": "The owner assists the thief",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "johnny-crookedhouse-10",
+      "story": "johnny-crookedhouse",
+      "title": "Occurrence 10",
+      "sequence": 10,
+      "code": "N81",
+      "motif": "Wagers won by trickery",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-01",
+      "story": "junkyard-thoughts",
+      "title": "Junkyard watches the shop",
+      "sequence": 1,
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-02",
+      "story": "junkyard-thoughts",
+      "title": "Junkyard advises Jack’s chess move",
+      "sequence": 2,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "junkyard-thoughts-03",
+      "story": "junkyard-thoughts",
+      "title": "The pawnbroker beats the seeded player",
+      "sequence": 3,
+      "code": "L140",
+      "motif": "The unpromising surpasses the promising",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-04",
+      "story": "junkyard-thoughts",
+      "title": "The neck Kress recognizes",
+      "sequence": 4,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "junkyard-thoughts-05",
+      "story": "junkyard-thoughts",
+      "title": "Jack foresees the detective’s death",
+      "sequence": 5,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-06",
+      "story": "junkyard-thoughts",
+      "title": "The swindler holds Kress with his eyes",
+      "sequence": 6,
+      "code": "B765.14",
+      "motif": "A snake’s hypnotic stare keeps a person from moving",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "junkyard-thoughts-07",
+      "story": "junkyard-thoughts",
+      "title": "Changing appearances in the tunnel",
+      "sequence": 7,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-08",
+      "story": "junkyard-thoughts",
+      "title": "The cash beneath the nails",
+      "sequence": 8,
+      "code": "N511.1.8",
+      "motif": "Treasure buried in a chest, cask, kettle or cannon barrel",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "junkyard-thoughts-09",
+      "story": "junkyard-thoughts",
+      "title": "The third cellar",
+      "sequence": 9,
+      "code": "K400",
+      "motif": "The thief escapes detection",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "junkyard-thoughts-10",
+      "story": "junkyard-thoughts",
+      "title": "The confession rehearsed on the stair",
+      "sequence": 10,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "junkyard-thoughts-11",
+      "story": "junkyard-thoughts",
+      "title": "Junkyard talks across the chessboard",
+      "sequence": 11,
+      "code": "B211.1.7",
+      "motif": "Speaking dog",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-12",
+      "story": "junkyard-thoughts",
+      "title": "The pawnbroker seen walking at night",
+      "sequence": 12,
+      "code": "J1782.7",
+      "motif": "Sleepwalker mistaken for a ghost",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-13",
+      "story": "junkyard-thoughts",
+      "title": "Two bites interrupt the shooting",
+      "sequence": 13,
+      "code": "B520",
+      "motif": "Animals save a person’s life",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-14",
+      "story": "junkyard-thoughts",
+      "title": "The dog remembers a fatal kick",
+      "sequence": 14,
+      "code": "B330",
+      "motif": "Death of a helpful animal",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "junkyard-thoughts-15",
+      "story": "junkyard-thoughts",
+      "title": "Junkyard tries the blue lenses",
+      "sequence": 15,
+      "code": "B765.14",
+      "motif": "A snake’s hypnotic stare keeps a person from moving",
+      "degree": "Analogue"
     },
     {
       "slug": "the-carnival-worker-smells-that-the-land-has-returned",

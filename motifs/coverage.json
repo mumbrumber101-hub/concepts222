@@ -16838,6 +16838,926 @@
           "codes": []
         }
       ]
+    },
+    "ishmael-into-the-barrens": {
+      "scenes": [
+        {
+          "event": "A city before opening time",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rows in the flower bed",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A record out of sequence",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Lessons in deformity",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two workers and a birth license",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Flowers that take sides",
+          "decision": "accepted",
+          "codes": [
+            "F815"
+          ]
+        },
+        {
+          "event": "The inspector asks for conformity",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "A demand for proof",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "Hunters know a name in advance",
+          "decision": "accepted",
+          "codes": [
+            "M300"
+          ]
+        },
+        {
+          "event": "Janine leaves and Morgan scouts",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An interrupted survey",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "Questions about Morgan’s birth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The hunters’ instruments",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A condemned girl answers back",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "A priest known to both",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Who will bear the child",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "The inspector and the other witnesses",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Morgan’s last morning",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "A test by results",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Morgan draws the hunt the wrong way",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "The second sweeper",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A sealed Irish valley",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rocks grieve for Rome",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The thorn bush answers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Apples in November",
+          "decision": "accepted",
+          "codes": [
+            "F815.1"
+          ]
+        },
+        {
+          "event": "The root a child cannot lift",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Breakfast at the stone",
+          "decision": "accepted",
+          "codes": [
+            "D1030"
+          ]
+        },
+        {
+          "event": "The worshippers take turns",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A whistle before birth",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "A child who passes for a dog",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "The hunters hear of Ishmael",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A three-year-old guides the children out",
+          "decision": "accepted",
+          "codes": [
+            "R100",
+            "X912(i)"
+          ]
+        },
+        {
+          "event": "Peeler follows his apparent son",
+          "decision": "accepted",
+          "codes": [
+            "K1810",
+            "D2031"
+          ]
+        },
+        {
+          "event": "What actually hurts Peeler",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Janine foresees their parting",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "The trap above the street",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The straight run",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "A body carried into the trees",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Janine’s death is entered in error",
+          "decision": "accepted",
+          "codes": [
+            "K1860",
+            "K1875"
+          ]
+        }
+      ]
+    },
+    "jack-bangs-eyes": {
+      "scenes": [
+        {
+          "event": "The moving marble surface",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Guardians of the marbles",
+          "decision": "accepted",
+          "codes": [
+            "F235.4.1(a)"
+          ]
+        },
+        {
+          "event": "A reply on the scratch pad",
+          "decision": "accepted",
+          "codes": [
+            "B211"
+          ]
+        },
+        {
+          "event": "Timing the penny throws",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        },
+        {
+          "event": "Flip at home and at work",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Vonk calculates the chances",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Trouble with the eyes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "How Jack got his name",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "George warns Jack",
+          "decision": "accepted",
+          "codes": [
+            "C312.1",
+            "F235.4.1(a)"
+          ]
+        },
+        {
+          "event": "Katherine offers a tablet",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Oliver and Vonk compare senses",
+          "decision": "accepted",
+          "codes": [
+            "F647"
+          ]
+        },
+        {
+          "event": "Flour on the floor",
+          "decision": "accepted",
+          "codes": [
+            "D1827"
+          ]
+        },
+        {
+          "event": "The unbroken plate",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4"
+          ]
+        },
+        {
+          "event": "The customers discuss blind poets",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Potatoes and wild ducks",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A correction from the chimp",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "How the new senses spread",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Reading the corona",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Katherine under observation",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4",
+            "C312.1"
+          ]
+        },
+        {
+          "event": "The microscope and the mile",
+          "decision": "accepted",
+          "codes": [
+            "D1825.2",
+            "X938(b)"
+          ]
+        },
+        {
+          "event": "Poker with George",
+          "decision": "accepted",
+          "codes": [
+            "D1825.4",
+            "N0"
+          ]
+        },
+        {
+          "event": "The horses lose their suspense",
+          "decision": "accepted",
+          "codes": [
+            "D1825.7"
+          ]
+        },
+        {
+          "event": "The commoners answer Vonk",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Making the gift available",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The poem and the knife",
+          "decision": "accepted",
+          "codes": [
+            "C312.1",
+            "F235.4.1(a)"
+          ]
+        },
+        {
+          "event": "Outer ears and outer eyes",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The napkin in the laboratory",
+          "decision": "accepted",
+          "codes": [
+            "F235.4.1(a)"
+          ]
+        },
+        {
+          "event": "A wave of blindness",
+          "decision": "accepted",
+          "codes": [
+            "D1782"
+          ]
+        },
+        {
+          "event": "The odds recover",
+          "decision": "accepted",
+          "codes": [
+            "D1311"
+          ]
+        },
+        {
+          "event": "Jack sees without eyes",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "The lawyer’s explanation",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The final hundred to one",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "john-salt": {
+      "scenes": [
+        {
+          "event": "The earlier failure",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Mountains in the preacher’s gestures",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A portent for Ponca City",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "The boy and the two terriers",
+          "decision": "accepted",
+          "codes": [
+            "K1970"
+          ]
+        },
+        {
+          "event": "Mary’s misgivings",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The torches and the unamplified voice",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A witness to the first wind",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The berry-picker and the pharmacist",
+          "decision": "accepted",
+          "codes": [
+            "K1860",
+            "K1970"
+          ]
+        },
+        {
+          "event": "A revival in another state",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Prester John’s suit and the collection",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Alex prepares Mary’s hand",
+          "decision": "accepted",
+          "codes": [
+            "K1870",
+            "K1970"
+          ]
+        },
+        {
+          "event": "Three people in the crowd",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The door of the pit",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The stranger summoned to the stage",
+          "decision": "accepted",
+          "codes": [
+            "K1970",
+            "K1870"
+          ]
+        },
+        {
+          "event": "Two looks at the hand",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The healer asks Mary for an answer",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The binding is gone",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "The confession on the platform",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "Q552"
+          ]
+        },
+        {
+          "event": "Mary’s coffee shop",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        }
+      ]
+    },
+    "johnny-crookedhouse": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "K264"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K330"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K330"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "N384"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "K330"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "K330"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "K330",
+            "K310"
+          ]
+        },
+        {
+          "event": "Scene 17",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 18",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 19",
+          "decision": "accepted",
+          "codes": [
+            "K310"
+          ]
+        },
+        {
+          "event": "Scene 20",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Scene 21",
+          "decision": "accepted",
+          "codes": [
+            "K301"
+          ]
+        },
+        {
+          "event": "Scene 22",
+          "decision": "accepted",
+          "codes": [
+            "J1392"
+          ]
+        },
+        {
+          "event": "Scene 23",
+          "decision": "accepted",
+          "codes": [
+            "N81"
+          ]
+        },
+        {
+          "event": "Scene 24",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "junkyard-thoughts": {
+      "scenes": [
+        {
+          "event": "Kress looks for a cousin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Junkyard watches the shop",
+          "decision": "accepted",
+          "codes": [
+            "B576"
+          ]
+        },
+        {
+          "event": "Jack’s books and bills",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The empty room on High Street",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Junkyard advises Jack’s chess move",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The suspects in the directory",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The pawnbroker beats the seeded player",
+          "decision": "accepted",
+          "codes": [
+            "L140"
+          ]
+        },
+        {
+          "event": "The luggage and the missing money",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The neck Kress recognizes",
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "Jack foresees the detective’s death",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The name given at the cradle",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The offer and the father’s death",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The swindler holds Kress with his eyes",
+          "decision": "accepted",
+          "codes": [
+            "B765.14"
+          ]
+        },
+        {
+          "event": "Changing appearances in the tunnel",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Opposite orders and signatures",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The cash beneath the nails",
+          "decision": "accepted",
+          "codes": [
+            "N511.1.8"
+          ]
+        },
+        {
+          "event": "The third cellar",
+          "decision": "accepted",
+          "codes": [
+            "K400"
+          ]
+        },
+        {
+          "event": "Three glasses for two bodies",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The confession rehearsed on the stair",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "A choice of targets",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Junkyard talks across the chessboard",
+          "decision": "accepted",
+          "codes": [
+            "B211.1.7"
+          ]
+        },
+        {
+          "event": "The pawnbroker seen walking at night",
+          "decision": "accepted",
+          "codes": [
+            "J1782.7"
+          ]
+        },
+        {
+          "event": "The light on the dog’s coat",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two bites interrupt the shooting",
+          "decision": "accepted",
+          "codes": [
+            "B520"
+          ]
+        },
+        {
+          "event": "The dog remembers a fatal kick",
+          "decision": "accepted",
+          "codes": [
+            "B330"
+          ]
+        },
+        {
+          "event": "Visits under an attendant’s care",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Junkyard hopes to claim the body",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A hairpiece in the death house",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Junkyard tries the blue lenses",
+          "decision": "accepted",
+          "codes": [
+            "B765.14"
+          ]
+        },
+        {
+          "event": "What the attendant can see",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
