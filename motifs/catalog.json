@@ -1032,6 +1032,42 @@
       "source": "https://archive.org/details/Amazing_Stories_v59n02_1985-07_EXciter-dtsg0318"
     },
     {
+      "id": "make-sure-the-eyes-are-big-enough",
+      "title": "Make Sure the Eyes Are Big Enough",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/make-sure-the-eyes-are-big-enough-1979-1982",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
+      "id": "maleficent-morning",
+      "title": "Maleficent Morning",
+      "year": 1990,
+      "commentary": "https://www.arriveateasterwine.com/post/selenium-ghosts-maleficent-morning-and-originality",
+      "edition": "First published in The Early Lafferty II (United Mythologies Press, 1990)."
+    },
+    {
+      "id": "the-man-underneath",
+      "title": "The Man Underneath",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-underneath-1960",
+      "edition": "First published in Worlds of If, vol. 20, no. 9 (January–February 1971).",
+      "source": "https://archive.org/details/1971-01_IF"
+    },
+    {
+      "id": "the-man-who-lost-his-magic",
+      "title": "The Man Who Lost His Magic",
+      "year": 1989,
+      "commentary": "https://www.arriveateasterwine.com/post/i-the-man-who-lost-his-magic",
+      "edition": "First published in the limited edition of The Elliptical Grave (United Mythologies Press, 1989)."
+    },
+    {
+      "id": "the-man-who-made-models",
+      "title": "The Man Who Made Models",
+      "year": 1984,
+      "commentary": "https://www.arriveateasterwine.com/post/the-man-who-made-models-1974-1989",
+      "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, September 1984)."
+    },
+    {
       "id": "name-of-the-snake",
       "title": "Name of the Snake",
       "year": 1964,
@@ -13485,6 +13521,711 @@
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Close parallel"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-01",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The children see first",
+      "sequence": 1,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-02",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "Mary Imperial borrows a child’s eyes",
+      "sequence": 2,
+      "code": "D1331.1",
+      "motif": "Object gives magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-03",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "Cows laughing in the meadow",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-04",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The children meet the long dogs",
+      "sequence": 4,
+      "code": "B870",
+      "motif": "Giant animals",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-05",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "Rusty hears without ordinary sound",
+      "sequence": 5,
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1827",
+          "motif": "Magic hearing",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-06",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The observers are observed",
+      "sequence": 6,
+      "code": "F235.1",
+      "motif": "Fairies are invisible",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-07",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The green giant welcomes Dogstar",
+      "sequence": 7,
+      "code": "F531.5.1",
+      "motif": "A giant is friendly to people",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-08",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The giant’s fluid",
+      "sequence": 8,
+      "code": "F235.4",
+      "motif": "A magic object makes fairies visible",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-09",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The colleagues lose contact",
+      "sequence": 9,
+      "code": "D1740",
+      "motif": "Loss of magic powers",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-10",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "The first batch of chewing gum",
+      "sequence": 10,
+      "code": "D1821",
+      "motif": "Means of acquiring magic sight",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1030",
+          "motif": "Magic food",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-11",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "New trees in the old landscape",
+      "sequence": 11,
+      "code": "F815",
+      "motif": "Extraordinary plants",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F960",
+          "motif": "Extraordinary natural phenomena",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-12",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "What the flavor master forgot",
+      "sequence": 12,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "make-sure-the-eyes-are-big-enough-13",
+      "story": "make-sure-the-eyes-are-big-enough",
+      "title": "Laughter in the pantry and yard",
+      "sequence": 13,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-shaving",
+      "story": "maleficent-morning",
+      "title": "A different way to shave",
+      "sequence": 1,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-swerve",
+      "story": "maleficent-morning",
+      "title": "The dog in the street",
+      "sequence": 2,
+      "code": "N320",
+      "motif": "A person is killed unwittingly",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-police-question",
+      "story": "maleficent-morning",
+      "title": "A choice between an officer and a dog",
+      "sequence": 3,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-first-wish",
+      "story": "maleficent-morning",
+      "title": "The first return to bed",
+      "sequence": 4,
+      "code": "D1761",
+      "motif": "Wishing produces a magical result",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1761.0.2",
+          "motif": "A limited number of wishes is granted",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "maleficent-morning-elevator-frame",
+      "story": "maleficent-morning",
+      "title": "Cornelia explains the frame",
+      "sequence": 5,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K443",
+          "motif": "Money or other things acquired by blackmail",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "maleficent-morning-interrupted-scream",
+      "story": "maleficent-morning",
+      "title": "The scream that never begins",
+      "sequence": 6,
+      "code": "N320",
+      "motif": "A person is killed unwittingly",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-second-wish",
+      "story": "maleficent-morning",
+      "title": "The second return to bed",
+      "sequence": 7,
+      "code": "D1761",
+      "motif": "Wishing produces a magical result",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-usual-kiss",
+      "story": "maleficent-morning",
+      "title": "Irene objects to an ordinary morning",
+      "sequence": 8,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "maleficent-morning-bruised-throat",
+      "story": "maleficent-morning",
+      "title": "The bruise on Cornelia’s throat",
+      "sequence": 9,
+      "code": "F1068.2",
+      "motif": "A wound received in a dream",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F1068",
+          "motif": "A realistic dream",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "maleficent-morning-taxi",
+      "story": "maleficent-morning",
+      "title": "The taxi that will not stop",
+      "sequence": 10,
+      "code": "R10",
+      "motif": "Abduction",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-choice-of-gun",
+      "story": "maleficent-morning",
+      "title": "A choice between two guns",
+      "sequence": 11,
+      "code": "P511",
+      "motif": "A criminal chooses the method of execution",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "maleficent-morning-last-wish",
+      "story": "maleficent-morning",
+      "title": "The last return to bed",
+      "sequence": 12,
+      "code": "D1761",
+      "motif": "Wishing produces a magical result",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "maleficent-morning-shot-in-bed",
+      "story": "maleficent-morning",
+      "title": "The shot heard by Irene",
+      "sequence": 13,
+      "code": "F1068.2",
+      "motif": "A wound received in a dream",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F1068",
+          "motif": "A realistic dream",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-underneath-01",
+      "story": "the-man-underneath",
+      "title": "Veronica and the empty box",
+      "sequence": 1,
+      "code": "D2120",
+      "motif": "Magical transportation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-underneath-02",
+      "story": "the-man-underneath",
+      "title": "An extra performer at the fair",
+      "sequence": 2,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-03",
+      "story": "the-man-underneath",
+      "title": "Six changes onstage",
+      "sequence": 3,
+      "code": "D683",
+      "motif": "Transformation by a magician",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-04",
+      "story": "the-man-underneath",
+      "title": "The empty cigar carton",
+      "sequence": 4,
+      "code": "D1470",
+      "motif": "A magic object acts as a provider",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-05",
+      "story": "the-man-underneath",
+      "title": "Captain Carter’s whisky",
+      "sequence": 5,
+      "code": "D1472.1.17",
+      "motif": "A magic bottle supplies drink",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-06",
+      "story": "the-man-underneath",
+      "title": "The rooster and the family likeness",
+      "sequence": 6,
+      "code": "D683",
+      "motif": "Transformation by a magician",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-underneath-07",
+      "story": "the-man-underneath",
+      "title": "A brother from the old country",
+      "sequence": 7,
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-08",
+      "story": "the-man-underneath",
+      "title": "Instructions for a full wallet",
+      "sequence": 8,
+      "code": "D1450",
+      "motif": "A magic object supplies treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-09",
+      "story": "the-man-underneath",
+      "title": "The hat at the rummage sale",
+      "sequence": 9,
+      "code": "D2120",
+      "motif": "Magical transportation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-underneath-10",
+      "story": "the-man-underneath",
+      "title": "Chartel learns the trick",
+      "sequence": 10,
+      "code": "D1721",
+      "motif": "A magician gives another person magical power",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-11",
+      "story": "the-man-underneath",
+      "title": "Finnerty’s cash box",
+      "sequence": 11,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-underneath-12",
+      "story": "the-man-underneath",
+      "title": "Taking back the price",
+      "sequence": 12,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-underneath-13",
+      "story": "the-man-underneath",
+      "title": "The troupe’s unpaid wages",
+      "sequence": 13,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-underneath-14",
+      "story": "the-man-underneath",
+      "title": "Five counts of chicken stealing",
+      "sequence": 14,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-underneath-15",
+      "story": "the-man-underneath",
+      "title": "Two selves in one cell",
+      "sequence": 15,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-underneath-16",
+      "story": "the-man-underneath",
+      "title": "The jailer receives the boards",
+      "sequence": 16,
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-underneath-17",
+      "story": "the-man-underneath",
+      "title": "The other Zambesi takes the stage",
+      "sequence": 17,
+      "code": "E723.3",
+      "motif": "A wraith performs a duty its living counterpart cannot perform",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-01",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The girl’s rhyme and the mother’s answer",
+      "sequence": 1,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1717",
+          "motif": "Magic power of children",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-02",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The householders call for their gold",
+      "sequence": 2,
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-03",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Two sides of the rowan",
+      "sequence": 3,
+      "code": "D400",
+      "motif": "Other forms of transformation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-04",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Noah puts the beasts to sleep",
+      "sequence": 4,
+      "code": "D1960",
+      "motif": "Magic sleep",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-05",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Methuselah’s burial at sea",
+      "sequence": 5,
+      "code": "V60",
+      "motif": "Funeral rites",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-06",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Jacob remembers Dorothy Wild",
+      "sequence": 6,
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-07",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The brothers’ lost magic",
+      "sequence": 7,
+      "code": "D1740",
+      "motif": "Loss of magic powers",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-08",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The crone’s deadline",
+      "sequence": 8,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-09",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The fall of night",
+      "sequence": 9,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-10",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Jacob’s wish",
+      "sequence": 10,
+      "code": "D1761",
+      "motif": "Wishing produces a magical result",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J2470",
+          "motif": "Metaphors taken literally",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-11",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The sorcerer’s new wings",
+      "sequence": 11,
+      "code": "D1531",
+      "motif": "A magic object gives its user the power of flight",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-12",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The chimney swift’s warning",
+      "sequence": 12,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-13",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The brothers speak in pieces",
+      "sequence": 13,
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-14",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Dorothy brings Jacob trousers",
+      "sequence": 14,
+      "code": "E322",
+      "motif": "A dead wife makes a friendly return",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-lost-his-magic-15",
+      "story": "the-man-who-lost-his-magic",
+      "title": "Gog tells of his fall",
+      "sequence": 15,
+      "code": "F531.2",
+      "motif": "The size of a giant",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E780",
+          "motif": "A bodily organ lives independently of the body",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-man-who-made-models-01",
+      "story": "the-man-who-made-models",
+      "title": "The model maker’s hands",
+      "sequence": 1,
+      "code": "X916(g)",
+      "motif": "Remarkable arms and hands",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-made-models-02",
+      "story": "the-man-who-made-models",
+      "title": "The paired cartoons",
+      "sequence": 2,
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-03",
+      "story": "the-man-who-made-models",
+      "title": "The wind-up speaker",
+      "sequence": 3,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-04",
+      "story": "the-man-who-made-models",
+      "title": "Cotton and Mobley come back",
+      "sequence": 4,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-05",
+      "story": "the-man-who-made-models",
+      "title": "The family trade",
+      "sequence": 5,
+      "code": "G224.9",
+      "motif": "Witch power is inherited",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-06",
+      "story": "the-man-who-made-models",
+      "title": "The figures recognize the detective",
+      "sequence": 6,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-07",
+      "story": "the-man-who-made-models",
+      "title": "The absent Harps appear on the table",
+      "sequence": 7,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-08",
+      "story": "the-man-who-made-models",
+      "title": "The Harp figures demand release",
+      "sequence": 8,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-man-who-made-models-09",
+      "story": "the-man-who-made-models",
+      "title": "Wrackwolf’s knife and coffin spruce",
+      "sequence": 9,
+      "code": "D1760",
+      "motif": "Means of producing magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-man-who-made-models-10",
+      "story": "the-man-who-made-models",
+      "title": "Jon shrinks beside his table",
+      "sequence": 10,
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-man-who-made-models-11",
+      "story": "the-man-who-made-models",
+      "title": "Rayona taunts the trapper",
+      "sequence": 11,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1600",
+          "motif": "The deceiver falls into his own trap",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "landmaster-calls-the-killing-of-children-selection",

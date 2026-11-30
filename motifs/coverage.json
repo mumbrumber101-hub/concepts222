@@ -19210,6 +19210,813 @@
           ]
         }
       ]
+    },
+    "make-sure-the-eyes-are-big-enough": {
+      "scenes": [
+        {
+          "event": "The children see first",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "Mary Imperial in bed",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The camera at Mary’s eyebrow",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1"
+          ]
+        },
+        {
+          "event": "Cows on the recording",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The expanded picture",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1"
+          ]
+        },
+        {
+          "event": "The children’s circus",
+          "decision": "accepted",
+          "codes": [
+            "B870"
+          ]
+        },
+        {
+          "event": "Mary Imperial refuses the gum",
+          "decision": "accepted",
+          "codes": [
+            "D1821"
+          ]
+        },
+        {
+          "event": "Rusty’s other ears",
+          "decision": "accepted",
+          "codes": [
+            "F647",
+            "D1827"
+          ]
+        },
+        {
+          "event": "Cameras on both sides",
+          "decision": "accepted",
+          "codes": [
+            "F235.1"
+          ]
+        },
+        {
+          "event": "The giant’s recorder",
+          "decision": "accepted",
+          "codes": [
+            "F531.5.1"
+          ]
+        },
+        {
+          "event": "The giant’s fluid",
+          "decision": "accepted",
+          "codes": [
+            "F235.4"
+          ]
+        },
+        {
+          "event": "Artifacts across the divide",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The question about years",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The question about angels",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A chemistry textbook cousin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Dogstar gets into print",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The colleagues lose contact",
+          "decision": "accepted",
+          "codes": [
+            "D1740"
+          ]
+        },
+        {
+          "event": "The search for a common factor",
+          "decision": "accepted",
+          "codes": [
+            "D1821"
+          ]
+        },
+        {
+          "event": "The gum in short supply",
+          "decision": "accepted",
+          "codes": [
+            "D1821",
+            "D1030"
+          ]
+        },
+        {
+          "event": "The herd and the landscape",
+          "decision": "accepted",
+          "codes": [
+            "B200",
+            "F815",
+            "F960"
+          ]
+        },
+        {
+          "event": "The second batch",
+          "decision": "accepted",
+          "codes": [
+            "D1821"
+          ]
+        },
+        {
+          "event": "An argument about language",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Mastic gives the recipe",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "What the flavor master forgot",
+          "decision": "accepted",
+          "codes": [
+            "J2000"
+          ]
+        },
+        {
+          "event": "Rusty hears the cockroaches",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The vision spreads without the gum",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "The moles in the front yard",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        }
+      ]
+    },
+    "maleficent-morning": {
+      "scenes": [
+        {
+          "event": "The straight razor",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "An uncommon breakfast",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The elevator greeting",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Swerving for a dog",
+          "decision": "accepted",
+          "codes": [
+            "N320"
+          ]
+        },
+        {
+          "event": "An officer’s hypothetical question",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "An appeal to childhood acquaintances",
+          "decision": "accepted",
+          "codes": [
+            "D1761",
+            "D1761.0.2"
+          ]
+        },
+        {
+          "event": "The second departure",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The frame in the elevator",
+          "decision": "accepted",
+          "codes": [
+            "K2100",
+            "K443"
+          ]
+        },
+        {
+          "event": "Cornelia’s interrupted scream",
+          "decision": "accepted",
+          "codes": [
+            "N320"
+          ]
+        },
+        {
+          "event": "A sigh over the elevator",
+          "decision": "accepted",
+          "codes": [
+            "D1761"
+          ]
+        },
+        {
+          "event": "An ordinary kiss",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "A bruise and a warm engine",
+          "decision": "accepted",
+          "codes": [
+            "F1068.2",
+            "F1068"
+          ]
+        },
+        {
+          "event": "The taxi passes the town limits",
+          "decision": "accepted",
+          "codes": [
+            "R10"
+          ]
+        },
+        {
+          "event": "Two guns",
+          "decision": "accepted",
+          "codes": [
+            "P511",
+            "F1068.2"
+          ]
+        },
+        {
+          "event": "The woman’s gun",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The last wish",
+          "decision": "accepted",
+          "codes": [
+            "D1761",
+            "D1761.0.2"
+          ]
+        },
+        {
+          "event": "Irene wakes",
+          "decision": "accepted",
+          "codes": [
+            "F1068.2",
+            "F1068"
+          ]
+        }
+      ]
+    },
+    "the-man-underneath": {
+      "scenes": [
+        {
+          "event": "Zambesi’s repertoire",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Veronica and the empty box",
+          "decision": "accepted",
+          "codes": [
+            "D2120"
+          ]
+        },
+        {
+          "event": "The rival conjurers",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An extra performer at the fair",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Six changes onstage",
+          "decision": "accepted",
+          "codes": [
+            "D683"
+          ]
+        },
+        {
+          "event": "The clown takes his exit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A place at the Pepperpot",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The empty cigar carton",
+          "decision": "accepted",
+          "codes": [
+            "D1470"
+          ]
+        },
+        {
+          "event": "Captain Carter’s whisky",
+          "decision": "accepted",
+          "codes": [
+            "D1472.1.17"
+          ]
+        },
+        {
+          "event": "The party adjourns",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The box’s future occupant",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Why the glass fills",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The extra fee",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The rooster and the family likeness",
+          "decision": "accepted",
+          "codes": [
+            "D683"
+          ]
+        },
+        {
+          "event": "A brother from the old country",
+          "decision": "accepted",
+          "codes": [
+            "E723.1"
+          ]
+        },
+        {
+          "event": "Instructions for a full wallet",
+          "decision": "accepted",
+          "codes": [
+            "D1450"
+          ]
+        },
+        {
+          "event": "The hat at the rummage sale",
+          "decision": "accepted",
+          "codes": [
+            "D2120"
+          ]
+        },
+        {
+          "event": "Chartel learns the trick",
+          "decision": "accepted",
+          "codes": [
+            "D1721"
+          ]
+        },
+        {
+          "event": "Finnerty’s cash box",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "Taking back the price",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "The troupe’s unpaid wages",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "The green sickness",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A nickel and a cell",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Five counts of chicken stealing",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "The failed hanging",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two selves in one cell",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "The jailer receives the boards",
+          "decision": "accepted",
+          "codes": [
+            "R200"
+          ]
+        },
+        {
+          "event": "The other Zambesi takes the stage",
+          "decision": "accepted",
+          "codes": [
+            "E723.3"
+          ]
+        }
+      ]
+    },
+    "the-man-who-lost-his-magic": {
+      "scenes": [
+        {
+          "event": "The Commonwealth’s investigator",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The girl’s rhyme",
+          "decision": "accepted",
+          "codes": [
+            "D1273",
+            "D1717"
+          ]
+        },
+        {
+          "event": "The householders call for their gold",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "The mother’s answer",
+          "decision": "accepted",
+          "codes": [
+            "D1273"
+          ]
+        },
+        {
+          "event": "Two sides of the rowan",
+          "decision": "accepted",
+          "codes": [
+            "D400"
+          ]
+        },
+        {
+          "event": "An invitation to fly",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Schwarzkünstler describes William’s bones",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "The worlds in dispute",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Noah puts the beasts to sleep",
+          "decision": "accepted",
+          "codes": [
+            "D1960"
+          ]
+        },
+        {
+          "event": "Methuselah’s burial at sea",
+          "decision": "accepted",
+          "codes": [
+            "V60"
+          ]
+        },
+        {
+          "event": "Jacob remembers Dorothy Wild",
+          "decision": "accepted",
+          "codes": [
+            "T70"
+          ]
+        },
+        {
+          "event": "The sorcerer’s warning",
+          "decision": "accepted",
+          "codes": [
+            "D1740"
+          ]
+        },
+        {
+          "event": "The sounds of the forge",
+          "decision": "accepted",
+          "codes": [
+            "D1531"
+          ]
+        },
+        {
+          "event": "The crone’s deadline",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The other investigators",
+          "decision": "accepted",
+          "codes": [
+            "D400"
+          ]
+        },
+        {
+          "event": "The fall of night",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "The quicksand around the valley",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Jacob’s wish",
+          "decision": "accepted",
+          "codes": [
+            "D1761",
+            "J2470",
+            "D1531"
+          ]
+        },
+        {
+          "event": "The chimney swift’s warning",
+          "decision": "accepted",
+          "codes": [
+            "B211",
+            "D1273"
+          ]
+        },
+        {
+          "event": "The rook calls for a choice",
+          "decision": "accepted",
+          "codes": [
+            "B211",
+            "D1531",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The brothers speak in pieces",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "D1740"
+          ]
+        },
+        {
+          "event": "The graves are reopened",
+          "decision": "accepted",
+          "codes": [
+            "E780"
+          ]
+        },
+        {
+          "event": "Dorothy brings Jacob trousers",
+          "decision": "accepted",
+          "codes": [
+            "E322"
+          ]
+        },
+        {
+          "event": "Gog tells of his fall",
+          "decision": "accepted",
+          "codes": [
+            "F531.2",
+            "E780"
+          ]
+        },
+        {
+          "event": "The valley chess games",
+          "decision": "accepted",
+          "codes": [
+            "E780",
+            "D1740"
+          ]
+        }
+      ]
+    },
+    "the-man-who-made-models": {
+      "scenes": [
+        {
+          "event": "The model maker’s hands",
+          "decision": "accepted",
+          "codes": [
+            "X916(g)"
+          ]
+        },
+        {
+          "event": "Diamant disputes the scale",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The paired cartoons",
+          "decision": "accepted",
+          "codes": [
+            "X1739.4*"
+          ]
+        },
+        {
+          "event": "The wind-up speaker",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The college purchasing agents",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Two likenesses of Dutch Griese",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Cotton and Mobley come back",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        },
+        {
+          "event": "The mouse-sized horse",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A crime that has yet to happen",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The fugitives on display",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The family trade",
+          "decision": "accepted",
+          "codes": [
+            "G224.9"
+          ]
+        },
+        {
+          "event": "The figures recognize the detective",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The purser’s predicament",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The absent Harps appear on the table",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        },
+        {
+          "event": "The miniature money belt",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Harp figures demand release",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The serial numbers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Three previous withdrawals",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Wrackwolf’s knife and coffin spruce",
+          "decision": "accepted",
+          "codes": [
+            "D1760"
+          ]
+        },
+        {
+          "event": "A contest of jaws",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Jon shrinks beside his table",
+          "decision": "accepted",
+          "codes": [
+            "X1739.4*"
+          ]
+        },
+        {
+          "event": "The unfinished coffin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rayona taunts the trapper",
+          "decision": "accepted",
+          "codes": [
+            "Q580",
+            "K1600"
+          ]
+        },
+        {
+          "event": "The change in Jon’s face",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
