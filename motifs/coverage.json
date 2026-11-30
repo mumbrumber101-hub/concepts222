@@ -1746,6 +1746,298 @@
           "reason": "J2071, also structures the experimenters’ response. They try to undo an earlier intervention with a third. Lafferty leaves the Avatar unidentified and ends before the group can establish which details of its world have returned."
         }
       ]
+    },
+    "name-of-the-snake": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=187",
+      "scenes": [
+        {
+          "event": "A pope extends the missionary command to other worlds. Barnaby reaches Analos, where the inhabitants have a slight tail but skeletons that would be taken for human.",
+          "decision": "open",
+          "reason": "X916(i), persons with tails, describes one feature. Its variant X916(ia) concerns a solid tail that forces people to adapt their seats. The Analoi’s slight appendage matters to the narrator’s question about their kinship with humans."
+        },
+        {
+          "event": "An early visitor recognizes gargoyles. An earlier traveler had copied the Analoi. Landmaster tells Barnaby that his people have outgrown sin.",
+          "decision": "rejected",
+          "reason": "The resemblance is explained by an artist’s model. No stone figure comes to life. Landmaster’s claims about his people set up the priest’s investigation."
+        },
+        {
+          "event": "An explorer likens the atmosphere to water. Barnaby asks about a giant kettle in the plaza and learns it has one surviving use.",
+          "decision": "rejected",
+          "reason": "X1031.1.1(a) makes a cooking vessel so big that a man rows across it to add vegetables. The Analoi’s kettle fits one intended victim. Its concealed use supplies the payoff."
+        },
+        {
+          "event": "A boy lectures Barnaby about the meanings of sin, monster and fun. He says children who fail probation go away.",
+          "decision": "rejected",
+          "reason": "The boy does not know what happens to the children. S240 concerns children promised to another being. Barnaby later discovers a policy of selection."
+        },
+        {
+          "event": "Seeking sin, Barnaby takes a taxi. His fellow passenger calmly gets out at the Terminators because he feels his life is complete.",
+          "decision": "rejected",
+          "reason": "M451.1 deals with death by suicide under a curse. The passenger describes a voluntary decision and a social institution. Barnaby calls his decision despair."
+        },
+        {
+          "event": "A woman sends Barnaby to buy Sin, the former name of a perfume. He studies the shops and the seemingly ferocious plants in the parks.",
+          "decision": "rejected",
+          "reason": "The woman honestly supplies one former commercial meaning of the word. K2310 requires deception by equivocation. The plants’ resemblance to sharks and devilfish is a comparison."
+        },
+        {
+          "event": "Barnaby accuses the Analoi of killing children who do not meet their standard. Landmaster replies with the respectable name of their policy.",
+          "decision": "accepted",
+          "reason": "J1499.12* calls this verbal device a euphemism about murder. The Analoi turn a killing into an administrative decision by calling it selection."
+        },
+        {
+          "event": "Barnaby says the Analoi have kept the venom and changed the snake’s name. Landmaster claims the priest has paid them a compliment.",
+          "decision": "rejected",
+          "reason": "The snake is Barnaby’s figure for evil surviving a change of vocabulary. Neither an animal nor a change wrought by a magical name occurs."
+        },
+        {
+          "event": "Barnaby smells burning wood. Landmaster invokes the old missionary cartoon. Barnaby remembers drawing two such cartoons as a seminarian.",
+          "decision": "rejected",
+          "reason": "Q582 concerns a fitting death imposed as punishment. The Analoi invoke their custom against missionaries who press an unwelcome question. His drawings give the scene its irony, and his hosts do not cite them as his offense."
+        },
+        {
+          "event": "Landmaster quotes a cannibal chief who says his wife made excellent soup and adds that he will miss her.",
+          "decision": "accepted",
+          "reason": "G10 applies to the meal implied inside Landmaster’s quoted joke. G61 requires a person who eats a relative without knowing it. The chief delivers the punch line himself."
+        },
+        {
+          "event": "Shareshuffler tests Barnaby with a fork. The Analoi finish cooking the priest, take him out and feast on him.",
+          "decision": "accepted",
+          "reason": "G10 supplies an analogue for the missionary cartoon that the Analoi knowingly reenact. The priest is a human visitor, and whether his hosts count as human is left unsettled."
+        }
+      ],
+      "secondRead": "A second reading distinguished the cannibal chief in Landmaster’s joke from the Analoi who actually eat Barnaby. It also checked the missionary’s admission that he drew two cartoons of the fate that now befalls him."
+    },
+    "polity-and-custom-of-the-camiroi": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=214",
+      "scenes": [
+        {
+          "event": "Chosky speaks to the post at the Sky-Port. Its familiar voice assembles three hosts and apparently volunteers to join them. Diayggeia then steps up behind the visitors.",
+          "decision": "rejected",
+          "reason": "Dia supplied the voice. The narrator identifies the post as a communications device; it does not speak on its own here. No dog demonstrates the fifty languages she attributes to dogs."
+        },
+        {
+          "event": "Residence for one oodle qualifies the visitors as citizens. The post registers them. They ask the Camiroi how their laws are made and are invited to enact one.",
+          "decision": "rejected",
+          "reason": "The rapid naturalization sets up the visitors’ new legal obligations. It involves no adoption, change of shape, or trial of recognition."
+        },
+        {
+          "event": "Chosky criticizes a landscaped pond. Sideki invites him to redo it and challenges the party to design a better tree. Holly promises to do so.",
+          "decision": "rejected",
+          "reason": "The report records a proposal and a promise. It does not show either visitor rebuilding the pond or creating a tree."
+        },
+        {
+          "event": "The visitors promulgate a law requiring oversight of the citizens’ groups. An apparatus acknowledges the words, inscribes them in bronze and deposits the law. The hosts explain how citizens can remove a law.",
+          "decision": "rejected",
+          "reason": "The automatic acknowledgement serves the work of taking dictation. The independent exchange of remarks with the proverb translator offers a fuller speaking-object episode. No one removes this law during the scene."
+        },
+        {
+          "event": "The hosts explain the finger deposits for removing or restoring old laws, the punishment for repeatedly making silly ones, the temporary presidency and the possible dismissal of the president by a hasty senate.",
+          "decision": "rejected",
+          "reason": "No visitor gives up a finger, is mutilated, fires the president or fights a ritual duel. Nor does anyone establish the proposed senate."
+        },
+        {
+          "event": "Piggott lists restrictions on spectators, print runs and repeated resort to specialists, the laws governing public assignments, and the test of invention under threat of death. The visitors ask what impiety is and are warned that the question could get them executed.",
+          "decision": "rejected",
+          "reason": "These punishments are reported rules and the danger to the visitors remains conditional. The team itself doubts that the speaker meant to threaten it with execution."
+        },
+        {
+          "event": "Chosky reports the comparison of a working polity to a man saving himself from falling at each step. He asks about the word for religion and seeks a comparison with Earth.",
+          "decision": "rejected",
+          "reason": "The walking man is an analogy; nobody falls or receives a supernatural rescue. The questions lead into a separately narrated legend."
+        },
+        {
+          "event": "In the legend, worlds that persevered become stars and may become universes. On worlds that fell, persons spend thirty thousand generations in animal bodies before regaining knowledge of personhood.",
+          "decision": "open",
+          "reason": "Baughman E610 requires a return after death in animal form. The Camiroi speaker gives no death or rebirth, and never says the same person passes from one animal body to another. No narrower entry for the collective sentence has been established."
+        },
+        {
+          "event": "In the third case the first Camiroi hesitate at their test. They are condemned to go on deliberating and inherit a middle condition that leaves them longing for what the other peoples know.",
+          "decision": "accepted",
+          "reason": "F251.11 supplies an analogue for a legend explaining the origin of a people in an intermediate spiritual condition. Q580 describes the form of the sentence. The narrator attributes the story to a Camiroi informant who warns that it is told tongue in cheek."
+        },
+        {
+          "event": "An informant explains the demand for bad Earth art and the Camiroi sense of lack. Holm describes the disguised machines, one-of-a-kind landscapes, inexpensive travel, teenage governors overseas, and the premium paid for drudgery.",
+          "decision": "rejected",
+          "reason": "The report presents opinions, geography and social practices. The teenagers’ careers are mentioned collectively, without an individual feat or accession narrative."
+        },
+        {
+          "event": "Holm witnesses three campaign debates. One candidate calls another an old number four. The accused refuses to answer. The printed key identifies four as the charge of eating Mu seeds before the summer solstice.",
+          "decision": "open",
+          "reason": "C200 describes an eating taboo. The force of the accusation is evident, but no one is shown eating the seeds, and the report never establishes whether the candidate did. A numbered system of insults is the distinctive feature still to match."
+        },
+        {
+          "event": "At the Archives the visitors request translations of Camiroi proverbs. The machine protests when interrupted, explains the cartoon that reverses a familiar proverb, and makes a parting remark. The party goes.",
+          "decision": "accepted",
+          "reason": "D1610 provides a speaking-object analogue. The machine answers objections distinct from its assigned work of translation. The bird’s release belongs to a cartoon described by the machine."
+        },
+        {
+          "event": "Holm receives orders to equip and dispatch a relief force in two hours. Piggott must survey the sewers and Chosky suppress a rebellion, leaving a hand and an eye as surety. Holm’s acquaintance advises a quick trip to the Sky-Port.",
+          "decision": "rejected",
+          "reason": "The orders are actual events. The mission exceeds Holm’s abilities, but no assignment is declared impossible in itself, and none is attempted. The threatened mutilation and demanded surety are never carried out."
+        },
+        {
+          "event": "At the Sky-Port the hosts say goodbye. Chosky recognizes the dry-eyed proverb before a host can repeat it. Holm recommends a longer investigation with an entirely different team.",
+          "decision": "rejected",
+          "reason": "The parting repeats the translator’s social point. The prospective return of a second group is only a recommendation."
+        }
+      ]
+    },
+    "in-our-block": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=230",
+      "scenes": [
+        {
+          "event": "Art watches a seven-foot shack fill a forty-foot trailer with cartons. Jim measures the building and sees daylight under it. The proprietor pulls a new tape measure out of a drawer that Art thinks was never there.",
+          "decision": "open",
+          "reason": "The building’s output defies Art’s measurements. The woman at the bar later credits the maker’s ability to manufacture as he loads. An enchanted storehouse or inexhaustible chest would put the power in the wrong place."
+        },
+        {
+          "event": "The stenographer mimics a typewriter, hears Art’s letter in full, then shuts both customers outside to do the work. They receive the completed letter moments later.",
+          "decision": "accepted",
+          "reason": "F348.8 records the rule that the person commissioning a fairy’s work must let it go unwatched. The stenographer makes precisely that condition, and Art and Jim comply."
+        },
+        {
+          "event": "The stenographer says she grows her nails out between filings and stalls over Art’s change until she remembers the image on the back of a quarter. She also offers to adopt Jim’s tribal identity and jokingly greets him as a cousin.",
+          "decision": "rejected",
+          "reason": "The quarter is the change due on a sale. F342 describes money a fairy gives a mortal, and F348.9.1 depends on the fairy’s gift changing into paper. The coin is neither a reward nor subsequently transformed. The attempted cover story fails as soon as Jim says he knows every Shawnee in town."
+        },
+        {
+          "event": "The worker at the Cool Man Club supplies two cold beers in a bare bar, corrects a misspelled label with her hand, and produces another pair while the men look away.",
+          "decision": "accepted",
+          "reason": "G296* describes a witch producing food or drink through her own powers. The second round singles out the same feat. The bottles and their labels are part of what the worker produces."
+        },
+        {
+          "event": "The bar worker says she deals with insects on Jupiter and that her cousin can grow hair of any color on bald men.",
+          "decision": "rejected",
+          "reason": "No customer receives the hair treatment. In G295*(n) the wizard replaces his own white hair with black hair and grows new teeth. The woman’s claim concerns a service for other people."
+        },
+        {
+          "event": "A man explains that he has just made the weather-beaten shack with rusty nails at the end of the row. He offers to make a luxury car in three minutes, with an old-fashioned fuel system to satisfy what he takes for ancestor worship.",
+          "decision": "open",
+          "reason": "The man deliberately gives a new building the appearance of age so it can arrive unnoticed. The old-looking shack is present, but the men decline to wait for the car. A quick-building tale alone would miss the concealment."
+        },
+        {
+          "event": "Jim remembers earlier workers on the block, one who could gobble like a turkey and another who could roll his eyes in opposite directions. The stenographer asks the men for an acorn so that she can have an oak for shade tomorrow.",
+          "decision": "rejected",
+          "reason": "The former residents’ tricks suggest why the visitors accept their new neighbors. Neither man has an acorn, and the story ends before the promised oak can grow. G295*(a) shows a wizard actually growing an oak and making it drop acorns."
+        },
+        {
+          "event": "The stenographer says that she writes with her tongue and uses a second tongue for carbon copies.",
+          "decision": "accepted",
+          "reason": "X1006*(d) gives a lumber-camp bookkeeper a split pencil that makes two entries for one purchase. The doubled writing implement supplies the punchline in each story. Here the second impression gives Art the copy included in his fee."
+        },
+        {
+          "event": "The men see twenty-foot rigid pipe coming from the seven-foot shed. Jim repeats the stenographer’s claim that the proprietor cuts prices and suggests going to the Red Rooster.",
+          "decision": "rejected",
+          "reason": "J2199.2 concerns builders who make a wheelbarrow too big to get out of their shed. The pipe comes out readily. The puzzle is how anything that long could have been inside in the first place."
+        }
+      ],
+      "secondRead": "An independent reading found the camp bookkeeper’s split pencil, X1006*(d), as a comparison for the stenographer’s two tongues. Art and Jim see her letter. How she made the carbon is her own account."
+    },
+    "the-hole-on-the-corner": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=256",
+      "scenes": [
+        {
+          "event": "The dog bristles at the first Homer, then welcomes his familiar scent. Regina calls him a monster. While he has her head in his mouth, she still tells Robert how many apples he may take.",
+          "decision": "rejected",
+          "reason": "A dog's response to scent helps establish recognition. The supposed man-eating proves to be an affectionate greeting. Neither supplies a separate supernatural event."
+        },
+        {
+          "event": "The next Homer sees an unfamiliar creature whom his own household recognizes as Homer. Soon he too sees the resemblance. Both men have brought home the coriander seed.",
+          "decision": "accepted",
+          "reason": "E723.1 gives the encounter with one's own wraith. The two embodied Homers who recognize each other as counterparts make this an analogue. The coriander confirms what each independently did and fails to distinguish them."
+        },
+        {
+          "event": "Dr. Corte hears about householders coming home to themselves. Visiting his own analyst, he discovers that twelve Cortes have called within the hour and that he passed his counterpart in the doorway.",
+          "decision": "rejected",
+          "reason": "The consultation repeats E723.1. It enlarges the neighborhood disturbance without establishing another kind of double. The analyst going to an analyst of analysts lengthens the joke."
+        },
+        {
+          "event": "Diogenes pins his pet anaconda before agreeing to visit Homer. He distinguishes the two men by the worlds they come from.",
+          "decision": "rejected",
+          "reason": "The wrestling shows how Diogenes spends his leisure. The snake has no stated supernatural size, power or role as an adversary in a quest."
+        },
+        {
+          "event": "Diogenes twice recites a string of memories. The changing clothes, build and feathers mark the successive appearances of three lecturers.",
+          "decision": "accepted",
+          "reason": "D1273 classifies the effective spoken charm. Diogenes identifies the evocation as a means of entry and explains how his counterparts arranged the substitutions. A transformation of the speaker would misdescribe their experiment."
+        },
+        {
+          "event": "Diogenes explains his overlapping worlds, the part dreams can play in visiting them, and his dislike of the world he discovered first. The corner opening uses magnetic amplifiers and his own images.",
+          "decision": "rejected",
+          "reason": "F92 requires descent through a pit to a lower world. The neighborhood has no hole in the pavement and the worlds occupy the same space. The explanation establishes the conditions for Homer's later crossing."
+        },
+        {
+          "event": "A third Homer discovers his two counterparts with Regina. They fight, bleeding in three colors, while Corte and Diogenes try verbal escapes and eventually run out the door.",
+          "decision": "rejected",
+          "reason": "The fight develops the encounter already recorded under E723.1. Three physical participants and a failed use of a charm do not establish the three-as-magic-number tradition."
+        },
+        {
+          "event": "One Homer deliberately retraces his route to the corner. At his next homecoming the fight has never happened for this Regina, and there is still worse trouble waiting.",
+          "decision": "accepted",
+          "reason": "F110 covers a journey to an earthly otherworld. His route remains the familiar neighborhood, and the altered house and family give the crossing a visible consequence."
+        },
+        {
+          "event": "Lycosa Regina eats her husband, to the mild disapproval of their daughter. She wishes he had brought the coriander.",
+          "decision": "accepted",
+          "reason": "X1293*(a) is the large spider of tall tales. The spider's ability to pick up her husband and make a meal of him makes the scale material to the episode. Her habitual treatment of her husband is Lafferty's addition."
+        },
+        {
+          "event": "Fregona says Papa finds it harder to grow replacement limbs nowadays. As Regina eats him up to the head he recites another list of memories without escaping.",
+          "decision": "open",
+          "reason": "The family takes repeated regrowth for granted. E30 concerns resuscitation by assembling body parts, and X1786.1*(c) requires a salve that makes a wolf's tail grow again. Neither gives the unassisted human regrowth Fregona describes. Homer's failed evocation closes the charm episode."
+        }
+      ]
+    },
+    "whats-the-name-of-that-town": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=271",
+      "scenes": [
+        {
+          "event": "Epikt hints that he and Smirnov are investigating something big. Valery promises discretion and has the Institute staff asking Smirnov about the project the next day.",
+          "decision": "rejected",
+          "reason": "H472 is a test of a wife’s ability to keep a secret. Smirnov actually wants discretion from a colleague. He is irritated when she enlists the others. Nothing indicates a test."
+        },
+        {
+          "event": "Smirnov feels compelled to recover something he has been made to forget. Epikt searches for the traces left by erasure. These include padding in a Hungarian reference work, the altered word for a young bear, a substitute term for a loop, a gap in jazz and avoidance of a name for a peace pipe.",
+          "decision": "open",
+          "reason": "The later account identifies the compulsion as induced amnesia under D2000. The opening clues alone cannot show what has caused it. The proposed folk-memory distortion of ‘cub’ has a different mechanism from the fool’s accidental lapse in tale type 1687."
+        },
+        {
+          "event": "The staff celebrates Shiplap’s left-handed grass. Tosher’s Gin intoxicates humans and Epikt for different reasons. Valery puts his statements into cocktail cookies. The staff pull out strips about the Vinita inscription, the French encyclopedia, the swamp, the boxcars, and the chewing-gum verses.",
+          "decision": "rejected",
+          "reason": "Shiplap predicts that cattle would lose weight on his grass; the experiment on cattle never takes place. The cookies carry remarks that Epikt has already issued. Nobody predicts a fortune from one. The staff’s drinking supplies the party setting."
+        },
+        {
+          "event": "One cookie quotes a Little Willy rhyme about chewing gum mixed with body parts. A tipsy Epikt fails to finish his own rhyme, promises an explanation the next day and tells Smirnov that the truth can sometimes look like a hoax.",
+          "decision": "open",
+          "reason": "The first rhyme belongs to an identifiable verse tradition. The question Epikt pursues is why a whole group of recent examples centers on chewing gum. Neither the printed quatrain nor his own failed rhyme suffices to assign a Baughman incident number."
+        },
+        {
+          "event": "Epikt reports that an unnamed Midwestern city of seven million was destroyed in seconds in 1980. He later identifies its site as the Great Blue Island Swamp.",
+          "decision": "accepted",
+          "reason": "F944.1(e) likewise puts a marsh where a city once stood. The Herefordshire analogue gives a dance as the occasion. The cause of Chicago’s destruction remains unknown, and Epikt does not describe the ground sinking."
+        },
+        {
+          "event": "Epikt describes the Tele-Pantographic Distorter erasing or replacing written references. It has stood in the Institute corridor for years. He identifies Smirnov as its inventor. Hypnosis blocks the memories of survivors, and Smirnov submits to it himself; a deaf man nevertheless writes down the name.",
+          "decision": "accepted",
+          "reason": "D2000 supplies the comparison for induced forgetting. The loss leaves grief intact. The handwritten name survives without restoring anyone else’s memory. The Distorter handles texts; the hypnosis handles minds."
+        },
+        {
+          "event": "After hearing the city’s history, Shiplap demands its name. Epikt answers ‘Chicago.’ The listeners take it for the punchline of an elaborate tall tale and laugh at ‘Loop’ and ‘Cubs’ as well.",
+          "decision": "accepted",
+          "reason": "Z13 describes a tale that induces a listener to ask the question which draws the absurd answer. Epikt’s hearers play their part in a catch tale even though his answer is true."
+        },
+        {
+          "event": "Epikt accounts for the encyclopedia padding, the Loop, the Cubs, the loss of Chicago jazz and the children’s chewing-gum verses. He can reconstruct the gum manufacturer’s name only as ‘Wiggly.’ Then his explanation disappears from his memory and the staff’s. A blank tape remains. Smirnov walks into the Distorter once more; the machine is ready for work, but he takes it for junk.",
+          "decision": "accepted",
+          "reason": "The recurrence of D2000 completes the same incident. Recovery succeeds as an investigation and fails as a lasting cure for the amnesia. The Little Willy verse preserves an echo of the catastrophe although its tellers have forgotten what prompted it."
+        }
+      ]
     }
   }
 }
