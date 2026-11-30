@@ -954,11 +954,44 @@
       "edition": "First published in Isaac Asimov’s Science Fiction Magazine, vol. 10, no. 2 (February 1986)."
     },
     {
+      "id": "lavare",
+      "title": "L'Avare",
+      "commentary": "https://www.arriveateasterwine.com/post/l-avare-1958",
+      "edition": ""
+    },
+    {
       "id": "land-of-the-great-horses",
       "title": "Land of the Great Horses",
       "year": 1967,
       "commentary": "https://www.arriveateasterwine.com/post/lafferty-and-magic-realism",
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Dangerous Visions (1967)."
+    },
+    {
+      "id": "the-last-astronomer",
+      "title": "The Last Astronomer",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/the-last-astronomer-1979-1983",
+      "edition": "First published in Four Stories, Drumm Booklet no. 7 (Chris Drumm, 1983)."
+    },
+    {
+      "id": "last-laugh",
+      "title": "Last Laugh",
+      "commentary": "https://www.arriveateasterwine.com/post/last-laugh-1963",
+      "edition": ""
+    },
+    {
+      "id": "le-hot-sport",
+      "title": "Le Hot Sport",
+      "year": 1988,
+      "commentary": "https://www.arriveateasterwine.com/post/le-hot-sport-1984-1988",
+      "edition": "First published in Terry’s Universe, edited by Beth Meacham (Tor Books, 1988).",
+      "source": "https://archive.org/details/terrysuniverse00meac"
+    },
+    {
+      "id": "live-it-again",
+      "title": "Live It Again",
+      "commentary": "https://www.arriveateasterwine.com/post/live-it-again-1958-and-of-laughter-and-the-love-of-friends-1975-1954",
+      "edition": ""
     },
     {
       "id": "name-of-the-snake",
@@ -12210,6 +12243,78 @@
       "degree": "Analogue"
     },
     {
+      "slug": "lavare-01",
+      "story": "lavare",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "W152.14",
+      "motif": "A man insists on using everything that is useful",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "lavare-02",
+      "story": "lavare",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "lavare-03",
+      "story": "lavare",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "W152",
+      "motif": "Stinginess",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "lavare-04",
+      "story": "lavare",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "lavare-05",
+      "story": "lavare",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "W152.14",
+      "motif": "A man insists on using everything that is useful",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "lavare-06",
+      "story": "lavare",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "lavare-07",
+      "story": "lavare",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "lavare-08",
+      "story": "lavare",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "W153",
+      "motif": "Miserliness",
+      "degree": "Broad heading"
+    },
+    {
       "slug": "the-carnival-worker-smells-that-the-land-has-returned",
       "story": "land-of-the-great-horses",
       "title": "A Nebraska carnival worker smells the return of a plateau in India",
@@ -12235,6 +12340,530 @@
       "code": "X1611.1.10*(a)",
       "motif": "Tornado carries town thirty miles away",
       "degree": "Analogue"
+    },
+    {
+      "slug": "the-last-astronomer-01",
+      "story": "the-last-astronomer",
+      "title": "A date from the weighing machine",
+      "sequence": 1,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1311",
+          "motif": "An object is used for divination",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-last-astronomer-02",
+      "story": "the-last-astronomer",
+      "title": "The scale objects to litter",
+      "sequence": 2,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-last-astronomer-03",
+      "story": "the-last-astronomer",
+      "title": "The conduct of Martian automobiles",
+      "sequence": 3,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-last-astronomer-04",
+      "story": "the-last-astronomer",
+      "title": "Galaxies on the spectacles",
+      "sequence": 4,
+      "code": "X370",
+      "motif": "Jokes on scholars",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-last-astronomer-05",
+      "story": "the-last-astronomer",
+      "title": "Laughter along the meadow",
+      "sequence": 5,
+      "code": "F970",
+      "motif": "Extraordinary behavior of trees and plants",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-last-astronomer-06",
+      "story": "the-last-astronomer",
+      "title": "The guest on the canal boat",
+      "sequence": 6,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "the-last-astronomer-07",
+      "story": "the-last-astronomer",
+      "title": "How the Martians recognize a last day",
+      "sequence": 7,
+      "code": "D1825.6",
+      "motif": "A person can see who will die within the year",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-last-astronomer-08",
+      "story": "the-last-astronomer",
+      "title": "The finish of the Phobos regatta",
+      "sequence": 8,
+      "code": "H1562",
+      "motif": "Tests of strength",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-last-astronomer-09",
+      "story": "the-last-astronomer",
+      "title": "The universe of repeated lights",
+      "sequence": 9,
+      "code": "J1790",
+      "motif": "An insubstantial image is mistaken for a real thing",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "A660",
+          "motif": "Nature of the upper world",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "the-last-astronomer-10",
+      "story": "the-last-astronomer",
+      "title": "The arm beyond the hull",
+      "sequence": 10,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-last-astronomer-11",
+      "story": "the-last-astronomer",
+      "title": "The single flower among pairs",
+      "sequence": 11,
+      "code": "A2730",
+      "motif": "Miscellaneous reasons for plant characteristics",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-last-astronomer-12",
+      "story": "the-last-astronomer",
+      "title": "Stars for the buried astronomer",
+      "sequence": 12,
+      "code": "E631",
+      "motif": "Reincarnation in a plant growing from the grave",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "last-laugh-01",
+      "story": "last-laugh",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "C490",
+      "motif": "Other prohibitions on speaking",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "C900",
+          "motif": "Punishment for breaking a taboo",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-02",
+      "story": "last-laugh",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "last-laugh-03",
+      "story": "last-laugh",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "J2000",
+      "motif": "Absurd absent-mindedness",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X100",
+          "motif": "Humor of disability",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-04",
+      "story": "last-laugh",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1262",
+          "motif": "Repartee based on doctrinal discussion",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-05",
+      "story": "last-laugh",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "C900",
+      "motif": "Punishment for breaking a taboo",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "last-laugh-06",
+      "story": "last-laugh",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "last-laugh-07",
+      "story": "last-laugh",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "A1650",
+      "motif": "The origin of social or professional classes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "last-laugh-08",
+      "story": "last-laugh",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "H1023",
+      "motif": "A task contrary to the nature of the objects involved",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1250",
+          "motif": "Clever verbal retorts",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-09",
+      "story": "last-laugh",
+      "title": "Occurrence 9",
+      "sequence": 9,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E780",
+          "motif": "A bodily organ lives independently of the body",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-10",
+      "story": "last-laugh",
+      "title": "Occurrence 10",
+      "sequence": 10,
+      "code": "F708",
+      "motif": "Countries with a conspicuous lack",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "M341.1",
+          "motif": "Prophecy: death at certain time",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "last-laugh-11",
+      "story": "last-laugh",
+      "title": "Occurrence 11",
+      "sequence": 11,
+      "code": "J2460",
+      "motif": "Literal obedience",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J1250",
+          "motif": "Clever verbal retorts",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "georges-thirty-nine-year-horizon",
+      "story": "le-hot-sport",
+      "title": "A newspaper forecasts two careers",
+      "sequence": 1,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "moira-in-the-publishers-room",
+      "story": "le-hot-sport",
+      "title": "Moira in the room",
+      "sequence": 2,
+      "code": "E574",
+      "motif": "A ghost’s appearance makes a death known",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "caspars-one-oclock-encounter",
+      "story": "le-hot-sport",
+      "title": "Caspar’s appointment with the car",
+      "sequence": 3,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "george-foresees-his-own-death",
+      "story": "le-hot-sport",
+      "title": "George predicts his own death",
+      "sequence": 4,
+      "code": "D1812.0.1",
+      "motif": "Foreknowledge of hour of death",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "franks-substitute-in-the-mansion",
+      "story": "le-hot-sport",
+      "title": "A cousin in Caspar’s place",
+      "sequence": 5,
+      "code": "K2371",
+      "motif": "Deceiving a higher power or fate",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K527",
+          "motif": "Escape by substituting another person for the intended victim",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "frank-sees-the-bunker-escape",
+      "story": "le-hot-sport",
+      "title": "Frank sees Caspar leave the bunker",
+      "sequence": 6,
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "caspar-outwits-the-bunker-watch",
+      "story": "le-hot-sport",
+      "title": "Caspar gets out of the bunker",
+      "sequence": 7,
+      "code": "K620",
+      "motif": "A prisoner escapes by deceiving the guard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-car-searches-for-caspar",
+      "story": "le-hot-sport",
+      "title": "The car searches from the air",
+      "sequence": 8,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "roland-names-caspars-debt",
+      "story": "le-hot-sport",
+      "title": "Roland declares a debt paid",
+      "sequence": 9,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "franks-ten-minute-son",
+      "story": "le-hot-sport",
+      "title": "Frank’s second son has minutes to live",
+      "sequence": 10,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "george-leaves-the-shackles",
+      "story": "le-hot-sport",
+      "title": "George steps free of the shackles",
+      "sequence": 11,
+      "code": "K620",
+      "motif": "A prisoner escapes by deceiving the guard",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-seventh-of-caspars-soul",
+      "story": "le-hot-sport",
+      "title": "The cousins keep their pledge",
+      "sequence": 12,
+      "code": "M250",
+      "motif": "Promises connected with death",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E720",
+          "motif": "A soul leaves or enters a body",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-two-prongs-of-strafil",
+      "story": "le-hot-sport",
+      "title": "Strafil’s two lightning strokes",
+      "sequence": 13,
+      "code": "D2149.1.1",
+      "motif": "A witch produces lightning",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X1617*",
+          "motif": "Remarkable lightning",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-mourners-play-for-george",
+      "story": "le-hot-sport",
+      "title": "One tune for wedding and funeral",
+      "sequence": 14,
+      "code": "V60",
+      "motif": "Funeral rites",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "live-it-again-01",
+      "story": "live-it-again",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "live-it-again-02",
+      "story": "live-it-again",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "live-it-again-03",
+      "story": "live-it-again",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "live-it-again-04",
+      "story": "live-it-again",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "K2150",
+      "motif": "An innocent person is made to appear guilty",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "live-it-again-05",
+      "story": "live-it-again",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K2310",
+          "motif": "Deception by equivocation",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "live-it-again-06",
+      "story": "live-it-again",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "live-it-again-07",
+      "story": "live-it-again",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "live-it-again-08",
+      "story": "live-it-again",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1540",
+          "motif": "Retorts between husband and wife",
+          "degree": "Close parallel"
+        }
+      ]
     },
     {
       "slug": "landmaster-calls-the-killing-of-children-selection",

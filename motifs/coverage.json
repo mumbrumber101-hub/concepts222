@@ -17758,6 +17758,645 @@
           "codes": []
         }
       ]
+    },
+    "lavare": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "W152.14"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "W152"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "W152.14"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 13",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "W153"
+          ]
+        }
+      ]
+    },
+    "the-last-astronomer": {
+      "scenes": [
+        {
+          "event": "The scale gives a date",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "D1311"
+          ]
+        },
+        {
+          "event": "Three tickets on the grass",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "D1610"
+          ]
+        },
+        {
+          "event": "Where the howl comes from",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Cars at the canal",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "R100"
+          ]
+        },
+        {
+          "event": "An observer and an owl",
+          "decision": "accepted",
+          "codes": [
+            "X370"
+          ]
+        },
+        {
+          "event": "Flight from earthly ridicule",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The weeds take the blame",
+          "decision": "accepted",
+          "codes": [
+            "F970"
+          ]
+        },
+        {
+          "event": "Supper with a fish",
+          "decision": "accepted",
+          "codes": [
+            "B211",
+            "B200"
+          ]
+        },
+        {
+          "event": "A short passage from Earth",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The last day on Mars",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "D1825.6"
+          ]
+        },
+        {
+          "event": "High Rider rechecks the calculations",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Bird Man lands",
+          "decision": "accepted",
+          "codes": [
+            "D1825.6"
+          ]
+        },
+        {
+          "event": "A nine-day race",
+          "decision": "accepted",
+          "codes": [
+            "H1562"
+          ]
+        },
+        {
+          "event": "Earth authors as Martian reading",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Past the last reflections",
+          "decision": "accepted",
+          "codes": [
+            "A660",
+            "J1790"
+          ]
+        },
+        {
+          "event": "The experiment outside the ship",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "What the songs already knew",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The waiting gravediggers",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The price in red money",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "McGonigal’s single flower",
+          "decision": "accepted",
+          "codes": [
+            "A2730"
+          ]
+        },
+        {
+          "event": "The two stalks",
+          "decision": "accepted",
+          "codes": [
+            "E631",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Growing beneath the red earth",
+          "decision": "accepted",
+          "codes": [
+            "E631"
+          ]
+        }
+      ]
+    },
+    "last-laugh": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "C490",
+            "C900",
+            "A1650"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J2000",
+            "X100",
+            "J2470",
+            "J1262"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "C900",
+            "J2470"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "A1650"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "C490"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "X100"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "H1023",
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "J2470",
+            "E780"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 16",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 17",
+          "decision": "accepted",
+          "codes": [
+            "F708",
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Scene 18",
+          "decision": "accepted",
+          "codes": [
+            "J2460",
+            "J1250"
+          ]
+        }
+      ]
+    },
+    "le-hot-sport": {
+      "scenes": [
+        {
+          "event": "A guitarist’s future",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "George and the bunco officer",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A hitting streak",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "Moira’s first appearance",
+          "decision": "accepted",
+          "codes": [
+            "E574"
+          ]
+        },
+        {
+          "event": "Caspar’s interview",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The four cars under watch",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A wedding tune and a hanging",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Frank sends Moira away",
+          "decision": "accepted",
+          "codes": [
+            "E574"
+          ]
+        },
+        {
+          "event": "George’s second death notice",
+          "decision": "accepted",
+          "codes": [
+            "D1812.0.1"
+          ]
+        },
+        {
+          "event": "A fifth car crosses the border",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The other boy in the office",
+          "decision": "accepted",
+          "codes": [
+            "K2371",
+            "K527"
+          ]
+        },
+        {
+          "event": "Frank’s distant sight",
+          "decision": "accepted",
+          "codes": [
+            "D1813"
+          ]
+        },
+        {
+          "event": "Caspar at the bunker door",
+          "decision": "accepted",
+          "codes": [
+            "K620"
+          ]
+        },
+        {
+          "event": "The reputation of the twelve cars",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Frank’s promise of a gift",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The meaning of Lampiste",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Caspar returns to the road",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The car passes the mansion",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Caspar runs to meet the car",
+          "decision": "accepted",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "The family’s new name",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "A new son and two new names",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Frank foresees another loss",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "E574"
+          ]
+        },
+        {
+          "event": "The escape artist steps out",
+          "decision": "accepted",
+          "codes": [
+            "K620"
+          ]
+        },
+        {
+          "event": "The fallen aerialist rises",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The cousins’ pledge",
+          "decision": "accepted",
+          "codes": [
+            "M250",
+            "E720"
+          ]
+        },
+        {
+          "event": "Thunder without a cloud",
+          "decision": "accepted",
+          "codes": [
+            "E574"
+          ]
+        },
+        {
+          "event": "Strafil strikes twice",
+          "decision": "accepted",
+          "codes": [
+            "D2149.1.1",
+            "X1617*"
+          ]
+        },
+        {
+          "event": "The promised crypt",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The fiddler’s funeral tune",
+          "decision": "accepted",
+          "codes": [
+            "V60"
+          ]
+        }
+      ]
+    },
+    "live-it-again": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "X800"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "K2300"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "K2150"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "K264",
+            "K2310"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "J1540"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
