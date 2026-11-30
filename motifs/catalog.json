@@ -634,6 +634,35 @@
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 25, no. 6 (August 1967)."
     },
     {
+      "id": "girl-of-the-month",
+      "title": "Girl of the Month",
+      "commentary": "https://www.arriveateasterwine.com/post/girl-of-the-month-1958",
+      "edition": ""
+    },
+    {
+      "id": "golden-gate",
+      "title": "Golden Gate",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/golden-gate-1958-1982",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
+      "id": "golden-trabant",
+      "title": "Golden Trabant",
+      "year": 1966,
+      "commentary": "https://www.arriveateasterwine.com/post/golden-trabant-1960-r1965-1966",
+      "edition": "First published in Worlds of If, vol. 16, no. 5 (May 1966).",
+      "source": "https://archive.org/details/1966-05_IF"
+    },
+    {
+      "id": "goldfish",
+      "title": "Goldfish",
+      "year": 1996,
+      "commentary": "https://www.arriveateasterwine.com/post/goldfish-1960-1996",
+      "edition": "First published in Crank!, no. 7 (summer 1996), edited by Bryan Cholfin.",
+      "source": "https://archive.org/details/crank-n-07-1996-summer"
+    },
+    {
       "id": "groaning-hinges-of-the-world",
       "title": "Groaning Hinges of the World",
       "year": 1971,
@@ -661,6 +690,14 @@
       "year": 1967,
       "commentary": "https://www.arriveateasterwine.com/post/the-hole-on-the-corner-1965-1967",
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Orbit 2, edited by Damon Knight (G. P. Putnam’s Sons, 1967)."
+    },
+    {
+      "id": "how-they-gave-it-back",
+      "title": "How They Gave It Back",
+      "year": 1968,
+      "commentary": "https://www.arriveateasterwine.com/post/how-they-gave-it-back-1968",
+      "edition": "First published in Galaxy 26, no. 3 (February 1968). An earlier title was “Give It Back.”",
+      "source": "https://archive.org/details/Galaxy_v26n03_1968-02_modified"
     },
     {
       "id": "in-our-block",
@@ -7145,6 +7182,275 @@
       "degree": "Analogue"
     },
     {
+      "slug": "girl-of-the-month-01",
+      "story": "girl-of-the-month",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "X700",
+      "motif": "Humor concerning sex",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "girl-of-the-month-02",
+      "story": "girl-of-the-month",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "girl-of-the-month-03",
+      "story": "girl-of-the-month",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "girl-of-the-month-04",
+      "story": "girl-of-the-month",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "J1745",
+      "motif": "Absurd ignorance of sex",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "girl-of-the-month-05",
+      "story": "girl-of-the-month",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "X370",
+      "motif": "Jokes on scholars",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "blackies-name-offstage",
+      "story": "golden-gate",
+      "title": "The villain’s name offstage",
+      "sequence": 1,
+      "code": "C432.1",
+      "motif": "Guessing a supernatural creature’s name gives power over him",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "barnaby-recognizes-the-villain",
+      "story": "golden-gate",
+      "title": "Barnaby recognizes the villain",
+      "sequence": 2,
+      "code": "J1792",
+      "motif": "Picture mistaken for original",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "blackies-price-for-his-testimony",
+      "story": "golden-gate",
+      "title": "The price of Blackie’s testimony",
+      "sequence": 3,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "long-john-remembers-marseille",
+      "story": "golden-gate",
+      "title": "Long John remembers Marseille",
+      "sequence": 4,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "barnaby-hears-the-vultures-wings",
+      "story": "golden-gate",
+      "title": "The vulture’s wings",
+      "sequence": 5,
+      "code": "E722.1.4",
+      "motif": "Soul leaves the body in the form of a bird",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "jenny-in-blackies-corner",
+      "story": "golden-gate",
+      "title": "Jenny in Blackie’s corner",
+      "sequence": 6,
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "blackie-remembers-the-shots",
+      "story": "golden-gate",
+      "title": "What Blackie knew",
+      "sequence": 7,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "paddy-weighs-the-wrapped-parcel",
+      "story": "golden-trabant",
+      "title": "Paddy weighs the wrapped parcel",
+      "sequence": 1,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-name-on-szilds-papers",
+      "story": "golden-trabant",
+      "title": "The name on Szild’s papers",
+      "sequence": 2,
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "szild-guides-the-first-expedition",
+      "story": "golden-trabant",
+      "title": "Szild guides the first expedition",
+      "sequence": 3,
+      "code": "N530",
+      "motif": "Discovery of treasure",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-absent-technicians",
+      "story": "golden-trabant",
+      "title": "The absent technicians",
+      "sequence": 4,
+      "code": "K1685",
+      "motif": "Treasure finders murder one another",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-hooded-supplier-in-paddys-shop",
+      "story": "golden-trabant",
+      "title": "The hooded supplier in Paddy’s shop",
+      "sequence": 5,
+      "code": "E337",
+      "motif": "A ghost re-enacts a scene from its lifetime",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "szilds-next-trip-to-venenatus",
+      "story": "golden-trabant",
+      "title": "Szild’s next trip to Venenatus",
+      "sequence": 6,
+      "code": "E372",
+      "motif": "The dead return to seek hidden treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "szilds-hand-at-the-counter",
+      "story": "golden-trabant",
+      "title": "Szild’s hand at the counter",
+      "sequence": 7,
+      "code": "E422",
+      "motif": "The living corpse",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E422.1.11.4",
+          "motif": "A revenant appears as a skeleton",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "leo-in-cuthberts-bowl",
+      "story": "goldfish",
+      "title": "Leo in Cuthbert’s bowl",
+      "sequence": 1,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E730",
+          "motif": "The soul takes animal form",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "leo-practises-detachment",
+      "story": "goldfish",
+      "title": "Leo practises detachment",
+      "sequence": 2,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-pistol-at-the-range",
+      "story": "goldfish",
+      "title": "The pistol at the range",
+      "sequence": 3,
+      "code": "D1601",
+      "motif": "Object labors automatically",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ten-seconds-for-leo",
+      "story": "goldfish",
+      "title": "Ten seconds for Leo",
+      "sequence": 4,
+      "code": "K551",
+      "motif": "Respite from death granted until a particular act is performed",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mathilde-at-the-window",
+      "story": "goldfish",
+      "title": "Mathilde at the window",
+      "sequence": 5,
+      "code": "K1500",
+      "motif": "Deception connected with adultery",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "thirteen-pebbles-for-leos-name",
+      "story": "goldfish",
+      "title": "Thirteen pebbles for Leo’s name",
+      "sequence": 6,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "gorden-brings-fang",
+      "story": "goldfish",
+      "title": "Gorden brings Fang",
+      "sequence": 7,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-fly-on-the-curtain",
+      "story": "goldfish",
+      "title": "The fly on the curtain",
+      "sequence": 8,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E730",
+          "motif": "The soul takes animal form",
+          "degree": "Analogue"
+        },
+        {
+          "code": "D671",
+          "motif": "Transformation flight",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
       "slug": "the-fishermans-head",
       "story": "groaning-hinges-of-the-world",
       "title": "The fisherman’s head pilots the canoe",
@@ -7305,6 +7611,58 @@
       "code": "X1293*(a)",
       "motif": "A giant spider",
       "degree": "Analogue"
+    },
+    {
+      "slug": "how-they-gave-it-back-01",
+      "story": "how-they-gave-it-back",
+      "title": "The mayor bound to his desk",
+      "sequence": 1,
+      "code": "D1413",
+      "motif": "A magic object holds a person fast",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "how-they-gave-it-back-02",
+      "story": "how-they-gave-it-back",
+      "title": "Election to a lifetime in office",
+      "sequence": 2,
+      "code": "K710",
+      "motif": "A victim is enticed into captivity or helplessness",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X599.1*",
+          "motif": "Jokes on politicians",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "how-they-gave-it-back-03",
+      "story": "how-they-gave-it-back",
+      "title": "Hostages for the food train",
+      "sequence": 3,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "how-they-gave-it-back-04",
+      "story": "how-they-gave-it-back",
+      "title": "Buying the island back in kind",
+      "sequence": 4,
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "how-they-gave-it-back-05",
+      "story": "how-they-gave-it-back",
+      "title": "The last item releases John",
+      "sequence": 5,
+      "code": "D1600",
+      "motif": "An object acts automatically",
+      "degree": "Close parallel"
     },
     {
       "slug": "the-stenographer-sends-her-customers-outside",

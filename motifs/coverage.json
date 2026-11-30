@@ -11461,6 +11461,544 @@
           ]
         }
       ]
+    },
+    "girl-of-the-month": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "X700"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "X700",
+            "J1250"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "X700"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "X700"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "J1745"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "X370"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "X370"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "how-they-gave-it-back": {
+      "scenes": [
+        {
+          "event": "John at his desk",
+          "decision": "accepted",
+          "codes": [
+            "D1413"
+          ]
+        },
+        {
+          "event": "Kreger explains the election",
+          "decision": "accepted",
+          "codes": [
+            "K710",
+            "X599.1*"
+          ]
+        },
+        {
+          "event": "The terms for leaving office",
+          "decision": "accepted",
+          "codes": [
+            "D1413"
+          ]
+        },
+        {
+          "event": "The food train and the hostages",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Three visitors and their baggage",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "An opening offer of hatchets",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "The second installment",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "What the club means to hunt",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "The claim of inheritance",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "The last item on the list",
+          "decision": "accepted",
+          "codes": [
+            "M201",
+            "D1600",
+            "D1413"
+          ]
+        },
+        {
+          "event": "The hunt begins",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The price and the receipt",
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ]
+        },
+        {
+          "event": "News in the basement",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "golden-gate": {
+      "scenes": [
+        {
+          "event": "Thursday’s killing, told on Monday",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A tune that never existed",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Why the Golden Gate is crowded",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Margaret supplies Blackie’s name",
+          "decision": "accepted",
+          "codes": [
+            "C432.1"
+          ]
+        },
+        {
+          "event": "Monday’s first performance",
+          "decision": "accepted",
+          "codes": [
+            "J1792"
+          ]
+        },
+        {
+          "event": "The Keppels sing with the crowd",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Barnaby makes up his mind",
+          "decision": "accepted",
+          "codes": [
+            "J1792"
+          ]
+        },
+        {
+          "event": "The sophomores discuss Heaven and Hell",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The heroine hears Blackie’s terms",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Tuesday’s goodnight",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Jenny defends her fellow actor",
+          "decision": "accepted",
+          "codes": [
+            "J1792",
+            "W181"
+          ]
+        },
+        {
+          "event": "The sailors call for sea songs",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        },
+        {
+          "event": "What sort of wings Blackie deserves",
+          "decision": "accepted",
+          "codes": [
+            "E722.1.4"
+          ]
+        },
+        {
+          "event": "Maybelline shares Barnaby’s mug",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The audience takes the villain’s side",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Jenny sits with Blackie",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "Jeannie explains why Blackie is frightening",
+          "decision": "accepted",
+          "codes": [
+            "W181",
+            "J1792"
+          ]
+        },
+        {
+          "event": "The big tippers’ table",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The shots and the sound of wings",
+          "decision": "accepted",
+          "codes": [
+            "E722.1.4",
+            "J1792"
+          ]
+        },
+        {
+          "event": "Margaret comes to the table",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A terrible pianist in the empty bar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Blackie accounts for the live shot",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "The bar prepares for the Twenties",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A farewell without the old custom",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "golden-trabant": {
+      "scenes": [
+        {
+          "event": "The customer and his load",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "The jeweler’s notebook",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "A report in the financial press",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A fourth man at dinner",
+          "decision": "accepted",
+          "codes": [
+            "K1900"
+          ]
+        },
+        {
+          "event": "The guide keeps his coordinates",
+          "decision": "accepted",
+          "codes": [
+            "N530"
+          ]
+        },
+        {
+          "event": "The first cargo",
+          "decision": "accepted",
+          "codes": [
+            "N530"
+          ]
+        },
+        {
+          "event": "Szild’s escape at the landing",
+          "decision": "accepted",
+          "codes": [
+            "K1685"
+          ]
+        },
+        {
+          "event": "Szild returns for the second sailing",
+          "decision": "accepted",
+          "codes": [
+            "K1685"
+          ]
+        },
+        {
+          "event": "The new commonwealth and its coin",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The unknown location of San Simeon",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The gold fleets break ranks",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The commission’s treatment",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The four fortunes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Another parcel for Paddy",
+          "decision": "accepted",
+          "codes": [
+            "E337",
+            "E372"
+          ]
+        },
+        {
+          "event": "How the supplier means to live",
+          "decision": "accepted",
+          "codes": [
+            "E422"
+          ]
+        },
+        {
+          "event": "The return voyage and the next one",
+          "decision": "accepted",
+          "codes": [
+            "E372"
+          ]
+        },
+        {
+          "event": "The hand that passes the parcel",
+          "decision": "accepted",
+          "codes": [
+            "E422",
+            "E422.1.11.4"
+          ]
+        }
+      ]
+    },
+    "goldfish": {
+      "scenes": [
+        {
+          "event": "The goldfish remembers",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "E730"
+          ]
+        },
+        {
+          "event": "The last book",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Experiments in the chair",
+          "decision": "accepted",
+          "codes": [
+            "E720"
+          ]
+        },
+        {
+          "event": "Gorden’s accounts",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Target practice",
+          "decision": "accepted",
+          "codes": [
+            "D1601"
+          ]
+        },
+        {
+          "event": "The last experiment",
+          "decision": "accepted",
+          "codes": [
+            "K551"
+          ]
+        },
+        {
+          "event": "Two minds in the bowl",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "E730"
+          ]
+        },
+        {
+          "event": "A scream at the window",
+          "decision": "accepted",
+          "codes": [
+            "K1500"
+          ]
+        },
+        {
+          "event": "Cuthbert’s prior claim",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The undelivered instructions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A name in pebbles",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "A morning visit",
+          "decision": "accepted",
+          "codes": [
+            "K1500"
+          ]
+        },
+        {
+          "event": "The wrong reader",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "A companion for Cuthbert",
+          "decision": "accepted",
+          "codes": [
+            "K910"
+          ]
+        },
+        {
+          "event": "The second escape",
+          "decision": "accepted",
+          "codes": [
+            "K910",
+            "E720",
+            "E730",
+            "D671"
+          ]
+        }
+      ]
     }
   }
 }
