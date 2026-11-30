@@ -1240,11 +1240,48 @@
       "edition": "First published in Orbit 7, edited by Damon Knight (G. P. Putnam’s Sons, 1970)."
     },
     {
+      "id": "old-halloweens-on-the-guna-slopes",
+      "title": "Old Halloweens on the Guna Slopes",
+      "year": 1975,
+      "commentary": "https://www.arriveateasterwine.com/post/old-halloweens-on-the-guna-slopes-1975-rev-1984",
+      "edition": "First published in Fantastic, vol. 24, no. 5 (August 1975). The revised version appeared in Through Elegant Eyes (Corroboree Press, 1983) and Ringing Changes (Ace Books, 1984).",
+      "source": "https://archive.org/details/Fantastic_v24n05_1975-08"
+    },
+    {
+      "id": "once-on-aranea",
+      "title": "Once on Aranea",
+      "year": 1972,
+      "commentary": "https://www.arriveateasterwine.com/post/once-on-aranea-1961-1972",
+      "edition": "First published in Strange Doings (Charles Scribner’s Sons, 1972).",
+      "source": "https://archive.org/details/strangedoings00laff"
+    },
+    {
       "id": "one-at-a-time",
       "title": "One at a Time",
       "year": 1964,
       "commentary": "https://www.arriveateasterwine.com/post/one-at-a-time-1963-1968",
       "edition": "Orbit 4, edited by Damon Knight (Berkley Medallion, 1969). An earlier version appeared in Debonair in November 1964."
+    },
+    {
+      "id": "one-minute-before",
+      "title": "One Minute Before",
+      "commentary": "https://www.arriveateasterwine.com/post/one-minute-before-1960",
+      "edition": ""
+    },
+    {
+      "id": "one-eyed-mocking-bird",
+      "title": "One-Eyed Mocking-Bird",
+      "year": 1982,
+      "commentary": "https://www.arriveateasterwine.com/post/one-eyed-mocking-bird-1979-1982",
+      "edition": "First published in Golden Gate and Other Stories (Corroboree Press, 1982)."
+    },
+    {
+      "id": "the-only-tune-that-he-could-play",
+      "title": "The Only Tune That He Could Play",
+      "year": 1980,
+      "commentary": "https://www.arriveateasterwine.com/post/the-only-tune-that-he-could-play-1976-1980",
+      "edition": "First published in Orbit 21, edited by Damon Knight (Harper & Row, 1980). An expanded version appeared in Lafferty in Orbit (Broken Mirrors Press, 1991).",
+      "source": "https://archive.org/details/orbit2100damo"
     },
     {
       "id": "polity-and-custom-of-the-camiroi",
@@ -16954,6 +16991,361 @@
       ]
     },
     {
+      "slug": "old-halloweens-on-the-guna-slopes-01",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Harry catches himself answering an invisible guest",
+      "sequence": 1,
+      "code": "E421.1",
+      "motif": "Invisible ghosts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-02",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "One of Harry’s gang falls into their own pit",
+      "sequence": 2,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-03",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Mary cushions the doorstep for the next fainting visitor",
+      "sequence": 3,
+      "code": "E587.2",
+      "motif": "Ghosts walk on Halloween",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E338(e)",
+          "motif": "A female ghost goes up or down the stairs",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-04",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Bittle plays Zoe’s baby and Peter pays",
+      "sequence": 4,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1810",
+          "motif": "Deception by disguise",
+          "degree": "Close parallel"
+        },
+        {
+          "code": "F530",
+          "motif": "An exceptionally large or small person",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-05",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Barnaby’s streetcar wakes the Dumbartons in bed",
+      "sequence": 5,
+      "code": "X1815",
+      "motif": "Tall tales about remarkable railroads",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-06",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Mary’s hands appear as she gives out treats",
+      "sequence": 6,
+      "code": "E422.1.11.3",
+      "motif": "Ghost as hand or hands",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E545.20",
+          "motif": "Part of a ghost speaks",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-07",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Loretta speaks from her sawdust body",
+      "sequence": 7,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-08",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "The original strip answers its artist’s friends",
+      "sequence": 8,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-09",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Mary shelters the drowned boy in the original",
+      "sequence": 9,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-10",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Austro blames a painted doorbell for his missing finger joint",
+      "sequence": 10,
+      "code": "J1792",
+      "motif": "Picture mistaken for original",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-11",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Ghost monkeys trouble the O’Briens’ pet",
+      "sequence": 11,
+      "code": "E520",
+      "motif": "Animal ghosts",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E402.2",
+          "motif": "Sounds made by invisible animal ghosts",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-12",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "The Halloween magician grows his own white beard",
+      "sequence": 12,
+      "code": "X916(e)",
+      "motif": "A remarkable beard in a tall tale",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-13",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Austro keeps Halloween’s other name secret in the original",
+      "sequence": 13,
+      "code": "C430",
+      "motif": "A taboo on names",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-14",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "The original sends Austro down from the slopes",
+      "sequence": 14,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-15",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "The original’s three animals warn the household",
+      "sequence": 15,
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M340",
+          "motif": "Unfavorable prophecies",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-16",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "An unnamed guest loses knowledge in the original",
+      "sequence": 16,
+      "code": "D1740",
+      "motif": "Loss of magic powers",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D683",
+          "motif": "Transformation by a magician",
+          "degree": "Broad heading"
+        },
+        {
+          "code": "E730",
+          "motif": "The soul takes animal form",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-17",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "The revision leaves a rhinoceros stranded above the houses",
+      "sequence": 17,
+      "code": "X900",
+      "motif": "Exaggeration in tall tales",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "old-halloweens-on-the-guna-slopes-18",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "McGee pours chili over Austro in the revised ending",
+      "sequence": 18,
+      "code": "K1875",
+      "motif": "Deception by sham blood",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1810",
+          "motif": "Deception by disguise",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "once-on-aranea-solitary-survey",
+      "story": "once-on-aranea",
+      "title": "The survey party leaves Scarble on Aranea",
+      "sequence": 1,
+      "code": "H1410",
+      "motif": "A test of fear by staying in a frightening place",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "once-on-aranea-spider-limbs",
+      "story": "once-on-aranea",
+      "title": "Upright young become twelve-legged spiders",
+      "sequence": 2,
+      "code": "B15",
+      "motif": "Animals with unusual limbs or members",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-spider-audience",
+      "story": "once-on-aranea",
+      "title": "Spiders laugh with the crew and cheer Scarble’s singing",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-pond-farms",
+      "story": "once-on-aranea",
+      "title": "Spiders build silk dams and farm the ponds",
+      "sequence": 4,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-drinking-pool",
+      "story": "once-on-aranea",
+      "title": "The spiders lure Scarble to a drugged pool",
+      "sequence": 5,
+      "code": "K710",
+      "motif": "A victim is enticed into captivity or helplessness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-warm-snow",
+      "story": "once-on-aranea",
+      "title": "Scarble dreams of snow as the spiders bind him",
+      "sequence": 6,
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J1818",
+          "motif": "A person misunderstands an animal’s action",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "once-on-aranea-cyon",
+      "story": "once-on-aranea",
+      "title": "The spiders put Cyon in Scarble’s cocoon",
+      "sequence": 7,
+      "code": "B530",
+      "motif": "Animals provide nourishment for a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "once-on-aranea-emperor-song",
+      "story": "once-on-aranea",
+      "title": "The spiders sing for their promised emperor",
+      "sequence": 8,
+      "code": "B251",
+      "motif": "Animals praise or worship",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B240",
+          "motif": "The king of animals",
+          "degree": "Analogue"
+        },
+        {
+          "code": "D1922",
+          "motif": "Magic power of hearing",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "once-on-aranea-cutting-the-cocoon",
+      "story": "once-on-aranea",
+      "title": "Scarble cuts himself free with eight new limb buds",
+      "sequence": 9,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D447",
+          "motif": "Parts of an animal or human body are transformed",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "once-on-aranea-eight-growths",
+      "story": "once-on-aranea",
+      "title": "Scarble refuses to part with his new limbs",
+      "sequence": 10,
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-imperial-command",
+      "story": "once-on-aranea",
+      "title": "Scarble gives the command to the spiders",
+      "sequence": 11,
+      "code": "B240",
+      "motif": "The king of animals",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "once-on-aranea-moscas-dream",
+      "story": "once-on-aranea",
+      "title": "Mosca dreams of snow while spiders cover him",
+      "sequence": 12,
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Analogue"
+    },
+    {
       "slug": "mcskees-breakfast",
       "story": "one-at-a-time",
       "title": "McSkee eats at Barnaby’s Barn",
@@ -17004,6 +17396,272 @@
       "code": "K426",
       "motif": "An apparently dead woman revives when a thief tries to steal from her grave",
       "degree": "Analogue"
+    },
+    {
+      "slug": "one-minute-before-01",
+      "story": "one-minute-before",
+      "title": "Bob and Jim converse without speaking aloud",
+      "sequence": 1,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-minute-before-02",
+      "story": "one-minute-before",
+      "title": "Jim wonders whether time has begun",
+      "sequence": 2,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-minute-before-03",
+      "story": "one-minute-before",
+      "title": "Jim estimates the dinner’s age from ash",
+      "sequence": 3,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-minute-before-04",
+      "story": "one-minute-before",
+      "title": "Jim takes Bob’s compliment about his head literally",
+      "sequence": 4,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "one-minute-before-05",
+      "story": "one-minute-before",
+      "title": "Bob and Jim predict how creation will begin",
+      "sequence": 5,
+      "code": "D1812",
+      "motif": "Magic power of prophecy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-minute-before-06",
+      "story": "one-minute-before",
+      "title": "The diners acquire a shared past",
+      "sequence": 6,
+      "code": "A1300",
+      "motif": "The ordering of human life",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "one-minute-before-07",
+      "story": "one-minute-before",
+      "title": "A witness dates creation by the committee dinner",
+      "sequence": 7,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "one-minute-before-08",
+      "story": "one-minute-before",
+      "title": "Only one witness remembers the beginning",
+      "sequence": 8,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-01",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby gives a nation seconds to save itself",
+      "sequence": 1,
+      "code": "H1030",
+      "motif": "Other impossible tasks",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-02",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby puts a nation inside a bullet",
+      "sequence": 2,
+      "code": "X1121.3*",
+      "motif": "A tall tale about a hunter’s remarkable ammunition",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-03",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby addresses a laboratory sample as a nation",
+      "sequence": 3,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-04",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby compares his ancestors’ voyage with the nation’s flight",
+      "sequence": 4,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-05",
+      "story": "one-eyed-mocking-bird",
+      "title": "Lucius recounts a giant riding out the flood",
+      "sequence": 5,
+      "code": "F531",
+      "motif": "A giant",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-06",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby’s own shot comes back and strikes him",
+      "sequence": 6,
+      "code": "X1122.7*(a)",
+      "motif": "A hunter’s shot strikes him after hitting a deer",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "one-eyed-mocking-bird-07",
+      "story": "one-eyed-mocking-bird",
+      "title": "Toby interrupts the coroner examining his body",
+      "sequence": 7,
+      "code": "E422",
+      "motif": "The living corpse",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2137",
+          "motif": "Natural law is suspended",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "one-eyed-mocking-bird-08",
+      "story": "one-eyed-mocking-bird",
+      "title": "The wounded mockingbird changes its song",
+      "sequence": 8,
+      "code": "X981*(ac)",
+      "motif": "A marksman shoots the bill off a woodpecker",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "A2275",
+          "motif": "An animal’s habit recalls an earlier experience",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "one-eyed-mocking-bird-09",
+      "story": "one-eyed-mocking-bird",
+      "title": "Students study the dreams of microscopic beings",
+      "sequence": 9,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-01",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Tom’s kill surprises the other hog hunters",
+      "sequence": 1,
+      "code": "L140",
+      "motif": "The unpromising surpasses the promising",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-02",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Lion saves Tom from the boar",
+      "sequence": 2,
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-03",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "The potting sheds supply the sons",
+      "sequence": 3,
+      "code": "T510",
+      "motif": "Miraculous conception",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-04",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "The instructor tells Tom to abandon his tune",
+      "sequence": 4,
+      "code": "C480",
+      "motif": "A taboo on vocal expressions",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-05",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Asking about the missing moon myths earns demerits",
+      "sequence": 5,
+      "code": "C490",
+      "motif": "Other prohibitions on speaking",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-06",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Fathers begin ordering one-eyed sons",
+      "sequence": 6,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-07",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Tom asks for a travel permit",
+      "sequence": 7,
+      "code": "C490",
+      "motif": "Other prohibitions on speaking",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-08",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "In the expanded version, nets and scars suggest night hunters",
+      "sequence": 8,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-09",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "The Last Man and the pig die in the arena",
+      "sequence": 9,
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-10",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Tom is killed as he plays his forbidden tune",
+      "sequence": 10,
+      "code": "C920",
+      "motif": "Death for breaking a taboo",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-only-tune-that-he-could-play-11",
+      "story": "the-only-tune-that-he-could-play",
+      "title": "Seven notes answer from beyond the hills",
+      "sequence": 11,
+      "code": "C920",
+      "motif": "Death for breaking a taboo",
+      "degree": "Close parallel"
     },
     {
       "slug": "the-first-camiroi-hesitate",

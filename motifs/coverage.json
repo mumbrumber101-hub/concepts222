@@ -22736,6 +22736,652 @@
           ]
         }
       ]
+    },
+    "old-halloweens-on-the-guna-slopes": {
+      "scenes": [
+        {
+          "event": "Harry answers Mary",
+          "decision": "accepted",
+          "codes": [
+            "E421.1"
+          ]
+        },
+        {
+          "event": "Harry recalls the pit",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Mary pads the doorstep",
+          "decision": "accepted",
+          "codes": [
+            "E587.2",
+            "E338(e)"
+          ]
+        },
+        {
+          "event": "The infant who talks like Peter",
+          "decision": "accepted",
+          "codes": [
+            "K443",
+            "K1810",
+            "F530"
+          ]
+        },
+        {
+          "event": "A trolley bell in the bedroom",
+          "decision": "accepted",
+          "codes": [
+            "X1815"
+          ]
+        },
+        {
+          "event": "Mary’s hands and voice",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.3",
+            "E545.20"
+          ]
+        },
+        {
+          "event": "Loretta fears Paracelsus",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Austro at the drawing slab",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Original account of the drowned boy",
+          "decision": "accepted",
+          "codes": [
+            "E720"
+          ]
+        },
+        {
+          "event": "Loretta remembers the magician in the original",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Doorbells on the Guna Slopes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro’s missing finger joint",
+          "decision": "accepted",
+          "codes": [
+            "J1792"
+          ]
+        },
+        {
+          "event": "Flying doors in the original",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Cave ledges and peepholes in the revision",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The howling around the pet monkey",
+          "decision": "accepted",
+          "codes": [
+            "E520",
+            "E402.2"
+          ]
+        },
+        {
+          "event": "The boy with a real white beard",
+          "decision": "accepted",
+          "codes": [
+            "X916(e)"
+          ]
+        },
+        {
+          "event": "The night’s forbidden name in the original",
+          "decision": "accepted",
+          "codes": [
+            "C430"
+          ]
+        },
+        {
+          "event": "The street gang outside in the original",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro’s earlier exile in the original",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "The elegy in the original",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Warnings from three animals in the original",
+          "decision": "accepted",
+          "codes": [
+            "B211",
+            "M340"
+          ]
+        },
+        {
+          "event": "The original’s unnamed victim",
+          "decision": "accepted",
+          "codes": [
+            "D1740",
+            "D683",
+            "E730"
+          ]
+        },
+        {
+          "event": "The rhinoceros in the revision",
+          "decision": "accepted",
+          "codes": [
+            "X900"
+          ]
+        },
+        {
+          "event": "The mayor above the chasm in the revision",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The birthday ambush in the revision",
+          "decision": "accepted",
+          "codes": [
+            "K1875",
+            "K1810"
+          ]
+        },
+        {
+          "event": "Austro explains his age in the revision",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "once-on-aranea": {
+      "scenes": [
+        {
+          "event": "The solitary survey",
+          "decision": "accepted",
+          "codes": [
+            "H1410"
+          ]
+        },
+        {
+          "event": "The survey classifies the spiders",
+          "decision": "accepted",
+          "codes": [
+            "B15"
+          ]
+        },
+        {
+          "event": "The spiders greet the expedition",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Cobwebs on the bottles",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "How the young spiders grow",
+          "decision": "accepted",
+          "codes": [
+            "B15"
+          ]
+        },
+        {
+          "event": "Silk dams and planted ponds",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The invitation to drink",
+          "decision": "accepted",
+          "codes": [
+            "K710"
+          ]
+        },
+        {
+          "event": "Snow in Scarble’s dream",
+          "decision": "accepted",
+          "codes": [
+            "F1068",
+            "J1818"
+          ]
+        },
+        {
+          "event": "Cyon in the cocoon",
+          "decision": "accepted",
+          "codes": [
+            "B530"
+          ]
+        },
+        {
+          "event": "A song for the expected emperor",
+          "decision": "accepted",
+          "codes": [
+            "B251",
+            "B240",
+            "D1922"
+          ]
+        },
+        {
+          "event": "Scarble cuts himself free",
+          "decision": "accepted",
+          "codes": [
+            "D100",
+            "D447"
+          ]
+        },
+        {
+          "event": "The survey dismisses Scarble",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Eight growths under the robes",
+          "decision": "accepted",
+          "codes": [
+            "D447"
+          ]
+        },
+        {
+          "event": "Mosca disputes the emperor’s claim",
+          "decision": "accepted",
+          "codes": [
+            "B240"
+          ]
+        },
+        {
+          "event": "Silk settles on Doctor Mosca",
+          "decision": "accepted",
+          "codes": [
+            "F1068"
+          ]
+        }
+      ]
+    },
+    "one-minute-before": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "D1812"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "A1300"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        }
+      ]
+    },
+    "one-eyed-mocking-bird": {
+      "scenes": [
+        {
+          "event": "Kradzesh takes credit for an invention",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Toby sets the tiny nation a deadline",
+          "decision": "accepted",
+          "codes": [
+            "H1030"
+          ]
+        },
+        {
+          "event": "Listeners secretly record Toby’s music",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Toby’s spaceship pictures and physics textbook",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Toby announces a nation’s founding",
+          "decision": "accepted",
+          "codes": [
+            "X1121.3*",
+            "F990"
+          ]
+        },
+        {
+          "event": "Kradzesh compares another scientist’s work",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Toby imagines finding the annals of Faerie",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Toby compares the two flight times",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "The Cainites escape the flood in Toby’s account",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Viola asks who tells Toby stories",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Lucius recalls a giant on the ark",
+          "decision": "accepted",
+          "codes": [
+            "F531"
+          ]
+        },
+        {
+          "event": "Toby dates the return by renewed invention",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Francie reports that the other samples are motionless",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The shot comes back to Toby",
+          "decision": "accepted",
+          "codes": [
+            "H1030",
+            "X1121.3*",
+            "X1122.7*(a)"
+          ]
+        },
+        {
+          "event": "The coroner hears Toby contradict him",
+          "decision": "accepted",
+          "codes": [
+            "E422",
+            "D2137"
+          ]
+        },
+        {
+          "event": "The mockingbird sings after losing an eye",
+          "decision": "accepted",
+          "codes": [
+            "X981*(ac)",
+            "A2275"
+          ]
+        },
+        {
+          "event": "Toby credits the nation’s belief in its history",
+          "decision": "accepted",
+          "codes": [
+            "X1122.7*(a)",
+            "H1030"
+          ]
+        },
+        {
+          "event": "Toby says his students have been chosen",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Students collect dreams from microscopic worlds",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The students adopt the mockingbird as their mascot",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "the-only-tune-that-he-could-play": {
+      "scenes": [
+        {
+          "event": "Tom adds geography to his studies",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Tom’s kill surprises the other hog hunters",
+          "decision": "accepted",
+          "codes": [
+            "L140"
+          ]
+        },
+        {
+          "event": "Lion saves Tom from the boar",
+          "decision": "accepted",
+          "codes": [
+            "R100"
+          ]
+        },
+        {
+          "event": "Tom takes the sow the others avoid",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The boys finish the morning’s work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Tom wonders who can answer his shell",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The potting sheds supply the sons",
+          "decision": "accepted",
+          "codes": [
+            "T510"
+          ]
+        },
+        {
+          "event": "The boys remember an underwater horn",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The instructor tells Tom to abandon his tune",
+          "decision": "accepted",
+          "codes": [
+            "C480"
+          ]
+        },
+        {
+          "event": "Asking about the missing moon myths earns demerits",
+          "decision": "accepted",
+          "codes": [
+            "C490"
+          ]
+        },
+        {
+          "event": "Fathers begin ordering one-eyed sons",
+          "decision": "accepted",
+          "codes": [
+            "F540"
+          ]
+        },
+        {
+          "event": "Tom looks for the missing shapes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tom asks for a travel permit",
+          "decision": "accepted",
+          "codes": [
+            "C490"
+          ]
+        },
+        {
+          "event": "In the expanded version, nets and scars suggest night hunters",
+          "decision": "accepted",
+          "codes": [
+            "J50"
+          ]
+        },
+        {
+          "event": "Tom listens at the festival meadow",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tom’s father dates a new requisition",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Last Man speaks between entertainments",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A single tune overtakes the massed horns",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The Last Man and the pig die in the arena",
+          "decision": "accepted",
+          "codes": [
+            "S260"
+          ]
+        },
+        {
+          "event": "Tom is killed as he plays his forbidden tune",
+          "decision": "accepted",
+          "codes": [
+            "C920"
+          ]
+        },
+        {
+          "event": "Seven notes answer from beyond the hills",
+          "decision": "accepted",
+          "codes": [
+            "C920"
+          ]
+        },
+        {
+          "event": "The later ending names the women",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
