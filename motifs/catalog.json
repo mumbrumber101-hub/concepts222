@@ -1408,6 +1408,44 @@
       "source": "https://archive.org/details/newconstellation00disc"
     },
     {
+      "id": "quiz-ship-loose",
+      "title": "Quiz Ship Loose",
+      "year": 1978,
+      "commentary": "https://www.arriveateasterwine.com/post/quiz-ship-loose-1978",
+      "edition": "First published in Chrysalis, Volume 2, edited by Roy Torgeson (Zebra Books, August 1978).",
+      "source": "https://archive.org/details/bwb_Y0-BXA-154"
+    },
+    {
+      "id": "rain-mountain",
+      "title": "Rain Mountain",
+      "year": 1988,
+      "commentary": "https://www.arriveateasterwine.com/post/rain-mountin-1959-1988",
+      "edition": "First published in The Early Lafferty (United Mythologies Press, 1988)."
+    },
+    {
+      "id": "rainbird",
+      "title": "Rainbird",
+      "year": 1961,
+      "commentary": "https://www.arriveateasterwine.com/post/rainbird-1961",
+      "edition": "First published in Galaxy Magazine, December 1961.",
+      "source": "https://archive.org/details/Galaxy_v20n02_1961-12_modified"
+    },
+    {
+      "id": "rainy-day-in-halicarnassus",
+      "title": "Rainy Day in Halicarnassus",
+      "year": 1979,
+      "commentary": "https://www.arriveateasterwine.com/post/rainy-day-in-halicarnassus-1978-1988",
+      "edition": "First published in At the Sleepy Sailor: A Tribute to R. A. Lafferty, edited by Guy H. Lillian III (The Sons of the Sand, 1979). Reprinted in The Back Door of History (United Mythologies Press, 1988) and Betcha Can’t Read Just One (Ace Books, 1993)."
+    },
+    {
+      "id": "rang-dang-kaloof",
+      "title": "Rang Dang Kaloof",
+      "year": 1972,
+      "commentary": "https://www.arriveateasterwine.com/post/rang-dang-kaloof-1971-1972",
+      "edition": "First published as “Rangle Dang Kaloof” in Playboy, vol. 19, no. 2 (February 1972). Mischief Malicious (1991) uses “Rang Dang Kaloof.”",
+      "source": "https://archive.org/details/sim_playboy_1972-02_19_2"
+    },
+    {
       "id": "seven-day-terror",
       "title": "Seven-Day Terror",
       "year": 1962,
@@ -19364,6 +19402,511 @@
       "sequence": 12,
       "code": "D200",
       "motif": "A person changes into an object",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-01",
+      "story": "quiz-ship-loose",
+      "title": "Questor reads Chancel’s warning about a dragon’s hoard",
+      "sequence": 1,
+      "code": "B11.6.2",
+      "motif": "A dragon guards treasure",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-02",
+      "story": "quiz-ship-loose",
+      "title": "The chute delivers the crew to a children’s park",
+      "sequence": 2,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-03",
+      "story": "quiz-ship-loose",
+      "title": "A swamp dragon twice bites Questor’s hand",
+      "sequence": 3,
+      "code": "B11.6",
+      "motif": "Deeds of a dragon",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "quiz-ship-loose-04",
+      "story": "quiz-ship-loose",
+      "title": "Ghost animals crowd the explorers in two storms",
+      "sequence": 4,
+      "code": "E520",
+      "motif": "Animal ghosts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-05",
+      "story": "quiz-ship-loose",
+      "title": "Five drowning explorers stand up in shallow mud",
+      "sequence": 5,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "quiz-ship-loose-06",
+      "story": "quiz-ship-loose",
+      "title": "Manbreaker roars until the hosts answer",
+      "sequence": 6,
+      "code": "X937(a)",
+      "motif": "An extraordinarily loud voice",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "quiz-ship-loose-07",
+      "story": "quiz-ship-loose",
+      "title": "Manbreaker breaks out of the unlocked room",
+      "sequence": 7,
+      "code": "H1562",
+      "motif": "Tests of strength",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "R200",
+          "motif": "Escapes and pursuits",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "quiz-ship-loose-08",
+      "story": "quiz-ship-loose",
+      "title": "Paleder’s street controls can make it rain",
+      "sequence": 8,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-09",
+      "story": "quiz-ship-loose",
+      "title": "Paleder raises its plains to the mountaintops",
+      "sequence": 9,
+      "code": "F708",
+      "motif": "Countries with a conspicuous lack",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "quiz-ship-loose-10",
+      "story": "quiz-ship-loose",
+      "title": "Paleder’s children take the shapes of their toy dragons",
+      "sequence": 10,
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D100",
+          "motif": "A human being turns into an animal",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "quiz-ship-loose-11",
+      "story": "quiz-ship-loose",
+      "title": "Sleeping children roam Paleder in other bodies",
+      "sequence": 11,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-12",
+      "story": "quiz-ship-loose",
+      "title": "Bodicea finds the question the adults can answer",
+      "sequence": 12,
+      "code": "H508",
+      "motif": "A test requires the answer to a particular question",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "quiz-ship-loose-13",
+      "story": "quiz-ship-loose",
+      "title": "George hears Jingo’s voice coming from a dragon",
+      "sequence": 13,
+      "code": "D100",
+      "motif": "A human being turns into an animal",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "quiz-ship-loose-14",
+      "story": "quiz-ship-loose",
+      "title": "Glic talks the crew through the psychic storm",
+      "sequence": 14,
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "quiz-ship-loose-15",
+      "story": "quiz-ship-loose",
+      "title": "The crew escapes through an apparent dragon’s throat",
+      "sequence": 15,
+      "code": "F910",
+      "motif": "Extraordinary swallowings",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2031",
+          "motif": "Magic illusion",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "quiz-ship-loose-16",
+      "story": "quiz-ship-loose",
+      "title": "Glic and his companions shed their dragon forms",
+      "sequence": 16,
+      "code": "D300",
+      "motif": "An animal changes into a person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "quiz-ship-loose-17",
+      "story": "quiz-ship-loose",
+      "title": "Bodicea answers Manbreaker as the ninth dragon",
+      "sequence": 17,
+      "code": "D300",
+      "motif": "An animal changes into a person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-initiation-warning",
+      "story": "rain-mountain",
+      "title": "Terry warns the newcomers about their first night",
+      "sequence": 1,
+      "code": "H1410",
+      "motif": "A test of fear by staying in a frightening place",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-ghost-warning",
+      "story": "rain-mountain",
+      "title": "Stanely describes a dead man’s warning fire",
+      "sequence": 2,
+      "code": "E363.3",
+      "motif": "A ghost warns the living",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273.1.3",
+          "motif": "Seven as a magic number",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rain-mountain-fire-on-the-ridge",
+      "story": "rain-mountain",
+      "title": "Terry takes Carl’s fire for a ghost’s warning",
+      "sequence": 3,
+      "code": "J1782",
+      "motif": "Things mistaken for ghosts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-feigning-sleep",
+      "story": "rain-mountain",
+      "title": "Hayden and Stanely pretend to sleep through Carl’s signal",
+      "sequence": 4,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-panther-call",
+      "story": "rain-mountain",
+      "title": "Carl imitates a panther to frighten the recruits",
+      "sequence": 5,
+      "code": "H1410",
+      "motif": "A test of fear by staying in a frightening place",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-carl-meets-atorrante",
+      "story": "rain-mountain",
+      "title": "Carl’s imitation draws a real puma up the mountain",
+      "sequence": 6,
+      "code": "K1682.1(g)",
+      "motif": "A person who sets out to frighten others gets a fright",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-atorrante-leaps",
+      "story": "rain-mountain",
+      "title": "Atorrante leaps over recruits and pranksters alike",
+      "sequence": 7,
+      "code": "K1682.1(g)",
+      "motif": "A person who sets out to frighten others gets a fright",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rain-mountain-seventh-anniversary",
+      "story": "rain-mountain",
+      "title": "Seven years later the patrol has another panther story",
+      "sequence": 8,
+      "code": "D1273.1.3",
+      "motif": "Seven as a magic number",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainbird-01",
+      "story": "rainbird",
+      "title": "Rainbird mechanizes farms and factories",
+      "sequence": 1,
+      "code": "X1011",
+      "motif": "The great inventor of tall tales",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rainbird-02",
+      "story": "rainbird",
+      "title": "Rainbird takes his machine back to his youth",
+      "sequence": 2,
+      "code": "X1025",
+      "motif": "A remarkable man and his extraordinary machinery",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2120",
+          "motif": "Magical transportation",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rainbird-03",
+      "story": "rainbird",
+      "title": "The older Rainbird teaches his younger self",
+      "sequence": 3,
+      "code": "J10",
+      "motif": "Wisdom acquired from experience",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J21",
+          "motif": "Advice borne out by experience",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "rainbird-04",
+      "story": "rainbird",
+      "title": "Rainbird lights cities and sends freight by rocket",
+      "sequence": 4,
+      "code": "X1011",
+      "motif": "The great inventor of tall tales",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rainbird-05",
+      "story": "rainbird",
+      "title": "Rainbird retrieves his marker from the moon",
+      "sequence": 5,
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1753.1*",
+          "motif": "A man hangs an object on the moon",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rainbird-06",
+      "story": "rainbird",
+      "title": "Rainbird discovers how to read another mind",
+      "sequence": 6,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rainbird-07",
+      "story": "rainbird",
+      "title": "Rainbird checks when he will die",
+      "sequence": 7,
+      "code": "M341.1",
+      "motif": "Prophecy: death at certain time",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1311",
+          "motif": "An object is used for divination",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rainbird-08",
+      "story": "rainbird",
+      "title": "Rainbird takes the hawk and loses his inventions",
+      "sequence": 8,
+      "code": "J2100",
+      "motif": "A remedy proves worse than the trouble it treats",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-01",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Socrates survives to guide visitors around Bodrum",
+      "sequence": 1,
+      "code": "A570",
+      "motif": "The culture hero still lives",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-02",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Socrates recalls making films in ancient Ctesiphon",
+      "sequence": 2,
+      "code": "X1014*",
+      "motif": "Lie: remarkable memory",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-03",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Socrates recalls attending ancient Greek radio shows",
+      "sequence": 3,
+      "code": "X1014*",
+      "motif": "Lie: remarkable memory",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-04",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Investigators revisit Socrates at ten-year intervals",
+      "sequence": 4,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-05",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "The museum sages answer questions about their identities",
+      "sequence": 5,
+      "code": "H508",
+      "motif": "A test requires the answer to a particular question",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "A570",
+          "motif": "The culture hero still lives",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-06",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Pythagoras backs Socrates’ claim about ancient flight",
+      "sequence": 6,
+      "code": "X907.1",
+      "motif": "A second liar corroborates the first liar’s tale",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rainy-day-in-halicarnassus-07",
+      "story": "rainy-day-in-halicarnassus",
+      "title": "Socrates’ interview renews the twenty-ninth century",
+      "sequence": 7,
+      "code": "J140",
+      "motif": "Knowledge acquired through education",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "rang-dang-kaloof-01",
+      "story": "rang-dang-kaloof",
+      "title": "Flaherty glimpses the little people only while dozing",
+      "sequence": 1,
+      "code": "F235.2",
+      "motif": "Fairies are visible only at certain times",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rang-dang-kaloof-02",
+      "story": "rang-dang-kaloof",
+      "title": "The little visitor drags away the left slipper",
+      "sequence": 2,
+      "code": "F365",
+      "motif": "Fairies steal",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rang-dang-kaloof-03",
+      "story": "rang-dang-kaloof",
+      "title": "The refused visitor lassoes Flaherty’s heart",
+      "sequence": 3,
+      "code": "F361",
+      "motif": "A fairy takes revenge",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2064",
+          "motif": "Magic sickness",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rang-dang-kaloof-04",
+      "story": "rang-dang-kaloof",
+      "title": "The tightening loop makes Flaherty shout",
+      "sequence": 4,
+      "code": "D1400",
+      "motif": "A magic object overcomes a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "rang-dang-kaloof-05",
+      "story": "rang-dang-kaloof",
+      "title": "Silbersporen opens his windows and sings for breath",
+      "sequence": 5,
+      "code": "D2064",
+      "motif": "Magic sickness",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1400",
+          "motif": "A magic object overcomes a person",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "rang-dang-kaloof-06",
+      "story": "rang-dang-kaloof",
+      "title": "A collision brings the tormentor back",
+      "sequence": 6,
+      "code": "F235.2",
+      "motif": "Fairies are visible only at certain times",
       "degree": "Analogue"
     },
     {

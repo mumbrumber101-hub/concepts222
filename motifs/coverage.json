@@ -25052,6 +25052,527 @@
           ]
         }
       ]
+    },
+    "quiz-ship-loose": {
+      "scenes": [
+        {
+          "event": "Chancel’s warning before the landing",
+          "decision": "accepted",
+          "codes": [
+            "B11.6.2"
+          ]
+        },
+        {
+          "event": "The chute chooses a landing site",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "The swamp and the measuring instrument",
+          "decision": "accepted",
+          "codes": [
+            "B11.6"
+          ]
+        },
+        {
+          "event": "A dark sky and a drifting mass",
+          "decision": "accepted",
+          "codes": [
+            "E520"
+          ]
+        },
+        {
+          "event": "A friendly voice in the storm",
+          "decision": "accepted",
+          "codes": [
+            "B300",
+            "B211"
+          ]
+        },
+        {
+          "event": "From drowning to standing in puddles",
+          "decision": "accepted",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The toys and Questor’s fingers",
+          "decision": "accepted",
+          "codes": [
+            "B11.6"
+          ]
+        },
+        {
+          "event": "The visitors are taken into custody",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Manbreaker makes himself heard",
+          "decision": "accepted",
+          "codes": [
+            "X937(a)"
+          ]
+        },
+        {
+          "event": "A different way through the exit test",
+          "decision": "accepted",
+          "codes": [
+            "H1562",
+            "R200"
+          ]
+        },
+        {
+          "event": "The unannounced expeditions",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The hosts’ forgettable faces",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The street-corner weather control",
+          "decision": "accepted",
+          "codes": [
+            "D2143.1"
+          ]
+        },
+        {
+          "event": "Bodicea compares the two transport systems",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "The raised plains",
+          "decision": "accepted",
+          "codes": [
+            "F708"
+          ]
+        },
+        {
+          "event": "The city that refuses comparisons",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The rubber models and the dragons",
+          "decision": "accepted",
+          "codes": [
+            "D1782.1",
+            "D100"
+          ]
+        },
+        {
+          "event": "Children at home and in the streets",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "Bodicea asks about consciousness",
+          "decision": "accepted",
+          "codes": [
+            "H508"
+          ]
+        },
+        {
+          "event": "The team accounts for the discarded burden",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The dragon bites Questor again",
+          "decision": "accepted",
+          "codes": [
+            "B11.6",
+            "E520"
+          ]
+        },
+        {
+          "event": "George recognizes a voice",
+          "decision": "accepted",
+          "codes": [
+            "D100",
+            "B211"
+          ]
+        },
+        {
+          "event": "Glic urges the travelers on",
+          "decision": "accepted",
+          "codes": [
+            "B300",
+            "B211"
+          ]
+        },
+        {
+          "event": "Into the throat of the escaping ship",
+          "decision": "accepted",
+          "codes": [
+            "F910",
+            "D2031"
+          ]
+        },
+        {
+          "event": "Eight children join the crew",
+          "decision": "accepted",
+          "codes": [
+            "D300"
+          ]
+        },
+        {
+          "event": "The missing member answers",
+          "decision": "accepted",
+          "codes": [
+            "D300"
+          ]
+        }
+      ]
+    },
+    "rain-mountain": {
+      "scenes": [
+        {
+          "event": "A wounded puma reaches the mountain",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Six patrol members climb to the cabin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Terry passes on his father’s warning",
+          "decision": "accepted",
+          "codes": [
+            "H1410"
+          ]
+        },
+        {
+          "event": "The boys build a fire and eat",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Hayden describes the mark on Charley’s eyes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Stanely tells how Charley would warn the mountain",
+          "decision": "accepted",
+          "codes": [
+            "E363.3",
+            "D1273.1.3"
+          ]
+        },
+        {
+          "event": "A light appears on the ridge",
+          "decision": "accepted",
+          "codes": [
+            "J1782"
+          ]
+        },
+        {
+          "event": "Carl and the older boys stage the alarm",
+          "decision": "accepted",
+          "codes": [
+            "K1860",
+            "H1410"
+          ]
+        },
+        {
+          "event": "Carl meets a real puma",
+          "decision": "accepted",
+          "codes": [
+            "K1682.1(g)"
+          ]
+        },
+        {
+          "event": "Atorrante clears the patrol in one leap",
+          "decision": "accepted",
+          "codes": [
+            "K1682.1(g)"
+          ]
+        },
+        {
+          "event": "Another seventh anniversary approaches",
+          "decision": "accepted",
+          "codes": [
+            "D1273.1.3"
+          ]
+        }
+      ]
+    },
+    "rainbird": {
+      "scenes": [
+        {
+          "event": "Two records of a Yankee inventor",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rainbird puts down his hawk for the workshop",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Rainbird mechanizes farms and factories",
+          "decision": "accepted",
+          "codes": [
+            "X1011"
+          ]
+        },
+        {
+          "event": "Rainbird lists the things he never invented",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rainbird takes his machine back to his youth",
+          "decision": "accepted",
+          "codes": [
+            "X1025",
+            "D2120"
+          ]
+        },
+        {
+          "event": "The older Rainbird teaches his younger self",
+          "decision": "accepted",
+          "codes": [
+            "J10",
+            "J21"
+          ]
+        },
+        {
+          "event": "Rainbird lights cities and sends freight by rocket",
+          "decision": "accepted",
+          "codes": [
+            "X1011"
+          ]
+        },
+        {
+          "event": "Rainbird retrieves his marker from the moon",
+          "decision": "accepted",
+          "codes": [
+            "N0",
+            "X1753.1*"
+          ]
+        },
+        {
+          "event": "Rainbird sells Martian tobacco and makes a drinking companion",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rainbird discovers how to read another mind",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Rainbird forecasts the weather and pursues immortality",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rainbird checks when he will die",
+          "decision": "accepted",
+          "codes": [
+            "M341.1",
+            "D1311"
+          ]
+        },
+        {
+          "event": "Rainbird tries to teach through the hawk’s flights",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Rainbird takes the hawk and loses his inventions",
+          "decision": "accepted",
+          "codes": [
+            "J2100"
+          ]
+        }
+      ]
+    },
+    "rainy-day-in-halicarnassus": {
+      "scenes": [
+        {
+          "event": "Arutinov disputes the account of Socrates’ death",
+          "decision": "accepted",
+          "codes": [
+            "A570"
+          ]
+        },
+        {
+          "event": "A squall diverts the sailors to Bodrum",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The guide remembers sailing with Vikings",
+          "decision": "accepted",
+          "codes": [
+            "A570"
+          ]
+        },
+        {
+          "event": "Three westerns recall an ancient film industry",
+          "decision": "accepted",
+          "codes": [
+            "X1014*"
+          ]
+        },
+        {
+          "event": "A floor show reminds Socrates of Greek radio",
+          "decision": "accepted",
+          "codes": [
+            "X1014*"
+          ]
+        },
+        {
+          "event": "Socrates declines to explain his long life",
+          "decision": "accepted",
+          "codes": [
+            "A570"
+          ]
+        },
+        {
+          "event": "Visitors from the future wait at the museum",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "The sages answer their audience’s challenges",
+          "decision": "accepted",
+          "codes": [
+            "H508",
+            "A570"
+          ]
+        },
+        {
+          "event": "Pythagoras defends his companion’s aviation story",
+          "decision": "accepted",
+          "codes": [
+            "X907.1"
+          ]
+        },
+        {
+          "event": "The girl makes the festival invitation conditional",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Socrates gives the visitors their interview",
+          "decision": "accepted",
+          "codes": [
+            "J140",
+            "D1520"
+          ]
+        },
+        {
+          "event": "Socrates leaves public life",
+          "decision": "accepted",
+          "codes": [
+            "A570"
+          ]
+        }
+      ]
+    },
+    "rang-dang-kaloof": {
+      "scenes": [
+        {
+          "event": "Flaherty glimpses the little people only while dozing",
+          "decision": "accepted",
+          "codes": [
+            "F235.2"
+          ]
+        },
+        {
+          "event": "The little visitor drags away the left slipper",
+          "decision": "accepted",
+          "codes": [
+            "F365"
+          ]
+        },
+        {
+          "event": "The refused visitor lassoes Flaherty’s heart",
+          "decision": "accepted",
+          "codes": [
+            "F361",
+            "D2064"
+          ]
+        },
+        {
+          "event": "The tightening loop makes Flaherty shout",
+          "decision": "accepted",
+          "codes": [
+            "D1400"
+          ]
+        },
+        {
+          "event": "His readings improve while the pain persists",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Flaherty tries to skip the edge of sleep",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The visitor sends Flaherty into the street",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Five doctors lead Flaherty to Silbersporen",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Silbersporen recognizes the vessel Flaherty describes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Silbersporen opens his windows and sings for breath",
+          "decision": "accepted",
+          "codes": [
+            "D2064",
+            "D1400"
+          ]
+        },
+        {
+          "event": "Flaherty flees before the loop is cut",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A collision brings the tormentor back",
+          "decision": "accepted",
+          "codes": [
+            "F235.2"
+          ]
+        },
+        {
+          "event": "Flaherty meets others who suffer like him",
+          "decision": "open",
+          "codes": []
+        }
+      ]
     }
   }
 }
