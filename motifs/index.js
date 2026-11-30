@@ -26,11 +26,12 @@ function compactRef(r) {
 }
 // Readers with a cached catalog may still receive editions and notes with locators.
 const numberRange = String.raw`[0-9]+(?:\s*[-–—]\s*[0-9]+)?`;
-const numberList = String.raw`${numberRange}(?:\s*,\s*${numberRange})*`;
+const numberList = String.raw`${numberRange}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)${numberRange})*`;
 const labeledLocator = String.raw`\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*${numberList}\b`;
 const parentheticalLocator = new RegExp(String.raw`\s*\(\s*${labeledLocator}\s*\)`, "gi");
 const inlineLocator = new RegExp(String.raw`(?:\s*[,;:]\s*|\s*)${labeledLocator}`, "gi");
-const editionLocator = new RegExp(String.raw`(\)),\s*${numberList}(?=\s*(?:[.;]|$))`, "g");
+const shortSpan = String.raw`[1-9][0-9]{0,2}\s*[-–—]\s*[0-9]{1,3}`;
+const editionLocator = new RegExp(String.raw`(?:(\))\s*[,;:]\s*(?![12][0-9]{3}\b)${numberList}|[,;:]\s*${shortSpan})(?=\s*(?:[.;]|$))`, "gi");
 function readerText(value, isEdition=false) {
   const text = (value || "").replace(parentheticalLocator, "").replace(inlineLocator, "").trim();
   return isEdition ? text.replace(editionLocator, "$1") :
