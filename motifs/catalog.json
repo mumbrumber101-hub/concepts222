@@ -1570,6 +1570,13 @@
       "source": "https://archive.org/details/bwb_Y0-AGH-732"
     },
     {
+      "id": "slippery",
+      "title": "Slippery",
+      "year": 1985,
+      "commentary": "https://www.arriveateasterwine.com/post/slippery-1985",
+      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, February 1985)."
+    },
+    {
       "id": "slow-tuesday-night",
       "title": "Slow Tuesday Night",
       "year": 1965,
@@ -1578,12 +1585,41 @@
       "source": "https://archive.org/details/Galaxy_v23n04_1965-04"
     },
     {
+      "id": "smoe-and-the-implicit-clay",
+      "title": "Smoe and the Implicit Clay",
+      "year": 1976,
+      "commentary": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes",
+      "edition": "First published in Future Power: A Science Fiction Anthology, edited by Jack Dann and Gardner Dozois (Random House, 1976).",
+      "source": "https://archive.org/details/futurepowerscien00dann"
+    },
+    {
+      "id": "snake-cabin",
+      "title": "Snake Cabin",
+      "commentary": "https://www.arriveateasterwine.com/post/snake-cabin-1959",
+      "edition": ""
+    },
+    {
+      "id": "snake-in-his-bosom",
+      "title": "Snake in His Bosom",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/snake-in-his-bosom-1977-1983",
+      "edition": "First published in Snake in His Bosom and Other Stories, Drumm Booklet no. 13 (Chris Drumm, 1983)."
+    },
+    {
       "id": "snuffles",
       "title": "Snuffles",
       "year": 1960,
       "commentary": "https://www.arriveateasterwine.com/post/snuffles-and-plato",
       "edition": "Galaxy Magazine 19, no. 2 (December 1960).",
       "source": "https://archive.org/details/Galaxy_v19n02_1960-12"
+    },
+    {
+      "id": "sodom-and-gomorrah-texas",
+      "title": "Sodom and Gomorrah, Texas",
+      "year": 1962,
+      "commentary": "https://www.arriveateasterwine.com/post/sodom-and-gomorrah-texas-1960-1962",
+      "edition": "First published in Galaxy, vol. 21, no. 2 (December 1962). Collected in Strange Doings (Scribner, 1972).",
+      "source": "https://archive.org/details/Galaxy_v21n02_1962.12"
     },
     {
       "id": "thou-whited-wall",
@@ -21779,6 +21815,122 @@
       "degree": "Analogue"
     },
     {
+      "slug": "slippery-01",
+      "story": "slippery",
+      "title": "Austro’s mist sends Roy flying out of his shoes",
+      "sequence": 1,
+      "code": "D1242",
+      "motif": "A magic fluid",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2137",
+          "motif": "Natural law is suspended",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "slippery-02",
+      "story": "slippery",
+      "title": "Austro makes the pranksters immune by touching their heads",
+      "sequence": 2,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "slippery-03",
+      "story": "slippery",
+      "title": "Pranksters make beds shed their sleepers and dishes slide",
+      "sequence": 3,
+      "code": "D2137",
+      "motif": "Natural law is suspended",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "slippery-04",
+      "story": "slippery",
+      "title": "Austro gives struggling townspeople a grip again",
+      "sequence": 4,
+      "code": "D1380",
+      "motif": "A magic object protects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "slippery-05",
+      "story": "slippery",
+      "title": "Austro demands a payoff while the general lies pinned",
+      "sequence": 5,
+      "code": "K443",
+      "motif": "Money or other things acquired by blackmail",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2137",
+          "motif": "Natural law is suspended",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "slippery-06",
+      "story": "slippery",
+      "title": "The doctor takes Austro’s samples under cover of a cure",
+      "sequence": 6,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "slippery-07",
+      "story": "slippery",
+      "title": "Austro feels a distant kinsman’s fall",
+      "sequence": 7,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "slippery-08",
+      "story": "slippery",
+      "title": "Gamaliel turns Austro’s blackmail against him",
+      "sequence": 8,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K443",
+          "motif": "Money or other things acquired by blackmail",
+          "degree": "Analogue"
+        },
+        {
+          "code": "Q580",
+          "motif": "The punishment fits the offense",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "slippery-09",
+      "story": "slippery",
+      "title": "A counter-spray frees the officers from the floor",
+      "sequence": 9,
+      "code": "D700",
+      "motif": "A person is disenchanted",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "slippery-10",
+      "story": "slippery",
+      "title": "Austro’s stock pitch ends in two more tumbles",
+      "sequence": 10,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "mousers-machine-composes-a-work-of-philosophy",
       "story": "slow-tuesday-night",
       "title": "Mouser sets the controls for a work of philosophy",
@@ -21811,6 +21963,256 @@
       "code": "W154",
       "motif": "Ingratitude",
       "degree": "Broad heading"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-landing-photograph",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Donners overlooks a sixth figure in a landing photograph",
+      "sequence": 1,
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-cigar-holder",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Epikt’s cigar holder smokes and makes faces",
+      "sequence": 2,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-forgotten-photographer",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Donners remembers the photographer and then forgets her",
+      "sequence": 3,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-taxi-driver",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Crazelton boards a taxi and overlooks its driver",
+      "sequence": 4,
+      "code": "F235.1",
+      "motif": "Fairies are invisible",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-termite-joke",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Donners tells a termite’s joke to Crazelton",
+      "sequence": 5,
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-archangels",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "A sermon tells how archangels shaped people from clay",
+      "sequence": 6,
+      "code": "V230",
+      "motif": "Angels",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-unseen-herd",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Crazelton hears the buffalo and steps in their dung",
+      "sequence": 7,
+      "code": "E402.2",
+      "motif": "Sounds made by invisible animal ghosts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-ancestral-buffalo",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Epikt identifies buffalo as the ancestors of other beasts",
+      "sequence": 8,
+      "code": "A1700",
+      "motif": "Creation of animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-bar-patron",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Crazelton tries to lift a man he mistakes for pottery",
+      "sequence": 9,
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-procop",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Procop explains how he disappeared from the explorers’ sight",
+      "sequence": 10,
+      "code": "F235.1",
+      "motif": "Fairies are invisible",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-machines-quarrel",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Feather-Spring-Go-Fast answers Epikt’s insults",
+      "sequence": 11,
+      "code": "J1350",
+      "motif": "Rude retorts",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-clay-component",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Three Coonskins puts living clay inside Epikt",
+      "sequence": 12,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-donners-stays",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Donners and the cabbie fade into the background",
+      "sequence": 13,
+      "code": "F235.1",
+      "motif": "Fairies are invisible",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "smoe-and-the-implicit-clay-stripped-extension",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "Epikt boasts and the drinkers dismantle his mobile body",
+      "sequence": 14,
+      "code": "J2368*",
+      "motif": "Foolish boasting brings trouble on the speaker",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "snake-cabin-01",
+      "story": "snake-cabin",
+      "title": "Jean lures the officer to the cabin",
+      "sequence": 1,
+      "code": "K750",
+      "motif": "Capture by decoy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-cabin-02",
+      "story": "snake-cabin",
+      "title": "McAlester recognizes the warning too late",
+      "sequence": 2,
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "snake-cabin-03",
+      "story": "snake-cabin",
+      "title": "McAlester mistakes a phantom snake for a real one",
+      "sequence": 3,
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-cabin-04",
+      "story": "snake-cabin",
+      "title": "A boar drives the snakes away",
+      "sequence": 4,
+      "code": "B520",
+      "motif": "Animals save a person’s life",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "snake-cabin-05",
+      "story": "snake-cabin",
+      "title": "Blocker dies beside the cabin he barred",
+      "sequence": 5,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-cabin-06",
+      "story": "snake-cabin",
+      "title": "Jean carries the fugitive down the mountain",
+      "sequence": 6,
+      "code": "X942",
+      "motif": "Tall tale of a remarkable carrier",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-in-his-bosom-01",
+      "story": "snake-in-his-bosom",
+      "title": "Benedict wagers as Gatto to draw Emil into a duel",
+      "sequence": 1,
+      "code": "K264",
+      "motif": "A deceptive wager",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "snake-in-his-bosom-02",
+      "story": "snake-in-his-bosom",
+      "title": "Benedict makes Emil hear a break-in on wooden stairs",
+      "sequence": 2,
+      "code": "J1782.3",
+      "motif": "House noises are thought to come from ghosts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-in-his-bosom-03",
+      "story": "snake-in-his-bosom",
+      "title": "Benedict answers Emil while pretending to be home sick",
+      "sequence": 3,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-in-his-bosom-04",
+      "story": "snake-in-his-bosom",
+      "title": "Emil sees Benedict’s face in Gatto’s apparition",
+      "sequence": 4,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-in-his-bosom-05",
+      "story": "snake-in-his-bosom",
+      "title": "Sarpa drops Emil through the floor to Benedict",
+      "sequence": 5,
+      "code": "K735",
+      "motif": "Capture in a pitfall",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1510",
+          "motif": "An unfaithful wife outwits her husband",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "snake-in-his-bosom-06",
+      "story": "snake-in-his-bosom",
+      "title": "Benedict corners and wounds Emil with his own weapon",
+      "sequence": 6,
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "snake-in-his-bosom-07",
+      "story": "snake-in-his-bosom",
+      "title": "Emil hears more footsteps after Benedict reveals himself",
+      "sequence": 7,
+      "code": "D1827.1.3",
+      "motif": "A noise warns of approaching death",
+      "degree": "Close parallel"
     },
     {
       "slug": "snuffles-learns-the-camp-chores",
@@ -21915,6 +22317,85 @@
       "code": "K11",
       "motif": "A race won by deception",
       "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-01",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Manuel remembers to count himself",
+      "sequence": 1,
+      "code": "J2031",
+      "motif": "Counting incorrectly by forgetting to count oneself",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-02",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Three days later Manuel returns shrunken and old",
+      "sequence": 2,
+      "code": "D1896",
+      "motif": "Sudden aging on return from fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-03",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "A spade opens the way into Nuevo Danae",
+      "sequence": 3,
+      "code": "F92",
+      "motif": "A pit or hole gives access to the lower world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-04",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "The little people keep Manuel and Mula working",
+      "sequence": 4,
+      "code": "F361.4",
+      "motif": "Fairies take revenge on trespassers on their ground",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-05",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Manuel reckons his three-day absence as thirty-five years",
+      "sequence": 5,
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-06",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "A four-inch official appears at Marshal’s bedside",
+      "sequence": 6,
+      "code": "F239.4.3",
+      "motif": "Fairies are tiny",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-07",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "The visitor leaves Marshal unable to move",
+      "sequence": 7,
+      "code": "D2072",
+      "motif": "Magic paralysis",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "sodom-and-gomorrah-texas-08",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "A second ruin joins Sodom on the proposed parkland",
+      "sequence": 8,
+      "code": "A980",
+      "motif": "The origin of a particular place",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F361.4",
+          "motif": "Fairies take revenge on trespassers on their ground",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "the-rooky-dukes-writing-hand",

@@ -27374,6 +27374,471 @@
           "codes": []
         }
       ]
+    },
+    "slippery": {
+      "scenes": [
+        {
+          "event": "Roy loses his no-slip shoes",
+          "decision": "accepted",
+          "codes": [
+            "D1242",
+            "D2137"
+          ]
+        },
+        {
+          "event": "Austro takes advice from his own comic character",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Austro protects Roy and his friends",
+          "decision": "accepted",
+          "codes": [
+            "D1380"
+          ]
+        },
+        {
+          "event": "Houses empty themselves of belongings",
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ]
+        },
+        {
+          "event": "Townspeople seek relief at the workshop",
+          "decision": "accepted",
+          "codes": [
+            "D1380"
+          ]
+        },
+        {
+          "event": "Barnaby arrives on steady feet",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Gamaliel hears the price of relief",
+          "decision": "accepted",
+          "codes": [
+            "K443",
+            "D2137"
+          ]
+        },
+        {
+          "event": "The doctor’s examination supplies the counterplot",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Fastenings give way in the breakfast room",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Austro predicts a sliding Earth and spreading madness",
+          "decision": "accepted",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "A fall on the Guna Slopes reaches Austro",
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The rest of Austro’s people lose their footing",
+          "decision": "accepted",
+          "codes": [
+            "K1600",
+            "K443"
+          ]
+        },
+        {
+          "event": "The major releases the officers and Austro tumbles",
+          "decision": "accepted",
+          "codes": [
+            "D700",
+            "Q580"
+          ]
+        },
+        {
+          "event": "Two falls interrupt the sales pitch",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        }
+      ]
+    },
+    "smoe-and-the-implicit-clay": {
+      "scenes": [
+        {
+          "event": "Crazelton asks who arrived first",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The ornament on the ashtray",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Epikt counts the figures in a landing photograph",
+          "decision": "accepted",
+          "codes": [
+            "J1760"
+          ]
+        },
+        {
+          "event": "Donners struggles to recall the photographer",
+          "decision": "accepted",
+          "codes": [
+            "F990",
+            "D2000"
+          ]
+        },
+        {
+          "event": "The passengers have trouble seeing their driver",
+          "decision": "accepted",
+          "codes": [
+            "F235.1"
+          ]
+        },
+        {
+          "event": "The long-delayed termite joke",
+          "decision": "accepted",
+          "codes": [
+            "B210"
+          ]
+        },
+        {
+          "event": "A sermon accounts for the original clay",
+          "decision": "accepted",
+          "codes": [
+            "V230"
+          ]
+        },
+        {
+          "event": "Crazelton tests for buffalo",
+          "decision": "accepted",
+          "codes": [
+            "A1700",
+            "E402.2"
+          ]
+        },
+        {
+          "event": "Kilroy explains the racing engines",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A supposed figurine is drinking at the bar",
+          "decision": "accepted",
+          "codes": [
+            "J1760"
+          ]
+        },
+        {
+          "event": "Procop explains his disappearance",
+          "decision": "accepted",
+          "codes": [
+            "F235.1"
+          ]
+        },
+        {
+          "event": "Two thinking machines trade insults",
+          "decision": "accepted",
+          "codes": [
+            "J1350"
+          ]
+        },
+        {
+          "event": "Three Coonskins replaces a stolen part",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "Donners stays with the clay people",
+          "decision": "accepted",
+          "codes": [
+            "F235.1"
+          ]
+        },
+        {
+          "event": "The boast and the dismantled extension",
+          "decision": "accepted",
+          "codes": [
+            "J2368*"
+          ]
+        },
+        {
+          "event": "A stranger drives Crazelton back to Earth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Crazelton refuses to tread on the faces",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "snake-cabin": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 3",
+          "decision": "accepted",
+          "codes": [
+            "K750"
+          ]
+        },
+        {
+          "event": "Scene 4",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 5",
+          "decision": "accepted",
+          "codes": [
+            "J21"
+          ]
+        },
+        {
+          "event": "Scene 6",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 7",
+          "decision": "accepted",
+          "codes": [
+            "F1068"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 9",
+          "decision": "accepted",
+          "codes": [
+            "B520"
+          ]
+        },
+        {
+          "event": "Scene 10",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "accepted",
+          "codes": [
+            "X942"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "snake-in-his-bosom": {
+      "scenes": [
+        {
+          "event": "Emil tells Sarpa what he and Gatto have wagered",
+          "decision": "accepted",
+          "codes": [
+            "K264"
+          ]
+        },
+        {
+          "event": "Emil hears doors like those broken in his childhood",
+          "decision": "accepted",
+          "codes": [
+            "J1782.3"
+          ]
+        },
+        {
+          "event": "Gatto publishes solutions to Emil’s locks",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Emil reports cats and faces on the screens",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Benedict offers Emil a line to apparent safety",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Emil counts on his practice in the iron room",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Sarpa begins to hear the footsteps too",
+          "decision": "accepted",
+          "codes": [
+            "J1782.3"
+          ]
+        },
+        {
+          "event": "Benedict directs Emil to look through Gatto",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "Sarpa opens the floor and Benedict assumes Gatto’s image",
+          "decision": "accepted",
+          "codes": [
+            "H50",
+            "K735",
+            "K1510"
+          ]
+        },
+        {
+          "event": "Benedict explains the deception as he wounds Emil",
+          "decision": "accepted",
+          "codes": [
+            "K264",
+            "K910"
+          ]
+        },
+        {
+          "event": "Benedict calls the last footsteps a warning of death",
+          "decision": "accepted",
+          "codes": [
+            "D1827.1.3"
+          ]
+        }
+      ]
+    },
+    "sodom-and-gomorrah-texas": {
+      "scenes": [
+        {
+          "event": "Manuel asks who counts as a person",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Manuel recalls the grandfather of his mule",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Manuel remembers to count himself",
+          "decision": "accepted",
+          "codes": [
+            "J2031"
+          ]
+        },
+        {
+          "event": "Manuel takes more forms into the mountains",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Three days later Manuel returns shrunken and old",
+          "decision": "accepted",
+          "codes": [
+            "D1896"
+          ]
+        },
+        {
+          "event": "A spade opens the way into Nuevo Danae",
+          "decision": "accepted",
+          "codes": [
+            "F92"
+          ]
+        },
+        {
+          "event": "The little people keep Manuel and Mula working",
+          "decision": "accepted",
+          "codes": [
+            "F361.4"
+          ]
+        },
+        {
+          "event": "High Plains annexes the underground town",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Manuel reckons his three-day absence as thirty-five years",
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ]
+        },
+        {
+          "event": "Manuel dies when asked to point out the town",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A four-inch official appears at Marshal’s bedside",
+          "decision": "accepted",
+          "codes": [
+            "F239.4.3"
+          ]
+        },
+        {
+          "event": "The visitor leaves Marshal unable to move",
+          "decision": "accepted",
+          "codes": [
+            "D2072"
+          ]
+        },
+        {
+          "event": "The visitor describes buying the world",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A second ruin joins Sodom on the proposed parkland",
+          "decision": "accepted",
+          "codes": [
+            "A980",
+            "F361.4"
+          ]
+        }
+      ]
     }
   }
 }
