@@ -8045,6 +8045,556 @@
           ]
         }
       ]
+    },
+    "dorg": {
+      "scenes": [
+        {
+          "event": "The Youth representative",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Dordogne’s caricatures",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Reports from the Winding Stair",
+          "decision": "accepted",
+          "codes": [
+            "X1370",
+            "X1788.2*"
+          ]
+        },
+        {
+          "event": "The third hemisphere",
+          "decision": "accepted",
+          "codes": [
+            "X916"
+          ]
+        },
+        {
+          "event": "The noise of the engine",
+          "decision": "open",
+          "codes": [
+            "D1600"
+          ]
+        },
+        {
+          "event": "The appetite of a cartoon animal",
+          "decision": "accepted",
+          "codes": [
+            "X1370",
+            "X1288.1*(ea)"
+          ]
+        },
+        {
+          "event": "The drawings at Lascaux",
+          "decision": "open",
+          "codes": [
+            "D1782.1"
+          ]
+        },
+        {
+          "event": "The animals in the pasture",
+          "decision": "accepted",
+          "codes": [
+            "X1788.2*"
+          ]
+        },
+        {
+          "event": "The first female",
+          "decision": "accepted",
+          "codes": [
+            "A1700",
+            "J2321"
+          ]
+        },
+        {
+          "event": "The growth of the flocks",
+          "decision": "accepted",
+          "codes": [
+            "X1235(c)",
+            "X1288.1*(ea)"
+          ]
+        },
+        {
+          "event": "The crossed-out animals",
+          "decision": "open",
+          "codes": [
+            "D1782"
+          ]
+        },
+        {
+          "event": "The last litter",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "What Riddle remembers",
+          "decision": "open",
+          "codes": [
+            "D1782.1"
+          ]
+        },
+        {
+          "event": "Drawing the bellies again",
+          "decision": "accepted",
+          "codes": [
+            "D1782.1"
+          ]
+        }
+      ]
+    },
+    "dream-world": {
+      "scenes": [
+        {
+          "event": "Breakfast at Cahill’s",
+          "decision": "accepted",
+          "codes": [
+            "X931(e)",
+            "X931(ef)"
+          ]
+        },
+        {
+          "event": "Teresa recounts the nightmare",
+          "decision": "accepted",
+          "codes": [
+            "F1068"
+          ]
+        },
+        {
+          "event": "Bascomb’s question in the street",
+          "decision": "accepted",
+          "codes": [
+            "B784"
+          ]
+        },
+        {
+          "event": "The policeman’s lamppost",
+          "decision": "accepted",
+          "codes": [
+            "F990"
+          ]
+        },
+        {
+          "event": "The doctor’s five patients",
+          "decision": "accepted",
+          "codes": [
+            "F1068",
+            "B784"
+          ]
+        },
+        {
+          "event": "Wagoner’s survey",
+          "decision": "rejected",
+          "codes": [
+            "X907.1"
+          ]
+        },
+        {
+          "event": "The nightly dream spreads",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The market for cures",
+          "decision": "accepted",
+          "codes": [
+            "K100",
+            "K1955"
+          ]
+        },
+        {
+          "event": "A voice inside the dream",
+          "decision": "accepted",
+          "codes": [
+            "D1810.8"
+          ]
+        },
+        {
+          "event": "The worldwide broadcast",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bascomb meets Teresa again",
+          "decision": "open",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The rat at the breakfast table",
+          "decision": "accepted",
+          "codes": [
+            "B784",
+            "F1068"
+          ]
+        }
+      ]
+    },
+    "the-effigy-histories": {
+      "scenes": [
+        {
+          "event": "Three first impressions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The first Histories",
+          "decision": "rejected",
+          "codes": [
+            "K476"
+          ]
+        },
+        {
+          "event": "Straitroad and Newbreeze name precedents",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A former champion supplies the pattern",
+          "decision": "accepted",
+          "codes": [
+            "D447",
+            "X931(e)"
+          ]
+        },
+        {
+          "event": "The reporter and the dumbbell",
+          "decision": "accepted",
+          "codes": [
+            "H1562",
+            "H1562.2",
+            "K10"
+          ]
+        },
+        {
+          "event": "A theory of knowledge",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The dolphin’s algebra",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "The seminar drains the equations",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "Choosing the donors",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The transfer of accomplishments",
+          "decision": "accepted",
+          "codes": [
+            "J150"
+          ]
+        },
+        {
+          "event": "Straitroad calls the senator",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "The prints on the glass",
+          "decision": "open",
+          "codes": [
+            "H50"
+          ]
+        },
+        {
+          "event": "The Histories reach into the future",
+          "decision": "rejected",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The club’s judgment",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The federal claim",
+          "decision": "accepted",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "The under-warden’s claim",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Karl’s prison history",
+          "decision": "accepted",
+          "codes": [
+            "J10"
+          ]
+        }
+      ]
+    },
+    "the-emperors-shoestrings": {
+      "scenes": [
+        {
+          "event": "Poolside professions of vision",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The table beneath the table",
+          "decision": "accepted",
+          "codes": [
+            "F239.4.3",
+            "D1827"
+          ]
+        },
+        {
+          "event": "The invitation from below",
+          "decision": "accepted",
+          "codes": [
+            "F370",
+            "F320"
+          ]
+        },
+        {
+          "event": "The railway lanterns",
+          "decision": "open",
+          "codes": [
+            "F211.1"
+          ]
+        },
+        {
+          "event": "The two platforms",
+          "decision": "accepted",
+          "codes": [
+            "D1827"
+          ]
+        },
+        {
+          "event": "The convention speaker’s emperor",
+          "decision": "accepted",
+          "codes": [
+            "K445",
+            "J2312"
+          ]
+        },
+        {
+          "event": "The red thread",
+          "decision": "open",
+          "codes": [
+            "E422.3.1"
+          ]
+        },
+        {
+          "event": "The disappearing windows",
+          "decision": "accepted",
+          "codes": [
+            "F235.2"
+          ]
+        },
+        {
+          "event": "What the missing man feels",
+          "decision": "open",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "The shoes and the music",
+          "decision": "accepted",
+          "codes": [
+            "D2000",
+            "F262"
+          ]
+        },
+        {
+          "event": "The pipers of Knockmealdown",
+          "decision": "accepted",
+          "codes": [
+            "D2000",
+            "F211.1",
+            "F377"
+          ]
+        },
+        {
+          "event": "Reports before the hearing",
+          "decision": "accepted",
+          "codes": [
+            "F262",
+            "F320"
+          ]
+        },
+        {
+          "event": "A second sight of the shoes",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "The deadline and the heels",
+          "decision": "accepted",
+          "codes": [
+            "F379.5*(a)",
+            "D2000"
+          ]
+        },
+        {
+          "event": "The jewel bird’s egg",
+          "decision": "rejected",
+          "codes": [
+            "F300"
+          ]
+        },
+        {
+          "event": "The emperor removes his shoes",
+          "decision": "accepted",
+          "codes": [
+            "K445"
+          ]
+        },
+        {
+          "event": "The second departure",
+          "decision": "accepted",
+          "codes": [
+            "F370"
+          ]
+        },
+        {
+          "event": "Descriptions of a missing place",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A kick at shoestring height",
+          "decision": "accepted",
+          "codes": [
+            "E422.3.1",
+            "E413"
+          ]
+        }
+      ]
+    },
+    "the-end-of-outward": {
+      "scenes": [
+        {
+          "event": "Archery on the crest",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The arrow in two places",
+          "decision": "accepted",
+          "codes": [
+            "D2031",
+            "X1741.3(b)"
+          ]
+        },
+        {
+          "event": "Two claims about appearances",
+          "decision": "open",
+          "codes": [
+            "D2031"
+          ]
+        },
+        {
+          "event": "The scientists arrive",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The Mars expedition",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The creation of life",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The doctor sees through Barra",
+          "decision": "open",
+          "codes": [
+            "F235.1"
+          ]
+        },
+        {
+          "event": "The domestic breeds",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The postverbal age",
+          "decision": "rejected",
+          "codes": [
+            "D1785"
+          ]
+        },
+        {
+          "event": "Bread from stone",
+          "decision": "accepted",
+          "codes": [
+            "D452.1",
+            "D452.1.6"
+          ]
+        },
+        {
+          "event": "The historian’s backward drafts",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Dorner’s evidence for contraction",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Glasses for the anomaly",
+          "decision": "accepted",
+          "codes": [
+            "D1331.1"
+          ]
+        },
+        {
+          "event": "The moon landing and the beard",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The stirrup cups",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The people who remained",
+          "decision": "accepted",
+          "codes": [
+            "A570",
+            "A571",
+            "A580"
+          ]
+        }
+      ]
     }
   }
 }

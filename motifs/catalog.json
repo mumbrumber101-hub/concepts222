@@ -434,6 +434,44 @@
       "source": "https://archive.org/details/dagenvangrasdage0000laff"
     },
     {
+      "id": "dorg",
+      "title": "Dorg",
+      "year": 1972,
+      "commentary": "https://www.arriveateasterwine.com/post/dorg-1972",
+      "edition": "First published in Orbit 10, edited by Damon Knight (G. P. Putnam’s Sons, 1972).",
+      "source": "https://archive.org/details/orbit100000damo"
+    },
+    {
+      "id": "dream-world",
+      "title": "Dream World",
+      "year": 1962,
+      "commentary": "https://www.arriveateasterwine.com/post/dream-world-1962",
+      "edition": "First published in Galaxy 20, no. 5 (June 1962).",
+      "source": "https://archive.org/details/Galaxy_v20n05_1962-06"
+    },
+    {
+      "id": "the-effigy-histories",
+      "title": "The Effigy Histories",
+      "year": 1984,
+      "commentary": "https://www.arriveateasterwine.com/post/the-effigy-histories-1975-1984",
+      "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, 1984)."
+    },
+    {
+      "id": "the-emperors-shoestrings",
+      "title": "The Emperor's Shoestrings",
+      "year": 1997,
+      "commentary": "https://www.arriveateasterwine.com/post/the-emperor-s-shoestrings-1974-1997",
+      "edition": "First published in Destination Unknown, edited by Peter Crowther (White Wolf Publishing, 1997).",
+      "source": "https://archive.org/details/destinationunkno0000unse_n9p0"
+    },
+    {
+      "id": "the-end-of-outward",
+      "title": "The End of Outward",
+      "year": 1983,
+      "commentary": "https://www.arriveateasterwine.com/post/the-end-of-outward-1979-1983",
+      "edition": "First published in Heart of Stone, Dear and Other Stories, Drumm Booklet no. 12 (Chris Drumm, 1983)."
+    },
+    {
       "id": "frog-on-the-mountain",
       "title": "Frog on the Mountain",
       "year": 1970,
@@ -4463,6 +4501,356 @@
           "degree": "Analogue"
         }
       ]
+    },
+    {
+      "slug": "dordogne-invents-the-dorg",
+      "story": "dorg",
+      "title": "Dordogne invents the dorg",
+      "sequence": 1,
+      "code": "X1370",
+      "motif": "Tall tales about imaginary animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "riddles-third-cerebral-hemisphere",
+      "story": "dorg",
+      "title": "Riddle’s third cerebral hemisphere",
+      "sequence": 2,
+      "code": "X916",
+      "motif": "Tall tales of people with remarkable bodily parts",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-party-meets-the-animal-from-the-strip",
+      "story": "dorg",
+      "title": "The party meets the animal from the strip",
+      "sequence": 3,
+      "code": "X1788.2*",
+      "motif": "A painted animal acts as if it were alive",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-first-female-dorg-comes-from-the-males-side",
+      "story": "dorg",
+      "title": "The first female comes from the male’s side",
+      "sequence": 4,
+      "code": "A1700",
+      "motif": "Creation of animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-first-female-dorg-founds-the-herds",
+      "story": "dorg",
+      "title": "The first female founds the herds",
+      "sequence": 5,
+      "code": "X1235(c)",
+      "motif": "The extraordinarily fertile cow",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-flocks-feed-on-the-rocky-hills",
+      "story": "dorg",
+      "title": "The flocks feed on the rocky hills",
+      "sequence": 6,
+      "code": "X1288.1*(ea)",
+      "motif": "Grasshoppers eat a stone fence",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dordogne-redraws-the-bellies",
+      "story": "dorg",
+      "title": "Dordogne redraws the bellies",
+      "sequence": 7,
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "bascomb-orders-breakfast-at-cahills",
+      "story": "dream-world",
+      "title": "Bascomb orders breakfast at Cahill’s",
+      "sequence": 1,
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X931(ef)",
+          "motif": "A man breakfasts on five dozen eggs, potatoes and mush",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "teresa-and-bascomb-recognize-the-same-dream",
+      "story": "dream-world",
+      "title": "Teresa and Bascomb recognize the same dream",
+      "sequence": 2,
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "teresa-shows-her-stomach-rat-its-next-meal",
+      "story": "dream-world",
+      "title": "Teresa shows her stomach rat its next meal",
+      "sequence": 3,
+      "code": "B784",
+      "motif": "An animal lives in a person’s stomach",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-dream-lampposts-pant-and-swell",
+      "story": "dream-world",
+      "title": "The dream lampposts pant and swell",
+      "sequence": 4,
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-sellers-of-dream-cures-grow-rich",
+      "story": "dream-world",
+      "title": "The sellers of dream cures grow rich",
+      "sequence": 5,
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "a-voice-tells-the-sleepers-which-world-is-real",
+      "story": "dream-world",
+      "title": "A voice tells the sleepers which world is real",
+      "sequence": 6,
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-contestant-grows-a-champions-muscles",
+      "story": "the-effigy-histories",
+      "title": "The contestant grows a champion’s muscles",
+      "sequence": 1,
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X931(e)",
+          "motif": "Capacity of the remarkable eater",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "a-reporter-tests-the-bodybuilding-winner",
+      "story": "the-effigy-histories",
+      "title": "A reporter tests the bodybuilding winner",
+      "sequence": 2,
+      "code": "H1562",
+      "motif": "Tests of strength",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "H1562.2",
+          "motif": "Strength tested by lifting a stone",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "a-dolphin-dictates-an-algebra",
+      "story": "the-effigy-histories",
+      "title": "A dolphin dictates an algebra",
+      "sequence": 3,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "platorhinus-drains-the-equations",
+      "story": "the-effigy-histories",
+      "title": "Platorhinus drains the equations",
+      "sequence": 4,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "karl-acquires-the-donors-accomplishments",
+      "story": "the-effigy-histories",
+      "title": "Karl acquires the donors’ accomplishments",
+      "sequence": 5,
+      "code": "J150",
+      "motif": "Other means of acquiring wisdom or knowledge",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "straitroad-brings-a-drug-charge-against-the-histories",
+      "story": "the-effigy-histories",
+      "title": "Straitroad brings a drug charge against the Histories",
+      "sequence": 6,
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "karl-picks-up-wisdom-through-experience",
+      "story": "the-effigy-histories",
+      "title": "Karl picks up wisdom through experience",
+      "sequence": 7,
+      "code": "J10",
+      "motif": "Wisdom acquired from experience",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "justin-finds-a-smaller-table-under-his-own",
+      "story": "the-emperors-shoestrings",
+      "title": "Justin finds a smaller table under his own",
+      "sequence": 1,
+      "code": "F239.4.3",
+      "motif": "Fairies are tiny",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "justin-hears-the-speakers-under-the-platform",
+      "story": "the-emperors-shoestrings",
+      "title": "Justin hears the speakers under the platform table",
+      "sequence": 2,
+      "code": "D1827",
+      "motif": "Magic hearing",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "two-speakers-retell-the-emperors-new-clothes",
+      "story": "the-emperors-shoestrings",
+      "title": "Two speakers retell the emperor’s new clothes",
+      "sequence": 3,
+      "code": "K445",
+      "motif": "The emperor’s new clothes",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "berthold-sees-the-window-people",
+      "story": "the-emperors-shoestrings",
+      "title": "Berthold sees the window people",
+      "sequence": 4,
+      "code": "F235.2",
+      "motif": "Fairies are visible only at certain times",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-birdwatchers-hear-music-from-justins-visit",
+      "story": "the-emperors-shoestrings",
+      "title": "The birdwatchers hear music from Justin’s visit",
+      "sequence": 5,
+      "code": "F262",
+      "motif": "Fairies make music",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-pipers-return-with-one-familiar-tune",
+      "story": "the-emperors-shoestrings",
+      "title": "The pipers return with one familiar tune",
+      "sequence": 6,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F211.1",
+          "motif": "Entrance to fairyland through a door in a knoll",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-searchers-forget-whose-shoes-they-know",
+      "story": "the-emperors-shoestrings",
+      "title": "The searchers forget whose shoes they know",
+      "sequence": 7,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "rolfs-group-draws-justin-out-by-the-heels",
+      "story": "the-emperors-shoestrings",
+      "title": "Rolf’s group draws Justin out by the heels",
+      "sequence": 8,
+      "code": "F379.5*(a)",
+      "motif": "A companion under suspicion pulls a missing man out of a fairy dance",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "justin-goes-back-with-the-little-woman",
+      "story": "the-emperors-shoestrings",
+      "title": "Justin goes back with the little woman",
+      "sequence": 9,
+      "code": "F370",
+      "motif": "Visit to fairyland",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "a-little-man-like-justin-kicks-the-judge",
+      "story": "the-emperors-shoestrings",
+      "title": "A little man like Justin kicks the judge",
+      "sequence": 10,
+      "code": "E422.3.1",
+      "motif": "A revenant appears as a small man",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "casads-arrow-hangs-after-the-shaft-has-fallen",
+      "story": "the-end-of-outward",
+      "title": "Casad keeps the image of an arrow aloft",
+      "sequence": 1,
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "dorner-foretells-the-failure-of-the-mars-expedition",
+      "story": "the-end-of-outward",
+      "title": "Dorner predicts the failure of the Mars expedition",
+      "sequence": 2,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "bannock-serves-loaves-made-from-stone",
+      "story": "the-end-of-outward",
+      "title": "Bannock serves loaves made from stone",
+      "sequence": 3,
+      "code": "D452.1",
+      "motif": "Transformation of stone into another object",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D452.1.6",
+          "motif": "Stones turn into peas",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "barra-proposes-aura-glasses-for-the-people-who-stay",
+      "story": "the-end-of-outward",
+      "title": "Barra proposes glasses for seeing the people who stay",
+      "sequence": 4,
+      "code": "D1331.1",
+      "motif": "Object gives magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-people-at-the-end-of-outward-still-live",
+      "story": "the-end-of-outward",
+      "title": "The people at the limit of outward travel survive",
+      "sequence": 5,
+      "code": "A570",
+      "motif": "The culture hero still lives",
+      "degree": "Analogue"
     },
     {
       "slug": "allyn-names-ocras",
