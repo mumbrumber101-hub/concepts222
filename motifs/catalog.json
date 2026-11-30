@@ -1,12 +1,154 @@
 {
   "stories": [
     {
+      "id": "the-99th-cubicle",
+      "title": "The 99th Cubicle",
+      "year": 1984,
+      "edition": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
+      "commentary": "https://www.arriveateasterwine.com/post/the-ninety-ninth-cubicle-1984",
+      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas/page/n37/mode/1up"
+    },
+    {
+      "id": "about-a-secret-crocodile",
+      "title": "About a Secret Crocodile",
+      "year": 1970,
+      "edition": "Galaxy Magazine 30, no. 5 (August–September 1970).",
+      "commentary": "https://www.arriveateasterwine.com/post/conspiracy-and-about-a-secret-crocodile-1970",
+      "source": "https://archive.org/details/Galaxy_v30n05_1970-08-09/page/n74/mode/1up"
+    },
+    {
+      "id": "adam-had-three-brothers",
+      "title": "Adam Had Three Brothers",
+      "year": 1960,
+      "edition": "New Mexico Quarterly 30, no. 3 (autumn 1960).",
+      "commentary": "https://www.arriveateasterwine.com/post/adam-had-three-brothers-1959-1960",
+      "source": "https://archive.org/details/sim_new-mexico-quarterly_autumn-1960_30_3/page/n57/mode/1up"
+    },
+    {
+      "id": "ahoy-the-whale",
+      "title": "Ahoy the Whale!",
+      "year": 2019,
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), unpublished English text, research transcription in five sections. Completed in July 1977. M. A. Litvinova’s Russian translation appeared in two privately printed collections in 2019, one bearing a 2014 imprint.",
+      "commentary": "https://www.arriveateasterwine.com/post/ahoy-the-whale-1977"
+    },
+    {
+      "id": "all-but-the-words",
+      "title": "All But the Words",
+      "year": 1971,
+      "edition": "Galaxy Magazine 32, no. 1 (July–August 1971).",
+      "commentary": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes",
+      "source": "https://archive.org/details/Galaxy_v32n01_1971-07/page/n111/mode/1up"
+    },
+    {
+      "id": "all-hollow-though-you-be",
+      "title": "All Hollow Though You Be",
+      "year": 1985,
+      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985). Text checked in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "commentary": "https://www.arriveateasterwine.com/post/iiep-why-epiktistes"
+    },
+    {
+      "id": "all-pieces-of-a-river-shore",
+      "title": "All Pieces of a River Shore",
+      "year": 1970,
+      "edition": "Orbit 8, edited by Damon Knight (Berkley Medallion, March 1971). First published in Orbit 8 (G. P. Putnam’s Sons, 1970).",
+      "commentary": "https://www.arriveateasterwine.com/post/all-pieces-of-a-river-shore-1969-1970",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%208.pdf#page=72"
+    },
+    {
       "id": "all-the-people",
       "title": "All the People",
       "year": 1961,
       "edition": "Galaxy Magazine 19, no. 4 (April 1961).",
       "commentary": "https://www.arriveateasterwine.com/post/all-the-people-1960-1961",
       "source": "https://archive.org/details/Galaxy_v19n04_1961-04/page/n76/mode/1up"
+    },
+    {
+      "id": "the-all-at-once-man",
+      "title": "The All-At-Once Man",
+      "year": 1970,
+      "edition": "Galaxy 30, no. 4 (July 1970).",
+      "commentary": "https://www.arriveateasterwine.com/post/the-all-at-once-man-1970",
+      "source": "https://archive.org/details/Galaxy_v30n04_1970-07/page/n76/mode/1up"
+    },
+    {
+      "id": "the-all-star-series",
+      "title": "The All-Star Series",
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription in three parts. Lafferty completed the story on September 6, 1958. The University of Tulsa holds the typescript and its submission record. No publication has been identified.",
+      "commentary": "https://www.arriveateasterwine.com/post/the-all-star-series-1958"
+    },
+    {
+      "id": "almost-perfect",
+      "title": "Almost Perfect",
+      "year": 1980,
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Who Done It?, edited by Alice Laurance and Isaac Asimov (Houghton Mifflin, 1980).",
+      "commentary": "https://www.arriveateasterwine.com/post/almost-perfect-1961-1980"
+    },
+    {
+      "id": "along-the-san-pennatus-fault",
+      "title": "Along the San Pennatus Fault",
+      "year": 1986,
+      "edition": "Amazing Stories 61, no. 2 (July 1986).",
+      "commentary": "https://www.arriveateasterwine.com/post/along-the-san-pennatus-fault-1986",
+      "source": "https://archive.org/details/Amazing_Stories_v61n02_1986-07_EXciter-dtsg0318/page/n86/mode/1up"
+    },
+    {
+      "id": "aloys",
+      "title": "Aloys",
+      "year": 1961,
+      "edition": "Galaxy Magazine 19, no. 6 (August 1961).",
+      "commentary": "https://www.arriveateasterwine.com/post/aloys-1957-1961",
+      "source": "https://archive.org/details/Galaxy_v19n06_1961-08/page/n29/mode/1up"
+    },
+    {
+      "id": "among-the-hairy-earthmen",
+      "title": "Among the Hairy Earthmen",
+      "year": 1966,
+      "edition": "Galaxy 24, no. 6 (August 1966).",
+      "commentary": "https://www.arriveateasterwine.com/post/among-the-hairy-earthmen-1966",
+      "source": "https://archive.org/details/Galaxy_v24n06_1966-08/page/n88/mode/1up"
+    },
+    {
+      "id": "anamnesis",
+      "title": "Anamnesis",
+      "year": 1992,
+      "edition": "First published by United Mythologies Press in Weston, Ontario, in 1992 as a separate chapbook accompanying the limited edition of Tales of Midnight. Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "commentary": "https://www.arriveateasterwine.com/post/argo-cycle-8-the-books-and-stories#viewer-yiehf8973"
+    },
+    {
+      "id": "and-all-the-skies-are-full-of-fish",
+      "title": "And All the Skies Are Full of Fish",
+      "year": 1980,
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Universe 10, edited by Terry Carr (Doubleday, September 1980).",
+      "commentary": "https://www.arriveateasterwine.com/post/and-all-the-skies-were-full-of-fish-1974-1980"
+    },
+    {
+      "id": "and-mad-undancing-bears",
+      "title": "And Mad Undancing Bears",
+      "year": 1974,
+      "edition": "First published in The Berserkers, edited by Roger Elwood (Trident Press, 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "commentary": "https://www.arriveateasterwine.com/post/and-mad-undancing-bears-1972-1974"
+    },
+    {
+      "id": "and-name-my-name",
+      "title": "And Name My Name",
+      "year": 1974,
+      "edition": "Orbit 13, edited by Damon Knight (Berkley Medallion, November 1974). First published in Orbit 13 (G. P. Putnam’s Sons, 1974).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%2013.pdf#page=52",
+      "commentary": "https://www.arriveateasterwine.com/post/and-name-my-name-1972-1974"
+    },
+    {
+      "id": "and-read-the-flesh-between-the-lines",
+      "title": "And Read the Flesh Between the Lines",
+      "year": 1974,
+      "edition": "Private reading copy with the longer Rocky McCrocky ending. First published in Universe 4, edited by Terry Carr (Random House, March 1974).",
+      "commentary": "https://www.arriveateasterwine.com/post/and-read-the-flesh-between-the-lines-1972-1974"
+    },
+    {
+      "id": "and-some-in-velvet-gowns",
+      "title": "And Some in Velvet Gowns",
+      "year": 1979,
+      "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "commentary": "https://www.arriveateasterwine.com/post/and-some-in-velvet-gowns-1974-1984"
     },
     {
       "id": "configuration-of-the-north-shore",
@@ -49,6 +191,14 @@
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Does%20Anyone%20Else%20Have%20Something%20Further.pdf"
     },
     {
+      "id": "guesting-time",
+      "title": "Guesting Time",
+      "year": 1965,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Worlds of If 15, no. 5 (May 1965).",
+      "commentary": "https://www.arriveateasterwine.com/post/guesting-time-1960-1965",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=312"
+    },
+    {
       "id": "hog-belly-honey",
       "title": "Hog-Belly Honey",
       "year": 1965,
@@ -85,8 +235,8 @@
       "title": "Name of the Snake",
       "year": 1964,
       "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Worlds of Tomorrow (April 1964).",
-      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=187",
-      "commentary": "https://www.arriveateasterwine.com/post/name-of-the-snake-1962-1964"
+      "commentary": "https://www.arriveateasterwine.com/post/name-of-the-snake-1962-1964",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=187"
     },
     {
       "id": "narrow-valley",
@@ -169,6 +319,14 @@
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v052n01_1977-01"
     },
     {
+      "id": "through-other-eyes",
+      "title": "Through Other Eyes",
+      "year": 1960,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Future Science Fiction, no. 47 (February 1960).",
+      "commentary": "https://www.arriveateasterwine.com/post/some-thoughts-about-through-other-eyes",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=284"
+    },
+    {
       "id": "thus-we-frustrate-charlemagne",
       "title": "Thus We Frustrate Charlemagne",
       "year": 1967,
@@ -203,6 +361,445 @@
   ],
   "occurrences": [
     {
+      "slug": "simpson-promises-to-keep-the-cubicle-secret",
+      "story": "the-99th-cubicle",
+      "title": "Simpson promises to keep the cubicle secret",
+      "incident": "Jane asks permission to store the withdrawn Garish Orange booth upstairs in Simpson Coldturkey’s rooms. She asks him to swear he will never tell anyone, including her two partners, that he has the booth or has even heard of it. He agrees. Harold later gives Simpson a key under a similar injunction.",
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Broad heading",
+      "note": "The prohibition concerns speech. Simpson can keep the location and the key secret from the partners who entrusted them to him and still put both to use himself.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-partners-forget-their-own-hiding-places",
+      "story": "the-99th-cubicle",
+      "title": "The partners forget their own hiding places",
+      "incident": "Jane says she will make herself forget where she puts the booth. Avram later confirms that she has done it. He gives his key to Simpson and says he will erase his memory of the handover. Harold says Avram has done so, gives Simpson the second key and promises to forget in turn.",
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel",
+      "note": "The mood dealers say that recovering one of these deliberately buried memories would take three hypnotists from different continents. Their precaution leaves Simpson as the one person who remembers where the booth and both keys are.",
+      "sequence": 2
+    },
+    {
+      "slug": "an-hour-of-everlasting-love",
+      "story": "the-99th-cubicle",
+      "title": "An hour of everlasting love",
+      "incident": "After trying booths that let him show off or enjoy being sneaky, Simpson tries Faithful Cerulean. The booth promises that he can experience true love forever for an hour. For the hour, that is exactly what he feels.",
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Close parallel",
+      "note": "Baughman groups objects that induce love. The booth produces the feeling in the customer, with no beloved named and a time limit on the promise of forever.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-free-booth-collects-the-bill",
+      "story": "the-99th-cubicle",
+      "title": "The free booth collects the bill",
+      "incident": "Jane leaves Simpson to let a customer out of Generosity Green. The arcade offers this booth free of charge. It puts customers in such a generous mood that they often insist on paying double or triple what they already owe.",
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "note": "The altered disposition shows itself at the till. The customer’s own eagerness to overpay brings the dealers extra money without an admission charge.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-four-victims-can-be-repaired",
+      "story": "the-99th-cubicle",
+      "title": "The four victims can be repaired",
+      "incident": "After trying Ogre’s Orange, Simpson believes he has killed four people and wants to confess. Jane tells him the victims are manufactured simulations. Their supplier collects them, makes minor repairs and sends them out to be used again. Simpson is dismayed to learn that none of his victims was real.",
+      "code": "X1788.1*(d)",
+      "motif": "A cat attacks painted duck decoys as though they were real ducks",
+      "degree": "Analogue",
+      "note": "In Baughman’s tall tale a cat gets into storage and eats the heads off two lifelike duck decoys. Both sets of imitations are convincing enough to draw a real attack and sustain physical damage. Jane has to explain to Simpson what he has struck.",
+      "sequence": 5
+    },
+    {
+      "slug": "too-small-for-the-threshold",
+      "story": "about-a-secret-crocodile",
+      "title": "August needs help over the threshold",
+      "incident": "August Crayfish offers Mike Zhestovitch money after a costly slogan fails. Mike dismisses the offer with a gesture. The idea of the money shrivels, and August shrivels with it. In the narrator’s telling, a bystander has to help him over the bar’s threshold.",
+      "code": "X1739.4*(a)",
+      "motif": "A man feels small enough to slip through a crack in a log",
+      "degree": "Analogue",
+      "note": "In a tale recorded in Michigan and Missouri, a man recalls peeping through a schoolteacher’s keyhole and becomes small enough to escape. Lafferty makes feeling small an obstacle to August’s exit. The narrator calls this detail an exaggeration.",
+      "sequence": 1
+    },
+    {
+      "slug": "marys-grimace-reaches-the-counter",
+      "story": "about-a-secret-crocodile",
+      "title": "A woman who cannot see Mary catches her grimace",
+      "incident": "At the bowling alley a customer repeats ABNC’s predictions for the Academy Awards. Mary Smorfia pulls a face. The customer feels it and makes the same face herself, though she was looking elsewhere. Nancy Peters later tries a new slogan on Mary and finds herself wearing the grimace too.",
+      "code": "X937(cgb)",
+      "motif": "A silent grin can make animals fall from a tree",
+      "degree": "Analogue",
+      "note": "An Arkansas teller gives a man a grin strong enough to dislodge animals from a tree. He even strips bark from a knot he mistakes for a raccoon. Mary’s expression also acts at a distance. Those it reaches become capable of passing it on.",
+      "sequence": 2
+    },
+    {
+      "slug": "clivendons-voice-drives-morgan-back",
+      "story": "about-a-secret-crocodile",
+      "title": "Clivendon’s voice drives Morgan back",
+      "incident": "Clivendon Surrey answers Morgan Aye’s order to stay away from Mike and Mary with a sound that makes Morgan reel backward. When Morgan offers him a job at ABNC, another snort leaves Morgan’s ears bleeding. People in the café and the street take up the tone.",
+      "code": "X937(cb)",
+      "motif": "A hero’s voice knocks men over",
+      "degree": "Analogue",
+      "note": "In a western lumbermen’s account, Paul Bunyan’s voice bowls over three men. Clivendon learned his tone for a school play. Contempt gives it enough force to stagger ABNC’s recruiter.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-crocodile-takes-away-three-powers",
+      "story": "about-a-secret-crocodile",
+      "title": "The Crocodile takes away three powers",
+      "incident": "After the three meet, their gestures, grimaces and snorts silence the Crocodile’s Mouth. ABNC arranges an attack. Mike loses his right hand, Mary loses the mobility of her mouth, and Clivendon loses his vocal cords. All three return to work. None can use the faculty that made them dangerous to ABNC.",
+      "code": "F235.4.1(a)",
+      "motif": "A fairy puts out the eye with which a midwife can see him",
+      "degree": "Analogue",
+      "note": "Fairy ointment lets a midwife see what others cannot. When she recognizes a fairy, he asks which eye she sees him with and puts it out. ABNC likewise learns where an unwelcome power resides and disables that part of the person. Here the three powers let others express dissent.",
+      "sequence": 4,
+      "parallels": [
+        {
+          "code": "Q580",
+          "motif": "The punishment fits the offense",
+          "degree": "Close parallel",
+          "note": "ABNC treats public ridicule as an offense. Each of the three loses precisely the means used against the organization. The deaths of uninvolved bystanders expose the cruelty of what its officers call compassion."
+        }
+      ]
+    },
+    {
+      "slug": "willys-tablet-names-adams-brothers",
+      "story": "adam-had-three-brothers",
+      "title": "Willy’s tablet gives the Wrecks a separate ancestry",
+      "incident": "Willy McGilley keeps a tablet said to be eight thousand years old. It names Rreq as one of Adam’s three brothers and makes Rreq the ancestor of the Wrecks. On this account the obligation to work for a living descends to Adam’s children alone.",
+      "code": "F251.10",
+      "motif": "Fairies have an ancestry separate from Adam’s",
+      "degree": "Analogue",
+      "note": "Baughman records the belief in Lowland Scotland. The Wrecks use the same distinction to account for making their living by swindles. The tablet offered as evidence is made of straw and pressed sheep dung.",
+      "sequence": 1
+    },
+    {
+      "slug": "catherine-sells-her-streak-of-winners",
+      "story": "adam-had-three-brothers",
+      "title": "Catherine sells a winning streak",
+      "incident": "Catherine gives free racing tips to five hundred people. Each day she goes back only to the people whose horses won. Seven have received four winners running. Six pay a thousand dollars apiece for her secret. The seventh knows the trick.",
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Broad heading",
+      "note": "Each buyer has personally tested the tips with a bookmaker of his own choosing. The evidence Catherine withholds is the existence of all the people who stopped hearing from her.",
+      "sequence": 2
+    },
+    {
+      "slug": "mazuma-offers-to-share-his-secret",
+      "story": "adam-had-three-brothers",
+      "title": "Mazuma offers Catherine a better secret",
+      "incident": "Mazuma sees through Catherine’s betting scheme. He tells her he could pick every winner and offers to share his secret. She expects him to name a price. He asks her to marry him. Only after the wedding does the narrator admit that Mazuma invented the claim to win her.",
+      "code": "K1350",
+      "motif": "A woman is wooed by a trick",
+      "degree": "Close parallel",
+      "note": "Catherine recognizes the sound of a sales pitch at once. What she fails to guess is what the salesman wants from her.",
+      "sequence": 3,
+      "parallels": [
+        {
+          "code": "J1510",
+          "motif": "The cheater is cheated",
+          "degree": "Close parallel",
+          "note": "Catherine has come to collect from the seventh customer. He turns her own promise of winning tips into his opening for a proposal."
+        }
+      ]
+    },
+    {
+      "slug": "the-wrecks-bury-their-takings",
+      "story": "adam-had-three-brothers",
+      "title": "Katie and Mazuma bury the proceeds abroad",
+      "incident": "During their travels Katie and Mazuma take enough money from wealthy marks to need a place to keep it. They commission stainless steel buckets and bury their takings in several countries.",
+      "code": "N511.1.8",
+      "motif": "Treasure buried in a chest, cask, kettle or cannon barrel",
+      "degree": "Analogue",
+      "note": "Baughman’s examples include a Vermont kettle and a New Mexico bean pot. These two have their own containers made to order. The story tells how the treasure got there and leaves it underground.",
+      "sequence": 4
+    },
+    {
+      "slug": "mazuma-changes-places-with-the-jailer",
+      "story": "adam-had-three-brothers",
+      "title": "The jailer keeps his pound and loses his prisoner",
+      "incident": "Mazuma tells his Scottish jailer to hold up a pound note and promises to take it with a flick of his handkerchief. The jailer grips the note and shuts his eyes. He keeps the money, but when his chief arrives he is locked inside the cell and Mazuma has gone.",
+      "code": "K620",
+      "motif": "A prisoner escapes by deceiving the guard",
+      "degree": "Close parallel",
+      "note": "The jailer thinks his job is to hold on to the pound. His chief takes that same note for a bribe and dismisses him.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "K527",
+          "motif": "Escape by substituting another person for the intended victim",
+          "degree": "Close parallel",
+          "note": "The narrator says the world shifts on its axis. Prisoner and guard exchange places while the guard keeps his eyes closed."
+        }
+      ]
+    },
+    {
+      "slug": "the-nine-casino-owners-climb-the-stairs",
+      "story": "adam-had-three-brothers",
+      "title": "The owners of nine casinos come upstairs",
+      "incident": "For five nights Mazuma turns away gamblers at his one-table establishment. The rising stories about the stakes finally bring in the owners of all nine big casinos. By morning Katie and Mazuma own a share of each.",
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading",
+      "note": "Katie seeds her tip jar with large bills, and the bar has no change. The couple makes its table famous before Mazuma deals a hand. How he wins when play finally begins goes unreported.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-baby-makes-book-on-a-slate",
+      "story": "adam-had-three-brothers",
+      "title": "The baby makes book on a slate",
+      "incident": "At three, the oldest child brings home the money he has taken from other children. At one, his younger brother cannot speak yet, but writes odds on a slate, takes bets and knows the family’s confidence tricks.",
+      "code": "X912(i)",
+      "motif": "Extraordinary deeds of a precocious child",
+      "degree": "Broad heading",
+      "note": "Baughman gives a day-old boy riding a day-old colt as one example. The Wrecks measure a baby’s promise by how competently he can do the family’s business.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-little-girl-dreams-the-winning-horses",
+      "story": "adam-had-three-brothers",
+      "title": "The middle child picks winners in her dreams",
+      "incident": "At two, Katie and Mazuma’s daughter calculates odds, runs a mail-order business and dreams which horses will win. Her father raises her after the separation. By the time she is a grand lady, the dreams no longer tell her the winners.",
+      "code": "D1812.3.3",
+      "motif": "The future is revealed in a dream",
+      "degree": "Close parallel",
+      "note": "Her father once claimed he could pick every winner to persuade Katie to marry him. His claim was a ruse. The narrator gives their daughter the very gift he pretended to possess.",
+      "sequence": 8
+    },
+    {
+      "slug": "sally-sees-the-whale-eating-people",
+      "story": "ahoy-the-whale",
+      "title": "Sally sees the whale eating people",
+      "incident": "Sally Rime looks through the ceiling and cries that the whale is eating people. Looking again, she decides a second kite is feeding human effigies into the whale’s hinged jaws. The crowd cheers the whale and jeers its apparent victims.",
+      "code": "J1792",
+      "motif": "Picture mistaken for original",
+      "degree": "Analogue",
+      "note": "Baughman records the mistake of taking a picture for the thing it depicts. Sally knows the whale is a kite. It is the figures caught in its mouth that briefly fool her.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-intern-who-sweeps-the-floors-becomes-duke",
+      "story": "ahoy-the-whale",
+      "title": "The intern who sweeps the floors becomes Duke Joshua",
+      "incident": "Joshua Brusharbor, a scientific intern who fills in for the janitor, glances at the cover sheet of Hadrian’s paper on Mose’s desk. He announces that he can see how everything fits together. Within minutes he is issuing orders as a duke, including an order to bronze the desk.",
+      "code": "L144",
+      "motif": "Ignorant surpasses learned man",
+      "degree": "Analogue",
+      "note": "Joshua surpasses the scientists in rank. The code-breaking is Hadrian’s, built on Mose’s work. When Mose finally asks whether anyone understands three mathematical terms beyond Joshua, Sally alone answers.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-audience-jeers-at-its-own-reflection",
+      "story": "ahoy-the-whale",
+      "title": "The audience jeers at its own reflection",
+      "incident": "The movement’s newspaper describes a theater arranged so that everyone feels admitted backstage. From there the spectators mock what they take to be an audience of puppets. The people they see are their own reflections in mirrors.",
+      "code": "J2013(a)",
+      "motif": "A charcoal burner takes his own reflection in a bar mirror for the bartender",
+      "degree": "Analogue",
+      "note": "Baughman’s charcoal burner takes offense at the man he sees in the mirror and refuses to drink there. The regime exploits the same failure of recognition to make its audience feel superior to the very people it reflects.",
+      "sequence": 3
+    },
+    {
+      "slug": "mose-walks-out-of-his-captors-hands",
+      "story": "ahoy-the-whale",
+      "title": "Mose walks out of his captors’ hands",
+      "incident": "Held fast and told that his time is up, Mose Gora walks out of the men’s grip. Joshua orders them to seize him. They follow for a few steps and lose him near Candula station. The grave prepared for him stands empty while he continues his research elsewhere on Earth.",
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading",
+      "note": "The pursuit is brief enough for the captors to see Mose go. Sally understands the mathematical words he has just used, and Mose addresses the Lord before he leaves. The narrator leaves the means of escape open.",
+      "sequence": 4
+    },
+    {
+      "slug": "cogsworth-once-entered-valery-moks-mind",
+      "story": "all-but-the-words",
+      "title": "Cogsworth once entered Valery Mok’s mind",
+      "incident": "As the project team is introduced, the narrator recalls the first time Charles Cogsworth used his Cerebral Scanner to enter Valery Mok’s mind. What he encountered there put him into shock.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue",
+      "note": "The scanner gives one person direct access to another’s mental experience. Lafferty briefly revisits an experiment dramatized in “Through Other Eyes.”",
+      "sequence": 1
+    },
+    {
+      "slug": "energines-lonely-hearts-letter-gets-the-first-answer",
+      "story": "all-but-the-words",
+      "title": "Energine’s lonely-hearts letter gets the first answer",
+      "incident": "Smirnov’s celebrated team has spent twelve years trying to contact another mind. He gives Energine Eimer, the colleague who actually likes talking to people, a free hand at the transmitter. She asks a stranger about pictures, food and love. Within an hour he is asking questions of his own.",
+      "code": "L140",
+      "motif": "The unpromising surpasses the promising",
+      "degree": "Close parallel",
+      "note": "Energine knows the same techniques as the rest of the team and has had as much time on the equipment. Given a free hand, she uses what she learned from the lonely-hearts clubs.",
+      "sequence": 2
+    },
+    {
+      "slug": "smirnov-mistakes-albert-for-a-ring",
+      "story": "all-but-the-words",
+      "title": "Smirnov mistakes Albert for a ring",
+      "incident": "Energine shows Smirnov the furry, shining circlet on her finger. He asks whether Albert gave it to her, then asks where he can see the visitor. Energine has to explain that the creature around her finger is Albert himself.",
+      "code": "J1769.4*",
+      "motif": "Terrapin thought to be a watch, carried",
+      "degree": "Analogue",
+      "note": "Baughman records a terrapin carried as a watch. Both mistakes turn a living creature carried on someone’s person into a familiar accessory in the observer’s eyes. Energine knows whom she is wearing.",
+      "sequence": 3
+    },
+    {
+      "slug": "smirnov-has-less-and-less-to-say",
+      "story": "all-but-the-words",
+      "title": "Smirnov has less and less to say",
+      "incident": "After two weeks of hearing Albert, Smirnov asks the President to discontinue the project. His replies are so clipped that the President comments on them afterward. When Smirnov later meets Valery in the street, they exchange the whole team’s news in a handful of words. He goes on to seek operations on his tongue and ears.",
+      "code": "W225",
+      "motif": "Taciturn man",
+      "degree": "Broad heading",
+      "note": "The President calls attention to an acquired habit that the street dialogue lets us hear. Baughman gives an extreme instance in W225.1, where a man speaks after a long silence and is scolded for talking too much.",
+      "sequence": 4
+    },
+    {
+      "slug": "lake-yahola-drains-through-its-bed",
+      "story": "all-hollow-though-you-be",
+      "title": "Lake Yahola runs out through a hole",
+      "incident": "Gregory Smirnov learns that the reservoir emptied with a great sucking noise in two minutes. Epikt explains that his friends missed their destination by five miles. A hole they made while finding their way from below has let all the water out.",
+      "code": "X1547(a)",
+      "motif": "A river runs uphill to a lake with a hole in its bottom",
+      "degree": "Analogue",
+      "note": "The two lakes share the defect that a lake can least afford. Baughman’s California tale gives its lake an uphill feeder river. Lafferty follows the escaped water into the ground and makes its return a matter for a judge.",
+      "sequence": 1
+    },
+    {
+      "slug": "a-passage-opens-in-the-rose-garden",
+      "story": "all-hollow-though-you-be",
+      "title": "The exit in the rose garden",
+      "incident": "The patio shakes. Epikt attributes the noise to his rose fertilizer, but a cavern buggy bursts out of the garden. Two machines have driven in from Australia that morning and have finally surfaced where they meant to. The opening becomes a place where people from either side can cross.",
+      "code": "F92",
+      "motif": "A pit or hole gives access to the lower world",
+      "degree": "Close parallel",
+      "note": "The machines come through the opening from below. It then serves as a two-way entrance, one of hundreds known to people in the interior. Gregory asks to keep it open even after the meeting breaks up.",
+      "sequence": 2,
+      "parallels": [
+        {
+          "code": "X1545.1(b)",
+          "motif": "A diver goes through the earth and comes out in the South Seas",
+          "degree": "Analogue",
+          "note": "Baughman’s Sam Patch reaches the South Seas by diving into Niagara Falls. The travelers in the buggy make a comparable passage in the other direction, entering in Australia to emerge in Oklahoma."
+        }
+      ]
+    },
+    {
+      "slug": "the-interior-comes-to-the-convention",
+      "story": "all-hollow-though-you-be",
+      "title": "The inside people come up to a convention",
+      "incident": "Machines and people from inside the earth join surface residents at the Institute for Impure Science. What begins as a gathering of about three hundred becomes a six-day convention. Among its attractions are bison and enormous mushrooms from the interior.",
+      "code": "F103*",
+      "motif": "Inhabitants of the lower world visit people on the surface",
+      "degree": "Close parallel",
+      "note": "Baughman places visits by inhabitants from below alongside the story of the Green Children. The delegates in this visit come to meet their surface counterparts. When the crowd jeers them home, the visitors go back underground.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-scientists-tour-the-inner-earth",
+      "story": "all-hollow-though-you-be",
+      "title": "The scientists tour the inner earth",
+      "incident": "Delegates take surface scientists thousands of miles down. Passages thread a shell so porous that it resembles a sponge. The rocks and shores give off enough light for the party to see its way. Gregory goes on one of the trips with Epikt.",
+      "code": "F721",
+      "motif": "A subterranean world",
+      "degree": "Broad heading",
+      "note": "The trip lets the investigators see the extent and structure of an inhabited world underground. What they dispute afterward is whether they ought to believe what they saw.",
+      "sequence": 4
+    },
+    {
+      "slug": "two-goats-fall-in-opposite-directions",
+      "story": "all-hollow-though-you-be",
+      "title": "Two goats fall in opposite directions",
+      "incident": "The hosts station two goats on crags a mile apart, upside down relative to one another. When both are pushed off, the two opposing falls bring the goats together in midair. Elsewhere a river divides into waterfalls that fall in opposite directions.",
+      "code": "X1741",
+      "motif": "Tall tales about gravitation",
+      "degree": "Broad heading",
+      "note": "The hosts show the visitors two directions that both count as down. They offer local gravity and its mathematics as an explanation for the falling goats and water. The visiting scientists dispute the evidence of their eyes.",
+      "sequence": 5
+    },
+    {
+      "slug": "epikt-collects-austros-royalties",
+      "story": "all-hollow-though-you-be",
+      "title": "Epikt collects Austro’s royalties",
+      "incident": "The visitors recognize the supposed artist of the Rocky McCrocky comic strip. The figure calls himself Austro and accepts a million-dollar installment on unpaid royalties from underground syndication. Epikt has an Austro-shaped body among the forms he wears. When the artist catches him, Epikt hands over the check.",
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Close parallel",
+      "note": "The hosts correctly identify whose work they have been printing. Epikt takes the payment by wearing the artist’s likeness and answering to his name.",
+      "sequence": 6
+    },
+    {
+      "slug": "epikt-changes-bodies-and-keeps-the-injury",
+      "story": "all-hollow-though-you-be",
+      "title": "Epikt changes bodies and keeps the injury",
+      "incident": "Austro bites the tail of Epikt’s mechanical alligator body. Epikt escapes into a peacock body, but the peacock has no tail feathers. For a time, none of the bodies he can put on will carry much of a tail.",
+      "code": "D702.1",
+      "motif": "A bodily part lost in one form is still missing after the change",
+      "degree": "Close parallel",
+      "note": "Baughman describes a person who loses a limb while transformed and still lacks it when the spell ends. Epikt changes from one machine body into another. The injury persists through the change.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-buckets-keep-coming",
+      "story": "all-hollow-though-you-be",
+      "title": "The buckets keep coming",
+      "incident": "By court order, the people below must refill Lake Yahola. At first one person a second climbs up with two buckets. At the end there are two lines. The judge has cut off the inflow and ordered the rain kept away. The workers gain a little at night and may lose it again to evaporation the next day.",
+      "code": "Z11.1",
+      "motif": "A seemingly endless tale carries corn away a grain at a time",
+      "degree": "Analogue",
+      "note": "Baughman’s storyteller can keep sending a locust for one more grain. Lafferty returns to the wording of the first bucket procession and lets it continue in the present tense. Each trip moves some water, while the telling leaves the surface of the reservoir scarcely nearer its mark.",
+      "sequence": 8
+    },
+    {
+      "slug": "leo-buys-the-garnets",
+      "story": "all-pieces-of-a-river-shore",
+      "title": "Leo pays a thousand dollars for garnets",
+      "incident": "Don Caetano gives Leo a genuine piece of the river picture. He also offers him a box of bright stones and says he believes they are worthless garnets. Leo handles them with delight and pays a thousand dollars. The narrator confirms that Don Caetano described them correctly and that he sent the picture free.",
+      "code": "K196",
+      "motif": "A sale turns on taking the bargain literally",
+      "degree": "Analogue",
+      "note": "Baughman’s sellers can give a buyer exactly what their words promised and still get the better of him. Here the description is plain. Leo supplies the higher valuation himself. The narrator asks what Don Caetano did to produce that conviction and leaves the question unanswered.",
+      "sequence": 1
+    },
+    {
+      "slug": "a-glacier-on-the-reel-and-a-draft-in-the-barn",
+      "story": "all-pieces-of-a-river-shore",
+      "title": "The glacier on the reel and the cold in the barn",
+      "incident": "The northernmost reel shows foaming water, mist and a blue mass that Charles Longbank identifies as a glacier. The reel runs out. As the conversation turns to the marks on the film, Leo complains of a bitterly cold draft.",
+      "code": "X1788.3*(af)",
+      "motif": "A picture of an iceberg freezes water in the room where it hangs",
+      "degree": "Analogue",
+      "note": "In an American newspaper yarn from 1855, a picture of ice chills the room enough to freeze water. Lafferty brings pictured ice and a viewer’s physical chill together, then leaves the source of the draft unknown.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-eighteen-foot-whorls",
+      "story": "all-pieces-of-a-river-shore",
+      "title": "Eighteen-foot loops and whorls",
+      "incident": "Leo notices cloudy patches on several strips. On the last reel a smudge seems to hang between him and the shore. Charles dreads naming it. The closing description gives its shape and scale, loops and whorls eighteen feet long.",
+      "code": "A972(ca)",
+      "motif": "Giants leave their finger marks on the rocks they throw",
+      "degree": "Analogue",
+      "note": "In legends from Yorkshire and Lancashire, marks left on a stone show where a giant’s fingers gripped it. The marks on the picture suggest the size of someone who handled it. Their shape is visible. The identity of whoever left them remains open.",
+      "sequence": 3
+    },
+    {
+      "slug": "delado-remembers-a-hundred-thousand-faces",
+      "story": "all-the-people",
+      "title": "Delado remembers a hundred thousand faces",
+      "incident": "Asked how many people one mind can hold, the politician Mike Delado offers himself as the measure. At seventy, he says, he knows ten thousand people well, thirty thousand by name and probably a hundred thousand by sight. Anyone he has once known stays in his memory.",
+      "code": "X1014*",
+      "motif": "Lie: remarkable memory",
+      "degree": "Broad heading",
+      "note": "The boast belongs to Delado. He even says that five memory courses taught him tricks he had already discovered. Trotz takes him seriously because he needs to know where the human limit lies.",
+      "sequence": 1
+    },
+    {
       "slug": "trotz-knows-who-is-home-sick",
       "story": "all-the-people",
       "title": "Trotz knows who is home sick in Kalamazoo",
@@ -211,7 +808,29 @@
       "motif": "Magic knowledge of events in a distant place",
       "degree": "Analogue",
       "note": "In Baughman’s adjoining D1813.1, a dream can disclose what is happening elsewhere. Trotz receives his knowledge while awake. His brain is an accumulator at the center that registers the aura of every living person.",
-      "sequence": 1
+      "sequence": 2
+    },
+    {
+      "slug": "trotz-learns-who-gave-him-a-father",
+      "story": "all-the-people",
+      "title": "Trotz learns who gave him a father",
+      "incident": "Trotz thinks the children calling him a tin man must know about his father’s Wichita junk business. When he insists on an explanation, Cooper tells him he never had a father. His makers gave him memories and a hometown to go with them.",
+      "code": "J2013",
+      "motif": "Man made to believe that he is someone else",
+      "degree": "Analogue",
+      "note": "Baughman’s examples turn on a mistaken identity contrived by others. The center gives Trotz a past at manufacture, and he uses its invented family history to explain a taunt about what his body is made of.",
+      "sequence": 3
+    },
+    {
+      "slug": "trotz-walks-away-from-his-own-brain",
+      "story": "all-the-people",
+      "title": "Trotz walks away from his own brain",
+      "incident": "Cooper takes Trotz downstairs to see the immense accumulator that serves as his brain. Trotz feels sad walking back to the office and leaving it behind. In front of the window he works out where the invaders are while his brain is a hundred yards away.",
+      "code": "X599.1*(a)",
+      "motif": "Person lacking brain runs for office",
+      "degree": "Analogue",
+      "note": "In Baughman’s joke a patient walks off while his brain is in the doctor’s pan. Later he says it would only hinder his political career. Trotz continues to use his distant brain and privately wonders whether Cooper’s mind is a hindrance.",
+      "sequence": 4
     },
     {
       "slug": "the-alien-points-at-a-child",
@@ -222,7 +841,977 @@
       "motif": "Magic murder",
       "degree": "Broad heading",
       "note": "Baughman also records the death-dealing glance. Lafferty uses a gesture whose power he leaves unexplained. Thompson’s fuller index lists the precise gesture under D2061.2.3, murder by pointing.",
+      "sequence": 5
+    },
+    {
+      "slug": "penandrew-takes-prester-johns-gift",
+      "story": "the-all-at-once-man",
+      "title": "Prester John finds someone to take the gift",
+      "incident": "After a year away, Penandrew returns with the face of a boy, a youth, a man and an old man all at once. Pressed by his friends, he says he found Prester John alive and took the power from him. Only one person can hold it. Its former bearer, old enough to remember the fall of Jerusalem, crumbled to dust.",
+      "code": "D1751",
+      "motif": "Magic passes from one person to another",
+      "degree": "Close parallel",
+      "note": "Barnaby hears this as a confession of murder. Penandrew says Prester John had long been looking for someone to relieve him of the gift. The friends believe him, with reservations.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "D1896",
+          "motif": "Sudden aging on return from fairyland",
+          "degree": "Analogue",
+          "note": "In Baughman’s Welsh and English accounts, years spent in fairyland can overtake the traveler at once and leave dust. In Penandrew’s account the accumulated age catches up with the man who stays behind and surrenders his power."
+        }
+      ]
+    },
+    {
+      "slug": "the-three-nephews-wear-penandrew-out",
+      "story": "the-all-at-once-man",
+      "title": "The nephews grow strong as their uncle grows old",
+      "incident": "After Penandrew loses his hold on the gift, three supposed nephews move in. They have his loud voice and his mismatched eyes. As they take over the house, his younger selves disappear from his face. After three years he dies looking ninety, though he is little more than fifty.",
+      "code": "D1890",
+      "motif": "Magic aging",
+      "degree": "Close parallel",
+      "note": "Before the nephews came, only the oldest part of Penandrew grew older. Now his friends can see nothing of the boy or the young man in him. After the funeral nobody can find a record that he ever had nephews.",
+      "sequence": 2,
+      "parallels": [
+        {
+          "code": "E251.3.3(a)",
+          "motif": "A vampire drains its relatives by unknown means",
+          "degree": "Analogue",
+          "note": "The narrator likens the nephews to bloodsuckers draining their host. He sees Penandrew waste away without witnessing any feeding. Even the supposed kinship changes meaning when the younger selves return to him."
+        }
+      ]
+    },
+    {
+      "slug": "revelry-outlasts-the-nephews",
+      "story": "the-all-at-once-man",
+      "title": "The parties outlast the partygoers",
+      "incident": "After Penandrew’s funeral the nephews vanish. Neighbors still hear them and the women who used to come after dark carrying on inside the Harrow Street house. The noise lasts for months and makes the house famous.",
+      "code": "E337.1.3",
+      "motif": "The sounds of former revelry haunt a place",
+      "degree": "Close parallel",
+      "note": "The first sign of a haunting is a familiar noise. The neighbors heard these same parties when the nephews could still be seen and the police van called at the house.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-witches-are-zoes-own-wraiths",
+      "story": "the-all-at-once-man",
+      "title": "The women’s voices come together in Zoe",
+      "incident": "A dozen women used to visit the house after dark. Their voices can still be heard after the funeral. When Zoe moves back in, the separate voices come together in hers. The narrator identifies the women as wraiths of Zoe herself.",
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue",
+      "note": "Baughman describes the apparition of a living person in that person’s likeness. Here a dozen partial voices give away whose wraiths they are. The narrator hears evidence that the three nephews have likewise gone back into John.",
+      "sequence": 4
+    },
+    {
+      "slug": "zoe-goes-back-to-her-buried-husband",
+      "story": "the-all-at-once-man",
+      "title": "Zoe goes home to her buried husband",
+      "incident": "Zoe stays away from the funeral and tells the others she will go back to John when he is better. She later admits she took his gift and says she will give it back. She moves home. John walks through the door to talk with the men who saw him dead, and the neighbors continue to hear the couple together.",
+      "code": "E321.2",
+      "motif": "A dead husband returns to live with his wife",
+      "degree": "Close parallel",
+      "note": "When the police call, Zoe answers as a wife entitled to an evening at home with her husband. John has his own explanation for the funeral. Only his oldest self was in the coffin, and he can no longer tell his friends anything about that self’s fate.",
+      "sequence": 5
+    },
+    {
+      "slug": "the-radio-operator-lifts-the-ball-from-the-pitchers-hand",
+      "story": "the-all-star-series",
+      "title": "A spectator makes the ball jump from the pitcher’s hand",
+      "incident": "Skeet remembers baseballs with receivers at their cores. An amateur radio operator in the bleachers could make a ball turn somersaults or jump from the pitcher’s hand straight to the spectator.",
+      "code": "D2135.0.2",
+      "motif": "A witch makes an object rise into the air and defy gravity",
+      "degree": "Analogue",
+      "note": "In Baughman’s New York example a witch levitates a snuffbox. Lafferty gives a spectator the same command over an object in someone else’s sight and supplies a radio receiver to account for the trick.",
+      "sequence": 1
+    },
+    {
+      "slug": "andy-amphi-jumps-for-fly-balls",
+      "story": "the-all-star-series",
+      "title": "Andy Amphi jumps for fly balls",
+      "incident": "The announcers credit two star players with helping win over fans prejudiced against giant toads. When Andy Amphi’s name comes up, what they remember is how he could jump for a fly.",
+      "code": "X1342.2(d)",
+      "motif": "A bullfrog leaps a hundred yards into the air and catches a chickenhawk",
+      "degree": "Analogue",
+      "note": "In the Ozarks tale the astonishing part is the frog’s aerial interception of a bird. Andy makes the same sort of leap for a batted ball. The announcer gives no height or distance.",
       "sequence": 2
+    },
+    {
+      "slug": "gobbo-swallows-the-ball",
+      "story": "the-all-star-series",
+      "title": "Gobbo swallows the baseball",
+      "incident": "Gobbo, the first of the giant toads admitted to baseball, used to swallow the ball when he got mad. It got a laugh until the delays forced the league to make a rule.",
+      "code": "X1342.3",
+      "motif": "A frog eats a plowshare",
+      "degree": "Analogue",
+      "note": "Both jokes give an amphibian a piece of human equipment to swallow. Gobbo does it in a fit of temper, and the recurring loss of the ball holds up play.",
+      "sequence": 3,
+      "parallels": [
+        {
+          "code": "X1341.1*",
+          "motif": "The great toad",
+          "degree": "Broad heading",
+          "note": "Baughman also records a toad so large that it fills a peck or bushel measure. Lafferty imagines toads large enough to take the field with the other players."
+        }
+      ]
+    },
+    {
+      "slug": "moxie-materializes-a-ball-for-the-tag",
+      "story": "the-all-star-series",
+      "title": "Moxie makes a spare ball for the tag",
+      "incident": "When Moxie misses the ball at second base, he materializes another one for the tag. He can wait for the runner with a ball in each hand. The umpires start confiscating his spares.",
+      "code": "K10",
+      "motif": "An athletic contest won by deception",
+      "degree": "Analogue",
+      "note": "Moxie can make a missed play look like a successful one by tagging with the wrong ball. The announcers recall his advantage on an individual play and give no result for the game.",
+      "sequence": 4
+    },
+    {
+      "slug": "sammy-spans-the-distance-between-bases",
+      "story": "the-all-star-series",
+      "title": "Sammy can reach the next base with his tail still behind him",
+      "incident": "Sammy the Snake has trouble holding a bat and taking a full swing, though he bunts beautifully. He measures ninety-four feet and the bases are only ninety feet apart. One opponent tries stamping on his tail. Sammy steals nine hundred bases in a season.",
+      "code": "X1321.1.1",
+      "motif": "A remarkably long snake",
+      "degree": "Close parallel",
+      "note": "The baseball measurement gives the old giant-snake boast a job to do. Sammy’s body can span the gap a runner ordinarily has to cross. His friends call him a snake while disputing whether he is really a legless lizard or an annelid.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "B211.1.3.1(b)",
+          "motif": "A retired racehorse gets a base hit but cannot run",
+          "degree": "Analogue",
+          "note": "Both baseball jokes turn on the mismatch between an animal’s batting and its base running. Sammy reverses the horse’s difficulty. His build limits his swing and gives him a tremendous advantage on the bases."
+        }
+      ]
+    },
+    {
+      "slug": "sammy-tells-stories-on-the-banquet-circuit",
+      "story": "the-all-star-series",
+      "title": "Sammy tells dialect stories at banquets",
+      "incident": "After his coaching career Sammy takes up after-dinner speaking. His listeners remember him coiling up on the floor, resting his head on the table, smoking a cigar and telling dialect stories.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "note": "Sammy’s listeners pay him the compliment they would pay another practiced storyteller. It is his command of dialect that they remember.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-imperator-insists-on-horsehide",
+      "story": "the-all-star-series",
+      "title": "The Imperator insists on horsehide",
+      "incident": "Old Nell, the last horse in the universe, is eating oats while the final series gets under way. The Imperator has forced an agreement that a regulation ball must always have a horsehide cover. The Proconsul asks about rescinding it. The Imperator insists on keeping the rule and takes credit for defeating baseball by a legality.",
+      "code": "J1161.1",
+      "motif": "Three depositors can reclaim their money when all three ask for it",
+      "degree": "Analogue",
+      "note": "In Baughman’s tale a banker invokes an agreed condition after one of three depositors has taken the money. The remaining two cannot meet it alone. The Imperator likewise relies on the disappearance of something indispensable to an agreement. He has the power to change the rule and chooses to let Nell supply the last ball.",
+      "sequence": 7
+    },
+    {
+      "slug": "grimoire-offers-dalton-the-whiskey",
+      "story": "almost-perfect",
+      "title": "Grimoire offers Dalton a last drink",
+      "incident": "The doctor wagers a quart of whiskey on how long it will be before Dalton lies on Grimoire’s table. Dalton asks Grimoire to open the bottle beside his body if he dies early. When the man certified dead sits up and stretches out a hand, Grimoire offers him the drink. His own hand shakes too much to pass it.",
+      "code": "N78(b)",
+      "motif": "A man wagers that he can offer a drink to a criminal on the gibbet",
+      "degree": "Analogue",
+      "note": "In the English wager tale a hidden man supplies the corpse’s answer. Dalton himself asked for the drink while alive. His old companions bet on the timing of his death, and his hand really does move.",
+      "sequence": 1
+    },
+    {
+      "slug": "grimoire-kills-the-man-certified-dead",
+      "story": "almost-perfect",
+      "title": "Grimoire kills the man already certified dead",
+      "incident": "Dalton sits up on the undertaker’s table, wheezes and opens his eyes. Grimoire recognizes that he might still be saved. He kills him, believing no one could suspect the undertaker of murdering a man delivered to him as a corpse.",
+      "code": "X1662*(a)",
+      "motif": "Sunshine revives a corpse brought to demonstrate a funeral, and the man has to be killed again",
+      "degree": "Analogue",
+      "note": "In Baughman’s Florida yarn the body imported for a funeral comes to life and starts shooting. Lafferty uses the same turn from funeral preparations to a killing, but Dalton was certified dead in error. He is helpless when Grimoire kills him.",
+      "sequence": 2
+    },
+    {
+      "slug": "grimoire-names-the-flaw-in-his-perfect-murder",
+      "story": "almost-perfect",
+      "title": "Grimoire names the flaw in his perfect murder",
+      "incident": "At the reading of the wills, Grimoire confirms that Dalton came to on his table. Asked whether Dalton spoke about his heirs, Grimoire says he gave him no chance. He tells the family that he killed him. When the lawyer asks what could have spoiled such a perfect crime, Grimoire names himself.",
+      "code": "N271",
+      "motif": "Murder will out",
+      "degree": "Broad heading",
+      "note": "Betty-Jo saw fear on her grandfather’s face, but no one has accused the undertaker of murder. Faced with his own short prognosis, he tells the truth unprompted by any accusation.",
+      "sequence": 3
+    },
+    {
+      "slug": "sydney-flies-in-his-dream",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Sydney flies in his dream",
+      "incident": "Sydney, an ordinary freshwater turtle the day before, has grown wings and flies badly enough to worry the college directors. Roxanna says the turtle dreams of flying. People can see him fly in the dream, and their observations confirm that he is airborne.",
+      "code": "F1068",
+      "motif": "A realistic dream",
+      "degree": "Broad heading",
+      "note": "Roxanna gives the dream to the turtle. Its extraordinary feature is that other people can observe and verify what the dreamer experiences.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "B15",
+          "motif": "Animals with unusual limbs or members",
+          "degree": "Broad heading",
+          "note": "Anselm recognizes the turtle by his eyes and familiar grunt. The wings protruding through his shell are new."
+        }
+      ]
+    },
+    {
+      "slug": "hermiones-eyes-show-two-colors",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Hermione has one red eye and one green eye",
+      "incident": "The directors discovered contact lenses when a calf turned up with American flags on his eyes. Jordan checks Hermione the anaconda for a similar trick. He finds no lenses and cannot account for her red and green eyes. Irene says the snake dreams herself those colors.",
+      "code": "B15.4",
+      "motif": "Animals with unusual eyes",
+      "degree": "Broad heading",
+      "note": "The mismatched colors are the feature everyone can see. The calf provides a useful test case because the source of its remarkable eyes was found.",
+      "sequence": 2
+    },
+    {
+      "slug": "hermione-gets-the-last-word",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Hermione gets the last word",
+      "incident": "Hermione answers Jordan’s inquiry with a joke, addresses her friend Irene and repeats an expression Irene uses. Later she finds the hall in an uproar and uses some of her forty-nine words to tell the assembled people who the joke is on.",
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "note": "Hermione can repeat a word she hears and also choose words to fit her listeners. Her return to comment on the pandemonium supplies the clearest instance.",
+      "sequence": 3
+    },
+    {
+      "slug": "twelve-children-wake-with-duck-feet",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Twelve children wake with duck feet",
+      "incident": "The directors’ children gather at dusk, agree to think of ducks, drink together and smash their cups. In the morning Roxanna cuts a hole in her dress for her tail feathers. All twelve appear with feathered faces, tails and duck feet. Job points out that they still have no wings.",
+      "code": "D447",
+      "motif": "Parts of an animal or human body are transformed",
+      "degree": "Broad heading",
+      "note": "The assortment of new parts matters to the children. They cannot wear their shoes, and the feathers alone cannot give them the flight their parents hoped for. Anatole leaves open how literally the change has taken place.",
+      "sequence": 4,
+      "parallels": [
+        {
+          "code": "D1242",
+          "motif": "A magic fluid",
+          "degree": "Analogue",
+          "note": "Everyone in the circle drinks from the same jug before the change. Anatole calls its contents an elixir and offers his own theory of how it affects perception."
+        }
+      ]
+    },
+    {
+      "slug": "twelve-is-nearly-fewer-than-ten",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Salto counts twelve as nearly fewer than ten",
+      "incident": "Salto announces that the twelve children vindicate a prediction about evolutionary change in very small populations. He quotes an estimate, favored by some, of fewer than ten individuals, then declares that twelve comes very close to satisfying it.",
+      "code": "J2213.5",
+      "motif": "Twenty better than ten",
+      "degree": "Analogue",
+      "note": "Baughman’s speaker gives twenty as the required number of daily prayers. When corrected, he turns the excess into a virtue. Salto makes a similar escape from an inconvenient count by treating the difference as negligible.",
+      "sequence": 5
+    },
+    {
+      "slug": "the-audience-grows-feathers",
+      "story": "along-the-san-pennatus-fault",
+      "title": "The audience grows feathers",
+      "incident": "Anatole predicts that the children will recover as the spectators take their place. A reporter finds he cannot sit properly. Another takes off her shoes as her face sprouts feathers and her feet change. Even the guards decide they can restore order only when they are people again.",
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue",
+      "note": "Anatole says the change looks real to everyone, including those who experience it. The audience lives out his prediction. He also admits that the bodily change may be real, a possibility the story leaves open.",
+      "sequence": 6
+    },
+    {
+      "slug": "titus-shoots-the-tips-off-noses",
+      "story": "along-the-san-pennatus-fault",
+      "title": "Titus shoots the tips off noses",
+      "incident": "People besieging Titus Chesty’s shack hope that his changing elbow will spoil his marksmanship. Each guard who peers from behind a tree loses the tip of his nose.",
+      "code": "X981*(ac)",
+      "motif": "A marksman shoots the bill off a woodpecker",
+      "degree": "Analogue",
+      "note": "The Arkansas tall tale makes its marksman accurate enough to clip a woodpecker’s bill. Titus repeatedly clips the corresponding feature on a human face. The bird’s delay in noticing its loss belongs to the Arkansas telling.",
+      "sequence": 7
+    },
+    {
+      "slug": "willy-invents-the-graf-doktor",
+      "story": "aloys",
+      "title": "Willy invents the Graf-Doktor",
+      "incident": "Outside the award hall, a gentleman calls Aloys by name, says he recognizes greatness in him and introduces himself as Graf-Doktor Hercule Bienville-Stravroguine. He leads the nervous mathematician to a room behind the cloakroom. The narrator tells us that Willy McGilly invented the name on the spot.",
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading",
+      "note": "Willy’s two audiences meet two different men. For Aloys he invents a distinguished host who knows whom to welcome. For the scholars inside he takes the identity of their invited guest.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-snake-oil-speech-wins-the-prize",
+      "story": "aloys",
+      "title": "A snake-oil speech wins a scholar’s prize",
+      "incident": "A formally dressed speaker takes the platform as Professor Foulcault-Oeg. The scholars delight in his account of the universe and give him the trophy. At Wreckville, Willy admits that he once gave the same speech to sell snake oil in New Mexico. The real Aloys heard what he could from the cloakroom floor.",
+      "code": "H607.2.1(b)",
+      "motif": "A shoemaker posing as a professor wins a prize for misunderstood gestures",
+      "degree": "Analogue",
+      "note": "In the Aberdeen tale, a professor finds profound theology in a shoemaker’s gestures and awards him the prize. Willy gives an audience of scholars a sales pitch in the guise of a lecture. Willy originally addressed prospective buyers of a remedy. This audience hears a revelation.",
+      "sequence": 2,
+      "parallels": [
+        {
+          "code": "H561.2",
+          "motif": "A herdsman takes an abbot’s place and answers the king’s riddles",
+          "degree": "Analogue",
+          "note": "Baughman’s tale type 922 includes an Aberdeen shoemaker and an English miller who each stand in for a professor. The herdsman’s answers save the abbot. Willy leaves the prizewinner bound, gives his own performance and pockets the proceeds."
+        }
+      ]
+    },
+    {
+      "slug": "the-childrens-afternoon-lasts-for-centuries",
+      "story": "among-the-hairy-earthmen",
+      "title": "One afternoon leaves centuries of Earth history",
+      "incident": "Seven Children have an afternoon free and spend it on Earth. By the time they tire of their games, two or three centuries have passed for the people whose wars they fought and whose rulers they played.",
+      "code": "F377(b)",
+      "motif": "King Herla’s short visit to a fairy king lasts two hundred years",
+      "degree": "Analogue",
+      "note": "Both visits occupy a short interval for the travelers while centuries elapse by Earth’s reckoning. Herla is an earthly king who goes to fairyland. Lafferty gives the travelers the opposite itinerary and lets them act throughout those centuries.",
+      "sequence": 1
+    },
+    {
+      "slug": "lonnie-takes-the-throne-as-sigismund",
+      "story": "among-the-hairy-earthmen",
+      "title": "Lonnie claims the throne as the dead Sigismund",
+      "incident": "Lonnie drives Wenceslas from the throne and tells the people that he is Sigismund, the son of Charles whom they believed dead. Michael returns in the body of Wenceslas, and Ralpha takes the part of Jobst. Earthlings serve in the three rivals’ armies.",
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Broad heading",
+      "note": "Lonnie’s claim succeeds because the people accept the identity he gives them. The narrator confirms that Sigismund really died and distinguishes Michael’s deliberately constructed Wenceslas from the ruler Lonnie deposed.",
+      "sequence": 2
+    },
+    {
+      "slug": "bea-stages-the-witches-bonfire",
+      "story": "among-the-hairy-earthmen",
+      "title": "Bea makes a pastoral out of burning witches",
+      "incident": "Bea devises an evening entertainment for the Children. Against a backdrop of cattle and frosty fields, they burn twenty thousand witches.",
+      "code": "G275.3",
+      "motif": "A witch is burned",
+      "degree": "Close parallel",
+      "note": "The burning itself supplies the correspondence. The Children enjoy the spectacle. Nobody seeks relief from a spell, the motive Baughman specifies in a narrower version.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-children-make-fortune-telling-globes",
+      "story": "among-the-hairy-earthmen",
+      "title": "The Children make glass globes that show fortunes",
+      "incident": "In Hobble’s glassworks the Children make things for one another. Among the gifts they keep from the smash heap are globes for telling fortunes, with people and scenes changing inside them.",
+      "code": "D1323.4",
+      "motif": "A sphere gives clairvoyant sight",
+      "degree": "Close parallel",
+      "note": "Both the shape and the stated use identify the object. Lafferty gives a glimpse of the moving figures inside the glass and leaves the fortunes themselves untold.",
+      "sequence": 4
+    },
+    {
+      "slug": "glass-witches-fly-in-hobbles-workshop",
+      "story": "among-the-hairy-earthmen",
+      "title": "The glassmakers make witches that fly",
+      "incident": "The Children fashion toys in Hobble’s workshop. A glass cat sparks when stroked, and figures of witches can fly. Earthlings later study some of the discarded objects and try to copy them.",
+      "code": "G242",
+      "motif": "A witch flies through the air",
+      "degree": "Analogue",
+      "note": "The glassmaker reproduces the action that identifies a flying witch. Here the witch is a figure made in a furnace. Lafferty supplies no broomstick or other means of flight.",
+      "sequence": 5
+    },
+    {
+      "slug": "hobble-puts-his-double-to-work",
+      "story": "among-the-hairy-earthmen",
+      "title": "Hobble makes a second Hobble to work beside him",
+      "incident": "Hobble builds a body just like his own in his shop and brings it to life. Maker and creature work side by side. Nobody can tell which is which, and in the end neither can they.",
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue",
+      "note": "The object begins as a body under construction and ends as someone who can share both the work and a decision about his future. The story leaves the original and the copy with equal claims to the name Hobble.",
+      "sequence": 6,
+      "parallels": [
+        {
+          "code": "D1601",
+          "motif": "Object labors automatically",
+          "degree": "Analogue",
+          "note": "Baughman includes tools that perform their own work. Hobble makes an entire workmate who can labor alongside him."
+        }
+      ]
+    },
+    {
+      "slug": "earthlings-copy-the-childrens-inventions",
+      "story": "among-the-hairy-earthmen",
+      "title": "Hobble’s printing device joins a history of borrowed inventions",
+      "incident": "The Children take up books when Hobble invents a printing device. Earthlings copy what the Children make for their games and workshops. The resulting catalogue of human advances runs from the astrolabe and printing to the violin and the mechanical clock.",
+      "code": "X1011(a)",
+      "motif": "A person is credited with innovations",
+      "degree": "Analogue",
+      "note": "Baughman gives legendary inventors credit for familiar practices. Here one invention has a named maker, while the narrator attributes a whole period of technical change to people imitating seven visitors.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-children-play-saints-in-hair-shirts",
+      "story": "among-the-hairy-earthmen",
+      "title": "The Children play Saints in hair shirts and ashes",
+      "incident": "After the Pilgrim orders them home, the Children devise a final game. For their misuse of borrowed bodies and of living soldiers, they assume the dress and ashes of penitents. Earthlings take the practice up again.",
+      "code": "Q520",
+      "motif": "Penances",
+      "degree": "Broad heading",
+      "note": "The narrator names the wrongs for which the Children do penance and points out how carefully they waited until they had finished enjoying themselves.",
+      "sequence": 8
+    },
+    {
+      "slug": "one-hobble-remains-on-earth",
+      "story": "among-the-hairy-earthmen",
+      "title": "One of the two Hobbles stays on Earth",
+      "incident": "The narrator repeats a theory about the departure. Hobble and the creature he made toss a coin because neither can tell which is the original. One goes home. The other, still concerned with inventions, stays among the earthlings.",
+      "code": "A570",
+      "motif": "The culture hero still lives",
+      "degree": "Analogue",
+      "note": "A maker credited with the printing device and other crafts supposedly survives among the people who learned from him. Lafferty gives the survival story a further uncertainty. Either the inventor or his manufactured double may have stayed.",
+      "sequence": 9
+    },
+    {
+      "slug": "absalom-stein-has-been-king-of-tyre",
+      "story": "anamnesis",
+      "title": "Absalom Stein has been King Hiram of Tyre",
+      "incident": "A verse introduces Absalom Stein as the former King Hiram of Tyre. The narrator vouches for that life and then wonders whether Absalom is still living it. Tonight he is sitting on a schoolteacher’s lap at a club in St. Louis.",
+      "code": "E600",
+      "motif": "Reincarnation",
+      "degree": "Analogue",
+      "note": "Baughman defines reincarnation as returning from death in another form. The first account of Hiram gives Absalom a former life. The narrator’s qualification leaves open whether his identities can coexist.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-duffeys-call-strangers-by-name",
+      "story": "anamnesis",
+      "title": "The Duffeys greet strangers by name",
+      "incident": "Several people at the Rounders’ Club have never met, even in some cases never heard of each other. They call each other by name. Mary Catherine later recognizes both Hans and his wife, though Hans cannot guess Mary Catherine’s name before she introduces herself.",
+      "code": "D1810",
+      "motif": "Magic knowledge",
+      "degree": "Broad heading",
+      "note": "The narrator attributes this recognition to Duffey magic. Mary Catherine knows people about whom she had received no ordinary information, and Hans’s failure to recognize her shows where his own knowledge stops.",
+      "sequence": 2
+    },
+    {
+      "slug": "mary-catherine-has-dreamed-of-finnegan",
+      "story": "anamnesis",
+      "title": "Mary Catherine knows Finnegan’s face from a dream",
+      "incident": "Mary Catherine asks Hans if Finnegan has arrived. She dreamed of Finnegan the previous night and is sure she will know him by sight when he comes.",
+      "code": "D1810.8",
+      "motif": "Magic knowledge from a dream",
+      "degree": "Broad heading",
+      "note": "The dream supplies a stranger’s appearance in advance of meeting him. Mary Catherine reports the dream herself. The story does not show her later picking Finnegan out of a crowd.",
+      "sequence": 3
+    },
+    {
+      "slug": "mary-virginias-greeting-shakes-the-chandeliers",
+      "story": "anamnesis",
+      "title": "Mary Virginia’s gentle greeting shakes the chandeliers",
+      "incident": "Mary Virginia Schaeffer senses Duffey’s arrival before the others notice him. She welcomes him and calls for bread and wine. The chandeliers quiver at the sound of her gentle voice.",
+      "code": "X937(cc)",
+      "motif": "A hero’s voice breaks windows",
+      "degree": "Analogue",
+      "note": "In Baughman’s lumbermen’s stories a voice can break the glass in a building. Mary Virginia only makes the fixtures shake. The joke lies in giving so gentle a speaker that force.",
+      "sequence": 4
+    },
+    {
+      "slug": "teresas-faint-giggle-carries-for-blocks",
+      "story": "anamnesis",
+      "title": "Teresa’s faint giggle gives her away",
+      "incident": "A longtime employee at Rounders’ hears Teresa giggling while she is still blocks away. It is how people know when she and Vincent are meeting in their secluded alcove. Monica hears her coming too. The employee has heard that the giggle remains just as faint all the way to Heaven.",
+      "code": "X937(aa)",
+      "motif": "A girl’s scream can be heard five miles away",
+      "degree": "Analogue",
+      "note": "The Texas example measures the reach of a scream. Teresa’s laugh carries across the city without ever sounding loud. Its arrival at the club gets two witnesses, while the claim about Heaven comes from a traveler.",
+      "sequence": 5
+    },
+    {
+      "slug": "teresa-asks-god-to-improve-duffeys-looks",
+      "story": "anamnesis",
+      "title": "Teresa asks God to improve Duffey’s looks",
+      "incident": "Teresa seats Duffey in a chair and takes God to task over his appearance. His friends watch his face improve. Teresa asks God to ease off a little before the result makes him vain. Finnegan notices the change the next morning.",
+      "code": "V222",
+      "motif": "A miraculous sign reveals a saint",
+      "degree": "Close parallel",
+      "note": "People have already suspected Teresa is a saint. The improvement they see while she speaks to God bears out their judgment. Duffey himself later credits her intercession.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-narrator-recounts-the-broken-mirror",
+      "story": "anamnesis",
+      "title": "A thousand pieces of mirror turn out to be thirteen",
+      "incident": "Papa Piccone gives Duffey a mirror. The narrator says it shatters into a thousand pieces, with everyone there to see it, then takes back that count. Piccone brought a trick mirror that breaks into thirteen pieces and fits together again.",
+      "code": "X904",
+      "motif": "The teller reduces the size of his lie",
+      "degree": "Close parallel",
+      "note": "Baughman records tellers who scale down a numerical boast. Here the same narrator both vouches for the thousand and corrects it. The joke explains the broken mirror while leaving the change in Duffey’s looks intact.",
+      "sequence": 7
+    },
+    {
+      "slug": "finnegan-orders-a-hundred-oysters",
+      "story": "anamnesis",
+      "title": "Finnegan orders a hundred oysters",
+      "incident": "Finnegan orders a hundred oysters at breakfast. Duffey recalls the Irish hero whose task was to eat a hundred oysters, each bigger than a wagon wheel. Finnegan owns up to having been Finn McCool. The oysters served in St. Louis are all eaten, with help from new friends.",
+      "code": "X931(e)",
+      "motif": "Capacity of the remarkable eater",
+      "degree": "Analogue",
+      "note": "The old labor measures the hero’s appetite by both the number and the size of his oysters. The modern meal repeats the number. The narrator gives the other diners credit, and gives the modern oysters no extraordinary dimensions.",
+      "sequence": 8
+    },
+    {
+      "slug": "teresa-and-finnegan-remember-twelve-years-together",
+      "story": "anamnesis",
+      "title": "Teresa and Finnegan remember twelve years of marriage",
+      "incident": "At their first meeting in the flesh, Teresa and Finnegan compare memories of their children, their kitchen oilcloth and a broken back step. Both remember twelve years together. Neither can find a place for those years in the life each remembers living elsewhere.",
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue",
+      "note": "Baughman’s visitors find that time in fairyland and time at home have run differently. Lafferty gives the discrepancy to a couple who can check the details with each other. Their remembered marriage fits no interval at home. Finnegan calls it a possible discarded history. The narrator leaves open whether their married life continues elsewhere.",
+      "sequence": 9
+    },
+    {
+      "slug": "the-sleazy-seven-meet-again",
+      "story": "anamnesis",
+      "title": "All seven wartime friends gather again",
+      "incident": "Five of the Sleazy Seven returned from the Pacific war. Finnegan says all seven have turned up in St. Louis. He has just talked to a comrade killed in New Guinea and wonders if the man knows he is a ghost. Of a different dead acquaintance he says that the man is living in a past in which he is still alive.",
+      "code": "E300",
+      "motif": "Friendly return from the dead",
+      "degree": "Broad heading",
+      "note": "The conversation with the man killed in New Guinea makes the reunion a social visit by the dead. Finnegan distinguishes this ghost from the acquaintance he places in another time.",
+      "sequence": 10
+    },
+    {
+      "slug": "the-reader-is-holding-the-proof",
+      "story": "anamnesis",
+      "title": "The reader is already holding the proof",
+      "incident": "The narrator says that Duffey’s world came back to life in St. Louis and is growing still. An imagined questioner wants proof to hold. The narrator replies that the chapbook the reader already holds exists only in Duffey’s world, and challenges the reader to find it anywhere else.",
+      "code": "Z13",
+      "motif": "A catch tale prompts the listener to ask the question that will draw a ridiculous answer",
+      "degree": "Analogue",
+      "note": "The ending supplies both the skeptical question and its answer. Lafferty turns the oral teller’s catch into something a reader can put a hand on. The chapbook is made to count as evidence for the world that contains it.",
+      "sequence": 11
+    },
+    {
+      "slug": "austro-gets-dog-into-the-club",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "Austro gets Dog into the club",
+      "incident": "When Austro nominates his dog for a vacant place, Dennis fears the club will be laughed at. Austro says the dog could swallow the scoffers whole. Lowell points out what it would mean to have the biggest dog in the world as a member. They admit him. Later the narrator says Dog clears thickets and blackjack oaks for roughage.",
+      "code": "X1215.2",
+      "motif": "A dog of extraordinary size",
+      "degree": "Close parallel",
+      "note": "In Baughman’s Michigan example X1215.2(b), Paul Bunyan’s dog measures twelve feet long. Austro makes his animal’s size an argument for admitting him. Nobody actually gets swallowed.",
+      "sequence": 1
+    },
+    {
+      "slug": "amelia-draws-rain-into-the-birdbath",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "Amelia draws rain into a birdbath",
+      "incident": "Amelia Corngrinder makes a private shower fall into the Donners’ birdbath while her mother praises her goodness. Needled by Susie, Amelia dances again and draws down more water. When something large and alive strikes the basin, she loses her concentration and the shower spreads into a thin sprinkle over several blocks.",
+      "code": "D2143.1.9",
+      "motif": "A witch draws rain or snow from clouds with a wave of the hand",
+      "degree": "Analogue",
+      "note": "In the Sutherland account a hand gesture draws precipitation from the clouds. Amelia’s movements direct a fall of water to one small spot. Her mother calls the power angelic.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-seven-clouds-copy-the-seven-willow-dancers",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "Seven clouds copy the willow dancers",
+      "incident": "At the Civic Center, clouds take on the shape and movement of the children dancing below. The seven dancers turn their seven clouds into separate showers, each under their control, that spill into the fountains. Even Barnaby, who called the whole thing a fraud, asks whether Austro can undo it.",
+      "code": "D1782.1",
+      "motif": "Magic by imitating the desired action",
+      "degree": "Close parallel",
+      "note": "The question of who makes rain has already come up at the birdbath. At the public demonstration the spectators see a further detail. The pattern performed on the ground appears in the sky.",
+      "sequence": 3
+    },
+    {
+      "slug": "a-spectator-sees-the-hairy-hill-walk-away",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "A spectator sees the hairy hill walk away",
+      "incident": "A woman spots a huge dog at the Civic Center. A moment later she sees only a hairy hill, perhaps thirty feet high. Her husband supposes the city put it there for children to play on. When the hill gets up and walks away, he assumes the city has changed its plans.",
+      "code": "X1322.1*(c)",
+      "motif": "A man mistakes a giant turtle for an island and wakes miles away on its back",
+      "degree": "Analogue",
+      "note": "In the Missouri and Michigan tall tale, the supposed piece of land travels with the animal. Dog makes his bulk serve as camouflage. The spectators see the hill move while standing safely on the pavement.",
+      "sequence": 4
+    },
+    {
+      "slug": "susie-cracks-the-willow-dancers-glasses",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "Susie cracks the willow dancers’ glasses",
+      "incident": "Susie has spent the day remarking that people’s spectacles are cracked. When the rival dancers hold the advantage, she says she will try a trick. She tells all seven that their glasses are cracked. The lenses and the dancers’ psychic defenses crack together, turning the contest in her club’s favor.",
+      "code": "D1273",
+      "motif": "A spoken formula works as a charm",
+      "degree": "Close parallel",
+      "note": "The first encounters leave room to wonder whether Susie has simply noticed damage. By the time she tries the familiar words on the dancers, we have heard fresh glass tinkling to the pavement from her father’s spectacles.",
+      "sequence": 5
+    },
+    {
+      "slug": "susie-rains-fish-and-frogs-on-barnaby",
+      "story": "and-all-the-skies-are-full-of-fish",
+      "title": "Susie rains fish and frogs on Barnaby",
+      "incident": "As Barnaby eats at the fish fry, Susie aims a shower at his head. Frogs, fish, eels and claw-feet come down with it. Asked where the feast came from, Austro says Dog found a pool full of fish and old plants about a mile away. Barnaby asks in which direction. Austro answers with one word, “Up.”",
+      "code": "X1654.4*(a)",
+      "motif": "Rain is so thick that fish swim in the air and birds fly under water",
+      "degree": "Analogue",
+      "note": "In the Ohio yarn the rain is so thick that fishermen lose the boundary of the lake. Lafferty gives the fish a pool overhead and brings them down through the air. Its location is the last detail Austro supplies.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-pilgrims-see-below-the-horizon",
+      "story": "and-mad-undancing-bears",
+      "title": "The pilgrims see a rider below the horizon",
+      "incident": "Margaret can see the approaching rider’s face. Perpetua even makes out his features under the hair. By the time the others can see the motorcycle as a speck at the base of a dust cloud, several pilgrims have already seen its rider below the horizon.",
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Close parallel",
+      "note": "The pilgrims make out details of a person whom the earth’s curvature still hides. The distinction between that sight and ordinary eyesight becomes clear when the motorcycle finally comes into view.",
+      "sequence": 1
+    },
+    {
+      "slug": "domitilla-stills-the-machines",
+      "story": "and-mad-undancing-bears",
+      "title": "Domitilla stills the machines",
+      "incident": "When Whole-Hog threatens the pilgrims, Domitilla spreads her hands. His motorcycle engine dies and the amplifiers on his machine and throat fail. Later she repeats the gesture in the arena. Medved’s equipment fails first, then the loudspeakers throughout the building.",
+      "code": "G265.8.3(e)",
+      "motif": "A witch foretells that a new automobile will break down before the corner",
+      "degree": "Analogue",
+      "note": "In Baughman’s Cornish account the witch’s words and the sudden failure of the vehicle are linked. The pilgrim acts by holding out her hands. The second time the silence spreads through an entire concert hall.",
+      "sequence": 2
+    },
+    {
+      "slug": "celsus-breaks-the-chain",
+      "story": "and-mad-undancing-bears",
+      "title": "Celsus breaks his attacker’s chain",
+      "incident": "Whole-Hog strikes Celsus with a chain. Celsus seizes it, breaks it in two with his hands and discards his half. When the men grapple, Whole-Hog keeps hold of his half and finds it gets in his way.",
+      "code": "X948(a)",
+      "motif": "A strong man twists a steel bar in two",
+      "degree": "Analogue",
+      "note": "Joe Magerac twists apart a steel bar used in stonework. Celsus parts the links of a chain by hand. Lafferty’s narrator attributes the wrestler’s extraordinary strength to help from elsewhere.",
+      "sequence": 3
+    },
+    {
+      "slug": "helgas-voice-carries-above-the-din",
+      "story": "and-mad-undancing-bears",
+      "title": "Helga can make herself heard",
+      "incident": "The rulers of Glomerule habitually shout, but they have to read lips to understand one another. When Helga Navel enters the meeting and speaks, the others can actually hear her. Her voice could always carry above her band.",
+      "code": "X937(a)",
+      "motif": "An extraordinarily loud voice",
+      "degree": "Broad heading",
+      "note": "Baughman’s loud-voice stories measure the feat by the distance a voice carries. Helga’s feat can be measured against the roar that drowns out everyone else at the meeting.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-third-muggers-eat-the-brains",
+      "story": "and-mad-undancing-bears",
+      "title": "The Third Muggers eat their victims’ brains",
+      "incident": "Harry Stonefoot has brought Doctor Rockter brain tissue from the murdered pilgrims. He says plenty remains even after the Third Muggers helped themselves to it for the performance of their rock number about brain food.",
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Close parallel",
+      "note": "The tissue is identified as human. The musicians have already eaten some of it when Stonefoot delivers the rest to the doctor.",
+      "sequence": 5
+    },
+    {
+      "slug": "children-are-offered-to-moloch",
+      "story": "and-mad-undancing-bears",
+      "title": "Children are offered to Moloch",
+      "incident": "People suspected of siding with the pilgrims must prove themselves before the concert’s idol. The final rite requires them to cast living children into its furnace. Some are confronted with their own children. Those who refuse are sent into the arena with the animals.",
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Broad heading",
+      "note": "The demand for a sacrifice is also a test of allegiance. The ritual feeds Moloch, and the authorities condemn the people who refuse to take part.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-bears-stand-between-the-pilgrims-and-the-cats",
+      "story": "and-mad-undancing-bears",
+      "title": "The bears stand between the pilgrims and the cats",
+      "incident": "Lions and tigers have already killed hundreds of prisoners at the concert. When the cats approach the eleven pilgrims, the bears encircle the group and the cats draw back. Later the bears make room for people who choose to enter the pit and join the pilgrims.",
+      "code": "B520",
+      "motif": "Animals save a person’s life",
+      "degree": "Close parallel",
+      "note": "The same bears brought into the pit as executioners form a protective ring around the threatened people. It is the bears’ intervention that makes the cats retreat.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-king-of-the-bears-refuses-medved",
+      "story": "and-mad-undancing-bears",
+      "title": "The king of the bears answers Medved",
+      "incident": "Boris Medved declares himself king of the bears and commands them to dance. The largest bear conveys its own claim to the title and identifies Medved as a man fitted with bear parts. The bears refuse his command and kill him in the arena he directs.",
+      "code": "B241",
+      "motif": "King of beasts",
+      "degree": "Close parallel",
+      "note": "Authority over the bears belongs to one of their own kind. The narrator leaves open how the largest bear communicates its verdict.",
+      "sequence": 8,
+      "parallels": [
+        {
+          "code": "Q582",
+          "motif": "A fitting death as punishment",
+          "degree": "Analogue",
+          "note": "Medved directs a show in which prisoners who refuse obedience can be handed over to bears. When his own command fails, the bears kill the director in the same pit."
+        }
+      ]
+    },
+    {
+      "slug": "the-bear-explains-the-price-of-a-drink",
+      "story": "and-name-my-name",
+      "title": "A bear explains why the bar gets so few bears",
+      "incident": "A well-dressed bear orders rum and cola in Istanbul. The boss tells the barman to give him ten lira in change where ninety are due. When the barman remarks that bears seldom come in, his customer says the price explains it. The narrator says the talking-animal jokes going around were true.",
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Close parallel",
+      "note": "Baughman groups jokes in which an animal’s speech supplies the comic turn. The bear has already placed his order. His second remark shows that he understood the bill and gets the last word on it.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-elephants-that-nobody-admits-seeing",
+      "story": "and-name-my-name",
+      "title": "Nobody admits seeing seven elephants",
+      "incident": "Seven elephants cross open desert in daylight, speaking politely to the people who stop and stare. Eyewitnesses refuse to admit seeing them for fear of being thought mad. The sightings circulate as things that happened to somebody else.",
+      "code": "K445",
+      "motif": "The emperor’s new clothes",
+      "degree": "Analogue",
+      "note": "Baughman’s emperor and courtiers dare not say that they see nothing. Lafferty turns the pressure around. Visible elephants can pass for invisible when people are ashamed to say what they saw.",
+      "sequence": 2
+    },
+    {
+      "slug": "snow-follows-the-polar-bears-iceberg",
+      "story": "and-name-my-name",
+      "title": "Snow falls only around the polar bears’ iceberg",
+      "incident": "Polar bears and seals ride a small iceberg past Crete, with sea lions in its lee. Snow keeps falling over the berg and a circle of disturbed water around it. Everywhere outside that circle is clear of the storm.",
+      "code": "X1654.5*(a)",
+      "motif": "A sharp boundary between rain and clear weather",
+      "degree": "Analogue",
+      "note": "One of Baughman’s tall tales leaves a man standing on a summit wet only from the knees down. The snow around Lafferty’s traveling iceberg has a boundary just as exact. It moves with the animals.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-camel-asks-charley-about-talking-camels",
+      "story": "and-name-my-name",
+      "title": "A camel asks Charley what he makes of a talking camel",
+      "incident": "In Mosul, Charley Mikakeh tells his companions that a camel asked him about the passing animals and then about the strangeness of their own conversation. The camel calls him an ape. Charley objects, but cites the conversation as evidence that something unusual is happening.",
+      "code": "B210.1",
+      "motif": "Animals answer in succession and frighten the listener",
+      "degree": "Analogue",
+      "note": "In a New York version a horse answers its rider, who tells the dog how strange that is. The dog agrees. Lafferty gives the question about a talking animal to the animal itself, and Charley’s objection concerns what the camel calls him.",
+      "sequence": 4
+    },
+    {
+      "slug": "helen-recognizes-mary-rainwood",
+      "story": "and-name-my-name",
+      "title": "Helen recognizes her double in Mary Rainwood",
+      "incident": "Helen Rubric says she met her own double and spoke with her. It was Mary Rainwood, the orangutan traveling with the other delegation. Helen can identify Mary’s species. After their conversation she wonders how to identify her own.",
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue",
+      "note": "Baughman records encounters with one’s own apparition. Mary has already appeared as an independent, living traveler. Seeing herself in Mary prepares Helen for a judgment in which the two delegations will receive related names.",
+      "sequence": 5
+    },
+    {
+      "slug": "the-delegates-are-named-secondary-ape",
+      "story": "and-name-my-name",
+      "title": "The delegates insist on their name",
+      "incident": "The seven human delegates expect the man on the hill to confirm their rule. He dismisses their claims for their cities, science and art. When they insist on a name, he calls them secondary ape. They shed their robes and wrappings and follow the other apes, losing speech and understanding for good.",
+      "code": "A1715.2",
+      "motif": "People become animals after showing discourtesy to God or Jesus",
+      "degree": "Analogue",
+      "note": "In Baughman’s tradition a disrespectful encounter with a divine figure explains an animal condition. Lafferty’s judge calls himself Man and tells the delegates that their civilization was already an age of apes. The losses the narrator describes are their speech and thought.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-friends-lose-whole-versions-of-their-boyhoods",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "The friends lose whole versions of their boyhoods",
+      "incident": "In their old clubroom Barnaby’s friends find traces of several childhoods that could never fit into one history. Barnaby says the same process has taken decades out of American history and a president out of the Adams family. After the room explodes, Harry remembers parts of two boyhoods he had lost.",
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Analogue",
+      "note": "Baughman’s heading describes a failure of memory beyond ordinary forgetting. Barnaby says humans have somehow altered records and minds together. He cannot say how they did it, and the blast restores only some of what was lost.",
+      "sequence": 1
+    },
+    {
+      "slug": "loretta-sheen-joins-in-from-her-sawdust-body",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "Loretta Sheen joins the conversation from her sawdust body",
+      "incident": "Barnaby calls the life-size doll his daughter. When Austro shows her his drawings, Loretta laughs. Later she adds trunks of comics to the list of possible libraries and singles out the rumble coming from the room. Barnaby misses both contributions.",
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "note": "The friends wonder whether Barnaby ever had a flesh-and-blood daughter. They do see the doll laugh and take part in the discussion. When the blast shakes her, sawdust comes out.",
+      "sequence": 2,
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Analogue",
+          "note": "Loretta supplies words that other members of the company can report. The narrator says she conveys them. In the longer ending, one of her written mottos actually falls out of her throat."
+        }
+      ]
+    },
+    {
+      "slug": "austro-carries-two-dozen-patio-blocks-under-one-arm",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "Austro carries two dozen patio blocks under one arm",
+      "incident": "Austro brings in the thin concrete slabs he has been drawing on with a bone stylus and ocher paint. He carries two dozen easily under one arm. Mary Mondo brings some over for the men to see.",
+      "code": "X942(b)",
+      "motif": "A strong man carries an extraordinarily heavy load",
+      "degree": "Analogue",
+      "note": "Baughman’s tall-tale carriers shoulder loads that would defeat other men. Austro carries his drawing materials with the same ease, almost as an aside to the question of what his cartoons mean.",
+      "sequence": 3
+    },
+    {
+      "slug": "people-turn-to-stone-in-the-forgotten-millennium",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "People turn to stone during the Devil’s captivity",
+      "incident": "In Barnaby’s account of a missing millennium, the captive Devil howls and rattles his bonds hard enough to shake the world. Mountains collapse. Some people grow fearful and die literally petrified, while others discover a fierce humor in their fear.",
+      "code": "D231",
+      "motif": "A person turns to stone",
+      "degree": "Close parallel",
+      "note": "Barnaby insists on taking petrification literally. He describes what happens to people living through the upheaval without singling out an offender for punishment.",
+      "sequence": 4
+    },
+    {
+      "slug": "mary-mondo-relays-a-message-from-austro",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "Mary Mondo gets an answer from Austro in the other building",
+      "incident": "Barnaby wants his drink refilled. Mary Mondo says Austro is in the room above the garages. When Barnaby asks her to send for him, she has already done it and can give him Austro’s reply. Austro will come when he is ready.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "note": "Mary, a second personality of a dead girl’s ghost, stays with the company through both halves of the exchange. Even Barnaby, who usually ignores her existence, thanks her for the message.",
+      "sequence": 5
+    },
+    {
+      "slug": "forgotten-parades-fill-the-gap-between-house-and-garages",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "Forgotten parades fill the space between the garages and the house",
+      "incident": "When the clubroom explodes, the study loses a wall. In the opening the friends see grandfathers they had forgotten and marchers calling for President Parkinson’s reelection. A whole crowd of parades passes in the instant of the blast.",
+      "code": "E500",
+      "motif": "Phantom hosts",
+      "degree": "Analogue",
+      "note": "Mary has called the pressure in the room a collective ghosthood. The moving crowds give that thought a visible form. They include citizens erased from public memory and relatives erased from family memory.",
+      "sequence": 6,
+      "parallels": [
+        {
+          "code": "E535",
+          "motif": "Ghost-like conveyances",
+          "degree": "Analogue",
+          "note": "Forgotten machines appear among the crowds, including cars with wind-driven vanes and tattered family balloons that still fly. The friends recognize vehicles that have vanished from their history."
+        }
+      ]
+    },
+    {
+      "slug": "harry-sees-a-boyhood-self-with-his-head-half-severed",
+      "story": "and-read-the-flesh-between-the-lines",
+      "title": "Harry recognizes himself among the boys in the air",
+      "incident": "Fragments of boys hurtle out of the exploding room, some with faces the friends recognize as their own. In the longer ending, Harry identifies the boy with his head half severed as one of his former selves and thanks Austro for the memory.",
+      "code": "E723.1",
+      "motif": "A person sees his own wraith",
+      "degree": "Analogue",
+      "note": "Harry sees his own likeness outside himself. What he recognizes is a boy he really was in one of the childhoods that history discarded. The apparition helps him recover a life he had already lived.",
+      "sequence": 7
+    },
+    {
+      "slug": "the-new-neighbors-pass-for-human",
+      "story": "and-some-in-velvet-gowns",
+      "title": "The new neighbors pass for human",
+      "incident": "Judge Doomdaily asks why six citizens welcomed the newcomers as neighbors. Sam Joplin says they looked human until he really looked. The prisoners’ bodies and bright coverings each look quite wrong on their own. Seen together, the colors and shapes give the impression of a person.",
+      "code": "F402.1.4",
+      "motif": "Demons assume human forms in order to deceive",
+      "degree": "Analogue",
+      "note": "In Baughman a nonhuman visitor adopts a human form to pass among people. Lafferty makes the effect depend on the onlooker. The colors, clothing, smell and voice work together until someone pays attention to the parts.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-six-prisoners-dwindle-without-looking-fewer",
+      "story": "and-some-in-velvet-gowns",
+      "title": "The judge keeps counting six prisoners",
+      "incident": "After Madras is called away, Elmer says there are five prisoners in the dock. Doomdaily counts six. One prisoner explains that they painted themselves to look like six. They continue to look like six as the number actually present falls to four and then three.",
+      "code": "K1889(b)",
+      "motif": "A man makes a small herd look larger by driving it repeatedly around a hill",
+      "degree": "Analogue",
+      "note": "Baughman’s cattleman makes an onlooker count the same cattle repeatedly. The prisoners also make a handful look more numerous. Their false count conceals successive departures during an official head count.",
+      "sequence": 2,
+      "parallels": [
+        {
+          "code": "X1759*(ec)",
+          "motif": "Camouflage experts paint themselves and are charged with being absent",
+          "degree": "Analogue",
+          "note": "In the American military joke, painted men are present and counted absent. The prisoners reverse that error. Their paint keeps absent prisoners visible to the judge."
+        }
+      ]
+    },
+    {
+      "slug": "doomdaily-believes-the-painted-chains",
+      "story": "and-some-in-velvet-gowns",
+      "title": "Doomdaily believes the prisoners are in irons",
+      "incident": "Doomdaily takes comfort in having the aliens chained up. Then he remembers that he never ordered the chains and that the court has none. Delphina says the prisoners have painted the chains, collars and shackles onto themselves. Elmer later explains that the shoes the judge sees on the table are painted feet.",
+      "code": "X1788.1*",
+      "motif": "People or animals mistake a painting for the thing it depicts",
+      "degree": "Close parallel",
+      "note": "Baughman records people acting on lifelike paintings, including tramps who bed down beside a picture of a hot stove. Doomdaily similarly trusts an object that exists only in paint. The supposed irons leave his prisoners free to go.",
+      "sequence": 3
+    },
+    {
+      "slug": "the-wrong-words-give-caleb-away",
+      "story": "and-some-in-velvet-gowns",
+      "title": "The wrong words give Caleb away",
+      "incident": "Thelma Brightbrass enjoys her husband’s sudden wit. When she asks him what he is, he describes his sexual difficulty in elaborate clinical terms. Her husband sometimes had the same trouble. It is the vocabulary that convinces her another Caleb has taken his place.",
+      "code": "F321.1.1.1",
+      "motif": "A changeling betrays its age by speaking in surprise",
+      "degree": "Analogue",
+      "note": "In Baughman a supposed child sees a household task done strangely and speaks with the experience of a much older being. Caleb’s answer likewise betrays a substitute by showing knowledge the familiar person would never have put into words. Thelma asks directly and sets no trick.",
+      "sequence": 4,
+      "parallels": [
+        {
+          "code": "F322.1",
+          "motif": "Fairies steal a bride and leave a substitute",
+          "degree": "Analogue",
+          "note": "Baughman also records substitution within a marriage. Here a wife detects the replacement of her husband. The aliens later describe the original person as continuing underneath the newcomer."
+        }
+      ]
+    },
+    {
+      "slug": "bridget-weighs-nothing-at-the-fair",
+      "story": "and-some-in-velvet-gowns",
+      "title": "Bridget registers no weight at the fair",
+      "incident": "Buck overlooks Bridget’s double set of eyes, unusual smell and the little crabs that complete her ears. At the Four-State Fair a professional weight-guesser turns green, guesses two pounds and watches her register nothing on the scales. He tells her she does not belong on this world. She frightens him into giving her the prize candy.",
+      "code": "H234",
+      "motif": "A suspected witch is weighed against a Bible",
+      "degree": "Analogue",
+      "note": "The scale makes a woman’s supernatural difference visible in both accounts. Lafferty places the test in a fairground wager. The weight-guesser already suspects Bridget, while Buck says this was the encounter that made him suspicious.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "X1015*",
+          "motif": "A remarkable ability to estimate weight",
+          "degree": "Analogue",
+          "note": "Baughman records a man who knows within a pound what his mare can draw. The fairground professional puts Bridget within the promised three-pound margin. She disputes whether any positive weight can be that close to nothing."
+        }
+      ]
+    },
+    {
+      "slug": "elmer-offers-fulgence-half-a-minute",
+      "story": "and-some-in-velvet-gowns",
+      "title": "Elmer offers Fulgence half a minute a day",
+      "incident": "Elmer tells Fulgence that earlier takeovers have left people living underneath their successors. He says as many as seven layers have been counted elsewhere. He proposes taking over Fulgence himself and promises to listen to him underneath, perhaps half a minute a day. Fulgence thanks him and asks whether he will get a velvet gown. Delphina later tells Hazel that the visitors need bodies.",
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Analogue",
+      "note": "Baughman describes possession by an evil spirit. Elmer presents these takeovers as necessary migrations and claims the earlier occupants survive. Fulgence’s own takeover is still a proposal when the hearing moves on.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-changed-judge-takes-charge-of-the-case",
+      "story": "and-some-in-velvet-gowns",
+      "title": "The changed judge takes charge of the case",
+      "incident": "A loudspeaker summons the judge’s aides to the vesting room one at a time. Both come back changed. When Doomdaily returns from his own summons, Thelma points out that something is wrong with all three. Speaking as one of those who have come through the bodily transition, the judge announces that he will dispose of the case.",
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading",
+      "note": "The shift from prisoner to presiding officer is apparent in the judge’s use of the first-person plural. The narrator now qualifies both Madras’s identity and his. The judgment and the events inside the vesting room remain offstage.",
+      "sequence": 7
     },
     {
       "slug": "miller-walks-the-water",
@@ -417,6 +2006,50 @@
       "sequence": 3
     },
     {
+      "slug": "walking-on-the-visitors",
+      "story": "guesting-time",
+      "title": "The crowd becomes a roadway",
+      "incident": "Truman says he has to walk on people whenever he goes out. By the time motor traffic stops, pedestrians use three moving levels. The fastest walkers tread on the shoulders of the middle rank, and a crossing can pile up nine people high.",
+      "code": "X1238.1*(a)",
+      "motif": "The buffalo are thick enough to walk on their backs",
+      "degree": "Analogue",
+      "note": "In an Alberta tall tale the herd is so dense that a man can walk for miles on its backs. Here the walkers underneath are moving, too. Someone in the fastest lane gets the benefit of all three speeds.",
+      "sequence": 1
+    },
+    {
+      "slug": "truman-gets-off",
+      "story": "guesting-time",
+      "title": "Truman gets off at a gap in the walkers",
+      "incident": "To hear a speaker in the park, Truman gets a seat five people high. The Skandia girl under him carries him toward home as the crowd disperses. When she spots a gap in the walkers, she tells him where to slip down.",
+      "code": "X1238.1*(dc)",
+      "motif": "A rider on buffalo backs gets off through a break in the herd",
+      "degree": "Analogue",
+      "note": "In the Texas variant a mounted man lands on a herd and rides on its backs for ten hours before he finds an opening. Truman goes up willingly. The Skandia girl asks which way he wants to go and helps him dismount.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-token-party",
+      "story": "guesting-time",
+      "title": "The first visitors were only the advance party",
+      "incident": "After a week the Skandia disappear from Earth. Their spokesman says this was a token visit and promises that a substantial party will return the following week. A last voice adds that next time they will bring the children.",
+      "code": "X1238.1*(da)",
+      "motif": "Buffalo pass the wagons for a week before the main herd arrives",
+      "degree": "Analogue",
+      "note": "In the Colorado tale seven days of passing buffalo turn out to be the advance of the main herd. The Skandia women give the joke away early when they tell Mrs. Trux the main bunch is still to come. Lafferty closes on the promise. The larger party has yet to arrive.",
+      "sequence": 3
+    },
+    {
+      "slug": "joe-spades-friendly-slap",
+      "story": "hog-belly-honey",
+      "title": "Joe greets his new partner",
+      "incident": "Joe greets his psychologist with a slap on the back that breaks the man’s glasses. When he greets Maurice the same way, a tooth flies out. Joe supposes it was loose already. A later slap gives Maurice a nosebleed.",
+      "code": "X945",
+      "motif": "A person who can strike an extraordinary blow",
+      "degree": "Broad heading",
+      "note": "Strap Buckner can knock the side off a tree with his fist in one of Baughman’s Texas stories. Joe measures his strength by what happens to the people he likes.",
+      "sequence": 1
+    },
+    {
       "slug": "joe-spade-races-the-computer",
       "story": "hog-belly-honey",
       "title": "Joe Spade races the town computer",
@@ -425,7 +2058,40 @@
       "motif": "Absurd contest won by deception",
       "degree": "Broad heading",
       "note": "Joe really can do the arithmetic. What the carnival audience misses is his invention for slowing down his opponent.",
-      "sequence": 1
+      "sequence": 2
+    },
+    {
+      "slug": "joe-recognizes-the-nullifier",
+      "story": "hog-belly-honey",
+      "title": "Joe knows what Maurice is building",
+      "incident": "Maurice has lost access to the university computer. When he asks whether Joe can handle a particular sequence of calculations, Joe names the machine they are for. Maurice pulls the plans from his shirt. Joe can do the calculations in his head while building the nullifier.",
+      "code": "X1010",
+      "motif": "A tall tale about remarkable mental powers",
+      "degree": "Broad heading",
+      "note": "Joe’s carnival story leaves Maurice room to doubt him. Here Maurice supplies the question himself, and the plans he has kept out of sight confirm Joe’s answer.",
+      "sequence": 3
+    },
+    {
+      "slug": "joe-finds-a-use-for-the-nullifier",
+      "story": "hog-belly-honey",
+      "title": "Joe finds a market for moral judgment",
+      "incident": "Maurice worries that nobody wants a machine capable of making moral judgments. Joe has seen it clear the junk out of his workshop. He tells Maurice they have invented a garbage disposal.",
+      "code": "X1011(bj)",
+      "motif": "Paul Bunyan turns an ox’s tooth-puller into a stump-puller",
+      "degree": "Analogue",
+      "note": "Bunyan’s invention finds a second use because it can pull a stump as well as a tooth. Joe sees that the same power that distinguishes useful from useless can clean a kitchen. Maurice needs a night’s sleep before he can agree.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-nullifier-removes-maurices-appendix",
+      "story": "hog-belly-honey",
+      "title": "Maurice gets more than a hangover cure",
+      "incident": "After drinking the brandy, Maurice programs the nullifier to clear his head and clean out his blood, liver and kidneys. It cures the hangover, shaves him and takes out his appendix.",
+      "code": "X1721",
+      "motif": "Tall tales about surgical operations",
+      "degree": "Broad heading",
+      "note": "Joe tells the appendectomy as casually as the shave. This is the first time the machine decides which part of a person he can spare.",
+      "sequence": 5
     },
     {
       "slug": "the-nullifier-at-the-trade-fair",
@@ -436,7 +2102,29 @@
       "motif": "A great engine draws in people who come too near",
       "degree": "Analogue",
       "note": "In the Texas Paul Bunyan story a steam engine sucks men into its injectors. Joe and Maurice’s machine also takes the bystanders at its demonstration, but it selects its victims by judging their usefulness.",
-      "sequence": 2
+      "sequence": 6
+    },
+    {
+      "slug": "maurice-says-he-does-not-understand",
+      "story": "hog-belly-honey",
+      "title": "Maurice says he does not understand",
+      "incident": "Joe once mistook a Latin question about the use of the machine for the name of a mineral water and poured Maurice brandy. At the fair he tells his partner to run. Maurice answers in French that he does not understand. Joe hears agreement and jumps for a sky-taxi alone.",
+      "code": "J1730",
+      "motif": "Absurd ignorance",
+      "degree": "Broad heading",
+      "note": "Baughman gives ignorance of a foreign language its own tale type, 1699. Joe understands the count at the booth down to the last person. It never occurs to him to check his French before leaving Maurice behind.",
+      "sequence": 7
+    },
+    {
+      "slug": "maurice-calls-joe-from-the-broom-closet",
+      "story": "hog-belly-honey",
+      "title": "The last call on the Voxo",
+      "incident": "Joe and Maurice each carry half of a tuned Voxo. Safe in a Mexican hotel, Joe hears his partner calling from a broom closet as the victims’ families break down the door. He offers a joke about the rope and switches off the instrument.",
+      "code": "D1827.2",
+      "motif": "A person hears a call for aid from a great distance",
+      "degree": "Analogue",
+      "note": "In Baughman’s Maine account a woman hears her lover call from out at sea and goes to his rescue. Here the partners’ matched instruments carry Maurice’s voice to Mexico. Joe hears the plea and leaves him to the crowd.",
+      "sequence": 8
     },
     {
       "slug": "homer-finds-himself-already-home",
@@ -593,6 +2281,28 @@
       "sequence": 1
     },
     {
+      "slug": "a-post-across-the-gully",
+      "story": "narrow-valley",
+      "title": "An eight-foot post for a five-foot gully",
+      "incident": "Robert Rampart means to jump the gully. After the children’s stones fall short, he tries laying a fence post across it. The post misses the far bank and comes to rest looking as small as a matchstick.",
+      "code": "J2214.12.1",
+      "motif": "A newcomer prepares to swim a five-foot stream",
+      "degree": "Analogue",
+      "note": "In versions from Alberta and the American Southwest, a newcomer has walked all morning toward a mountain that looked close. At a five-foot stream he takes off his clothes to swim. Rampart also revises his plan for crossing a five-foot gap. His caution proves justified.",
+      "sequence": 2
+    },
+    {
+      "slug": "hollister-hyde-cannot-be-heard",
+      "story": "narrow-valley",
+      "title": "Hollister Hyde waves and shouts",
+      "incident": "Hollister Hyde looks close enough for the visitors to see him grin and wave. They see him shout, too. Charley Dublin explains that he and Hyde read each other’s lips across the ditch.",
+      "code": "J2214.12(a)",
+      "motif": "An unanswered hail makes a nearby man seem miles away",
+      "degree": "Analogue",
+      "note": "In the Alberta joke a man hails a deaf man and blames the silence on the deceptive distances of mountain country. Lafferty gives the shout to the man on the far side. The half mile between the two men explains why they need to read lips.",
+      "sequence": 3
+    },
+    {
       "slug": "the-five-foot-valley",
       "story": "narrow-valley",
       "title": "Five feet across",
@@ -601,7 +2311,62 @@
       "motif": "Remarkably narrow valleys",
       "degree": "Close parallel",
       "note": "West Virginia and Ozark tellers describe valleys so narrow that dogs wag their tails up and down. Lafferty gives the exaggeration a condition. The valley narrows to an intruder while its owner keeps his acreage.",
+      "sequence": 4
+    },
+    {
+      "slug": "pumping-water-from-a-mirage",
+      "story": "narrow-valley",
+      "title": "The mirage that supplied water",
+      "incident": "Arpad Arkabaranan cites the Little Lobo Mirage south of Presidio in support of his explanation of the valley. He says people pumped twenty thousand barrels of water from it before it went back to being a mirage.",
+      "code": "Z13.4.1*(b)",
+      "motif": "A man escapes a buffalo by climbing a mirage tree",
+      "degree": "Analogue",
+      "note": "A Texas teller explains how he climbed a tree on a treeless prairie by calling it a mirage. It held his weight all the same. Arpad’s Texas mirage supplies real water. His listeners are hearing an expert give a precedent for his theory.",
+      "sequence": 5
+    },
+    {
+      "slug": "the-ramparts-come-out-flat",
+      "story": "narrow-valley",
+      "title": "The Ramparts come out flat",
+      "incident": "The camper emerges flat as paper, with the whole Rampart family flattened inside it and still able to talk. The camper begins to widen as they drive away. Clarence expects everyone to recover by the main road.",
+      "code": "X1611.1.1*(e)",
+      "motif": "Wind flattens a man and later blows him back into shape",
+      "degree": "Analogue",
+      "note": "In the Texas tale a gale flattens a man against a building. His wife scrapes him off, and another wind restores him. The narrowing valley flattens Lafferty’s homesteaders. We see the camper widen and hear Clarence predict the family’s recovery.",
+      "sequence": 6
+    },
+    {
+      "slug": "the-living-can-vouch-for-it",
+      "story": "nine-hundred-grandmothers",
+      "title": "Only the living can vouch for it",
+      "incident": "When Ceran asks whether the Proavitoi never die, Nokoma points out that any who had died would hardly be around to tell him so. She lets him in on the joke and answers his question in earnest. Ceran later tells Manbreaker that the Proavitoi would be the first to know if they died.",
+      "code": "J1455",
+      "motif": "He has never died yet",
+      "degree": "Analogue",
+      "note": "In Baughman’s jest a master whose workers have died is assured that the workman being recommended has never died in his current master’s service. Nokoma plays the same trick with evidence. The ability to testify establishes that a witness is alive today. Ceran is asking whether that witness can ever die.",
+      "sequence": 1
+    },
+    {
+      "slug": "where-the-old-people-live",
+      "story": "nine-hundred-grandmothers",
+      "title": "Where the old people live",
+      "incident": "Ceran wonders why the expedition has seen neither the very old nor their graves. Nokoma tells him that the Proavitoi stay at home when their energy fails. In her house he finds hundreds of living ancestors on shelves and in little chairs set into niches. They wake and talk to him.",
+      "code": "X1663.3*(b)",
+      "motif": "People who never die are hung up in sacks when they tire of activity",
+      "degree": "Analogue",
+      "note": "In an American boast about a healthy climate, the community must find somewhere to put people who tire of activity yet live on. Lafferty gives that practical problem to Nokoma’s family. They keep the elders in their own household, where younger descendants can still visit them.",
       "sequence": 2
+    },
+    {
+      "slug": "the-hills-answer-manbreaker",
+      "story": "nine-hundred-grandmothers",
+      "title": "The hills answer Manbreaker",
+      "incident": "Manbreaker bellows at Ceran that the beginning scarcely matters if life need never end. The hills echo only his dismissal and his insult, making a short reply out of his own words.",
+      "code": "K1887.1",
+      "motif": "An echo answers",
+      "degree": "Broad heading",
+      "note": "Baughman lists an answering echo under illusory sounds. The joke here depends on which parts of Manbreaker’s shout come back. The narrator identifies the hills as the source.",
+      "sequence": 3
     },
     {
       "slug": "who-is-the-oldest-grandmother",
@@ -612,7 +2377,18 @@
       "motif": "A person shrinks",
       "degree": "Broad heading",
       "note": "Baughman’s tale type 726, The Oldest on the Farm, supplies the closer parallel. Stith Thompson calls the repeated referral to an older ancestor F571.2. In the Norwegian tale “The Father of the Family” (George Dasent, trans., Tales from the Fjeld), the oldest father fits inside a horn on the wall. He grants lodging to the traveller with ‘Yes, my child.’ Ceran claims kinship to obtain the secret of origins. The ultimate grandmother answers, ‘No, no, you are no child of mine.’",
-      "sequence": 1
+      "sequence": 4
+    },
+    {
+      "slug": "the-hill-beneath-the-houses",
+      "story": "nine-hundred-grandmothers",
+      "title": "The hill beneath the houses",
+      "incident": "Ceran follows the ramps below Nokoma’s house until he realizes that the hill beneath all the houses is full of inhabited rooms. The ancestors sleeping around him now belong to everyone on the asteroid. The lowest passages run through solid rock.",
+      "code": "F721.2",
+      "motif": "A habitable hill",
+      "degree": "Broad heading",
+      "note": "Baughman indexes a hill people can inhabit. What Ceran took for the oldest rooms of a single house opens into a dwelling shared by the whole community’s ancestors.",
+      "sequence": 5
     },
     {
       "slug": "a-stranger-might-die-laughing",
@@ -623,7 +2399,7 @@
       "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
       "degree": "Analogue",
       "note": "Pecos Bill dies at the sight of the outsider playing cowboy. On Proavitus the outsider himself is mortal, and the grandmother invokes his possible death as a reason to withhold the joke.",
-      "sequence": 2
+      "sequence": 6
     },
     {
       "slug": "mcskees-breakfast",
@@ -635,6 +2411,58 @@
       "degree": "Close parallel",
       "note": "The tally lets the company judge McSkee against other prodigious eaters. McSkee counts his years in the grave by the time it takes to get hungry again.",
       "sequence": 1
+    },
+    {
+      "slug": "mcskees-last-meal-outlasts-the-hour-for-hanging",
+      "story": "one-at-a-time",
+      "title": "McSkee’s last meal outlasts the hour set for his hanging",
+      "incident": "McSkee tells Sour John about a country where a condemned man could choose his last meal. At sunrise the executioners have to wait. They promised him a full meal, and he is still eating. When he finally has enough on the third dawn, he puts himself to death. They bury him without hanging him.",
+      "code": "K551",
+      "motif": "Respite from death granted until a particular act is performed",
+      "degree": "Close parallel",
+      "note": "The prisoner controls how soon the promised act will be complete. In Baughman’s K551.29* a captive obtains time to finish splitting a log and catches his captors’ fingers in it. McSkee wins his time at the dinner table.",
+      "sequence": 2
+    },
+    {
+      "slug": "mcskee-goes-from-the-meal-to-the-bottles",
+      "story": "one-at-a-time",
+      "title": "McSkee goes from the meal to the bottles",
+      "incident": "Smokehouse has counted eighteen beers with McSkee’s food. McSkee now starts on the wine, brandy and rum, drinks through the night’s other entertainments, and finishes the last bottle just before the fight on the beach.",
+      "code": "X932(d)",
+      "motif": "Man drinks a prodigious amount of liquor",
+      "degree": "Close parallel",
+      "note": "The shift to spirits begins a distinct stage in McSkee’s account of his pleasures. Sour John can follow the entire performance, from the tally at Barnaby’s to the last bottle.",
+      "sequence": 3
+    },
+    {
+      "slug": "mcskee-and-sour-john-floor-their-pursuers-on-the-beach",
+      "story": "one-at-a-time",
+      "title": "McSkee and Sour John floor their pursuers on the beach",
+      "incident": "The men McSkee has offended catch up with him at the shore. McSkee and Sour John knock their opponents sprawling on the sand. The gang has the numbers to win, as McSkee knew it would. At the height of his pleasure he stops fighting and gives a whoop that echoes the length of the island.",
+      "code": "X972(a)",
+      "motif": "Man knocks everybody down",
+      "degree": "Analogue",
+      "note": "Baughman’s Texas fighter, Strap Buckner, knocks everyone down. McSkee shares his brief mastery with Sour John. They can scatter the gang even though they cannot beat it.",
+      "sequence": 4,
+      "parallels": [
+        {
+          "code": "X937(a)",
+          "motif": "An extraordinarily loud voice",
+          "degree": "Close parallel",
+          "note": "McSkee’s parting whoop carries across the island. A tall-tale teller likewise measures the strength of a voice by how far it can be heard."
+        }
+      ]
+    },
+    {
+      "slug": "mcskee-answers-when-john-returns-for-the-buried-bill",
+      "story": "one-at-a-time",
+      "title": "McSkee answers when John comes back for the buried money",
+      "incident": "Twelve years after the burial, a penniless Sour John digs up McSkee to recover the twenty-dollar bill he left with him. John promises to bring it back. McSkee answers, asks for another fifty years to get hungry and has John bury him again.",
+      "code": "K426",
+      "motif": "An apparently dead woman revives when a thief tries to steal from her grave",
+      "degree": "Analogue",
+      "note": "In Baughman’s tale a man seeks a ring on a buried woman and she wakes. Both visits for a buried valuable bring an answer from the dead. John intends to replace the money, and McSkee insists he really died. He wants to stay in his grave.",
+      "sequence": 5
     },
     {
       "slug": "the-first-camiroi-hesitate",
@@ -678,6 +2506,61 @@
       "sequence": 1
     },
     {
+      "slug": "clarence-makes-the-neighbors-cat-disappear",
+      "story": "seven-day-terror",
+      "title": "Clarence makes the neighbor’s cat disappear",
+      "incident": "When his mother suggests trying his homemade disappearer on the dirty dishes, nine-year-old Clarence worries that he cannot get them back. She proposes Blanche Manners’ cat instead. One blink through the device and the cat vanishes from the sidewalk.",
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading",
+      "note": "His mother wonders whether he is precocious. What impresses her is that plenty of grown people could never build a disappearer that actually worked.",
+      "sequence": 1
+    },
+    {
+      "slug": "clarence-floods-the-street-with-his-sisters-secret",
+      "story": "seven-day-terror",
+      "title": "A secret from Clarissa’s diary floods the street",
+      "incident": "At Nokomis’s suggestion Clarence tries his disappearer on a fire hydrant. Water floods the street, and the water department has to cap the pipe. Only later does Clarissa reveal where he learned the trick. He had read her private diary.",
+      "code": "G297*(ca)",
+      "motif": "A magician’s apprentice opens the master’s book and raises a spirit whose watering nearly drowns him",
+      "degree": "Analogue",
+      "note": "A novice gets hold of someone else’s written magic and lets loose a flood. In Baughman the master comes back to dismiss the spirit. Here city workers stop the water, and Clarence goes on removing replacement hydrants.",
+      "sequence": 2
+    },
+    {
+      "slug": "clarence-answers-the-fireplug-question",
+      "story": "seven-day-terror",
+      "title": "Clarence answers the question Comstock actually asked",
+      "incident": "Clarence agrees with Nokomis to keep quiet about the vanished hydrant. He gulps when Officer Comstock calls his name, then brightens when the officer asks where the hydrant went. Clarence can truthfully say he does not know.",
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel",
+      "note": "Comstock asks the younger children what happened. His change of wording for Clarence lets the one child who caused the flood keep his promise to Nokomis.",
+      "sequence": 3
+    },
+    {
+      "slug": "ozzie-murphys-hat-disappears-from-his-head",
+      "story": "seven-day-terror",
+      "title": "Ozzie Murphy loses the hat off his head",
+      "incident": "Clarence sights Ozzie Murphy’s little hat and winks. The hat vanishes while Ozzie is wearing it. A trickle of blood runs down his head.",
+      "code": "G265.8.2(a)",
+      "motif": "A witch removes a man’s overcoat and leaves it in a distant tree",
+      "degree": "Analogue",
+      "note": "Baughman’s witch takes away a garment its owner is wearing. Clarence does the same with the hat, and the cut shows that he has taken a little of the wearer with it.",
+      "sequence": 4
+    },
+    {
+      "slug": "the-newsreel-camera-follows-the-fireplug",
+      "story": "seven-day-terror",
+      "title": "The newsreel camera disappears too",
+      "incident": "Officials, scientists and a newsreel photographer gather to watch a replacement fire hydrant. The hydrant vanishes in front of them. Just as the photographer announces that he has captured it on film, his camera and the rest of his equipment disappear.",
+      "code": "G265.8.3(a)",
+      "motif": "Witch causes farm tools to disappear or fall to pieces",
+      "degree": "Analogue",
+      "note": "Baughman’s witch makes the implements of farm work disappear. The photographer loses the tools of his own trade at the very instant they could give him a scoop.",
+      "sequence": 5
+    },
+    {
       "slug": "clarissa-and-the-mayors-watch",
       "story": "seven-day-terror",
       "title": "Clarissa breaks the mayor’s watch",
@@ -686,7 +2569,7 @@
       "motif": "Sham miracles",
       "degree": "Close parallel",
       "note": "Clarissa knows when the seven days will expire. A real disappearance makes her sham restoration convincing.",
-      "sequence": 1
+      "sequence": 6
     },
     {
       "slug": "clarissa-predicts-the-returns",
@@ -697,7 +2580,7 @@
       "motif": "Prophecies",
       "degree": "Broad heading",
       "note": "Clarissa can name the interval because she knows which kind of disappearer her brother made. She lets the mayor hear her prediction before explaining how she knew.",
-      "sequence": 2
+      "sequence": 7
     },
     {
       "slug": "the-cabdrivers-ghost",
@@ -711,6 +2594,61 @@
       "sequence": 1
     },
     {
+      "slug": "vincent-walks-a-mile-in-fifteen-seconds",
+      "story": "the-six-fingers-of-time",
+      "title": "A mile home in less than fifteen seconds",
+      "incident": "The stranger draws one diagram for entering accelerated time and another for leaving it. After the lesson, Vincent walks the mile home in less than fifteen seconds by an ordinary clock.",
+      "code": "D2122",
+      "motif": "A journey at magical speed",
+      "degree": "Broad heading",
+      "note": "Vincent can now set his own pace by picturing a diagram. His first deliberate use of the gift gets him home on foot.",
+      "sequence": 2
+    },
+    {
+      "slug": "vincent-takes-food-off-forks",
+      "story": "the-six-fingers-of-time",
+      "title": "Food disappears between fork and mouth",
+      "incident": "Vincent plucks food off people’s forks and puts live fish and little turtles into their soup between spoonfuls.",
+      "code": "F473.6.3",
+      "motif": "A spirit takes food from a table or cupboard",
+      "degree": "Analogue",
+      "note": "Baughman’s poltergeist helps itself to food. Vincent waits until the morsel is on its way to someone’s mouth. His speed conceals the hand that takes it.",
+      "sequence": 3
+    },
+    {
+      "slug": "vincent-blows-out-the-matches",
+      "story": "the-six-fingers-of-time",
+      "title": "The man who cannot get a light",
+      "incident": "Vincent cuts cigarettes in two and blows out matches. One man tries to get a light until the frustration makes him cry.",
+      "code": "F473.2.3",
+      "motif": "A spirit puts out lights",
+      "degree": "Analogue",
+      "note": "The flame repeatedly goes out under an unseen breath. Vincent calls this boyish fun. The man trying to smoke experiences it rather differently.",
+      "sequence": 4
+    },
+    {
+      "slug": "vincent-becomes-the-museum-ghost",
+      "story": "the-six-fingers-of-time",
+      "title": "The museum acquires a ghost",
+      "incident": "Guards see Vincent sitting up at night sorting clay tablets. When they approach, he moves too fast to see. Similar sightings produce ghosts at three libraries. Later reports say an old ghost has replaced the young one.",
+      "code": "J1782",
+      "motif": "Things mistaken for ghosts",
+      "degree": "Broad heading",
+      "note": "The witnesses have seen one living reader. His need for light makes him visible at rest, his speed accounts for his disappearance, and his own aging explains the supposed second ghost.",
+      "sequence": 5
+    },
+    {
+      "slug": "vincent-recognizes-the-smell-of-the-pit",
+      "story": "the-six-fingers-of-time",
+      "title": "The stranger smells of the Pit",
+      "incident": "Vincent tells his teacher that he has finally recognized the smell about him. It is the mud of the Pit, the clay of the old land between the rivers. He recognizes the same smell when the other faceless men come to his room.",
+      "code": "G303.4.8.1",
+      "motif": "The devil has a sulphurous odor",
+      "degree": "Analogue",
+      "note": "In Baughman sulphur betrays the devil. Lafferty gives the stranger the smell of the clay tablets Vincent has handled, joining what he learned in the museum to the visitor standing before him.",
+      "sequence": 6
+    },
+    {
       "slug": "the-wind-in-vincents-hair",
       "story": "the-six-fingers-of-time",
       "title": "Why Vincent is losing his hair",
@@ -719,7 +2657,29 @@
       "motif": "A runner goes so fast that the wind peels his nose",
       "degree": "Analogue",
       "note": "The Texas runner’s speed raises a wind that injures his face. Vincent tries the same tall-tale reasoning on his own hair loss. The explanation he dismisses lets the reader see an early sign of his real age.",
-      "sequence": 2
+      "sequence": 7
+    },
+    {
+      "slug": "vincent-becomes-the-statue",
+      "story": "the-six-fingers-of-time",
+      "title": "Vincent becomes the statue",
+      "incident": "Jenny cannot account for her bruises and sore lips. Vincent has been kissing her while she stands all but motionless to him. When he ignores the summons from the Pit, beings faster still hurt him while he can neither see nor hear them.",
+      "code": "F473.3",
+      "motif": "A poltergeist mistreats people",
+      "degree": "Analogue",
+      "note": "Vincent excuses his conduct by calling people statues. The same word returns when the faceless men make him stand on the receiving end of an unseen visitor’s attentions.",
+      "sequence": 8
+    },
+    {
+      "slug": "vincent-refuses-the-bargain-of-the-pit",
+      "story": "the-six-fingers-of-time",
+      "title": "Vincent refuses the bargain",
+      "incident": "The faceless men offer Vincent their way of multiplying time again and again. He asks what would become of his hope of eternity and refuses to join them. They tell him they will leave him to the destruction he cannot outrun alone.",
+      "code": "M211.10*",
+      "motif": "A person sells a soul for power or skill",
+      "degree": "Analogue",
+      "note": "Vincent has enjoyed the first gift before he hears the price of the next. The Faustian bargain reaches the point of choice, and he turns it down. His remaining time goes into a search for knowledge he can share.",
+      "sequence": 9
     },
     {
       "slug": "a-thirty-year-old-dies-at-ninety",
@@ -730,7 +2690,7 @@
       "motif": "Magic aging",
       "degree": "Broad heading",
       "note": "Milly’s timing shows where the added years came from. Vincent’s body has lived through the intervals that hardly registered for her.",
-      "sequence": 3,
+      "sequence": 10,
       "parallels": [
         {
           "code": "F377(d)",
@@ -741,6 +2701,17 @@
       ]
     },
     {
+      "slug": "mousers-machine-composes-a-work-of-philosophy",
+      "story": "slow-tuesday-night",
+      "title": "Mouser sets the controls for a work of philosophy",
+      "incident": "Maxwell Mouser sets the length, slant and personal signature of a monograph. His apparatus supplies analogies and paradoxes. With one more pull of a lever, it scatters philosophical terms through the finished argument. The work takes seven minutes.",
+      "code": "D1601",
+      "motif": "Object labors automatically",
+      "degree": "Analogue",
+      "note": "Baughman’s examples include an axe that does its own chopping and instruments that play themselves. Mouser has his apparatus perform the work an author ordinarily does. Choosing which controls to set remains his contribution.",
+      "sequence": 1
+    },
+    {
       "slug": "rebuilding-the-city-three-times",
       "story": "slow-tuesday-night",
       "title": "The city is rebuilt three times in one shift",
@@ -749,7 +2720,7 @@
       "motif": "Paul Bunyan builds a derrick in one day",
       "degree": "Analogue",
       "note": "A Texas oilfield tale measures Bunyan’s prowess by the time it takes him to put up a derrick. Lafferty makes a whole city capable of the same kind of feat. Each new building goes out of fashion almost as fast as it goes up.",
-      "sequence": 1,
+      "sequence": 2,
       "parallels": [
         {
           "code": "G303.9.1.4(a)",
@@ -760,6 +2731,39 @@
       ]
     },
     {
+      "slug": "ildy-gives-basil-one-dollar-after-his-million-dollar-gift",
+      "story": "slow-tuesday-night",
+      "title": "Ildefonsa gives Basil a dollar after his gift of two million",
+      "incident": "Basil asks for two dollars, one for a bed and one for a drink. He reminds Ildefonsa that he gave her two million earlier that night. She says she keeps separate accounts, hands him one dollar and sends him away before anyone sees them together. He thanks her and chooses the drink.",
+      "code": "W154",
+      "motif": "Ingratitude",
+      "degree": "Broad heading",
+      "note": "Ildefonsa has welcomed Basil’s generosity while he is rich. Now that he needs a bed, she gives him half of what he asks and objects to being seen with him. Basil himself thanks her for the dollar he receives.",
+      "sequence": 3
+    },
+    {
+      "slug": "snuffles-learns-the-camp-chores",
+      "story": "snuffles",
+      "title": "Snuffles learns the camp chores",
+      "incident": "Snuffles watches the visitors and learns what they need. He bites dry sticks to the lengths they want, binds the bundles with vines, carries them to the fire and sets water to boil. When Brian next sees Billy’s pipe at the supply dump, Snuffles is smoking it.",
+      "code": "X1221(b)",
+      "motif": "The intelligent bear",
+      "degree": "Broad heading",
+      "note": "Baughman’s bear tales give an animal the wit to see how people use their tools. One bear examines a hunter’s gun and holds out a paw for a cartridge. Snuffles first turns his powers of observation to the comfort of his guests. After he kills Billy, he can handle Billy’s pipe just as its owner did.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-rain-misses-snuffles",
+      "story": "snuffles",
+      "title": "The rain misses Snuffles",
+      "incident": "Brian notices that Snuffles sleeps in the open through Bellota’s incessant rain and stays dry. Rain falls everywhere except on the animal. Later Georgina notices a different boundary in the weather. The lightning keeps within a circle around Snuffles, and she and Brian can nearly outrun its edge.",
+      "code": "X1654.5*(a)",
+      "motif": "A sharp boundary between rain and clear weather",
+      "degree": "Analogue",
+      "note": "In Baughman’s tall tales rain stops so abruptly that a man standing on a summit gets wet only below the knees. On Bellota the patch the rain spares is just where Snuffles lies. The later discovery about the lightning makes Georgina suspect that the weather pays him tribute.",
+      "sequence": 2
+    },
+    {
       "slug": "snuffles-speaks-from-a-distance",
       "story": "snuffles",
       "title": "Brian answers the voice in his head",
@@ -768,7 +2772,56 @@
       "motif": "Telepathy",
       "degree": "Close parallel",
       "note": "The two hear different things. Georgina says Snuffles has offered to spare her if she helps him catch Brian. Brian tries to account for both voices by exhaustion and the fruit they have eaten.",
-      "sequence": 1
+      "sequence": 3
+    },
+    {
+      "slug": "phelan-looks-back-at-his-body",
+      "story": "snuffles",
+      "title": "Phelan looks back at his body",
+      "incident": "Phelan denies that people possess souls in the usual sense. After killing him, Snuffles tells Brian that Phelan still goes about and looks back at his body. Even now, Snuffles says, Phelan is unsure who his killer really is.",
+      "code": "E599.3",
+      "motif": "A ghost watches its own corpse",
+      "degree": "Close parallel",
+      "note": "Snuffles says that Phelan can still see his own body lying where he died. In one of Baughman’s accounts the ghost takes the place of an absent watcher at its own wake. Phelan looks back as he walks away.",
+      "sequence": 4,
+      "parallels": [
+        {
+          "code": "E750.1",
+          "motif": "Souls wander after death",
+          "degree": "Broad heading",
+          "note": "Phelan can walk apart from his body. His doubts survive him too, according to Snuffles, who reports both the wandering and the glance back."
+        }
+      ]
+    },
+    {
+      "slug": "brian-goes-over-the-cliff",
+      "story": "snuffles",
+      "title": "Brian goes over the cliff he meant for Snuffles",
+      "incident": "At the cliff edge, Brian stands his ground. He means to step aside at the last instant and let the charging Snuffles plunge over. Snuffles changes how he comes at him, slides into him hindquarters first and knocks Brian over the edge.",
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "note": "Brian has little room to run and counts on his pursuer’s momentum. Snuffles uses precisely that momentum to put Brian where Brian meant to put him.",
+      "sequence": 5,
+      "parallels": [
+        {
+          "code": "K894.5*",
+          "motif": "A fugitive dodges aside at a precipice so that his pursuers run over",
+          "degree": "Analogue",
+          "note": "In Baughman’s New Hampshire account the fugitive jumps behind a rock at a turn in the trail and the pursuers go over. Brian attempts the same last-minute dodge. Snuffles anticipates it."
+        }
+      ]
+    },
+    {
+      "slug": "georgina-carries-brian",
+      "story": "snuffles",
+      "title": "Georgina carries Brian through the night",
+      "incident": "Brian wakes after the fall slung over Georgina’s shoulder. She picked him up before Snuffles could get down the cliff and carried him about four miles. Georgina says that by saving Brian she forfeited Snuffles’s offer to spare her.",
+      "code": "R161",
+      "motif": "A lover rescues his lady",
+      "degree": "Analogue",
+      "note": "Lafferty exchanges the roles named in Baughman’s rescue motif. Georgina has already declared her affection. Now she carries the unconscious man she loves away from his pursuer, knowing what Snuffles had offered for her cooperation.",
+      "sequence": 6
     },
     {
       "slug": "why-bellotas-birds-have-hair",
@@ -779,7 +2832,7 @@
       "motif": "Origin of an animal characteristic",
       "degree": "Broad heading",
       "note": "The explanation comes from the maker himself. What looks like an anatomical curiosity to the landing party records the limits of his skill.",
-      "sequence": 2
+      "sequence": 7
     },
     {
       "slug": "snuffles-demands-praise",
@@ -790,7 +2843,29 @@
       "motif": "A personal offense against a god is punished",
       "degree": "Close parallel",
       "note": "Snuffles takes the slight personally because he made Bellota. He remembers his mistakes in making it and still expects its visitors to praise him.",
-      "sequence": 3
+      "sequence": 8
+    },
+    {
+      "slug": "why-the-grass-cuts-georgina",
+      "story": "snuffles",
+      "title": "Why the grass cuts Georgina",
+      "incident": "As Georgina’s shoes wear out, the sharp grass hurts her feet. She wants to know why Snuffles made it that way. Snuffles tells Brian that he assumed anything pointed should have a cutting edge. He says he would have softened the grass if the visitors had raised the matter gently. Now he means to leave it sharp.",
+      "code": "A2730",
+      "motif": "Miscellaneous reasons for plant characteristics",
+      "degree": "Broad heading",
+      "note": "The maker supplies a reason for the grass blades’ cutting edges. His mistaken idea about pointed things accounts for their original shape. His anger over how the visitors speak to him explains why Georgina must go on walking through them.",
+      "sequence": 9
+    },
+    {
+      "slug": "snuffles-is-first-to-the-guns",
+      "story": "snuffles",
+      "title": "Snuffles gets back to the guns first",
+      "incident": "Over halfway around Bellota, Brian and Georgina think they can reach the guns ahead of Snuffles. They hear him puzzle over hills that resemble those he made before and take this as proof he has lost his bearings. At the gun stack they find him waiting. He remembers exactly how hard it was to make Bellota round.",
+      "code": "K11",
+      "motif": "A race won by deception",
+      "degree": "Analogue",
+      "note": "The fugitives think their pursuer has failed to realize they are circling back to camp. His apparent bewilderment helps keep them confident of winning the race to the weapons until Brian reaches the stack.",
+      "sequence": 10
     },
     {
       "slug": "the-rooky-dukes-writing-hand",
@@ -812,6 +2887,36 @@
       "motif": "Prophecies",
       "degree": "Broad heading",
       "note": "Joe predicts a change in the reader. The writing can stay white because Evangeline herself will supply the contrast.",
+      "sequence": 2
+    },
+    {
+      "slug": "cogsworth-sees-mr-dottle-through-smirnovs-eyes",
+      "story": "through-other-eyes",
+      "title": "Cogsworth sees Mr. Dottle through Smirnov’s eyes",
+      "incident": "While Gregory Smirnov walks in the country, Charles Cogsworth sits in a dark room and couples their brains with his Cerebral Scanner. He sees the man approaching Gregory and recognizes Mr. Dottle. Charles had always thought him a fool. Through Gregory’s eyes he sees someone worth admiring.",
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue",
+      "note": "One mind receives another’s experience at a distance. Cogsworth believes his apparatus amplifies a connection already possible between minds. Baughman records a narrower example in D1785.1.1*, where a girl experiences terror when her twin drowns abroad.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "D1331.1",
+          "motif": "Object gives magic sight",
+          "degree": "Analogue",
+          "note": "The instrument gives its user sight ordinarily unavailable to him. Its distinctive effect is to let him see a familiar person as his colleague sees him."
+        }
+      ]
+    },
+    {
+      "slug": "valery-hears-the-worms-and-the-bird-in-flight",
+      "story": "through-other-eyes",
+      "title": "Valery hears worms underground and a bird’s stomach in flight",
+      "incident": "Cogsworth tells Smirnov he could hear worms inside the earth through Valery Mok’s senses. When Valery has tried the scanner herself, she marvels that Charles can watch a bird fly by without hearing what gurgles in its stomach.",
+      "code": "X936(b)",
+      "motif": "A man can hear a mouse trotting on St. Paul’s steeple",
+      "degree": "Analogue",
+      "note": "In the Massachusetts tall tale one speaker asks if the other can see the mouse on the steeple. He answers that he can hear its footfalls. Valery likewise hears the faint sound of a small creature from a place where another listener hears nothing. To her the sound is ordinary.",
       "sequence": 2
     },
     {

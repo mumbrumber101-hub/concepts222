@@ -7,9 +7,9 @@ Use --with-locators for a private verification copy with source pagination.
 
 Supply the full collection query response or a list of its dataItems combined
 from every page. Check the candidate before replacing the published catalog.
-Reviewed rows need a story slug, first publication year, and sequence number
-in addition to the required editorial fields. The CMS item ID can be generated
-by Wix; the occurrence slug supplies the public permalink.
+Reviewed rows need a story slug and sequence number in addition to the
+required editorial fields. Include the first publication year when known.
+The occurrence slug supplies the public permalink even if Wix generates the item ID.
 """
 
 import argparse
@@ -21,7 +21,7 @@ from urllib.parse import urlsplit
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 MOTIF = re.compile(r"[A-HJ-NP-XZ][0-9]+(?:\.[0-9]+)*\*?(?:\([a-z]+\))*")
-PAGE = re.compile(r"([1-9][0-9]*)(?:[-–]([1-9][0-9]*))?")
+PAGE = re.compile(r"([1-9][0-9]*)(?:[-–]([0-9]+))?")
 NUMBER_RANGE = r"[0-9]+(?:\s*[-–—]\s*[0-9]+)?"
 NUMBER_LIST = rf"{NUMBER_RANGE}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+){NUMBER_RANGE})*"
 LABELED_LOCATOR = rf"\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*{NUMBER_LIST}\b"
@@ -59,7 +59,9 @@ def page_number(value, label="Baughman"):
             raise ValueError(f"invalid {label} page reference: {value!r}")
         first, last = match.groups()
         if last:
-            # Expand a shortened end such as 12 in 111–12 before checking direction.
+            # Shortened ends retain digits from the start: 301–02 ends at 302.
+            if last.startswith("0") and len(last) >= len(first):
+                raise ValueError(f"invalid {label} page reference: {value!r}")
             end = first[:max(0, len(first) - len(last))] + last
             if int(end) < int(first):
                 raise ValueError(f"reversed {label} page reference: {value!r}")
@@ -86,8 +88,10 @@ def related_motifs(value):
 
 
 def public_story(data):
-    story = dict(id=required(data, "storyId", SLUG), title=required(data, "title"),
-                 year=integer(data, "publicationYear"), edition=required(data, "sourceEdition"))
+    story = dict(id=required(data, "storyId", SLUG), title=required(data, "title"))
+    if data.get("publicationYear") is not None:
+        story["year"] = integer(data, "publicationYear")
+    story["edition"] = required(data, "sourceEdition")
     for source, target in (("commentaryUrl", "commentary"), ("sourceUrl", "source")):
         if data.get(source):
             url = required(data, source)

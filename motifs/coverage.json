@@ -166,7 +166,7 @@
     {
       "id": "anamnesis",
       "title": "Anamnesis",
-      "url": "https://www.arriveateasterwine.com/argo-cycle"
+      "url": "https://www.arriveateasterwine.com/post/argo-cycle-8-the-books-and-stories#viewer-yiehf8973"
     },
     {
       "id": "and-all-the-skies-are-full-of-fish",
@@ -2038,6 +2038,1982 @@
           "reason": "The recurrence of D2000 completes the same incident. Recovery succeeds as an investigation and fails as a lasting cure for the amnesia. The Little Willy verse preserves an echo of the catastrophe although its tellers have forgotten what prompted it."
         }
       ]
+    },
+    "through-other-eyes": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=284",
+      "scenes": [
+        {
+          "event": "Smirnov and Cogsworth recall their time machine. They found the Battle of Hastings by trial and error, listened to Sappho discuss her cat and watched Tristram struggle to tune his harp while Isolde talked about hair grease.",
+          "decision": "rejected",
+          "reason": "D1825.1 concerns seeing the future. Their earlier machine replays the past. Tristram and Isolde appear by name, but the lovers’ legendary adventures are absent from the scene the men watch."
+        },
+        {
+          "event": "Cogsworth explains his new scanner. As a boy he wondered whether a dog saw him as a dog and whether a worm might experience being eaten by a bird as eating the bird.",
+          "decision": "rejected",
+          "reason": "The proposed reversals are a child’s thought experiments. No one changes sex, species or physical form. The working machine gives access to other perceptions."
+        },
+        {
+          "event": "Cogsworth sits in darkness while Smirnov walks outside. Smirnov’s view of a familiar man, Mr. Dottle, changes Cogsworth’s estimate of him.",
+          "decision": "accepted",
+          "reason": "D1785 describes mind-to-mind communication. The scanner amplifies the link so that Cogsworth shares Smirnov’s perception and feelings. D1331.1 supplies a secondary comparison for the object that grants this sight."
+        },
+        {
+          "event": "Balbo’s wide view suggests a king, Grammont’s geometrical world a blind hermit, and Euler’s grasp of tangled detail a general.",
+          "decision": "rejected",
+          "reason": "Cogsworth invents these titles to describe the men’s outlooks. Each trial uses the same connection to a living subject. No one takes on a new identity or loses his sight."
+        },
+        {
+          "event": "A behaviorist finds the chimpanzee spying back through the keyhole. In the experiment that the anecdote illustrates, Cogsworth looks through psychologist Karl Kleber’s eyes and finds himself under observation.",
+          "decision": "open",
+          "reason": "The chimpanzee anecdote and the experiment both turn the observer into the observed. No numbered Baughman entry located describes this reversal. Kleber is unaware that the scanner is running."
+        },
+        {
+          "event": "Guillames’s world repels Cogsworth. He expects Valery’s to be angelic but recoils, calling hers a pig’s view. He spends six weeks in a sanatorium.",
+          "decision": "rejected",
+          "reason": "The angel and pig express Cogsworth’s expectations and disgust. Valery keeps her human body and senses throughout the experiment."
+        },
+        {
+          "event": "Smirnov reports a session with an actual pig. Its quiet pleasures in warm sunlight and cool earth challenge Cogsworth’s use of the word.",
+          "decision": "rejected",
+          "reason": "The scanner transmits an animal’s sensations here. The pig speaks no language and Smirnov remains in his own body. The scene extends the scanner episode."
+        },
+        {
+          "event": "Cogsworth describes hearing worms through Valery’s senses. Later Valery asks how he can watch a bird fly by without hearing its stomach gurgle.",
+          "decision": "accepted",
+          "reason": "X936(b) makes a comparable claim for a man who can hear the footsteps of a mouse on a steeple. Both speakers take another person’s ordinary sight as the occasion to report a much more remarkable sound."
+        },
+        {
+          "event": "Cogsworth avoids Valery’s letters, returns to work and samples the sensations of other people and animals, including a hunting fox and a lamb clamoring for milk.",
+          "decision": "rejected",
+          "reason": "The scanner gives access to appetites and feelings. It requires neither a talking animal nor a soul that leaves the experimenter to take up residence in an animal."
+        },
+        {
+          "event": "By accident Cogsworth sees through the fleshless eyes of a poltergeist. He also looks through the eyes of creatures he cannot identify.",
+          "decision": "open",
+          "reason": "The narrator explicitly names the being in F473. Baughman defines it through mischief in or around a household. Lafferty gives the spirit no such action or setting."
+        },
+        {
+          "event": "Seeing Valery through Smirnov’s eyes revives Cogsworth’s affection. Valery has used the scanner on him. She tells him that he barely perceives the living grass and that his red is the wrong color for blood.",
+          "decision": "rejected",
+          "reason": "Valery deliberately uses the same device and reverses their roles. Her description of Charles as a pig made of sticks is an insult. The grass, rocks and blood keep their forms."
+        },
+        {
+          "event": "Cogsworth comes to appreciate Valery. He starts designing a correlator to soften the first shock of seeing as someone else does before the scanner goes on sale.",
+          "decision": "rejected",
+          "reason": "Their reconciliation follows the exchange of perspectives. The attachment modifies the intensity of an existing effect, and the narrator describes its sale as a future possibility."
+        }
+      ],
+      "secondRead": "A second reading checked Valery’s hearing against the tale of the mouse on St. Paul’s steeple. It also distinguished Cogsworth’s remark about seeing through the eyes of a pig from Smirnov’s account of actually using the scanner on a pig."
+    },
+    "guesting-time": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=312",
+      "scenes": [
+        {
+          "event": "People who call themselves Skandias appear behind the immigration fence. The guard separates them into groups and watches the number in each rise. The fences give way, and the arrivals spread to other ports.",
+          "decision": "rejected",
+          "reason": "The guards witness arrivals without visible conveyance. They do not witness childbirth or any individual splitting into copies. Seven people seen first does not establish a number motif."
+        },
+        {
+          "event": "Trixie brings in more than a thousand visitors to use the Trux bathroom. A timekeeper rings a bell to limit each turn. Skandia women thank the family and say the main bunch will be along.",
+          "decision": "rejected",
+          "reason": "Mrs. Trux offers hospitality, but no reward is promised for admitting the visitors. The assurance that a larger group will follow prepares the separate closing occurrence."
+        },
+        {
+          "event": "Truman inventories the city in his backyard. Jessica distinguishes tiny clubs and describes audiences timing their breathing and laughter. Drummers beat the instruments from inside.",
+          "decision": "open",
+          "reason": "The sideways entrance and awkward elbows belong to a sustained tall-tale description of crowding. The narrow-valley tales in X1521 and the catch tale in X903(a) have different settings and different punch lines. No closer match was verified."
+        },
+        {
+          "event": "Jessica watches tragedies about women who cannot have more children. She mentions charm shops and a neighbor hoping for triplets. Food and timber stocks dwindle as the visitors pay in unfamiliar currency.",
+          "decision": "rejected",
+          "reason": "The neighbor expects triplets, but no pregnancy or birth caused by a charm is reported. The dwindling supplies are an immediate consequence of the visit."
+        },
+        {
+          "event": "The newspaper predicts catastrophe. The Skandia president offers to raise Earth’s fertility rate. Bar-John orders his aides to shoot him, withdraws the order, then asks again. They fire and he is unharmed. He says his people voted against the effect.",
+          "decision": "open",
+          "reason": "G303.4.8.11 makes the Devil in animal form impossible to hit. The story reports immunity to harm after a vote and leaves the fate of the projectiles unspecified. It gives no transformation, special ammunition or returned bullets."
+        },
+        {
+          "event": "Truman says walking on people has become unavoidable. Later he sits in a pile on a park bench. The fast street traffic moves on the shoulders of slower walkers.",
+          "decision": "accepted",
+          "reason": "X1238.1*(a) exaggerates the size of a herd until it can serve as a road. Here the moving surface consists of people, and the visitors teach their hosts how to use it. This is the same occurrence introduced in Truman’s earlier remark."
+        },
+        {
+          "event": "Truman takes a higher seat to hear a street orator call the Skandia locusts. The girl supporting him offers charms for his wife and daughter. She hears the attack as a display of eloquence.",
+          "decision": "rejected",
+          "reason": "The orator uses an insect comparison. A transformation or literal plague would change the incident. The charms pass from hand to hand. Their supposed power goes untested."
+        },
+        {
+          "event": "As the audience disperses, the young woman carrying Truman descends with the layers of the crowd. She points out a gap and Truman slips off her shoulders.",
+          "decision": "accepted",
+          "reason": "X1238.1*(dc) supplies the particular sequence of riding a living mass and getting off at a break in its ranks. The Texas rider must wait for his chance to escape. Truman’s bearer points out the gap."
+        },
+        {
+          "event": "Earth’s rulers arrange an armed attack. The visitors gather in plazas, cheer the gunfire as a fireworks display, and dwindle in number without falling wounded.",
+          "decision": "rejected",
+          "reason": "The shooting confirms the earlier immunity lead. The visitors cheer what they take for a fireworks display. Their disappearance coincides with their announced departure."
+        },
+        {
+          "event": "After the week-long visit the leader calls his party an advance contingent and announces a bigger visit. Friends exchange farewells and charms. The final voice promises to bring the children.",
+          "decision": "accepted",
+          "reason": "X1238.1*(da) turns seven days of buffalo into a prelude to the main herd. The corresponding seven-day visit actually ends, and the Skandias’ promise supplies the punch line. The promised return is not narrated."
+        }
+      ],
+      "secondRead": "A second reading followed Truman from the park to the gap where he can get down. The visitors cheer the gunfire as fireworks. The story ends after they announce their departure and promise to return with their children."
+    },
+    "nine-hundred-grandmothers": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=9",
+      "scenes": [
+        {
+          "event": "Ceran keeps his birth name at the expedition’s naming. The narrator credits George Blood’s new name and chest-hair graft with changing him. Manbreaker asks Ceran to find a saleable cultural discovery.",
+          "decision": "rejected",
+          "reason": "The naming establishes a choice about how the men will behave. No name is imposed by enchantment, and the expedition’s successful contracts involve ordinary persuasion."
+        },
+        {
+          "event": "Manbreaker asks about the rumored living dolls. Ceran asks where the old people’s graves or crematories are, and the two men disagree about what the apparent absence of the elderly means.",
+          "decision": "rejected",
+          "reason": "X1663.2 has residents shoot someone to start a cemetery in a remarkably healthy place. Ceran’s question leads to an investigation of the living ancestors. Nobody establishes a cemetery."
+        },
+        {
+          "event": "Asked whether the Proavitoi never die, Nokoma jokes that the dead would hardly be around to make that claim. She then confirms that her people do live on.",
+          "decision": "accepted",
+          "reason": "J1455 uses the fact that someone has never yet died as a comically inadequate reassurance about mortality. Ceran later gives Manbreaker his own version of Nokoma’s joke."
+        },
+        {
+          "event": "Nokoma explains that old Proavitoi lose energy and stay home. She counts nine hundred grandmothers in her household, which she calls a young branch.",
+          "decision": "accepted",
+          "reason": "X1663.3*(b) joins a population that never dies with the practical need to accommodate those who have grown too tired for active life. Nokoma tells Ceran where the expedition’s missing elders have gone."
+        },
+        {
+          "event": "Nokoma describes the yearly visit in which elders wake the very old and ask how the race began. She will qualify to attend after ten generations of descendants.",
+          "decision": "open",
+          "reason": "The visit explains how a living memory reaches younger generations and why access matters. No independent numbered entry located captures that annual family transmission of origins."
+        },
+        {
+          "event": "George Blood thinks the aliens’ apparent faces might be masks. The expedition mocks Ceran’s question about beginnings. Manbreaker sees a chance to obtain medicines that could let humans live forever.",
+          "decision": "rejected",
+          "reason": "The mask is George’s conjecture. Manbreaker speculates from native chemistry about the prospect of human immortality. No human takes a life-prolonging medicine."
+        },
+        {
+          "event": "Manbreaker bellows his dismissal at Ceran. The hills send back a shortened version that sounds like a rejoinder.",
+          "decision": "accepted",
+          "reason": "K1887.1 names an answering echo. The hillside’s selection of words creates the comic reply."
+        },
+        {
+          "event": "Ceran slips into Nokoma’s house while she is away. A grandmother welcomes him, summons a grandfather, then calls in older, smaller relatives when he asks. Their faces settle his doubt about masks.",
+          "decision": "accepted",
+          "reason": "X1739.4* covers shrinking, and tale type 726 supplies the pattern of referral to an older ancestor. The hospitable response also explains how Ceran gains access without masquerading as a local."
+        },
+        {
+          "event": "Ceran likens his growing credulity to a lobster gradually boiled. The grandmother leads him down to hundreds of doll-sized ancestors on shelves and in niches. Some wake twice while he is there.",
+          "decision": "accepted",
+          "reason": "The occupied shelves confirm the household arrangement in X1663.3*(b). Ceran’s lobster comparison describes how his own disbelief wears away. The supposed dolls are living relatives."
+        },
+        {
+          "event": "Ceran refuses his guide’s invitation to turn back. Farther down he speaks with a grandmother in his palm and then with another on his fingertip. He discovers that the hill contains the ancestors of the whole asteroid.",
+          "decision": "accepted",
+          "reason": "F721.2 describes the habitable hill. The revelation that these passages connect a community’s ancestral rooms adds a spatial discovery to the successive reductions already indexed under X1739.4*."
+        },
+        {
+          "event": "Ceran calls to the sleepers in the lowest chamber. They ask whether it is time for the ritual. Ceran says it is a special observance and claims to be a child of the earliest grandmother. His audience laughs at his claim.",
+          "decision": "rejected",
+          "reason": "D1960.2.2* concerns a visitor to a sleeping king and company who starts to wake them by handling the objects of their release. Here the elders can wake whenever they are called, and Ceran’s false claim fails to give him access to their secret."
+        },
+        {
+          "event": "The earliest grandmother calls the beginning a joke. She explains that participants guess for three days while the elders laugh at their answers. Ceran refuses to guess and threatens to crush her. He cannot carry out his threat.",
+          "decision": "open",
+          "reason": "The guessing is a rule Ceran learns and refuses. No contest is completed, no riddle is solved, and the account of how the species began is never given. His refusal to kill her recalls his earlier refusal of a tough name."
+        },
+        {
+          "event": "The grandmother declines to put a stranger in danger of dying from laughter. Ceran begs her to take the chance. The laughing continues until he weeps and laughs too, then leaves for the ship.",
+          "decision": "accepted",
+          "reason": "X913(c) narrates a death through laughter. The grandmother makes that fate a hypothetical reason to protect a mortal outsider. Ceran lives to take another voyage."
+        },
+        {
+          "event": "On the next voyage Ceran takes the name Blaze Bolt and rules a sweet-sea island for ninety-seven days. The narrator leaves that reign for another story.",
+          "decision": "rejected",
+          "reason": "The coda completes the naming dispute. It jumps directly from his new name to an account of his reign without telling how he acquired or lost the kingdom."
+        }
+      ]
+    },
+    "the-six-fingers-of-time": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=45",
+      "scenes": [
+        {
+          "event": "The alarm booms, the shower hangs in the air, and the fire cannot heat breakfast. By watching a clock long enough Vincent finally sees that the hand has moved.",
+          "decision": "rejected",
+          "reason": "The clocks and the town remain in motion. A general spell stopping time, petrifying people, or blighting fire would misidentify the source of the appearances."
+        },
+        {
+          "event": "Vincent brakes a taxi whose driver appears dead. The injured driver reports a swift ghost. Dr. Mason suggests that Vincent walked in his sleep, then discloses why that explanation falls short.",
+          "decision": "accepted",
+          "reason": "J1782.7 compares the driver’s account with the physician’s hypothesis. Mason’s two earlier patients also anticipate Vincent’s aging. Neither the taxi driver nor the other pedestrians have died."
+        },
+        {
+          "event": "Vincent takes breakfast in a still-moving cafeteria, then finishes two days of office work before his colleagues arrive. His misshapen thumb reassures him of his identity.",
+          "decision": "rejected",
+          "reason": "The roll and milk answer his ordinary hunger. The deliberate theft at other diners’ tables comes later. The thumb identifies Vincent to himself here. The source gives no mark by which anyone else recognizes him."
+        },
+        {
+          "event": "A stranger in the dark club knows what happened to Vincent, refills his glass without being seen, and makes every clock seem to stop for him.",
+          "decision": "rejected",
+          "reason": "A glass that replenishes itself and a spell stopping clocks would both miss the demonstration. The stranger tells Vincent he went behind the bar to fix the drink and shifted Vincent’s frame of reference."
+        },
+        {
+          "event": "The stranger draws the diagrams. Vincent can now choose when to enter the state and walks the mile home in seconds.",
+          "decision": "accepted",
+          "reason": "D2122 records the first deliberate journey at extraordinary speed. The diagrams make the ability repeatable. No narrower entry for the particular pair of mental images was verified."
+        },
+        {
+          "event": "Vincent startles a train driver, interferes in the boxing ring and scores dozens of hockey goals. His high singing voice shatters windows.",
+          "decision": "rejected",
+          "reason": "X1796.2.1* concerns a fast runner as a ballplayer, whereas Vincent skates and interferes from outside the game. F473.1(f) requires an object thrown at a window. Neither describes these mechanisms."
+        },
+        {
+          "event": "Food vanishes off forks and living animals appear in bowls of soup.",
+          "decision": "accepted",
+          "reason": "F473.6.3 records unseen interference with a meal. Both editions give the food, turtles and fish. The Ace printing also has Vincent substitute a grown duck for a broken egg."
+        },
+        {
+          "event": "Wallets, clothing, sports equipment and money change hands. The horse cannot use a diagram. A candidate’s clothes come undone. A man cries because he cannot get a light.",
+          "decision": "accepted",
+          "reason": "F473.2.3 records the repeated extinction of a flame. Both printings show him blowing out matches. The horse episode, the named candidate, and the incident with a missing sleeve appear in Ace and are absent from the magazine’s shorter run of pranks. F473.6.2, the slashing of clothing, is a poor fit for the unfastening in both printings."
+        },
+        {
+          "event": "Jenny describes unexplained bruises and loose teeth. Vincent has been kissing her unseen. Meanwhile, a colleague thinks he looks older.",
+          "decision": "accepted",
+          "reason": "F473.3 links Jenny’s experience to Vincent’s eventual mistreatment by the faceless men. The more specific F473.3(f) requires a spirit pinching someone it dislikes. He likes Jenny and excuses his conduct."
+        },
+        {
+          "event": "Vincent studies languages and the history of human knowledge. Six fingers recur in his reading, his dreams and an account of two number systems preserved in cuneiform.",
+          "decision": "open",
+          "reason": "The peculiar thumb and the six-fingered hand are central to Lafferty’s people before the People. The records of remarkable anatomy and of particular magical numbers examined here do not give the link between digits, counting systems and temporal power."
+        },
+        {
+          "event": "Night watchmen see Vincent among the clay tablets and lose sight of him when he moves. Rumors circulate about three haunted libraries. He worries about a bullet he might not see.",
+          "decision": "accepted",
+          "reason": "J1782 covers the false haunting. This group of witnesses creates a continuing legend distinct from the cabdriver’s isolated encounter. X1796.2.2* requires a runner at least as fast as a bullet. Vincent expressly calculates that the bullet is faster."
+        },
+        {
+          "event": "The stranger warns that students who take only the first step destroy themselves. Vincent recognizes the smell of the stranger’s origins and asks about the missing name on the tablets.",
+          "decision": "accepted",
+          "reason": "G303.4.8.1 offers an analogue for recognizing the infernal visitor by smell. Baughman specifies sulphur. Vincent identifies river-country mud. The missing name is never supplied as a word with power over the visitor."
+        },
+        {
+          "event": "Jennifer Parkey talks to the caller she cannot see and later looks closely at Vincent in ordinary time. He wonders whether his rapid movements have blown his hair off.",
+          "decision": "accepted",
+          "reason": "X1796.2*(a) captures Vincent’s discarded tall-tale explanation for the hair loss. F472.2 requires an incubus visiting during sleep. Jennifer is awake and talks back."
+        },
+        {
+          "event": "Vincent ignores the summons. The faceless men hurt him from a faster state, then appear to offer him their approximation to eternity. He refuses.",
+          "decision": "accepted",
+          "reason": "F473.3 recurs when Vincent suffers the kind of unseen attack he inflicted on Jenny. M211.10* records a reversed Faustian bargain. The visitors make the offer and he refuses membership at the cost they imply."
+        },
+        {
+          "event": "The museum’s young ghost is reported to have grown old or been replaced. Even the unseen touch betrays a change to Jennifer. Vincent exchanges notes and plays checkers with Milly, then transfers his attentions to an older woman still.",
+          "decision": "accepted",
+          "reason": "The published reports carry the museum ghost story (J1782) beyond the guards who first saw Vincent. The timing of Milly’s messages shows how much faster Vincent is aging (D1890). E557.1 requires a ghost writing solutions on a wall. Milly and the living Vincent trade retorts on paper."
+        },
+        {
+          "event": "Vincent believes he has won the race to knowledge. He sits down to rest before he can publish his finding and dies. Mason certifies old age at thirty but suppresses the account of the visions.",
+          "decision": "accepted",
+          "reason": "D1890 and its F377(d) comparison record accelerated aging and the reversal of fairyland time. No supernatural vengeance is required for the death. The men had told him they would leave him to its natural course."
+        }
+      ]
+    },
+    "all-the-people": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=108",
+      "scenes": [
+        {
+          "event": "Mike Delado tells Trotz that he probably recognizes a hundred thousand faces and has never forgotten anyone he knew.",
+          "decision": "accepted",
+          "reason": "X1014* covers boasts of remarkable memory. The politician offers his own feats as evidence and says even the memory instructors had nothing to teach him."
+        },
+        {
+          "event": "The philosopher Mindel knows his wife’s name and sometimes stumbles over the children’s. A priest distinguishes knowing humanity through confession from knowing each person in the beatific vision. A psychologist suggests a possible delusion.",
+          "decision": "rejected",
+          "reason": "Mindel describes his reputation for absent-mindedness without forgetting a name during the interview. The priest describes a theological possibility, and the psychologist offers a diagnosis. None of them experiences the event he describes."
+        },
+        {
+          "event": "Trotz knows the names and faces of people in cities he has never visited and can tell when people are born or die. Yet he cannot think of a real friend. He puzzles over how local children could know his father was a Wichita junk dealer.",
+          "decision": "accepted",
+          "reason": "D1813 first shows itself as detailed knowledge of lives beyond his reach. Trotz’s belief about his father also prepares the later disclosure that his makers furnished his memories."
+        },
+        {
+          "event": "At the center, Trotz tells Adrian who is sick in Kalamazoo and Wellington who is just going to bed in Beirut. A man comes to fix his kidneys. When Trotz at last tells Cooper that he knows everyone, Cooper asks whether he has noticed anything unusual.",
+          "decision": "accepted",
+          "reason": "D1813 fits the two distant events Trotz describes in conversation. The kidney repair hints that he is serviceable equipment, but the repairer’s method gives no grounds for a separate healing motif."
+        },
+        {
+          "event": "The bartender refuses to serve Trotz because he is restricted. Out walking, Trotz detects seven arrivals that were never births. The children chant the tin-man nickname, and he once again wonders who told them about his father.",
+          "decision": "accepted",
+          "reason": "D1813 now has a practical consequence. Trotz can tell an arrival from a birth, which the center needs him to do. The insults sustain his mistaken account of his family until he demands an answer."
+        },
+        {
+          "event": "With the seven newcomers still unlocated, Trotz refuses to help Cooper until he explains the taunt. Cooper says that Trotz was manufactured, that no father existed and that his makers supplied his hometown and memories.",
+          "decision": "accepted",
+          "reason": "J2013 connects the false belief about who Trotz is with the people who produced it. Believing himself the son of a junk dealer, he has mistaken the children’s accurate guess about his body for an insult to his father."
+        },
+        {
+          "event": "Cooper takes Trotz below the center to see an accumulator of more than twelve hundred cubic meters. He walks back feeling sad about leaving his own brain behind, then thinks with it from a hundred yards away.",
+          "decision": "accepted",
+          "reason": "X599.1*(a) supplies the comic action of leaving one’s brain in another room and going on with one’s business. The politician in Baughman regards the organ as an encumbrance. Trotz’s judgment still depends on the distant machine."
+        },
+        {
+          "event": "Cooper explains that the machine tracks a personal aura for every living person. The center introduced anxiety into Trotz to help him notice irregularities. Artificial coworkers lack auras, and Trotz knows them by meeting them.",
+          "decision": "rejected",
+          "reason": "E761 concerns an object, animal or person whose condition signals the fate of someone else. Cooper describes an instrument directly monitoring each subject’s own aura. This explains the distant knowledge already recorded under D1813."
+        },
+        {
+          "event": "Children and dogs that once pursued Trotz are now tormenting a stranger who could pass for human. Trotz sees that all the restricted persons are accounted for and identifies the stranger as an invader.",
+          "decision": "open",
+          "reason": "Their hostility helps him recognize the newcomer. The crowd never names the stranger’s origin. Trotz supplies that inference from his knowledge of the center, and the story gives the children and dogs no special faculty for seeing invisible beings."
+        },
+        {
+          "event": "Trotz sees the stranger kill a child by pointing. He withholds the invaders’ location even after Cooper threatens to take him apart. Hundreds more are arriving as the two speak.",
+          "decision": "accepted",
+          "reason": "D2061 fits the killing gesture. The last arrivals return to D1813. Trotz’s refusal follows his hope for better masters and his hatred of the children who tormented him."
+        }
+      ]
+    },
+    "slow-tuesday-night": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=136",
+      "scenes": [
+        {
+          "event": "A young couple lend Basil a thousand dollars after recalling he repaid their previous loan tenfold. He asks Ildefonsa to marry him. She declines but welcomes another gift.",
+          "decision": "rejected",
+          "reason": "The couple know their borrower and lend on the strength of his record. F332(a) involves fairies rewarding a household for hospitality. Basil seeks trading capital and promises no supernatural reward."
+        },
+        {
+          "event": "The narrator predicts four fortunes for Basil in one night, explains the childhood operation that speeds decisions and introduces three cultures on successive shifts.",
+          "decision": "rejected",
+          "reason": "In X1011(be) Paul Bunyan invents a clock that makes room for three ten-hour shifts in a day. The Night-Seers keep an ordinary eight-hour shift. Their ability to fit more life into it comes from the speed of their decisions."
+        },
+        {
+          "event": "Freddy Fixico furnishes an office, designs a hand-sized module and sells millions. Ildefonsa marries him and leaves after their hour at the resort when the craze fades.",
+          "decision": "rejected",
+          "reason": "N411 concerns a familiar object fetching a fortune in a country where it is unknown. Freddy designs a genuinely new object for his own market. Its appeal is the passing fashion."
+        },
+        {
+          "event": "The leftover modules go to bargain hunters. Basil outfits himself as a tycoon, repays his lenders twentyfold, sends Ildefonsa a gift and rigs the indicators to profit from collapsing empires.",
+          "decision": "rejected",
+          "reason": "L101 concerns the unexpectedly successful lowly hero. Basil is an experienced operator whose repeated rises and deliberate losses are already familiar to his creditors. His change of clothes follows his change of position."
+        },
+        {
+          "event": "Maxwell Mouser sets the controls on a device that writes his monograph, down to a final sprinkling of learned words.",
+          "decision": "accepted",
+          "reason": "D1601 covers an object that takes over the work of its user. In this case the apparatus can supply the argument’s analogies, paradoxes, voice and vocabulary once Mouser selects its settings."
+        },
+        {
+          "event": "Publishers return Mouser’s work ten times before another author’s success makes it timely. Mouser divorces Judy to marry Ildefonsa. Judy boasts that she always had the man first.",
+          "decision": "rejected",
+          "reason": "Neither a prophecy nor a favor to the author reverses the publishers’ judgments. Judy’s boast refers to marriages completed in succession. The rivals do not switch identities or deceive a bridegroom."
+        },
+        {
+          "event": "Ildefonsa leaves Mouser after a short mountain honeymoon. At the Toppers’ Club, where members can make Basil president and expel him repeatedly in one night, the men compare methods of sleeping.",
+          "decision": "rejected",
+          "reason": "The club awards rank according to current wealth. Its members debate competing sleep treatments, while Basil prefers cheap lodging and a drink. Nobody loses time in an enchanted sleep."
+        },
+        {
+          "event": "Judy has already married the popular actor Stanley Skuldugger when Ildefonsa comes for him. Speculation about his marriage to Ildefonsa keeps the rumor mills busy. It lasts nearly forty minutes.",
+          "decision": "rejected",
+          "reason": "U66.1.1 turns on a jester raising the price of a hypothetical favor until a queen hesitates. Ildefonsa seeks the actor and likes the publicity. Nobody bids for her consent."
+        },
+        {
+          "event": "As the shift ends, the narrator counts its products and hit plays. Hundred-story buildings have been erected, occupied and demolished so fast that almost the whole city has been rebuilt three times.",
+          "decision": "accepted",
+          "reason": "X988*(b) credits Paul Bunyan with putting up a derrick in one day. G303.9.1.4(a) credits the devil with raising the Roman wall overnight. The night shift repeats and undoes such a feat on a citywide scale."
+        },
+        {
+          "event": "Basil loses nine billion in five minutes. The club ushers take his toga and give him back his panhandler’s rags. His cronies demand the president’s insignia before putting him out.",
+          "decision": "rejected",
+          "reason": "L400 requires pride brought low. Basil enjoys the collapse, and his former friends expect him to hold office again the next night. His repeated falls are part of the game he plays."
+        },
+        {
+          "event": "As the Dawners take over, Basil asks Ildefonsa to marry him the next night. He also asks for two dollars. She accepts the possibility of marriage but dismisses him with one dollar despite his earlier gift of two million.",
+          "decision": "accepted",
+          "reason": "W154 covers ingratitude. Ildefonsa’s small return and haste to conceal their acquaintance contrast with Basil’s gift. He thanks her, decides on a drink and an alley, and leaves whistling as the next shift begins."
+        }
+      ]
+    },
+    "snuffles": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=145",
+      "scenes": [
+        {
+          "event": "Brian calls Bellota a world made for fun. Phelan regards its surprising gravity and short days as evidence for his theory. The party catalogs the edible thorns and rinds, stinging butterflies, honey-producing lizards, soda-water lakes and incessant thunderstorms.",
+          "decision": "open",
+          "reason": "These observations pose questions the maker will answer. X1752.1* gives streams or springs of liquor or honey. Bellota’s naturally carbonated lake water and the honey-like secretion of its lizards are separate phenomena."
+        },
+        {
+          "event": "Billy says children dream of bears without ever learning about them. The party debates the bogeyman and Hardy recalls traditions that a bear made the world. They wonder how a single sexless Snuffles ever came into being.",
+          "decision": "open",
+          "reason": "The explorers propose their own comparative mythology. The question about a bear as maker returns in Snuffles’s account of himself, but no matching numbered bear-creator entry was located in Baughman."
+        },
+        {
+          "event": "Snuffles turns book pages, operates a can opener, prepares firewood to order and brings water to boil. The party can distinguish moods and meanings in his noises.",
+          "decision": "accepted",
+          "reason": "X1221(b) supplies the intelligent bear. The concrete uses of human tools give the comparison more purchase than merely calling Snuffles clever. The sounds at camp form a different episode from the later voice speaking directly to Brian."
+        },
+        {
+          "event": "Snuffles imitates Hardy’s order to stay outside the weapons dump by drawing his own boundary around a pile of rocks. Hardy posts a guard. He also argues that a single mistake starts a person’s death. The crew disputes whether humans and animals possess souls.",
+          "decision": "rejected",
+          "reason": "The two boundaries come from rival occupants of the campsite. Nobody incurs a supernatural penalty by trespassing in Snuffles’s rock circle. Hardy’s hypothesis about mortality sets up his own later choice."
+        },
+        {
+          "event": "While Snuffles sleeps outside, Brian observes rain everywhere except on him. The crew discusses whether the animal reflects its own character back at the observers.",
+          "decision": "accepted",
+          "reason": "X1654.5*(a) compares the abrupt boundary of the rainfall to a tall-tale weather phenomenon. X1654.1(a), dry rain, would describe rain that actually fell on the sleeper."
+        },
+        {
+          "event": "Snuffles charges the guarded weapons center. Hardy chooses a shoulder shot in the hope of sparing him and dies. In command of the three cave mouths, Snuffles kills Phelan, Margie and Billy in turn. Brian and Georgina see the possibility of saving two if one sacrifices himself, but none does.",
+          "decision": "rejected",
+          "reason": "Hardy’s fatal mistake gives his own theory a literal instance. The contemplated one-for-two sacrifice never takes place. The bear’s purpose in killing the party is disclosed later."
+        },
+        {
+          "event": "Snuffles drives the survivors away from their weapons. He pursues them at dusk, lets them watch him in daylight and herds them through the fertile ground when they have little time to gather food. They eat narcotic plants and begin to dream while awake.",
+          "decision": "open",
+          "reason": "The timing of the hunt and the planet’s narcotic season matter to the flight. The fugitives take the food themselves. The episode supplies no act of a host drugging a guest or an ogre offering enchanted fruit."
+        },
+        {
+          "event": "Brian answers a voice that asks why he thinks Snuffles a bear. Georgina says she hears Snuffles too. She tells Brian the animal offered her safety in return for helping him catch Brian. Brian continues to blame fruit, shock and exhaustion.",
+          "decision": "accepted",
+          "reason": "D1785 is the existing comparison for telepathy. The lovers initially hear different things, and Brian’s objections remain part of the scene."
+        },
+        {
+          "event": "Snuffles describes how the four victims reacted to him. Phelan, who had denied the human soul in its usual sense, still walks about and looks back at his own remains, still unsure of Snuffles’s identity.",
+          "decision": "accepted",
+          "reason": "E599.3 identifies the glance back at his own corpse. E750.1 covers his walking apart from it. The witness who reports both actions is his killer."
+        },
+        {
+          "event": "Brian waits at the rimrock, hoping to dodge the charge and send his pursuer over the cliff. Snuffles slides into him and sends Brian over instead.",
+          "decision": "accepted",
+          "reason": "K1600 gives the reversal that takes place. K894.5* describes the precipice dodge Brian attempts, which succeeds in Baughman’s account."
+        },
+        {
+          "event": "Brian wakes over Georgina’s shoulder. She has carried him through the night and farther than Snuffles could immediately follow. She learns that her rescue has cost her his offer of safety. Georgina also reports that the lightning stays in a circle around him.",
+          "decision": "accepted",
+          "reason": "R161 supplies the lover’s rescue with the roles exchanged. Georgina’s observation about the circle of lightning also qualifies the crew’s earlier assumption that the storm is the same everywhere."
+        },
+        {
+          "event": "Snuffles identifies himself as the world’s maker. He attributes its gravity to a calculation he had already built into other things, its hairy birds to his inability to make feathers and its stinging butterflies to their fierce appearance. He says the crew had every chance to praise what he made.",
+          "decision": "accepted",
+          "reason": "The existing A2200 entry covers the hairy birds. The stinging insects are another example in the same speech. Q221 covers the maker’s express decision to punish perceived contempt for his work."
+        },
+        {
+          "event": "Snuffles promises to use his victims’ matter for new things, including something compounded from both lovers. Georgina complains about the grass cutting her feet. Snuffles explains the pointed blades and refuses to soften them now that he feels shamed.",
+          "decision": "accepted",
+          "reason": "A2730 fits Snuffles’s account of the original sharp edges. His new decision to leave them sharp punishes the visitors. It does not punish the plant. The narrator never identifies a new creature made from the lovers’ remains."
+        },
+        {
+          "event": "The fugitives have gone over halfway around Bellota. They hope Snuffles thinks he still stands between them and their supplies. Both hear him wondering whether the familiar hills belong to a second world that he made too much like the first.",
+          "decision": "accepted",
+          "reason": "K11 concerns a race won by deception. The runners take the voice’s apparent uncertainty for a chance to beat Snuffles to the weapons. Brian also wonders whether their own minds supplied the voice."
+        },
+        {
+          "event": "As the narcotic season ends, Georgina realizes they might have separated and outmaneuvered Snuffles but could not bear to part. Brian reaches the weapons. Snuffles is already there, smoking Billy’s pipe, and says he remembers making the planet round.",
+          "decision": "accepted",
+          "reason": "The return to camp resolves the race under K11. Snuffles says he remembers making the planet round. How he reached the guns first remains unexplained. His use of Billy’s pipe recalls X1221(b)."
+        },
+        {
+          "event": "The ship will arrive too late. Snuffles lays down the pipe and kills Brian and Georgina. The ship’s report blames an animal maddened by fruit. The narrator says that Snuffles made another world and corrected the gravity.",
+          "decision": "accepted",
+          "reason": "The killings complete Q221. The last sentence verifies the maker’s account where the report could only speculate. It gives a particular improvement to a second creation but supplies no distinct numbered prototype for successive worlds."
+        }
+      ],
+      "secondRead": "The surviving Galaxy scan places two spreads out of order. Following the printed sequence restores the break in the sentence about Georgina carrying Brian. Snuffles explains the birds’ hair and demands praise before Brian and Georgina discuss the sharp grass and their way around the planet."
+    },
+    "narrow-valley": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=198",
+      "scenes": [
+        {
+          "event": "Clarence Big-Saddle burns cedar bark and jack-oak leaves on his allotment. He invents a word to finish the chant that will make his valley narrow to intruders. Lightning answers.",
+          "decision": "accepted",
+          "reason": "D1787 identifies the fire as the means of working magic. Clarence doubts his substitutions right up to the flash of lightning."
+        },
+        {
+          "event": "Tax sales and homestead claims leave the Big-Saddles in possession. Clarence tells his son he is going indoors to die. Years later a courthouse clerk lets the Ramparts file on the land despite the failures of earlier claimants.",
+          "decision": "rejected",
+          "reason": "The failed claims show how the protection has worked across two generations. The father announces his own death without giving a prophecy or setting his son a test."
+        },
+        {
+          "event": "On the walk to the valley, Tom invents a story about his birth in Mexico. Mary Mabel tells Dublin that wild dogs ate Fatty’s twin while their mother was out drinking.",
+          "decision": "rejected",
+          "reason": "The children compete for their listener’s attention. The supposed twin appears only in Mary Mabel’s yarn, and the few bones she names supply its punch line."
+        },
+        {
+          "event": "Dublin shows Rampart the two fences. The children’s stones cannot reach the other side. Rampart prepares to jump, hesitates and drops an eight-foot post across the five-foot gap. It falls short.",
+          "decision": "accepted",
+          "reason": "J2214.12.1 also has a newcomer revise his preparations for crossing a five-foot gap after a surprise about distance. Lafferty gives his newcomer sound grounds for the precaution."
+        },
+        {
+          "event": "Dublin tells how a shot aimed across the ditch fell short. A nighthawk almost vanishes from view. Hyde waves and shouts from the other bank, but nobody hears him. A rock he throws at Audifax falls harmlessly.",
+          "decision": "accepted",
+          "reason": "J2214.12(a) turns on hearing no reply from a man who looks close enough to hail. Here the neighbors have learned to read lips. The shot, bird and stone give separate demonstrations of the same distance."
+        },
+        {
+          "event": "The five children run down into the gully for minutes and appear to shrink. Nina follows them. Robert reports his family lost, but aerial and ground photographs show a broad valley, and Nina and the children find it perfectly ordinary from inside.",
+          "decision": "accepted",
+          "reason": "X1521 supplies the narrow-valley comparison. The children’s long run across five feet gives the exaggeration a duration. The photographs and the view from inside establish why permanent bodily shrinking would be the wrong description."
+        },
+        {
+          "event": "The children call Clarence Little-Saddle a trespasser and question his identity because he wears no war bonnet. He tells them about his one attempt at archery. Cecilia finds a souvenir bonnet his son sent from Japan. The children begin emptying his house.",
+          "decision": "rejected",
+          "reason": "Clarence answers the children’s tests on their own terms. The bonnet’s provenance supplies the joke. The household clearing is the Ramparts’ attempt to move in."
+        },
+        {
+          "event": "Nina goes back for the camper. Clarence explains how a camel could fit through a needle’s eye by shutting one eye and flattening its ears. Nina drives the camper into the gully, raising a cloud of dust as she crosses.",
+          "decision": "rejected",
+          "reason": "The camel answers Vonk’s biblical comparison in conversation. The narrator only guesses that Nina shuts one eye. Her drive supplies another demonstration of the width already indexed under X1521."
+        },
+        {
+          "event": "Little-Saddle gives Robert until nightfall to join his family. At a tavern, Vonk attributes the valley to the living and the dead acting on human perception. Arpad blames a fault and says that animals and cameras get the dimensions wrong.",
+          "decision": "open",
+          "reason": "The witnesses agree about what the camera records and disagree about why. Vonk’s proposed activity of a dead man is an explanation offered in the debate."
+        },
+        {
+          "event": "Arpad cites a variable German valley, an intermittent Tennessee mountain and a Texas mirage from which people pumped water.",
+          "decision": "accepted",
+          "reason": "Z13.4.1*(b) also locates a physically useful mirage in Texas. Baughman’s teller gives a mirage tree enough substance to support a man. Arpad gives his listeners an account of a mirage that yielded water."
+        },
+        {
+          "event": "Willy remembers using a different recipe to make childhood hideouts. Nina returns, lifts Robert into the camper and takes him down to supper. The valley opens to its full width and Clarence fears the land is lost to his family.",
+          "decision": "rejected",
+          "reason": "Willy’s recollection prepares his offer to renew the spell. Nina’s feat gets Robert onto the homestead, where the family’s occupation temporarily breaks its protection."
+        },
+        {
+          "event": "Willy and Clarence light a new fire. As they add dog-elm bark and black locust leaves, the valley narrows around the Ramparts. Clarence supplies another improvised word. This time lightning, thunder and rain answer.",
+          "decision": "accepted",
+          "reason": "The renewal completes D1787. Clarence asks for the valley to close on intruders. He welcomes the unexpected rain afterward, so D2143.1 would give a misleading account of the ritual’s purpose."
+        },
+        {
+          "event": "The family emerges flattened inside its camper. The vehicle widens on the road, and Clarence predicts the passengers will recover too. He talks of trying wood-grain plastic another time.",
+          "decision": "accepted",
+          "reason": "X1611.1.1*(e) gives a Texas precedent for a flattened person recovering his shape. X1521(d) offers a narrower comparison for the landscape itself, a valley said to have produced the razorback hog. A fat hog gets stuck there. The proposed experiment with plastic stays a joke about the next attempt."
+        }
+      ],
+      "secondRead": "A second reading traced the Texas tale about a wind that flattens a man and later blows him back into shape. When the Ramparts drive out of the valley, their camper begins to widen. Little-Saddle expects the family to regain its shape by the main road. The story ends before they get there."
+    },
+    "hog-belly-honey": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=238",
+      "scenes": [
+        {
+          "event": "Joe fills out the psychologist’s card for him and takes a remark about being single as a compliment. Advised that a man should not be alone, he goes looking for a business partner.",
+          "decision": "rejected",
+          "reason": "Joe reinterprets an allusion to marriage to suit the partnership he subsequently forms. J2460 describes literal obedience. The psychologist has given no literal order to recruit a man at a bar."
+        },
+        {
+          "event": "Joe slaps the doctor and Maurice on their backs. The first man loses his glasses and the second a tooth. Joe bundles his new partner bodily out of the bar.",
+          "decision": "accepted",
+          "reason": "X945 covers the outsized consequences of Joe’s blows. The later nosebleed repeats the greeting. No blow matches the tree or cliff in the narrower Strap Buckner variants."
+        },
+        {
+          "event": "Maurice needs a computer. Joe recalls beating town computers at arithmetic during his carnival days by delaying the machines’ relays with a pocket device.",
+          "decision": "accepted",
+          "reason": "K60 covers a contest won by deception. Joe’s real talent matters because the device buys him only a second. His stage billing is part of the act."
+        },
+        {
+          "event": "Maurice asks Joe about a calculation. Joe immediately recognizes its application, and Maurice’s hidden plans confirm it. Joe then computes as he builds.",
+          "decision": "accepted",
+          "reason": "X1010 covers a display of remarkable mental ability. This time there is no contest to rig. Maurice supplies a test whose answer he can verify."
+        },
+        {
+          "event": "The collaborators let the machine help decide what goes into its own construction. It eliminates nonstandard nuts and bolts and clears the workshop of useless material.",
+          "decision": "open",
+          "reason": "The feedback is central to the machine’s authority to judge. No verified Baughman entry captures an invention deciding which parts it needs for its own construction. The workshop test supplies the clue to its commercial use."
+        },
+        {
+          "event": "Maurice asks a Latin question, and Joe pours him brandy. Joe calls the machine a garbage disposal. Maurice protests at length, finishes the bottle and agrees with him after he wakes.",
+          "decision": "accepted",
+          "reason": "X1011(bj) pairs the change of use with Bunyan’s tooth-puller becoming a stump-puller. The brandy also begins the language misunderstanding indexed at Joe’s flight."
+        },
+        {
+          "event": "Maurice instructs the machine to clear the effects of drink from his body. He also gets a shave and loses his appendix. The partners name the machine and split a Voxo.",
+          "decision": "accepted",
+          "reason": "X1721 covers a surgical tall tale. X1721.2 requires the replacement of a vital organ. Here the appendix simply disappears. The paired Voxo prepares the distant conversation at the end."
+        },
+        {
+          "event": "At the trade fair the machine eliminates scraps and unwanted objects. Joe even promises to sort love letters by sincerity. His exact count of visitors discloses that seventeen people are missing.",
+          "decision": "accepted",
+          "reason": "X1025(ea) compares the engine that draws in bystanders. The sorting of love letters is a sales claim and is never tested. The missing people can be verified from the three counts."
+        },
+        {
+          "event": "Joe shouts a warning in slang. Maurice replies in French that he does not understand, and Joe takes this as assent. From the departing taxi he sees Maurice still giving his sales pitch.",
+          "decision": "accepted",
+          "reason": "J1730 is the motif heading. Baughman’s tale type 1699 pinpoints the language misunderstanding. J1741.3.1 would require a scholar giving memorized answers to questions in the wrong order."
+        },
+        {
+          "event": "From a hotel in Mexico Joe turns on his Voxo. Maurice asks what to do as the crowd breaks into the closet. Joe tells him to ask for a new rope, hears gurgling and cuts the connection. Back home he advertises for another partner.",
+          "decision": "accepted",
+          "reason": "D1827.2 covers the distant cry for help. A narrower rescue by a lover does not occur. Joe calls the rope line an old joke, but no separate Baughman number was verified for it. His final request for someone who understands him returns to the failed warning."
+        }
+      ]
+    },
+    "seven-day-terror": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=248",
+      "scenes": [
+        {
+          "event": "Nine-year-old Clarence tries his homemade disappearer on the neighbor’s cat after deciding his mother’s dishes cost too much to risk.",
+          "decision": "accepted",
+          "reason": "D1717 places the power in the child’s hands. His mother authorizes the first trial and marvels at his skill. The later explanation shows that the knowledge also belongs to his younger sister."
+        },
+        {
+          "event": "Clarence rules out trying the device on Nokomis’s belly. He accepts the alternative target, a fire hydrant, and the neighborhood children play in the flooded street. City workers eventually shut off the water and cap the pipe.",
+          "decision": "accepted",
+          "reason": "G297*(ca) pairs getting into someone else’s written magic with letting loose more water than the novice knows how to stop. Clarence has already admitted he does not know how to bring things back. The diary supplies the other half of the parallel later. Lafferty leaves open whether any of the playing children drown."
+        },
+        {
+          "event": "Nokomis and Clarence agree to keep quiet. Comstock questions all seven Willoughbys. Clarence gulps until the officer asks specifically where the hydrant went, then truthfully answers that he does not know.",
+          "decision": "accepted",
+          "reason": "K2310 fits Clarence’s use of the narrow question to hide his responsibility. His promise to Nokomis and his relief at the wording make the evasion deliberate."
+        },
+        {
+          "event": "Clarissa connects the missing cat and hydrant. Clarence makes Ozzie Murphy’s hat vanish from his head and draws blood. He tells the worried Nokomis that what he is doing is real.",
+          "decision": "accepted",
+          "reason": "G265.8.2(a) describes a garment taken off its wearer by extraordinary means. The wound on Ozzie’s scalp establishes how close the effect comes to the wearer."
+        },
+        {
+          "event": "Trees, lamp posts and a parked car vanish. George Mullendorf’s dog jumps up to meet him and disappears in midair, leaving only its bark.",
+          "decision": "open",
+          "reason": "These losses extend the range of the device. D1361 would make a person invisible. The missing car and the dog in mid-leap give no indication that either remains physically present where it vanished."
+        },
+        {
+          "event": "Three replacement attempts culminate in a public test. The fourth hydrant disappears in front of a crowd. A newsreel photographer announces that he has the pictures, then loses his camera and apparatus.",
+          "decision": "accepted",
+          "reason": "G265.8.3(a) describes the extraordinary disappearance of tools. The equipment here belongs to a photographer, and its loss takes away the record he has just made of the earlier disappearance."
+        },
+        {
+          "event": "Nokomis sells drinks made with hydrant water. Clarissa urges her father to buy the abandoned house lots before the missing homes return, but he declines to buy the houses.",
+          "decision": "rejected",
+          "reason": "The bar does a brisk and quite ordinary trade in a new drink. Clarissa proposes a separate speculation, but the story records no purchase or resale. Her confidence about the houses prepares her later public prediction."
+        },
+        {
+          "event": "Two eminent scientists reach for grand explanations. Willy McGilly says that as a boy he used an oatmeal box. Clarence’s spreading mischief leaves cuts when jewelry and other objects vanish, and finally the grocer himself disappears.",
+          "decision": "open",
+          "reason": "Willy’s recollection reinforces the children’s magic already seen under D1717. The grocer really goes missing, as do the objects people were touching. The story never shows him moving unseen among witnesses, which D1361 would suggest."
+        },
+        {
+          "event": "The investigators visit the Willoughbys. Clarissa steers them toward the question of getting things back and asks for a watch, a hammer and supplies. Clarence claims credit, and she says he learned to make the device by reading her diary.",
+          "decision": "accepted",
+          "reason": "The diary supplies the written secret in the G297*(ca) flood analogy. The shopping list starts the separately indexed K1970 sham restoration."
+        },
+        {
+          "event": "Clarissa watches the second hand and brings the hammer down on the mayor’s gold watch. The cat appears where it vanished. She then takes the party to see the hydrant come back outside the bar.",
+          "decision": "accepted",
+          "reason": "K1970 fits a sham miracle timed to a genuine return. The cat and the hydrant are both back before Clarissa announces the rule governing the other missing things."
+        },
+        {
+          "event": "Clarissa announces that every missing object will return exactly seven days after it vanished. As the objects start coming back, she tells the mayor she recognized the seven-day kind her brother had made.",
+          "decision": "accepted",
+          "reason": "M300 covers the public prediction. Her private knowledge of the device explains how she can forecast the remaining returns so precisely."
+        },
+        {
+          "event": "Clarissa describes other durations, including a device that she says she tried to make with blood from Cyril. Finally she explains the chemicals and velvet were for her own projects and she smashed the watch for dramatic effect.",
+          "decision": "rejected",
+          "reason": "The Ace text calls the attempted device a thirteen-year model. In the magazine it is a thirteen-day model. Cyril’s crying interrupts her, and neither edition shows a working longer-duration device. The last answers expose the props used for K1970."
+        }
+      ],
+      "secondRead": "A second reading checked the order of Clarissa’s demonstrations. The cat reappears as she brings down the hammer. The first hydrant returns before she announces the seven-day interval. The grocer’s return is never shown individually."
+    },
+    "one-at-a-time": {
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing).",
+      "scenes": [
+        {
+          "event": "Barnaby summons Sour John to watch a stranger eat. Smokehouse totals the eggs, hamburgers and other dishes and judges McSkee against Big Bucket Bulg’s records. The gaunt stranger visibly fills out as he eats.",
+          "decision": "accepted",
+          "reason": "X931(e) describes the remarkable eater through the quantity of food he can put away. The company supplies both a tally and a previous record to beat."
+        },
+        {
+          "event": "McSkee seems to glow as he fills out, names the pleasures he takes in order, and boasts that he sets records even in sleep. Sour John pictures him eating an entire steer.",
+          "decision": "rejected",
+          "reason": "The steer is Sour John’s mental picture. The narration reports how McSkee looks to him, without identifying the glow as a sign of a saint, a ghost or a transformation."
+        },
+        {
+          "event": "A promised last meal allows McSkee to keep eating past the time of his hanging. On the third dawn he finishes, puts himself to death and is buried.",
+          "decision": "accepted",
+          "reason": "K551 turns a condemned person’s control over an unfinished act into a reprieve. Here the executioners are held to their promise of a full meal. K1860 concerns feigned death, while McSkee claims his death was genuine."
+        },
+        {
+          "event": "After the food, McSkee moves on to wine, brandy and rum. He keeps drinking when he leaves the table and through the rest of his carouse.",
+          "decision": "accepted",
+          "reason": "X932(d) concerns prodigious consumption of liquor. The counted beers are the beginning. Sour John stays with McSkee from the deliberate change to spirits until he empties the last bottle on the shore."
+        },
+        {
+          "event": "McSkee calls himself an ordinary man made from earth, with a little extra slime. He hints that his trick reconciles numbered days with a long life. His amorous exploits are entered on the police blotter, and angry men begin to follow him.",
+          "decision": "rejected",
+          "reason": "His account of his composition is a boast about being common. The narrator refers the curious to the blotter without recounting any individual love affair. Neither passage supplies a further identifiable episode."
+        },
+        {
+          "event": "McSkee says sailors shackled him and dropped him overboard. He drowned, waited for the irons to corrode and floated to the surface. He also claims to have served Pixodarus, although by his reckoning he is about forty.",
+          "decision": "open",
+          "reason": "The restraints part through corrosion after the drowning. McSkee stops the sea tale as his body surfaces. An escape accomplished underwater by a living captive would miss those details."
+        },
+        {
+          "event": "The night court shelters the two men from a lynch mob. Once released on their promise of good behavior, McSkee throws a bottle through the station window. John leads him away from the pursuing police.",
+          "decision": "rejected",
+          "reason": "K620 describes an escape by deceiving a guard. The police deliberately release the men for their safety. The bottle starts a new pursuit after they are free."
+        },
+        {
+          "event": "McSkee tells John that dying at will takes practice, borrows twenty dollars and sums up his night’s pleasures. An old song sounds out of place in the mouth of a forty-year-old. McSkee says he learns new ways of speaking quickly.",
+          "decision": "rejected",
+          "reason": "McSkee explains what his earlier adventures meant. He attributes his current speech to attentive listening and imitation. There is no charm or supernatural gift of languages."
+        },
+        {
+          "event": "The pursuers catch the pair on the beach. For a moment the two friends leave their opponents sprawled on the sand. McSkee ends his share of the battle with a whoop that echoes across the island.",
+          "decision": "accepted",
+          "reason": "X972(a) has a celebrated fighter knock everyone down. The two friends share that feat before the crowd gets the upper hand. The range of McSkee’s whoop also fits X937(a)."
+        },
+        {
+          "event": "The crowd kicks McSkee after he goes rigid. At dawn John finds no pulse, breath or warmth. He buries his friend with the twenty-dollar bill, travels for twelve years, then returns to the port without money.",
+          "decision": "rejected",
+          "reason": "John leaves the bill because he thinks being dead and penniless at once would be an indignity. He expects no payment or guidance from the dead. The subsequent visit for the cash supplies the grave-opening episode."
+        },
+        {
+          "event": "John uncovers McSkee and says he will replace the twenty when he can. The buried man answers. John blinks. McSkee asks to be buried again and puts himself back to death while John watches.",
+          "decision": "accepted",
+          "reason": "In K426 an attempt to take a valuable from a grave interrupts the occupant’s burial. McSkee insists on the difference between death and suspended animation. D1960, magic sleep, would obscure the distinction that ends the story."
+        }
+      ],
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=299",
+      "secondRead": "The new rope waiting for McSkee at his hanging also turns up in “Hog-Belly Honey,” where Joe Spade calls it an old joke. McSkee saves himself first by prolonging his last meal and then by dying before the hangman can take him. When Sour John later uncovers him, McSkee asks to be buried again."
+    },
+    "the-99th-cubicle": {
+      "edition": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
+      "scenes": [
+        {
+          "event": "Simpson rents the last of his three buildings and collects the first three months in advance. His new tenants open Mood Manipulators Unlimited below his living quarters. They say that different colors of sunlight, trapped in tiny droplets, let them sell ninety-nine moods in nine intensities.",
+          "decision": "open",
+          "reason": "The rental and the dealers’ explanation establish a business and its advertised powers. Simpson has yet to test a booth. The recurring numbers alone do not establish a numbered motif."
+        },
+        {
+          "event": "Jane says the ninety-ninth booth is too dangerous to keep on offer. She asks to store Garish Orange in Simpson’s rooms and asks him to swear to conceal it even from her partners. He agrees.",
+          "decision": "accepted",
+          "reason": "C420 covers the explicit prohibition against telling the secret. Jane asks for silence about the booth’s existence and whereabouts."
+        },
+        {
+          "event": "Jane promises to forget where she has stored the booth. Avram says she has done so, explains how the mood dealers bury a memory, gives Simpson his key and promises to forget the handover.",
+          "decision": "accepted",
+          "reason": "D2000 fits deliberately induced forgetting. Three practitioners of hypnosis from different continents are said to be able to recover the memory, but nobody attempts it."
+        },
+        {
+          "event": "Simpson begins sampling the booths. He feels livelier, enjoys showing off and revels in being sneaky. Faithful Cerulean then delivers the advertised experience of lasting love for one hour.",
+          "decision": "accepted",
+          "reason": "D1355 applies specifically to the object that produces love. The other tests establish that each booth alters a different disposition."
+        },
+        {
+          "event": "Harold confirms that Jane and Avram have each forgotten what they did. He gives Simpson the second key, asks him to keep silent about it and says he will put the transaction out of his own mind.",
+          "decision": "accepted",
+          "reason": "The handover completes the sequence under C420 and D2000. No later witness confirms whether Harold kept his own promise to forget. Simpson now controls everything needed to start the booth."
+        },
+        {
+          "event": "Jane urges Simpson to try Ogre’s Orange, then lets a customer out of Generosity Green. The free generosity booth sends customers back to their accounts willing to pay more than they owe.",
+          "decision": "accepted",
+          "reason": "D1350 fits the change of disposition that leads customers to volunteer extra payment. The narrator describes a recurring practice without specifying what this particular customer paid."
+        },
+        {
+          "event": "Simpson tries Basking Brown and Sadistic Saffron, then Ogre’s Orange. He takes pleasure in killing four apparent victims and sleeps the clock around. On waking he wants to confess because he imagines the ensuing punishment would complete his pleasure.",
+          "decision": "open",
+          "reason": "The narrator calls him an ogre during the rampage, while the dealers describe what they sell as changes of mood. A physical transformation and a police confession both remain unestablished."
+        },
+        {
+          "event": "Jane explains that the four were simulations that can be repaired and reused. Simpson rejects the substitutes and asks for real victims. Jane says only the discontinued booth could arrange that and directs him back to the safer colors.",
+          "decision": "accepted",
+          "reason": "X1788.1*(d) supplies a limited comparison for attacking convincing physical imitations. The story’s distinction between what can be repaired and what could really be killed explains Simpson’s disappointment."
+        },
+        {
+          "event": "On the stairs Simpson suddenly sees everything in garish orange. He retrieves the two keys from separate hiding places and activates the booth. The narrator describes what its user could do, then makes it conditional on being able to get out.",
+          "decision": "open",
+          "reason": "K714 concerns a trick into entering a box or prison. Here the booth starts, but no concealed plan, act of confinement, escape or human killing is narrated. The magazine leaves the condition unresolved."
+        }
+      ],
+      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas/page/n37/mode/1up",
+      "secondRead": "Jane identifies the victims in Ogres Orange as simulations. Simpson then opens a different booth, Garish Orange, with the two keys. The last sentence makes his getting out a condition. The story ends without showing whether he leaves the booth or harms anyone outside it."
+    },
+    "about-a-secret-crocodile": {
+      "edition": "Galaxy Magazine 30, no. 5 (August–September 1970).",
+      "scenes": [
+        {
+          "event": "The narrator lists secret societies for finance, fashion, politics, jokes and other pursuits. The devil wants a leading role in one. The Crocodile sits above most of them and its Mouth manufactures slogans.",
+          "decision": "rejected",
+          "reason": "These are the story’s invented institutions. The description of the Crocodile eating nations establishes the scale of its power. It supplies no encounter with a beast that physically swallows its victim."
+        },
+        {
+          "event": "James Dandi orders John Candor to find whoever is undoing ABNC’s publicity. Candor assembles seven staff members. Betty’s idea of feeding her sandwich to the computer gives him the idea of feeding it the problem.",
+          "decision": "rejected",
+          "reason": "Nancy dismisses Betty and Candor credits her with the crucial first suggestion. L140, in which an unpromising person surpasses the promising, would carry the reversal further than the incident does. The whole group works on the problem."
+        },
+        {
+          "event": "The computer takes a minute to identify three strangers, their different powers and where they can usually be found. It supplies portraits and names. Betty points out that a telephone book could supply addresses.",
+          "decision": "rejected",
+          "reason": "D1318 concerns an object that discloses guilt. Here a machine analyzes outside data and reports that the three have no malice."
+        },
+        {
+          "event": "Mike Zhestovitch, a zipper repairman with outsized hands and a small voice, dismisses a prediction about a baseball game. The Cardinals lose. Other men have already begun making his gesture. August tells Mike about Mary, then tries a slogan on him.",
+          "decision": "open",
+          "reason": "The strength lies in Mike’s ability to throw away an opinion and have other people follow him. A strongman’s feat of throwing a physical object misses that action. The drifting red feathers are only glimpsed from the corner of an eye."
+        },
+        {
+          "event": "Mike sweeps aside August’s offer of money. The narrator pictures August shriveled so small he needs someone’s shoe to help him over the threshold.",
+          "decision": "accepted",
+          "reason": "X1739.4*(a) gives feeling small a literal measurement when a man faces a narrow opening. Lafferty reverses what shrinking does for the man at the exit, then calls the picture an exaggeration."
+        },
+        {
+          "event": "Mary grimaces at ABNC’s film-award predictions, and a customer facing away from her makes the same face. Mary recalls making a rival soap look awful in a commercial. She remembers the two names Nancy mentions. Nancy tries a new slogan and a cash offer, catches the grimace herself and flees.",
+          "decision": "accepted",
+          "reason": "In X937(cgb), a silent grin acts on a target at a distance. Mary’s grimace can reach a woman looking elsewhere and turn her into the next person to make it."
+        },
+        {
+          "event": "Morgan finds Clivendon, a motorcycle mechanic who acquired his aristocratic intonation in a school play. Mary has called to arrange a meeting with Mike. A command to stay away makes Clivendon snort and Morgan reel. The job offer draws a sound that makes Morgan’s ears bleed.",
+          "decision": "accepted",
+          "reason": "X937(cb) gives a human voice the bodily force of a blow. Clivendon’s refusal carries that effect. His comparison of ABNC workers to birds picking scraps from a monster’s teeth explains the job he refuses."
+        },
+        {
+          "event": "The three meet. Everywhere people repeat their expressions of contempt, and the Mouth can no longer get anyone to accept its catchwords. The narrator pictures the crocodile’s little attendant birds in a flutter.",
+          "decision": "rejected",
+          "reason": "ABNC’s own inquiries have brought the three strangers together. The bird cleaning the crocodile’s teeth is a natural-history tradition used as a figure for the staff. Nobody rescues or feeds an animal here."
+        },
+        {
+          "event": "Dandi orders Candor to cripple the three. The order passes to seven staff members and then to their computer. A staged accident kills bystanders and injures each of the three in the part of the body that gave them their power. Back at work, Mike uses a prosthetic hand and Clivendon a throat microphone. Mary can no longer pull her famous face.",
+          "decision": "accepted",
+          "reason": "F235.4.1(a) likewise puts an end to a troublesome ability by destroying the particular organ that confers it. Q580 describes how ABNC tailors each injury to what it regards as that person’s offense."
+        },
+        {
+          "event": "ABNC has recovered its monopoly. The narrator adds one omitted society to the opening catalogue. The good men and women of the world have begun to stir.",
+          "decision": "open",
+          "reason": "The closing lines allow for a future confrontation with the Crocodile. The story ends before that group takes action against it."
+        }
+      ],
+      "source": "https://archive.org/details/Galaxy_v30n05_1970-08-09/page/n74/mode/1up"
+    },
+    "adam-had-three-brothers": {
+      "edition": "New Mexico Quarterly 30, no. 3 (autumn 1960).",
+      "scenes": [
+        {
+          "event": "The narrator introduces Wreckville. Willy McGilley’s tablet traces the Wrecks to Rreq, Adam’s brother. The family says Adam’s obligation to work does not apply to it.",
+          "decision": "accepted",
+          "reason": "F251.10 supplies the separate ancestry. Willy’s tablet is the family’s evidence for its origins. Whether it too is an instrument of the Wrecks’ confidence tricks remains open."
+        },
+        {
+          "event": "Catherine talks a dissatisfied oil investor into approaching her brother again, renews a pupil’s lessons by praising her genius, and persuades a disappointed bettor that the nonexistent horse and track were code names. Another client demands a supposedly favorable deal.",
+          "decision": "rejected",
+          "reason": "These sales sketches establish how Catherine turns a complaint into another sale. An actual sale of a worthless horse under K134 would misidentify what the bettor buys. The separately recorded Inverted Pyramid shows the terms and proof of her bargain in full."
+        },
+        {
+          "event": "Catherine drops losing bettors from her visiting list. Four rounds leave seven people who have heard nothing but winning predictions. Six pay for her secret.",
+          "decision": "accepted",
+          "reason": "K100 covers selling the system on selectively presented evidence. N95.4* requires a bettor who already knows an outcome. Her clients choose their own bookmakers, and her trick allows for many wrong predictions."
+        },
+        {
+          "event": "Mazuma names Catherine’s trick and offers an ostensibly better one. Her uncles all praise his cleverness and ask if he is a Wreck. She marries him without obtaining a straight answer.",
+          "decision": "accepted",
+          "reason": "K1350 and J1510 record the proposal founded on the invented gift and the reversal between its two practitioners. Mazuma’s eventual admission identifies the lie. The story does not say he gave the uncles a forged pedigree."
+        },
+        {
+          "event": "The newlyweds travel the world swindling wealthy people. They order steel buckets and bury the proceeds abroad.",
+          "decision": "accepted",
+          "reason": "N511.1.8 supplies the buried-container comparison. The account gives the people who hide it, their choice of containers, and the reason for them. There is no treasure finder or supernatural guardian."
+        },
+        {
+          "event": "In a Scottish jail Mazuma stages a contest over a pound note. The jailer wins the contest as he understands it but ends up in the cell holding the supposed bribe.",
+          "decision": "accepted",
+          "reason": "K620 captures the manipulation of the guard and K527 his substitution for the prisoner. K842 would require persuasion to take a captive’s place in a sack. The jailer here thinks he is only protecting his money."
+        },
+        {
+          "event": "Mazuma’s earlier racing claim is revealed as a marriage ploy. A plowman in Belgium strikes him as happy at his work. Katie reacts with horror. Later the state troopers who corner the pair ask to learn their methods.",
+          "decision": "open",
+          "reason": "The response to the plowman anticipates the final disclosure. The troopers offer to report a failed pursuit if the couple teaches them their trade, but the story never says what instruction, if any, takes place."
+        },
+        {
+          "event": "A tiny gambling room turns away gamblers for five nights. Its reputation draws the nine casino owners upstairs, where Katie and Mazuma win interests in the casinos.",
+          "decision": "accepted",
+          "reason": "N0 covers the actual overnight play. The high minimums and selective refusals draw in the owners. N81 would assert a particular deception in the wagering itself that the narrative does not disclose."
+        },
+        {
+          "event": "The three children practice their parents’ trade. The eldest has a bag of spending money, the middle child dreams race results, and the youngest takes bets on a slate before he can talk.",
+          "decision": "accepted",
+          "reason": "X912(i) records the extraordinary early proficiency. D1812.3.3 records the daughter’s dreams of future winners as a distinct accomplishment."
+        },
+        {
+          "event": "Mazuma proposes buying a farm and working honestly. Katie first thinks he means a confidence trick, then faints. They separate. He raises the children, and the narrator reports what became of their gifts and of Katie.",
+          "decision": "open",
+          "reason": "The wish to do honest work resolves the question of Mazuma’s ancestry within the tale. The impossible Greek constructions are a comparison for the irretrievable marriage. Nobody assigns or attempts a formal impossible task. The loss of the daughter’s prophetic gift completes the dream occurrence."
+        }
+      ],
+      "source": "https://archive.org/details/sim_new-mexico-quarterly_autumn-1960_30_3/page/n57/mode/1up"
+    },
+    "ahoy-the-whale": {
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), unpublished English text, research transcription in five sections. Completed in July 1977. M. A. Litvinova’s Russian translation appeared in two privately printed collections in 2019, one bearing a 2014 imprint.",
+      "scenes": [
+        {
+          "event": "Vida spots a whale above Launchers Institute. Mose authorized its flight, and Hadrian reads the tag identifying it as a declaration of a coup. Its hinged jaws close and what looks like blood runs down its sides.",
+          "decision": "rejected",
+          "reason": "The speakers know they are looking at a constructed effigy. The apparent blood establishes a stage effect, with no evidence that a real sky animal has attacked anyone."
+        },
+        {
+          "event": "Journals predict that Launchers will announce the Grand Synthesis first. They repeat Mose’s words about its imminent discovery, overlooking his allowance of ten thousand years. Joshua has already warned his brother-in-law in the press to stand by.",
+          "decision": "rejected",
+          "reason": "The press forecasts the outcome of a scientific race. Mose’s timetable is elastic and Joshua’s advance notice comes before the paper appears. Treating these statements as supernatural foreknowledge would miss how the news was prepared."
+        },
+        {
+          "event": "Joshua does the absent janitor’s sweeping. As Mose outlines the unsolved problem, Sally cries that the whale is eating people, then identifies the figures as effigies carried up by a second kite.",
+          "decision": "accepted",
+          "reason": "J1792 fits Sally’s momentary mistaking of a representation for its living subject. She corrects her own report, and the human shapes are a separate element of the display from the mechanical whale."
+        },
+        {
+          "event": "Joshua glimpses the cover of Hadrian’s work and proclaims total understanding. He runs out crying the news. Shipman Strong rises to defend him and repeats the cry across the Institute.",
+          "decision": "accepted",
+          "reason": "L144 provides the reversal in which the least promising member gets ahead of his learned seniors. Joshua claims comprehension while looking only at the cover. His rise to power completes the parallel."
+        },
+        {
+          "event": "New masters and doctors of the Synthesis appear within ten minutes. Joshua broadcasts his message. Sally tells Mose the movement was planned. Men lift Mose aside and remove his desk to be bronzed by order of Duke Joshua.",
+          "decision": "accepted",
+          "reason": "The order puts the political reversal under L144 into effect. K445, the emperor’s new clothes, is less apt because the underlying research is genuine, and no child exposes a nonexistent discovery."
+        },
+        {
+          "event": "Hadrian credits the movement with healing the disabled and raising the dead, then tells Mose he must join or face the torturers. The narrator grants the Synthesis real value and leaves it unfinished.",
+          "decision": "rejected",
+          "reason": "The claims of healing and resurrection come from Hadrian’s recruitment speech. The story supplies no patient or raised person through whom either claim could be checked."
+        },
+        {
+          "event": "A special edition of the Quicksilver interprets the Whale as the sovereign state. It admits the coup was prepared in advance and that the scientific breakthrough gave the organizers a signal. It describes compulsory music and a theater that gives each spectator the illusion of seeing backstage.",
+          "decision": "accepted",
+          "reason": "J2013(a) fits the theater’s mirror trick. The readers are told exactly how the spectators end up jeering at themselves while imagining they can see through the performance."
+        },
+        {
+          "event": "Joshua shows the restrained Mose the prepared remains of contemporaries whom the movement intends to honor now that they cannot object. He then promises Mose an unmarked grave at the border.",
+          "decision": "rejected",
+          "reason": "Mose compares the displayed figures to stuffed owls. Joshua identifies them as prepared human remains. No one turns into a bird, and Mose never occupies the grave."
+        },
+        {
+          "event": "Sally cuts off her heavy golden hair, hands it to someone unseen and covers her head with ashes. Mose addresses the Lord about being supplanted by Joshua. He asks whether something will work and tells Joshua that the question was addressed elsewhere.",
+          "decision": "open",
+          "reason": "Sally’s action and Mose’s prayer precede the escape. R341, escape by intervention of Providence, is a possible reading. The recipient of the hair and the cause of the release remain unidentified."
+        },
+        {
+          "event": "Sally recognizes Mose’s three mathematical terms. Mose steps out of his captors’ grasp. They lose him near Candula station, and the closing lines locate him alive, still at work elsewhere on Earth.",
+          "decision": "accepted",
+          "reason": "R200 covers both the escape and the attempt to recapture the fugitive. The empty grave follows from the failed pursuit."
+        }
+      ]
+    },
+    "all-but-the-words": {
+      "edition": "Galaxy Magazine 32, no. 1 (July–August 1971).",
+      "scenes": [
+        {
+          "event": "The instant translation project survives twelve years without achieving its aim because it produces valuable discoveries along the way. Smirnov assembles colleagues whose past work includes an experiment that ended with Cecil Corn’s life.",
+          "decision": "open",
+          "reason": "The narrator wonders whether Corn’s death opened a door. No one here hears from Corn or sees what lay beyond it."
+        },
+        {
+          "event": "The narrator recalls how Cogsworth went into Valery’s mind with his scanner and was shocked by what he found.",
+          "decision": "accepted",
+          "reason": "D1785 fits this brief account of one mind gaining access to another through an instrument. The earlier encounter is reported as something that happened."
+        },
+        {
+          "event": "Existing instruments can interpret the thoughts of worms and ferns and register the apprehensions of metal under stress. Smirnov asks whether anyone on his team cares about the family life of a dragonfly. Glasser offers his landlady, who talks to bugs.",
+          "decision": "rejected",
+          "reason": "The machinery interprets signals. The dragonfly is Smirnov’s example of the limits of scientific sympathy, and Glasser never says an insect answered his landlady."
+        },
+        {
+          "event": "Smirnov urges Energine to write as she would to a lonely-hearts correspondent, though he declines to hear the letter she offers to read aloud. She names an egg-shaped signal Albert and tells him she sometimes sends someone else’s photograph first. She suspects Charley did the same to her.",
+          "decision": "rejected",
+          "reason": "Energine admits a trick in her earlier correspondence. She has yet to discover how to send Albert a picture, and Charley’s first portrait remains her suspicion."
+        },
+        {
+          "event": "After years of unsuccessful formulas, the least distinguished researcher sends a stranger an affectionate personal letter. Albert replies within an hour. He grasps the affection and asks what nearly every other word means.",
+          "decision": "accepted",
+          "reason": "L140 fits Energine’s success where her more highly rated colleagues have failed. L144 would make her success a victory of ignorance, although Smirnov expressly credits her with the same techniques as the rest."
+        },
+        {
+          "event": "The achievement is announced and the two messages are classified. Others begin to make contact. Albert explains his people’s five sexes, samples verse and baseball statistics from Earth’s cultural transmission, and asks about buying stock.",
+          "decision": "rejected",
+          "reason": "Albert identifies the material from which he learned about Earth. His jokes and stock-market question give him a voice without making him an oracle."
+        },
+        {
+          "event": "Smirnov repeatedly tells Energine that Albert cannot visit. Instruments register an arrival, but observers take the visitor to be invisible and inaudible. Energine says they plan to marry if they can work out how.",
+          "decision": "rejected",
+          "reason": "The observers’ first impression is corrected as soon as Smirnov learns what to look for. The proposed marriage remains a plan."
+        },
+        {
+          "event": "Energine tells Smirnov how Albert ate at a Syrian restaurant and holds her finger up to her cheek. Smirnov sees a changeable furry ring and asks to see the visitor who gave it to her. Energine identifies the ring as Albert.",
+          "decision": "accepted",
+          "reason": "J1769.4* supplies the comparison of a living creature carried on the body and mistaken for a personal accessory. Only Smirnov makes that mistake about Albert."
+        },
+        {
+          "event": "With amplification, Albert can answer the press in fluent speech. Reporters listen in relays. Energine goes for food and never returns. Among the questions and cultural material Albert delivers is an epic that takes thirty hours to recite.",
+          "decision": "rejected",
+          "reason": "Z11 requires a tale framed to continue indefinitely by repeating part of its action. Albert finishes his epic. It is the press conference and his stream of answers that go on."
+        },
+        {
+          "event": "Smirnov answers the President in clipped phrases. The project goes to Enfield’s Automations and Albert keeps talking. Later Smirnov and Valery exchange a few words about their scattered colleagues. Energine has joined a contemplative order, and Smirnov seeks operations on his tongue and ears. Albert’s epic included a five-hour speech in praise of silence.",
+          "decision": "accepted",
+          "reason": "W225 fits the taciturn speaker whom the President notices and whom we hear once more in conversation with Valery. The narrower W225.1 turns on a rebuke for breaking silence. No one delivers such a rebuke here."
+        }
+      ],
+      "source": "https://archive.org/details/Galaxy_v32n01_1971-07/page/n111/mode/1up",
+      "secondRead": "Smirnov sees Albert on Energine’s finger before he understands what he is seeing. Later, Albert finishes the epic Gilmish in thirty hours. It is the press conference that continues after the Institute turns it over to Enfield’s Automations."
+    },
+    "all-hollow-though-you-be": {
+      "edition": "First published in Slippery and Other Stories, Drumm Booklet no. 19 (Chris Drumm, 1985). Text checked in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "scenes": [
+        {
+          "event": "Valery anticipates Epikt’s visitors. Lake Yahola suddenly drains. Houses in Donner’s Pasture fall through fresh holes, and Epikt identifies a navigation error by the visitors coming from below.",
+          "decision": "accepted",
+          "reason": "X1547(a) places a hole in a lake bed. The houses that disappear nearby establish the scale of the machines’ missed approaches."
+        },
+        {
+          "event": "Over breakfast, Gregory disputes Epikt’s paper on hollow spheres. Valery challenges Gregory’s certainty about mathematics. A cavern buggy then bursts up through the rose garden after a trip from Australia. Its occupants are the British and French machines Proaisth and Chresmoeidy.",
+          "decision": "accepted",
+          "reason": "F92 fits the opening through which travelers pass between the worlds. X1545.1(b) supplies the tall-tale comparison of a transglobal passage to or from the South Seas. The imagined explosion of roses is Epikt’s joke about the rumbling."
+        },
+        {
+          "event": "Interior and surface members meet at the Institute. A widow supports both the flat and hollow earth out of loyalty to her husbands. Chresmoeidy expands the party into a six-day convention and the hosts arrange food and hotels.",
+          "decision": "accepted",
+          "reason": "F103* describes people from below visiting the surface. The widow states her commitments. She provides no separate evidence that the earth is flat or the moon twenty-eight miles away."
+        },
+        {
+          "event": "The institute scientists fear ridicule when the delegates call for a public debate. A judge orders the reservoir refilled, the holes filled and the houses recovered. Bison are brought up for the feast. The narrator attributes their tenderness to long falls and reports mushrooms weighing up to ten tons.",
+          "decision": "open",
+          "reason": "The food illustrates underground life. No distinct indexed mushroom or bison narrative was verified for these particulars. The court order begins the bucket procession taken up in the coda."
+        },
+        {
+          "event": "An interior delegate describes hundreds of exchange points and offends the hosts by calling their locality remote. On the judge’s renewed demand, a long line of people starts carrying water from deep below to the empty lake.",
+          "decision": "accepted",
+          "reason": "The delegate’s description confirms F92. The one-carrier-at-a-time wording anticipates the Z11.1 comparison in the last scene."
+        },
+        {
+          "event": "Delegates conduct scientists deep into a luminous, spongelike earth shell and push two goats off opposing crags to demonstrate how local gravity works. Gregory and Epikt debate the reliability of their eyes. A river divides into two falls heading opposite ways.",
+          "decision": "accepted",
+          "reason": "F721 fits the inhabited subterranean world the scientists tour. X1741 fits the two demonstrations of gravitation. Neither waterfall is described as flowing uphill under its own local conditions."
+        },
+        {
+          "event": "Above ground, the visitors honor a supposed Austro as an artist and as one of the race that first came to the surface. He takes a check for royalties. Epikt later surrenders the check to the artist.",
+          "decision": "accepted",
+          "reason": "K1810 identifies the impersonation. The visitors’ account of an ancestral emergence is reported as their tradition."
+        },
+        {
+          "event": "Austro bites the alligator extension and Epikt escapes in a peacock extension. The new bird lacks its tail feathers and the injury will persist if he tries another shape.",
+          "decision": "accepted",
+          "reason": "D702.1 describes the missing part carrying over after a transformation. Mechanical extensions take the place of a spell."
+        },
+        {
+          "event": "Laughter spreads and the scientific debaters call for a consensus from the elite. Millions of telegrams arrive. The hosts concede defeat without opening them. Crowds jeer as they return underground. Gregory asks that the garden opening remain as a sign that he might be wrong.",
+          "decision": "open",
+          "reason": "K445, the emperor’s new clothes, also turns on the public cost of trusting one’s eyes. Its impostor supplies an imaginary garment. These witnesses acknowledge a sight to themselves and argue that it should be disregarded. Gregory’s address to the visitors as wraiths likewise expresses his disbelief."
+        },
+        {
+          "event": "The judge stops inflow to the reservoir and orders the rain controllers to withhold rain. Two lines of water carriers now come up. Nightly gains may vanish in the heat, and the last sentence leaves the work still going on.",
+          "decision": "accepted",
+          "reason": "Z11.1 offers the formal parallel of an immense operation narrated one tiny installment at a time. H1023.2 requires a sieve. The carriers have sound buckets, and the story leaves the eventual outcome undetermined."
+        }
+      ],
+      "secondRead": "The visitors fill the holes in Donner’s pasture. Smirnov asks them to leave the opening in the rose garden as a sign that he could be wrong. At Lake Yahola the court order still stands. The last lines show the buckets arriving and leave the water level in doubt."
+    },
+    "all-pieces-of-a-river-shore": {
+      "edition": "Orbit 8, edited by Damon Knight (Berkley Medallion, March 1971). First published in Orbit 8 (G. P. Putnam’s Sons, 1970).",
+      "scenes": [
+        {
+          "event": "Pieces of an old river shore have been baled, rolled, cut up and scattered. Leo Nation shows Charles Longbank carnival posters that distinguish original Mississippi panoramas from imitations. Leo has three pictures he considers genuine and wants to find the rest.",
+          "decision": "open",
+          "reason": "The opening poses the puzzle of how the shore can have been dispersed while the river remains in place. The advertised lengths belong to the carnival promoters."
+        },
+        {
+          "event": "In one of his hay barns Leo runs a reel between two drums. Ginger says the material is neither paint nor canvas and suggests the pictures all show the same hour of the same day. Charles recognizes an unlogged forest.",
+          "decision": "rejected",
+          "reason": "J1792 calls for a viewer mistaking an image for the thing itself. The three know they are watching a reel and disagree about how it was made. The common hour is Ginger’s inference."
+        },
+        {
+          "event": "Charles picks out passenger pigeons. Leo says he has seen the cells of moss and leaves under magnification. He places this stretch in Arkansas, and Charles explains what that identification would imply about the climate. Ginger says a fire burned a reel while sparing the picture.",
+          "decision": "open",
+          "reason": "These observations help distinguish the genuine strips. The single fire is the evidence Ginger offers for her belief that every original survives. The identification and dating remain provisional."
+        },
+        {
+          "event": "Leo advertises, travels and goes into debt for more sections. A Rolla professor has used pieces for floor coverings for decades. He lets Leo study a magnified bee and gives him scraps and the large remaining piece. The professor dates its ownership and tentatively dates the scene by its animals.",
+          "decision": "rejected",
+          "reason": "Leo can see the cells of a hair on the pictured bee. The bee stays within the image. The professor offers physical evidence of durability and antiquity, without claiming to know who made it."
+        },
+        {
+          "event": "A cave owner says visitors took his reel for a movie projection. He found the picture behind a limestone curtain and agrees to enlarge the passage so it can be removed. Leo spots mastodons in the scene, keeps his excitement to himself and buys the reel.",
+          "decision": "rejected",
+          "reason": "The visitors mistake how the image is being shown. The owner offers a geological explanation for the narrow entrance and sells his reel for a substantial price."
+        },
+        {
+          "event": "Don Caetano recounts how the old families carried sections south into Mexico. He says later families commissioned copies hoping to share their luck and soldiers looted the copies. He repeats the traditional name of a great painter and offers Leo his family’s picture.",
+          "decision": "open",
+          "reason": "The account distinguishes family memories from a legend about the maker. Don Caetano supplies a name that describes the painter’s work. He does not identify who or what made the strip. No effect of the hoped-for luck is shown."
+        },
+        {
+          "event": "After offering the river section freely, Don Caetano shows Leo bright stones. Leo buys them at a high price despite their owner’s description. They prove to be exactly the worthless garnets Don Caetano said they were.",
+          "decision": "accepted",
+          "reason": "K196 concerns a seller whose literal words make a poor bargain for the buyer. The narration confirms the price and the quality of the stones. It asks whether Leo was put under a spell."
+        },
+        {
+          "event": "Ginger has a new barn ready when Leo returns. His fifty-seven acquisitions bring the total to sixty. Charles makes scans and calculates the sequence and bearings from the shadows. Leo points out the cloudy patches. Charles feels watched and tries to persuade him to stop.",
+          "decision": "open",
+          "reason": "Sixty is the count of pieces, while sixty miles is Leo’s estimate. Charles finds a consistent order and says a common hour is possible. His fear that someone is looking over his shoulder supplies no separate sighting."
+        },
+        {
+          "event": "Leo and Charles identify the southernmost scene with the Atchafalaya. Far to the north they see foamy water and a mass behind the mist. Charles identifies the glacier. He suspects the panorama was a discarded strip of microfilm for whoever made it. Ginger gives him whiskey and possum’s blood.",
+          "decision": "open",
+          "reason": "The ice gives the men evidence about how far north the river then ran. The discarded-film account is Charles’s conjecture. He remains shaken after the drink."
+        },
+        {
+          "event": "The reel bearing the glacier has run out. As Charles falters over the marks on the film, Leo feels a cold draft.",
+          "decision": "accepted",
+          "reason": "X1788.3*(af) also places bodily cold on the viewer’s side of a picture of ice. In the tall tale the pictured iceberg freezes water in the room. Leo gives no explanation for the draft."
+        },
+        {
+          "event": "Charles wishes the marks really were clouds. The narrator ends with the length and whorled shape of the marks themselves.",
+          "decision": "accepted",
+          "reason": "A972(ca) reads giant finger marks from physical traces left by handling an object. The stone in the English legends becomes a strip carrying an image of a landscape. Its unknown maker is never shown."
+        }
+      ],
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%208.pdf#page=72"
+    },
+    "the-all-at-once-man": {
+      "edition": "Galaxy 30, no. 4 (July 1970).",
+      "scenes": [
+        {
+          "event": "Augustine’s two senses of everlasting frame Laff’s account. Penandrew already shows the boy, youth and man he has been, and announces to his former schoolmates that he will live as long as the world lasts.",
+          "decision": "open",
+          "reason": "The coexisting ages matter to the story in their own right. D1856 concerns entry into a next life without dying, and D1856.2 grants the Three Nephites their condition through Christ. Neither describes Penandrew’s starting condition."
+        },
+        {
+          "event": "John explains his aim through the Gnostic aeons. Barney recalls Adam and Ethiopian accounts of Prester John. Cris doubts John has the integrity the plan requires. John considers blocking rays, inducing a mystic state, or seeking out Prester John.",
+          "decision": "rejected",
+          "reason": "The proposed elixir and head plates are never used in the account. The story names Adam and Prester John; substituting a different immortal wanderer would lose that distinction. These conversations set up the transfer John later confirms."
+        },
+        {
+          "event": "An Osage epigraph names four divisions of life. After a year away, Penandrew returns with all four ages perceptible in him, along with the first asymmetry of his eyes. He and Zoe pursue their pleasures at speed.",
+          "decision": "accepted",
+          "reason": "D1751 begins here with the visible result, although John discloses the transfer later. The epigraph is a cited analogy. No Osage rite or invocation by John is narrated."
+        },
+        {
+          "event": "Barney imagines a cosmic sphere which can only begin to rotate in relation to a speck. It flies apart. John says the speck lasted just long enough to lend the universe an illusion of immortality; later he promises to dance on his friends’ graves.",
+          "decision": "open",
+          "reason": "The sphere is a creation story told by Barney. No corresponding numbered Baughman entry for this relational cosmogony was verified. The projected grave dance is a boast, never a witnessed performance."
+        },
+        {
+          "event": "John says he took an exclusive power from Prester John, who wanted to be rid of it and has since crumbled to dust. Barnaby asks whether John killed him.",
+          "decision": "accepted",
+          "reason": "D1751 is the passage of magic between bearers. D1896 offers a limited analogue for a long-delayed old age reducing someone to dust. Penandrew’s visit to Ethiopia entails no stay in fairyland."
+        },
+        {
+          "event": "After ten years of pleasure John breaks apart and Zoe leaves. Three younger versions of John live with him as nephews. Their misconduct fills the house with visitors and the oldest brings women described as witches. John gives up his bank positions, ages and dies.",
+          "decision": "accepted",
+          "reason": "D1890 marks the visible aging. E251.3.3(a) is the narrator’s comparison for the nephews draining their kinsman without visible means. Their presence does not establish a literal blood meal or a witches’ sabbath."
+        },
+        {
+          "event": "Zoe waits abroad. Barnaby and the priest agree at the funeral that the coffin does not hold all of John. Zoe inherits, and no record can be found of the nephews. The parties continue in the house although nobody can see the revelers.",
+          "decision": "accepted",
+          "reason": "E337.1.3 records the continuation of familiar revelry as a haunting. Zoe’s promise to resume the marriage after the funeral also begins E321.2. The story gives no grounds for treating the nephews as dead, separately buried relatives."
+        },
+        {
+          "event": "Zoe returns, admits taking the gift, and moves in to give it back to John. The women’s broken voices reunite in Zoe. Sounds from the house suggest John’s aspects have also recombined.",
+          "decision": "accepted",
+          "reason": "E723 describes the separation of a living person’s wraith. Laff specifically identifies the witches as Zoe’s wraiths and is more tentative about the nephews’ reunion. D1751 and E321.2 also reach their returns here."
+        },
+        {
+          "event": "John visits the men who saw him dead. He enters by the door, jokes about giving up the ghost, says only his older aspect died, and adds an unclosing curve to Barney’s cosmology.",
+          "decision": "accepted",
+          "reason": "His visible return corroborates E321.2. E30 concerns restoring a dead body by arranging its members. John says the buried aspect remains inaccessible. The zombie epithet comes from a hostile friend."
+        },
+        {
+          "event": "Zoe answers the police. Men howl outside the house, and even the police are affected by the brass sound. The narrator invokes a transmutation into brass and ends by admitting that he still does not understand.",
+          "decision": "open",
+          "reason": "The closing scene establishes the continuing household for E321.2. No unseen player is identified for E402.1.3, no person is shown changing into a wolf, and the language of alchemy does not describe anyone making a stone. The magazine ends with Laff’s admission. The additional closing couplet in the commentary animation belongs to that presentation."
+        }
+      ],
+      "source": "https://archive.org/details/Galaxy_v30n04_1970-07/page/n76/mode/1up"
+    },
+    "the-all-star-series": {
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription in three parts. Lafferty completed the story on September 6, 1958. The University of Tulsa holds the typescript and its submission record. No publication has been identified.",
+      "scenes": [
+        {
+          "event": "Red and Skeet look down from the press box as the last All-Star Series is about to start. Both credit strict rulings with preserving the game and expect a strict ruling to end it.",
+          "decision": "rejected",
+          "reason": "The announcers frame a puzzle. The terms of the equipment rule and the reason it can end baseball emerge later."
+        },
+        {
+          "event": "A spectator controls a ball fitted with a receiver. It can tumble or jump directly from the pitcher’s hand to the spectator.",
+          "decision": "accepted",
+          "reason": "D2135.0.2 gives the physical feat a close point of comparison in a levitated snuffbox. Lafferty identifies a radio operator as the cause."
+        },
+        {
+          "event": "Giant toads enter the sport. The announcer recalls Andy Amphi’s leaps for fly balls.",
+          "decision": "accepted",
+          "reason": "X1342.2(d) supplies a specific amphibian feat, the Ozarks bullfrog’s great leap to take a bird in the air."
+        },
+        {
+          "event": "Gobbo’s habit of swallowing the baseball whenever he loses his temper causes delays and eventually a rule change.",
+          "decision": "accepted",
+          "reason": "X1342.3 gives the amphibian an unexpected piece of equipment to swallow. X1341.1* also records the great toad."
+        },
+        {
+          "event": "Moxie misses the fielded ball and makes a fresh one for the tag. He can confront a runner with a ball in either hand.",
+          "decision": "accepted",
+          "reason": "K10 concerns deception in an athletic contest. The tag with a substitute ball is the particular deceptive play. The announcers give no box score or game winner."
+        },
+        {
+          "event": "The umpires seize Moxie’s extra balls. In anger he makes so many erupt from the ground and fall from above that they cover the diamond. All vanish as the owners start bagging them.",
+          "decision": "open",
+          "reason": "D2143.4 records magically produced hail. The balls here only fall like hail, and others rise out of the ground. N557 describes uncovered treasure disappearing. Moxie deliberately withdraws objects whose arrival the owners witnessed."
+        },
+        {
+          "event": "A rule requiring between one and eight legs bars Sammy. The announcers recall his difficult swing, good bunt and stolen-base record, explained by his body spanning the distance between bases.",
+          "decision": "accepted",
+          "reason": "X1321.1.1 uses exact or comparative measurements to tell of a remarkably long snake. B211.1.3.1(b) supplies a second baseball joke in which an animal’s strengths at bat and on the bases differ."
+        },
+        {
+          "event": "After coaching, Sammy performs on the banquet circuit. He coils up, smokes and entertains his audience with dialect stories.",
+          "decision": "accepted",
+          "reason": "B211 fits the distinct feat of an animal speaking to an audience with a storyteller’s command of language. His cigar only reminds his listeners of a dragon."
+        },
+        {
+          "event": "The same eligibility rule allows octopuses to play. Clubs pay high salaries, and one announcer doubts that swinging as many as six bats improves their hitting.",
+          "decision": "rejected",
+          "reason": "The comic claim concerns the limited value of extra bats. X945 describes a blow of extraordinary force, and the announcer supplies no such hit."
+        },
+        {
+          "event": "The announcers list several ways around the normal route from first to second, using a vector, a syllogism or a change of frequency. In catalepsy a player can occupy both bases.",
+          "decision": "open",
+          "reason": "G294*(a) describes a witch seen in two places at once. The announcers say a runner in a cataleptic state could occupy two bases. They recall a rule covering such plays, but give no instance of a runner doing it."
+        },
+        {
+          "event": "Old Nell eats her oats. Her hide can furnish the last ball. The Imperator has made the horsehide rule permanent and refuses to rescind it.",
+          "decision": "accepted",
+          "reason": "J1161.1 provides a comparison for insisting on the letter of an agreement once an indispensable party or resource is missing. E761 requires a mystical life-token. Nell’s hide supplies an actual material."
+        },
+        {
+          "event": "The Proconsul defends baseball as a way of learning, cooperating and having fun. The Imperator prefers calculated outcomes and dismisses fun as a child’s nonsense word. The band plays, and he awkwardly throws the ceremonial ball with a flipper.",
+          "decision": "rejected",
+          "reason": "The ceremonial throw supplies the last joke. Baughman’s X943(db) requires a baseball thrown a quarter of a mile. Lafferty describes no feat of distance and closes before the game proper begins."
+        }
+      ],
+      "secondRead": "The reporters call Sammy a snake, though one recalls that he was a legless lizard or perhaps an annelid. His advantage on the base paths depends on his length. The rule about legs bars him but allows octopuses to play. The separate rule about horsehide threatens the game itself. Nell is still alive when the Imperator throws the first pitch."
+    },
+    "almost-perfect": {
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Who Done It?, edited by Alice Laurance and Isaac Asimov (Houghton Mifflin, 1980).",
+      "scenes": [
+        {
+          "event": "Grimoire grins at Dalton and kills him, confident that townspeople will come to see the body and never suspect him. The narrator introduces Dalton’s four sons, his honest granddaughter Betty-Jo, and the many trades Grimoire plies to pay Dalton rent and interest.",
+          "decision": "rejected",
+          "reason": "The opening announces the crime before showing when or how it happens. The killing and the failure of its concealment are recorded when the story returns to them."
+        },
+        {
+          "event": "Doctor Land estimates that Dalton will be on the laying-out table in a month and puts a quart of whiskey on his estimate. Dalton wants to share it if he outlives the interval, or have it opened beside his body if he dies early. He suggests that his drinking hand might still reach for it.",
+          "decision": "rejected",
+          "reason": "M341.1 concerns a death prophesied for a particular time. Land calls his estimate a medical judgment and allows himself a margin of error. The last-drink episode takes shape when Grimoire opens the bottle."
+        },
+        {
+          "event": "Dalton has made four undated wills, each leaving everything to a different son. He entrusts all four to Betty-Jo. He refuses to benefit the doctor or lower Grimoire’s rent and takes pleasure in the quarrel his sons will inherit.",
+          "decision": "rejected",
+          "reason": "P236.2 uses a supposed chest of gold to make children care for their father while he lives. Dalton expects nothing from his sons in return for their incompatible claims."
+        },
+        {
+          "event": "Dalton is pronounced dead early enough for Grimoire to collect the whiskey. After a day of other work the undertaker opens it. He remembers the old master’s warning that something will happen once in his working life and hears a movement behind him.",
+          "decision": "open",
+          "reason": "The old master speaks from his own experience of the trade. Grimoire later identifies what happened to each of them, but gives no explanation of how the master could be sure it would happen once to every undertaker."
+        },
+        {
+          "event": "Dalton sits up after midnight and stretches out a hand. Grimoire says the doctor has won after all, keeps the whiskey and offers Dalton his last drink. The offer comes to nothing because Grimoire’s own hand is shaking.",
+          "decision": "accepted",
+          "reason": "N78(b) brings together a wager, a supposedly dead drinking companion and the offer of a drink. Dalton’s movement is genuine. He gave no sign that his original request involved a trick."
+        },
+        {
+          "event": "Dalton is breathing and appears to recognize Grimoire. The undertaker sees the opportunity to kill him in circumstances that make detection seem impossible. After the killing he tries to remove the look of horror from Dalton’s face.",
+          "decision": "accepted",
+          "reason": "X1662*(a) gives a funeral-body scene in which the apparent corpse becomes active and is then killed. Baughman’s revived gangster shoots first. Dalton was still alive and poses no threat."
+        },
+        {
+          "event": "Betty-Jo asks why her once peaceful grandfather now looks frightened. Grimoire explains the change away and she studies a verse from Wisdom on the wall. After the burial he notices his own altered hand and face and concludes he suffered a stroke.",
+          "decision": "open",
+          "reason": "Betty-Jo notices a real physical clue. The corpse shows no response to the murderer’s presence as in D1318.5.2. How much she understands after hearing Grimoire’s explanation remains uncertain."
+        },
+        {
+          "event": "Eugene says Doctor Land refused to support his claim to the inheritance. He offers Grimoire the building if he will swear that Dalton revived and spoke in favor of Eugene’s will. Betty-Jo kept all four wills intact. Grimoire agrees to attend the family gathering.",
+          "decision": "rejected",
+          "reason": "J1192 concerns a bribed judge. Eugene needs a witness. His invented account includes a revival that actually happened and a declaration of wishes that Dalton never made."
+        },
+        {
+          "event": "Grimoire suffers another stroke, goes to see Doctor Land and arrives at the hearing tired enough to doze. Eugene has prepared his audience for the testimony. Lawyer Banks asks whether Dalton came alive on the table.",
+          "decision": "rejected",
+          "reason": "Eugene has tried to arrange testimony in his favor. Banks has heard what is supposed to be said, but neither man devises a ruse to extract a confession of murder as in J1141."
+        },
+        {
+          "event": "Grimoire says that Dalton sat up and recognized his surroundings but never spoke. He admits killing him. When Banks asks what the weak link in the perfect murder could be, Grimoire identifies himself. He tells Carl J. that the doctor gives him a month to live.",
+          "decision": "accepted",
+          "reason": "N271 fits the disclosure of a murder the killer thought no one could discover. It is Grimoire who speaks. No ghost returns to demand a confession as in E231.5."
+        },
+        {
+          "event": "Carl J. challenges Grimoire to bet on his prognosis. Grimoire says the doctor would take the wager. The town hangs him after the same twenty-seven days first counted for Dalton, again in a thirty-one-day month.",
+          "decision": "rejected",
+          "reason": "The final bet is hypothetical. The hanging supplies the ending to the doctor’s second estimate and to the first wager’s joke. The story supplies no prediction of the hanging itself."
+        }
+      ],
+      "secondRead": "Grimoire collects the whiskey when Dalton is certified dead. After midnight Dalton sits up, wheezes and reaches out his hand. Grimoire realizes Doctor Land has won the wager after all. The doctor never learns this from him that night."
+    },
+    "along-the-san-pennatus-fault": {
+      "edition": "Amazing Stories 61, no. 2 (July 1986).",
+      "scenes": [
+        {
+          "event": "The directors hope for a sudden evolutionary leap. Familiar Sydney is flying, and Roxanna explains what other people see as his dream.",
+          "decision": "accepted",
+          "reason": "F1068 fits the dream that can be checked by waking observers. B15 also recognizes the wings growing through the shell of the turtle whose identity Anselm confirms. Stephen Fabian’s illustration shows Sydney in flight."
+        },
+        {
+          "event": "The calf Rob Roy appeared to have two miniature flags on his eyes.",
+          "decision": "rejected",
+          "reason": "The directors identified the corrective lenses carrying the flags. This remembered hoax gives Jordan a means of testing the new case."
+        },
+        {
+          "event": "Hermione displays one red and one green eye. Jordan cannot find anything to remove and Irene describes what the anaconda dreams.",
+          "decision": "accepted",
+          "reason": "B15.4 describes the visible abnormality. The director and the child offer different explanations for it."
+        },
+        {
+          "event": "Hermione answers Jordan, speaks to Irene and echoes an expression that is already part of her vocabulary.",
+          "decision": "accepted",
+          "reason": "B211 applies to a speaking animal. Hermione later puts her words together to make a joke at the expense of the people in the hall."
+        },
+        {
+          "event": "Laboratory supplies disappear. The directors count the missing materials as usage, and Dropforge says the higher minds in the neighborhood may be their children.",
+          "decision": "rejected",
+          "reason": "The inventory accounting disguises the losses, but the story does not identify a thief in this scene. Dropforge explains his remark before it can become a test or riddle."
+        },
+        {
+          "event": "Other ducks turn on a duck that sings like a meadowlark. People rescue it. The next day townspeople try to kill the children who grow feathers, and security guards intervene.",
+          "decision": "open",
+          "reason": "The narrator explicitly compares the two attacks and the two rescues. A Baughman entry matching this persecution by one’s own kind for a new trait remains unidentified."
+        },
+        {
+          "event": "At Merlin’s Circle the children choose ducks, drink, and break their cups. They wake with feathers and duck feet. Roxanna tells her mother the feathers are for a play.",
+          "decision": "accepted",
+          "reason": "D447 describes the partial transformation, and D1242 supplies an analogue for the drink taken just beforehand. The dialogue makes both the presence of duck feet and the absence of wings important."
+        },
+        {
+          "event": "Anatole predicts a reversal as the elixir reaches the audience. He imagines a hyena that can see how small humans really are and admits inventing it on the spot.",
+          "decision": "rejected",
+          "reason": "The hyena is an illustration inside Anatole’s argument. There is no encounter with the animal, and the height he imagines applies to the entire human species."
+        },
+        {
+          "event": "Salto invokes a population under ten as evidence that the observed group of twelve fits his prediction.",
+          "decision": "accepted",
+          "reason": "J2213.5 offers a comic precedent for defending an answer after being given an incompatible number. Salto insists on proximity where Baughman’s speaker claims the larger number is better."
+        },
+        {
+          "event": "The fathers propose mating the six pairs, celebrate human flight, and advise perching. Their children point out that they have no wings, and duck feet cannot grip branches.",
+          "decision": "rejected",
+          "reason": "No one mates or flies. The children expose difficulties in the directors’ claims that feathers and duck feet confer advantages."
+        },
+        {
+          "event": "Anatole predicts a shared change. It reaches the reporters and guards, whose faces, feet, and ability to sit seem to change before their eyes. Hermione comments from the doorway.",
+          "decision": "accepted",
+          "reason": "D2031 fits Anatole’s offered explanation of a change that feels real to all observers. Hermione’s timely comment completes the B211 speaking-animal incident. D2031.1 requires an imaginary river and gives a different reason for adjusting clothing."
+        },
+        {
+          "event": "Rory avoids the outbreak because he never drinks water. The twelve recover first. Rain flushes the supply and the other residents return to normal over the next three days.",
+          "decision": "rejected",
+          "reason": "The text gives Rory an ordinary route of escape. The rain clears the reservoir on its own. Nobody summons it or administers it as a cure."
+        },
+        {
+          "event": "Titus, who led the mob, still has the most pronounced change. Maryethyl identifies him despite his threat, and says his elbows may be turning into wing pinions.",
+          "decision": "open",
+          "reason": "Titus comes to embody the very condition he attacked. The narrator does not attribute his condition to a curse or an act of punishment."
+        },
+        {
+          "event": "Three government lawyers invoke eminent domain over Titus and demand that he mate. After two shots one lawyer remains at the negotiations.",
+          "decision": "rejected",
+          "reason": "The proposal treats Titus as a public resource. No mate appears, and there is no completed union, bargain or surrender."
+        },
+        {
+          "event": "The besiegers hope that Titus’s aim will fail, but the guards who peer out each lose the tip of a nose.",
+          "decision": "accepted",
+          "reason": "X981*(ac) offers a specific marksmanship boast in which the shot removes the projecting part of a face. Lafferty multiplies the feat across the guards."
+        },
+        {
+          "event": "Three girls compose a hoedown ballad about the bachelor’s refusal. A couple hundred people sing it, and the narrator returns to the opening remark about the summer’s fun.",
+          "decision": "rejected",
+          "reason": "The song has an audience and a comic title. No lyrics or listener’s catch question are given. The siege remains unresolved."
+        }
+      ],
+      "source": "https://archive.org/details/Amazing_Stories_v61n02_1986-07_EXciter-dtsg0318/page/n86/mode/1up",
+      "secondRead": "Roxanna catches Anatole inventing the African hyena. He admits it on the spot. At the end Maryethyl thinks Titus’s elbows are becoming wing pinions. The narrator still leaves that point unsettled when the singing begins."
+    },
+    "aloys": {
+      "edition": "Galaxy Magazine 19, no. 6 (August 1961).",
+      "scenes": [
+        {
+          "event": "The narrator recalls a vanished celebrity and calls later encounters meetings with his ghost. Aloys Foulcault-Oeg is poor enough to wear his grandfather’s patched overcoat. His nineteen equations, written on a butcher’s bloodstained paper, make him famous among a few scholars.",
+          "decision": "rejected",
+          "reason": "The opening calls the man’s survival uncertain. The comparison to a comet drinking in a bar sets up the puzzle of recognition. It gives no witness to the return of a dead man."
+        },
+        {
+          "event": "An invitation to collect a prize comes with a check that Aloys fails to recognize. He writes a formula on the back and pockets it. He travels hidden on two boats and survives the sea crossing on what the people who find him pass in a bucket.",
+          "decision": "rejected",
+          "reason": "His unfamiliarity with checks and written English explains why he makes the journey in poverty with money in his pocket. He can still produce original mathematics on a piece of paper he takes for scrap."
+        },
+        {
+          "event": "Aloys begs for a meal, has his clothes cleaned and waits outside the hall. Watching the guests arrive, he can remember only a few English words, then briefly recovers his fluency.",
+          "decision": "rejected",
+          "reason": "The lapse recurs as Aloys dreads speaking to the scholars. In this magazine printing the cleaners say they have done what they can. The later Strange Doings version adds their report that the coat barked at the workers."
+        },
+        {
+          "event": "A gentleman who calls himself the Graf-Doktor meets Aloys outside, flatters him and brings him into a private room. The narrator immediately identifies the stranger as Willy McGilly.",
+          "decision": "accepted",
+          "reason": "K1900 covers this first imposture. The invented title helps Willy win Aloys’s confidence. His next audience will see him in an altogether different identity."
+        },
+        {
+          "event": "Aloys loses his English again in the room behind the cloakroom. A confident man comes out in formal dress, glances at the nineteen headings and speaks for three and a half hours. The scholars struggle to follow him and receive the lecture with delight. He accepts the prize.",
+          "decision": "accepted",
+          "reason": "H607.2.1(b) gives a substitute scholar a prize when an examiner reads profundity into his performance. H561.2 supplies the related substitution of a layman for a distinguished speaker. The ending discloses who took the platform."
+        },
+        {
+          "event": "Maecenas cashes the check for the speaker. He sees a mathematical formula in the place of an endorsement. The scholars declare it a discovery and hurry to copy it. Their guest slips away with the money and trophy.",
+          "decision": "rejected",
+          "reason": "The formula really is Aloys’s work. Its authenticity helps the impostor because the patron takes the man presenting the check for the man who wrote on it."
+        },
+        {
+          "event": "The real Aloys slips out of his bonds, leaves the hall and eventually remembers to remove his gag. A second stranger drives him to Wreckville, where he gets hot soup and finds Willy drinking with the trophy in front of him. Willy names the sales pitch he reused.",
+          "decision": "accepted",
+          "reason": "This disclosure completes H607.2.1(b) and H561.2. The professor overheard part of the performance from the floor. His escape from his restraints and the ride introduce the two men’s meeting after the ceremony."
+        },
+        {
+          "event": "Aloys identifies the Wreckville group as con men, tells them they were born on another world and asks to join. The narrator says the group recruits people whose talent it wants to control.",
+          "decision": "open",
+          "reason": "Aloys volunteers after recognizing what the group is. The narrator explains the recruitment policy but gives no further account of how Aloys identified the group’s birthplace or what he does as a recruit."
+        }
+      ],
+      "source": "https://archive.org/details/Galaxy_v19n06_1961-08/page/n29/mode/1up",
+      "secondRead": "Aloys writes the formula on the check before he knows what the check is worth. At the ceremony Willy asks Maecenas to cash it. The scholars copying the formula have found something of Aloys’s after all."
+    },
+    "among-the-hairy-earthmen": {
+      "edition": "Galaxy 24, no. 6 (August 1966).",
+      "scenes": [
+        {
+          "event": "A historian explains an anomalous period by the visit of seven Children from another world. Their parents grant them an afternoon on Eretz. The heat of their arrival makes the rocks flow.",
+          "decision": "accepted",
+          "reason": "F377(b) supplies the comparison for the two time scales, made explicit later. The text calls the heat an effect of arrival and gives the number seven no magical power."
+        },
+        {
+          "event": "The Children assume bodies of their choosing. Lonnie replaces Wenceslas as Sigismund. Michael and Ralpha join the contest as rival claimants while armies of Earthlings fight for them.",
+          "decision": "accepted",
+          "reason": "K1810 fits the successful political disguises. Lonnie expressly tells the subjects that their dead prince is still alive. Michael fashions himself a body for his part."
+        },
+        {
+          "event": "Laurie plays thirteen queens, Bea is remembered as five saints, and Lonnie plays five generations of Medici. Human performers die in the Borgia and Medici dramas. Ralpha’s show survives in altered form as the Divine Comedy.",
+          "decision": "rejected",
+          "reason": "The saints are different roles assumed by one visitor. V225 requires a saint to be in several places at once. The Divine Comedy episode describes casting and staging an afterlife, with no journey of a dead person."
+        },
+        {
+          "event": "The Children carry out Bea’s Witches’ Bonfire as a pastoral entertainment, with twenty thousand victims.",
+          "decision": "accepted",
+          "reason": "G275.3 records the burning of a witch. The performers supply the reason for the killings. There is no protective counterspell."
+        },
+        {
+          "event": "At Hobble’s furnaces the Children exchange fortune-telling globes among their glass gifts. They also make glass cats that spark and witches that fly. Earthlings imitate abandoned pieces.",
+          "decision": "accepted",
+          "reason": "D1323.4 fits the sphere that shows visions. G242 supplies the action reproduced in the separate flying-witch figures. There is no human witch at work among the glassmakers."
+        },
+        {
+          "event": "The Children weave costumes and tapestries of their home and Earth. Something of the makers enters the weaving.",
+          "decision": "open",
+          "reason": "The narrator blurs the boundary between the makers and the things they make. No figure is shown stepping out of the fabric or acting like the living subject, as in the painted objects under X1788.3*."
+        },
+        {
+          "event": "The Children turn real wars into games, cast cannon and command armies. Michael drowns as Ochiali Pasha at Lepanto and survives because he has other bodies. The Children remember the ban on using live soldiers once the battles have lost their appeal.",
+          "decision": "rejected",
+          "reason": "Michael loses one of several bodies. There is no restoration of the drowned body and no soul is described leaving it. A prohibition exists, but remembering it does not end a punishment or restore a victim."
+        },
+        {
+          "event": "Ralpha lutes the birds from the trees. Laurie follows him in turn as an old woman, a girl and an ugly witch. Ralpha knows each guise. He becomes so absorbed in the song and poems he makes for her that he misses her departure.",
+          "decision": "open",
+          "reason": "D1427.1 has a pipe that compels a follower. Laurie chooses to play and the birds are drawn from the trees without being led away. The story leaves open whether the power lies in Ralpha’s playing or in the instrument itself."
+        },
+        {
+          "event": "Michael carves and paints fanciful winged figures for Earthlings to call angels. He adds nobility to the joke. The other Children take up the imagery, then move on to institutions, ships and books.",
+          "decision": "rejected",
+          "reason": "Joan and Michael agree that he cannot manufacture an angel. What he supplies is an artistic convention. No angel appears and the carved figures remain artworks."
+        },
+        {
+          "event": "Hobble constructs and animates his only second body. The two Hobbles work together and cannot be distinguished.",
+          "decision": "accepted",
+          "reason": "F990 covers a manufactured thing acting as a living being and D1601 its ability to do work on its own. The independence of the creature matters again at the departure."
+        },
+        {
+          "event": "Earthlings adopt the visitors’ inventions. Hobble supplies the printing device. The storyteller reels off other tools and arts and weighs the lasting disruption of two or three centuries of outside influence.",
+          "decision": "accepted",
+          "reason": "X1011(a) supplies the comparison for innovations attributed to legendary makers. F377(b) returns as the narrator sets the centuries on Earth against one afternoon at Home."
+        },
+        {
+          "event": "A Pilgrim on a road in Syria thrashes all seven royal visitors. They mend their bodies while disputing the benefits of their intervention. The Pilgrim insists that he even has compassion for mice. He denies Ralpha’s guess that he is a Father in disguise.",
+          "decision": "open",
+          "reason": "D1401.1 describes a magical club that beats someone. Here the Pilgrim himself wields the staff. No animal asks for aid or is rescued. Jon Nelson reads the staff as a crozier and the Pilgrim as the Church Militant, a reading consistent with leaving the proposed disguise unassigned."
+        },
+        {
+          "event": "The Children play at repentance in hair shirts and ashes before leaving from a hill near Florence. The rock melts at their departure as it did at their arrival.",
+          "decision": "accepted",
+          "reason": "Q520 covers the Children’s penance for abusing bodies and waging wars with human soldiers. The narrator stresses that this, too, becomes a game."
+        },
+        {
+          "event": "One version of the departure leaves either Hobble or his manufactured double behind. They toss a coin to decide who will go.",
+          "decision": "accepted",
+          "reason": "A570 fits the tradition that the figure credited with cultural advances lives on. The two Hobbles themselves cannot settle the identity of the maker. The account presents their survival story as a theory."
+        },
+        {
+          "event": "The historian weighs evidence of other visits in both hemispheres. Modern disasters and the sound of alien laughter leave open who is responsible for Earth’s present deeds.",
+          "decision": "open",
+          "reason": "The narrator proposes both renewed outside interference and the possibility that humans have become like their visitors. Neither explanation is established as a fresh event."
+        }
+      ],
+      "source": "https://archive.org/details/Galaxy_v24n06_1966-08/page/n88/mode/1up",
+      "secondRead": "The historian introduces the last report about Hobble as a theory. In that account the maker and his creature toss a coin. One leaves and one stays. The story gives no means of telling which remained."
+    },
+    "anamnesis": {
+      "edition": "First published by United Mythologies Press in Weston, Ontario, in 1992 as a separate chapbook accompanying the limited edition of Tales of Midnight. Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "scenes": [
+        {
+          "event": "A doggerel verse heralds the Duffeys. Dotty throws firecrackers, Marie shoots a cap pistol and gives Hans a shoulder ride, and other women imitate her.",
+          "decision": "rejected",
+          "reason": "The women take turns in a popular game. No one is forced to serve as a mount or transformed into a horse."
+        },
+        {
+          "event": "The narrator identifies Absalom with King Hiram of Tyre, then leaves open whether Hiram’s life is past or continuing. Verses also assign Hans several older identities.",
+          "decision": "accepted",
+          "reason": "E600 supplies the former-life comparison. Absalom’s possible continuing life as Hiram complicates a simple series of deaths and rebirths."
+        },
+        {
+          "event": "The Duffeys call out names they have never heard. Mary Catherine recognizes Hans when he vaults onto her shoulders, but he cannot name her and she introduces herself.",
+          "decision": "accepted",
+          "reason": "D1810 fits the knowledge specifically ascribed to Duffey magic. Hans’s uncertainty keeps the gift from being universal."
+        },
+        {
+          "event": "Mary Catherine says she saw Finnegan in a dream and expects to recognize him.",
+          "decision": "accepted",
+          "reason": "D1810.8 captures what she says the dream gave her. We do not later see Mary Catherine identify Finnegan, and she makes no claim that he is her future lover."
+        },
+        {
+          "event": "Mary Catherine tells Hans that she is an Oread Pony. She offers him an electrifying ride, but he declines it and dismounts.",
+          "decision": "rejected",
+          "reason": "The encounter establishes the nymph’s identity and the offer of a ride. She remains in the form of a girl, and the promised extraordinary ride never takes place."
+        },
+        {
+          "event": "The women receive verse portraits, and Mary Virginia announces Duffey so gently that the chandeliers shake.",
+          "decision": "accepted",
+          "reason": "X937(cc) measures the power of the voice by its effect on a building. Lafferty gives Mary Virginia a gentler effect and makes her manner part of the joke."
+        },
+        {
+          "event": "Time stands still around Duffey and his company, then restarts. Lucille Sisler carries him through the club to music. Absalom proposes meeting Lucille in a dream to learn her mythical name.",
+          "decision": "open",
+          "reason": "The reunion has a moment outside time, with no measurable discrepancy between times. The dream meeting is a plan. Neither Lucille’s mythical name nor the outcome of the appointment is disclosed."
+        },
+        {
+          "event": "The family hears Teresa approaching. Her quiet giggle travels for blocks and also gives away her meetings with Vincent during bachelor week.",
+          "decision": "accepted",
+          "reason": "X937(aa) describes a girl heard over an extraordinary distance. The claim that Heaven can hear her is hearsay. Two people actually hear her before she arrives."
+        },
+        {
+          "event": "When Teresa and her father enter, the shutters bang. Teresa asks God to correct Duffey’s looks. Those present see it happen, and Finnegan later sees the difference too.",
+          "decision": "accepted",
+          "reason": "V222 fits the visible sign of Teresa’s sainthood. The entrance evokes a closed-door apparition, but the narrator finds the doors open and gives no account of someone passing through solid material."
+        },
+        {
+          "event": "The account of a mirror breaking into a thousand pieces is immediately corrected to thirteen. It is one of Papa Piccone’s stage props.",
+          "decision": "accepted",
+          "reason": "X904 describes a teller reducing the size of an exaggeration. The second count also explains how the apparent miracle of the mirror was managed."
+        },
+        {
+          "event": "Teresa’s quick changes are remembered from her vaudeville act. Unseen speakers lend interest to supper, then Teresa takes Duffey aside and gives him a ride on her back.",
+          "decision": "rejected",
+          "reason": "Both Piccones are ventriloquists, and the costume changes belong to Teresa’s stage act. The intimacy and shoulder ride give no reason to classify a change of species or a supernatural speaker."
+        },
+        {
+          "event": "Finnegan orders a hundred oysters and acknowledges an earlier identity as Finn McCool. The ancient labor involved giant oysters. At breakfast he has help.",
+          "decision": "accepted",
+          "reason": "X931(e) fits the remembered measure of a hero’s appetite. The story takes care to say that the modern diners share the load."
+        },
+        {
+          "event": "Finnegan keeps drawing large bundles from his pockets. He shows Duffey his own paintings. One seems to Duffey to be the work of a more accomplished Van Ghi ten years hence.",
+          "decision": "open",
+          "reason": "The bundles are explicitly magical, but no pocket replenishes its contents as in D1652. Duffey infers the date from the style. Finnegan cannot say when he painted the picture."
+        },
+        {
+          "event": "Finnegan and Teresa discuss the marriage and children they both remember in detail. Their first meeting in the flesh is interrupted by what both understand as disturbances in time.",
+          "decision": "accepted",
+          "reason": "F377 gives a comparable discrepancy between ordinary time and another life. Finnegan suggests a discarded alternative. The narrative leaves open whether that married life continues elsewhere."
+        },
+        {
+          "event": "Finnegan reports meeting a dead man still living in his own past and speaking with another who died in New Guinea. All seven wartime friends are present.",
+          "decision": "accepted",
+          "reason": "E300 fits the conversation with the man identified as a ghost. Finnegan gives the other encounter a different explanation."
+        },
+        {
+          "event": "The lovers choose to allow their incongruous memories. Teresa carries Finnegan out on her shoulders. Duffey puzzles over his creatures gathering for her wedding and over the renewed life of his world.",
+          "decision": "rejected",
+          "reason": "Their decision lets incompatible histories stand. The wedding remains at the center of the gathering and the story never says that Teresa abandons Vincent or that the earlier marriage replaces this one."
+        },
+        {
+          "event": "The narrator answers objections about the continued existence of Duffey’s world. When a voice asks for evidence a reader could hold, the narrator points to the reader’s own chapbook.",
+          "decision": "accepted",
+          "reason": "Z13 describes the catch in which a question invites the storyteller’s surprising answer. Here the narrator scripts the questions and hands the final joke to the reader."
+        }
+      ],
+      "secondRead": "Finnegan and Teresa can both recall the oilcloth on the kitchen table and the broken back step. Their memories agree. The story leaves open where their twelve years together fit. At the Oyster House, Finnegan has help finishing the hundred oysters. The wheel-sized oysters belong to the labor Duffey recalls."
+    },
+    "and-all-the-skies-are-full-of-fish": {
+      "edition": "The Man Who Talled Tales, version 5.1 (The Books of Sand), English research transcription. First published in Universe 10, edited by Terry Carr (Doubleday, September 1980).",
+      "scenes": [
+        {
+          "event": "Chiara and Ivan turn thirteen and nominate younger replacements. Austro proposes his dog for the place of a boy expelled for cowardice. The promise of having the world’s biggest dog on the rolls wins Dog a place.",
+          "decision": "accepted",
+          "reason": "X1215.2 fits the argument from the dog’s extraordinary size. The boast about whom he could swallow persuades the children without being put to the test."
+        },
+        {
+          "event": "The Local Anaesthetics name themselves in opposition to the willow dancers. Austro truthfully denies belonging to the dancers. The adults debate prayer for rain, the weather made by city dwellers’ wishes, and two television forecasters whose good or bad influence supposedly grows with their audiences.",
+          "decision": "rejected",
+          "reason": "Harry and Cris offer theories to Barnaby. The story does not show either broadcaster changing the weather or a crowd bringing rain by prayer."
+        },
+        {
+          "event": "Amelia dances a shower into a birdbath. Susie calls up to ask whether anyone lives overhead. Something large and lively falls into the basin and smashes it. Amelia’s shower loses its focus.",
+          "decision": "accepted",
+          "reason": "D2143.1.9 gives a bodily gesture that draws rain from the clouds. Amelia’s directed shower is explicit. The sound that answers Susie might be voices or thunder, and nothing identifies the falling creature."
+        },
+        {
+          "event": "Susie tells two people their glasses are cracked, and the narrator compares her with the destructive girl in the Rocky McCrocky strip. After a foul-smelling fall over south town, Austro tells Barnaby only that he did nothing to prevent it.",
+          "decision": "open",
+          "reason": "The early remarks do not establish when the lenses broke. Nor does Austro admit making the overnight shower. Susie’s later action against the dancers supplies clearer evidence of her own power."
+        },
+        {
+          "event": "Dog visits after clearing oak thickets for roughage. Long crinoid stems and giant fern fronds drop for him as he looks for a better meal. Later the mayor and commissioner of playgrounds hear Susie announce cracks in their glasses.",
+          "decision": "open",
+          "reason": "The narrator shows what Dog eats and later credits him with drawing down plants. Here the food reaches him as he desires it, without saying who sent it."
+        },
+        {
+          "event": "Austro advertises a free fish fry to follow the civic demonstration. The police commissioner threatens to have the sign removed, then finds glass from his own spectacles falling to the ground. He turns out to be Susie’s father. Barnaby, who wears no glasses, escapes her stock remark.",
+          "decision": "rejected",
+          "reason": "The threatened arrest and pursuit by police dogs do not happen. The newly broken spectacles prepare the spoken charm that Susie will use against the dancers."
+        },
+        {
+          "event": "Clouds form in the likeness of the seven willow dancers and follow their movements. Roy proposes how he could make rain through technology. The dancers complete the display before Barnaby challenges Austro to undo it.",
+          "decision": "accepted",
+          "reason": "D1782.1 describes the mirrored movements seen here. Roy describes equipment he could construct. The performance goes ahead without it."
+        },
+        {
+          "event": "A spectator loses sight of Dog and sees a hairy hill instead. Her husband thinks the city has put it there. She then sees the hill get up and walk away.",
+          "decision": "accepted",
+          "reason": "X1322.1*(c) combines a large animal mistaken for land with the discovery that the land can move. The observers remain on the ground as Dog walks away."
+        },
+        {
+          "event": "The Locals bring down a fish, then more fish, crinoid stems and giant fronds. Dog draws bigger things than the children can manage. Barnaby sends Roy for a truck. The narrator entertains and then questions the suggestion that Dog is a hairy dinosaur.",
+          "decision": "open",
+          "reason": "Dog’s part in the falling vegetation is explicit here. The narrator asks the reader to compare anklebones and leaves Dog’s species unsettled. No transformation takes place."
+        },
+        {
+          "event": "The pure-water dancers still lead. Susie walks over and announces that all seven have cracked glasses. Their lenses and their psychic defenses crack together. The crowd sees what the Locals have been bringing down.",
+          "decision": "accepted",
+          "reason": "D1273 fits Susie’s deliberate use of the words heard throughout the day. D1273.1.1.2 concerns breakages coming in threes. Susie addresses all seven rivals at once."
+        },
+        {
+          "event": "Roy’s truck and several others carry the catch to Sheen’s Ravine. Thousands eat fish garnished with the plants that fell with it. Dennis tries to lecture the company about the universe, and Barnaby considers revisiting his equations.",
+          "decision": "rejected",
+          "reason": "The company handles a large catch, loads it on trucks and prepares it. D1652.1 concerns a supply of food that renews itself, a property never claimed for these fish."
+        },
+        {
+          "event": "Susie directs a shower of water creatures onto Barnaby as he eats. Austro says Dog discovered a pool full of giant fish and vegetation, and gives its direction only after Barnaby asks again. It lies overhead.",
+          "decision": "accepted",
+          "reason": "X1654.4*(a) supplies a comparison for fish inhabiting rainy air. The Ohio yarn lets fish swim where lake and rain run together. The pool Austro describes lies a mile above the diners."
+        }
+      ],
+      "secondRead": "Roy fetches a truck to carry the fallen fish. At the fish fry, Barnaby asks Austro where Dog found them. His answer puts the pool a mile overhead."
+    },
+    "and-mad-undancing-bears": {
+      "edition": "First published in The Berserkers, edited by Roger Elwood (Trident Press, 1974). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "scenes": [
+        {
+          "event": "An asylum inmate asks who can distinguish mad people from their keepers. The first ballad introduces the pilgrims, who emerge after forty years in the desert.",
+          "decision": "rejected",
+          "reason": "The opening supplies the biblical duration and the opposing ideas of sanity. Their forty years are a people’s history rather than a penalty or a task imposed on an individual."
+        },
+        {
+          "event": "The pilgrims abstain from song and dance while birds sing and deer and ferrets dance about them. They expect direction and leadership when the need arises.",
+          "decision": "open",
+          "reason": "The voluntary abstention and the animals taking up the missing sounds and movements form a distinct scene. An entry for compelled dancing would assign the wrong cause."
+        },
+        {
+          "event": "Several pilgrims see the approaching motorcyclist before he comes above the horizon and discuss the features they can see.",
+          "decision": "accepted",
+          "reason": "D1825.2 describes extraordinary sight at a distance. The narrator confirms that the first observations precede the rider’s appearance on the horizon."
+        },
+        {
+          "event": "Whole-Hog challenges everyone at once. Celsus accepts on behalf of the group, and Domitilla’s outstretched hands silence the engine and amplifiers.",
+          "decision": "accepted",
+          "reason": "G265.8.3(e) supplies a Cornish parallel for a person’s uncanny power to make a motor vehicle fail. Whole-Hog can still speak, if barely audibly, after his amplifier stops."
+        },
+        {
+          "event": "Celsus takes a blow, breaks the chain by hand, casts away his half, and wrestles Whole-Hog.",
+          "decision": "accepted",
+          "reason": "X948(a) gives another feat of tearing metal in two by hand. The linked chain and the combat belong to Lafferty’s version."
+        },
+        {
+          "event": "Cecilia speaks as the men wrestle from noon until dusk. Whole-Hog changes in appearance, receives the name Whole-Man, asks to enter the water, and leaves the creek in a bearskin robe with the other pilgrims.",
+          "decision": "open",
+          "reason": "The narrator explicitly compares the wrestling to Jacob’s at Phanuel. D2161.4.9 gives baptism as a cure, but Whole-Man has already changed before he asks for baptism. The robe admits him to the company."
+        },
+        {
+          "event": "Glomerule accepts its member Boris as a bear on the doctor’s authority. The doctor speculates that pilgrims live underground and might spread their faith at the moment of death.",
+          "decision": "rejected",
+          "reason": "Rockter calls the barrow theory an uncertain etymology and doubts the account of transmission through death. The reader has already seen a living recruit join the group."
+        },
+        {
+          "event": "The rulers read lips in the din. Helga enters and proves she can still make herself heard by everyone.",
+          "decision": "accepted",
+          "reason": "X937(a) fits the vocal power ascribed to this individual performer. The general noise of the rock culture by itself would not establish the feat."
+        },
+        {
+          "event": "Glomerule’s enforcers dissect the people they kill. Harry brings brain tissue for analysis and reports that the Third Muggers have eaten some for their stage act.",
+          "decision": "accepted",
+          "reason": "G10 applies to the reported eating of human tissue. The dissection and research are separate acts."
+        },
+        {
+          "event": "Amplifiers make pilgrims’ ears bleed, yet they keep marching. Rockter retells Christian history as repeated outbreaks of madness and declares Beryl suspect when she doubts that civilization should end.",
+          "decision": "rejected",
+          "reason": "Glomerule has a theory of infection and a program of persecution. The story gives their account as an ideological interpretation of historical people and religious communities."
+        },
+        {
+          "event": "Helga suspects the condition adheres to clothing. Stonefoot appeals to an old pact that the concert hall’s sound must be paid for in blood and proposes using the beasts.",
+          "decision": "rejected",
+          "reason": "The parties to Stonefoot’s pact are unidentified. There is no basis for assigning a devil as one of the parties or treating the clothes as objects that cause a change of shape."
+        },
+        {
+          "event": "The concert has run for two days. Suspects must carry out rites before Moloch, including offering children to its furnace. Refusers are delivered to the animals.",
+          "decision": "accepted",
+          "reason": "S260 covers the children demanded as sacrifice. The prisoners killed by the cats are condemned for refusing the ritual."
+        },
+        {
+          "event": "When the eleven appear, Boris enters the arena. Domitilla spreads her hands, silencing his equipment and then the hall; the animals’ feet can be heard on the sand.",
+          "decision": "accepted",
+          "reason": "This is the second, larger occurrence of the power compared to G265.8.3(e). The audience can still speak and the unamplified instruments still make sounds."
+        },
+        {
+          "event": "The bears form a ring between the pilgrims and the advancing big cats, and then make a passage for concertgoers to join the group.",
+          "decision": "accepted",
+          "reason": "B520 fits the intervention. Earlier prisoners have already died in the pit, and the large cats retreat when the bears surround the eleven."
+        },
+        {
+          "event": "Medved orders the bears to dance. The largest answers his claim of kingship, identifies his bear parts as the result of surgery and rejects him. Concertgoers join the pilgrims before the bears kill the director.",
+          "decision": "accepted",
+          "reason": "B241 fits the bear king’s exercise of authority. Q582 also fits the director’s death at the hands of animals in his own arena. The narrator does not specify whether the bear uses audible human words."
+        }
+      ],
+      "secondRead": "Domitilla silences the roar boxes before the bears intervene. The cats still approach the prisoners after the sound dies. It is the bears that stand between them. The bears later kill Medved."
+    },
+    "and-name-my-name": {
+      "edition": "Orbit 13, edited by Damon Knight (Berkley Medallion, November 1974). First published in Orbit 13 (G. P. Putnam’s Sons, 1974).",
+      "scenes": [
+        {
+          "event": "Seven apes travel to the Kurdish highlands in robes and shoes. Joe Sunrise remembers when apes named the animals and hopes the rule of their successor is ending. Mary Rainwood repeats an account of the whales’ former greatness, said to have been carved far under the sea.",
+          "decision": "open",
+          "reason": "The apes disagree about the succession of rulers and about how faithfully its history has been remembered. The inscription is Mary’s report. Nobody goes down to inspect it."
+        },
+        {
+          "event": "A bear orders a drink in Istanbul. The barman charges him nine times the ordinary price on his boss’s instructions. The bear explains why a bar with such prices does little business with bears.",
+          "decision": "accepted",
+          "reason": "B210 groups talking-animal jokes by the part speech plays in the punch line. The narrator expressly vouches for the truth of the jokes in the story."
+        },
+        {
+          "event": "Seven elephants greet the people who can plainly see them crossing the desert. Reports of the travelers are passed along at second hand, and no witness will own up to seeing them.",
+          "decision": "accepted",
+          "reason": "K445 also makes a crowd’s account of what it sees depend on what people dare admit. Here it is admitting to sight, rather than admitting to its failure, that might bring disgrace."
+        },
+        {
+          "event": "Other travelers report Irish elk thought extinct, floating islands crowded with animals from the Americas, and kangaroos and wallabies coming across Asia. Polar bears ride an iceberg with a small snowstorm traveling immediately above it.",
+          "decision": "accepted",
+          "reason": "X1654.5*(a) fits the precisely bounded weather around the berg. The other animals in transit are reported sightings, including the elk’s claim that they are the last of their kind."
+        },
+        {
+          "event": "Whales are reported in the highlands after floods. A stranger there is rumored to be an angel, though he reportedly calls himself a man named Man. Seven human delegates gather at a hotel in Mosul without having been summoned by letter or word of mouth.",
+          "decision": "open",
+          "reason": "The narrator supplies the high water as a possible route for the whales. The human delegates feel compelled to gather but have received no message identifying a caller."
+        },
+        {
+          "event": "The delegates discuss whether a new age is about to begin. Charley repeats his conversation with a camel, who asked him how strange it was to hear a camel talk and addressed him as an ape. Anatole says other animals have spoken to him too.",
+          "decision": "accepted",
+          "reason": "B210.1 gives a talking animal a part in the conversation about how surprising it is to hear animals talk. The verbal exchange also introduces the name that Charley and the others will resist."
+        },
+        {
+          "event": "Helen says that the world looks and sounds doubled. The orangutan Mary Rainwood has spoken to her as a sister and, Helen says, as her own double. Mary tells her that this power of speech returns in the last seven days of an age.",
+          "decision": "accepted",
+          "reason": "E723.1 concerns seeing one’s own wraith. Mary has a body, a history and a delegation of her own. The counterpart Helen recognizes raises a question about what kind of creature Helen herself is."
+        },
+        {
+          "event": "The clubroom seems by turns a ski lodge and a cave. In the morning the delegates find the man on a crowded hill whose approaches have all been watched. Species speak with him, receive names and assignments and go away speechless. Whales receive his blessing. The sun barely moves although long conversations take place.",
+          "decision": "open",
+          "reason": "Every delegation hears the others and experiences its own audience as the last. F377 concerns a different passage of time in fairyland. Here the account makes the hearings simultaneous at one gathering."
+        },
+        {
+          "event": "Joe Sunrise protests when the man calls his delegation apes. The man acknowledges that their kind once named the other animals and repeats his verdict. The apes shed their clothes and go away speechless, able at last to accept their place.",
+          "decision": "rejected",
+          "reason": "The delegates came up the hill as apes. The man confirms their identity and the text distinguishes the peace they reach from the loss that awaits the human delegation."
+        },
+        {
+          "event": "The human delegates call themselves the first age of mankind. The man calls their age a second age of apes and dismisses their claims to superiority. Lisa asks about his travail and offers medical help. He declines. The delegates continue to demand a name.",
+          "decision": "accepted",
+          "reason": "A1715.2 supplies the comparison between an affront to a divine figure and the animal condition that follows. Lisa’s question about a birth from the man’s side remains a question."
+        },
+        {
+          "event": "As the delegates insist, Anatole loses command of his tongue. Hatari asks for their real name, and the man answers that they are secondary apes. They follow the first seven, leaving their robes behind. Their speech and understanding do not return.",
+          "decision": "accepted",
+          "reason": "The ending completes the comparison with A1715.2. The man says these delegates had never constituted a distinct species. The story describes their loss of language and thought without describing their bodies growing fur or changing shape."
+        }
+      ],
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%2013.pdf#page=52",
+      "secondRead": "The man calls the first delegation of apes by name. They give up their robes and leave. The seven who boast of cities and space travel receive a separate judgment at the end. The last name the man gives them is “Secondary Ape.”"
+    },
+    "and-read-the-flesh-between-the-lines": {
+      "edition": "Private reading copy with the longer Rocky McCrocky ending. First published in Universe 4, edited by Terry Carr (Random House, March 1974).",
+      "scenes": [
+        {
+          "event": "A friendly rumble in the room above the garages troubles Barnaby. The friends inspect the old hayloft, crowded with stable gear, specimens, electronics and comics left from their incompatible boyhoods.",
+          "decision": "accepted",
+          "reason": "D2000 begins with the contrast between what the room retains and what the men have been able to remember. They hear the rumble, but no poltergeist is identified as making it. The old odors have identifiable sources."
+        },
+        {
+          "event": "A Rocky McCrocky verse credits Loretta with a spirit knock. At the reunion Barnaby describes going back to Ethiopia to recover a memory without knowing just what he had forgotten. He has spoken with Austro’s kin and remembered only part.",
+          "decision": "open",
+          "reason": "D2000 gives the larger pattern. The knock belongs to a comic epigraph and is explicitly credited to Loretta. F473.5(a), the unexplained knocking in poltergeist accounts, would blur the difference between that knock and the separate rumble in the clubroom."
+        },
+        {
+          "event": "Barnaby introduces his sawdust daughter Loretta and the ghost Mary Mondo, a second personality of the late Violet Lonsdale. The friends seek a missing word for their kinship with Austro. He reads a comic as he pours a drink and spills it.",
+          "decision": "accepted",
+          "reason": "Loretta’s subsequent acts establish F990 and the D1610 comparison. Barnaby’s friends cannot remember whether a flesh-and-blood daughter preceded the doll. There is no narrated transformation of a particular girl into an object."
+        },
+        {
+          "event": "Barnaby says the Alexandrian libraries exploded, describes years omitted from history and proposes a number series that allows several incompatible pasts. He imagines future records compressing England’s kings named Henry into one.",
+          "decision": "accepted",
+          "reason": "The loss of collectively lived time develops D2000. D2011 depends on years in another world or asleep seeming like a few days. Barnaby instead asks who has altered the history shared by people living in this world."
+        },
+        {
+          "event": "Barnaby credits the fabulist Atrox with preserving vanished Roman kingdoms and emperors. Austro arrives carrying two dozen illustrated patio blocks. Loretta and Mary laugh, and the men almost recognize what Austro is to them.",
+          "decision": "accepted",
+          "reason": "X942(b) fits Austro carrying his heavy stack easily under one arm. The drawings bring the company close to recognition without depicting figures coming alive or leaving the stone."
+        },
+        {
+          "event": "Barnaby recounts a missing millennium. The captive Devil’s struggles cause tides, falling mountains and literal human petrification. Once released, he disperses himself through people and things in hopes of avoiding recapture.",
+          "decision": "accepted",
+          "reason": "D231 fits the people who turn to stone. The binding for a thousand years belongs to the story’s reading of Revelation. G303.16.19(b), in which Shakers catch and bury the Devil, supplies different captors and a different action."
+        },
+        {
+          "event": "Once the millennium ends, the Devil splits himself up. Barnaby says this is his means of remaining everywhere in little pieces, beyond the reach of anyone who might bind him again.",
+          "decision": "rejected",
+          "reason": "G303.16.19(a) describes someone cutting the Devil in half with a straw. Barnaby has the Devil divide himself for his own protection. No one cuts him with a weapon or tool."
+        },
+        {
+          "event": "Barnaby describes the three children as kin and recalls a forgotten President John Braintree Adams. He calls the erasure human work, suspects Austro’s way of thinking might trigger an explosion and claims human curiosity blasted out the Ethiopian caves. The friends recall vanished comic strips.",
+          "decision": "accepted",
+          "reason": "Barnaby makes the human agency in his D2000 analogue explicit. The discussion of caves and cartoons supplies his explanation for what follows. No one enters an underworld or travels back to the period described."
+        },
+        {
+          "event": "Stone comics and an explosion at Migdal lead Barnaby to compare a library with a magazine of explosives. When he asks for a refill, Mary Mondo contacts Austro in the other building and relays his reply.",
+          "decision": "accepted",
+          "reason": "D1785 fits the exchange between people who are apart. Mary answers immediately and remains with Barnaby. The story gives no bodily journey or ordinary messenger."
+        },
+        {
+          "event": "Barnaby lists the forms in which libraries can preserve history. Loretta identifies comics and points to the rumbling room. Mary says the men’s other boyhoods and a collective ghosthood are demanding to be remembered.",
+          "decision": "accepted",
+          "reason": "Loretta’s interventions supply F990 and D1610. Mary describes the pressure before the detonation. E363.3(a), a ghost warning of a dangerous earthquake, would turn an explanation of the clubroom into a prediction of a natural disaster."
+        },
+        {
+          "event": "The clubroom explodes. A wall of the study falls. The company glimpse faces, fragments of boys, forgotten grandfathers, a political convention, dogs of lost breeds and unfamiliar vehicles. A thousand parades seem to pass in an instant.",
+          "decision": "accepted",
+          "reason": "E500 and E535 fit the passing hosts and their conveyances. E723.1 begins with the friends seeing children who resemble themselves. Dogs howl, but there is no hunter, quarry or chase to support the Wild Hunt."
+        },
+        {
+          "event": "In the longer Rocky McCrocky ending, Austro survives with an injured eye, speaks his first full sentence in English and draws his comic on salvaged stone blocks. The men recognize John Penandrew’s boyhood character in Austro. Harry recognizes his injured younger self. Loretta sheds a written motto, and Austro circulates the stone strip weekly.",
+          "decision": "accepted",
+          "reason": "Harry’s recognition completes E723.1 and his partial recovery of lost boyhoods completes D2000. Loretta’s fallen motto extends the speaking-object comparison. Austro’s weekly strip belongs to this longer ending. The story identifies Austro with the character John drew but leaves unresolved how the two identities came together."
+        }
+      ],
+      "secondRead": "Barnaby describes the bound Devil within his account of the missing millennium. The explosion over the garages happens in front of the party. Harry recognizes one of his lost boyhoods in what comes out of the room."
+    },
+    "and-some-in-velvet-gowns": {
+      "edition": "First published in Mark Carpentier Alting’s Dutch translation in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984). Read in The Man Who Talled Tales, version 5.1 (The Books of Sand).",
+      "scenes": [
+        {
+          "event": "A verse promises a method for finding aliens. The hearing opens with six prisoners apparently in irons and six witnesses whom the judge blames for overlooking the newcomers.",
+          "decision": "rejected",
+          "reason": "The verse’s condition about shoes becomes a joke when Elmer has to explain his feet. It supplies a frame for the inquiry. No alien is identified through the test described in the verse."
+        },
+        {
+          "event": "Sam admits that his new neighbors looked human and seemed nice. Seen separately, their garments and their bodies look far less human than the two together.",
+          "decision": "accepted",
+          "reason": "F402.1.4 compares the convincing human appearance assumed by a nonhuman being. The visitors can be detected by separating the elements of the impression."
+        },
+        {
+          "event": "A voice apparently belonging to a superior summons Madras. The judge objects. She disappears, and later he realizes he knows of no vesting room at the court.",
+          "decision": "open",
+          "reason": "A lure using official authority is plausible. The source of the voice is never seen. The voice and the room are therefore left without a separate code for a false speaker or a magical destination."
+        },
+        {
+          "event": "The judge still counts six prisoners after Elmer says only five remain. Rollo attributes the discrepancy to their paint. Each later summons reduces the actual count.",
+          "decision": "accepted",
+          "reason": "K1889(b) provides a concrete trick for showing more individuals than are present. X1759*(ec) offers the inverse head count, with present men painted to appear absent."
+        },
+        {
+          "event": "Madras returns looking different. The judge boasts of his prisoners’ chains, then discovers that their restraints are painted. Delphina’s harsh natural voice also passes for a young woman’s when heard inattentively.",
+          "decision": "accepted",
+          "reason": "X1788.1* fits the action taken on a painting, the court’s reliance on the irons. Delphina’s voice reinforces the earlier disguise without establishing a second speaker."
+        },
+        {
+          "event": "Thelma describes her improved marriage and the moment Caleb’s explanation of his sexual difficulty made her realize he had been replaced. She reports him.",
+          "decision": "accepted",
+          "reason": "F321.1.1.1 compares a changeling betrayed through inappropriate speech, and F322.1 adds a spouse left with a substitute. Caleb’s tell is his newfound vocabulary."
+        },
+        {
+          "event": "Elmer has painted his bare feet to look shod. Anthony is summoned to the vesting room despite the judge’s objections.",
+          "decision": "rejected",
+          "reason": "The painted shoes repeat the device already indexed under X1788.1*. Elmer answers the complaint about shoes but has still put his feet on the table. The exchange establishes no binding legal loophole."
+        },
+        {
+          "event": "An epigraph compares landscapes that look alike despite having different components. Rollo says four prisoners now appear as six and warns the judge of looking into a mirror.",
+          "decision": "rejected",
+          "reason": "The count continues the established painted illusion. The mirror is a warning uttered by Rollo. The narration never places a physical mirror before the judge."
+        },
+        {
+          "event": "Buck describes dating Bridget and the weight-guesser who recognizes trouble before she sits down on his scales. They register nothing.",
+          "decision": "accepted",
+          "reason": "H234 compares using scales to expose an apparently human woman’s supernatural difference. X1015* compares the weight-guesser’s precision. No Bible or formal ordeal is involved at the fair."
+        },
+        {
+          "event": "Bridget disputes the weight-guesser’s claim to have guessed within three pounds. She says nothing and something are incommensurable and demands the promised candy.",
+          "decision": "rejected",
+          "reason": "Baughman’s N95.4.1* concerns a wager on a deliberately altered, known weight. Bridget’s argument concerns zero, and Buck says fear brought her the prize. Her tactic does not require a second record."
+        },
+        {
+          "event": "Anthony returns looking different. The judge says he feels guided to the room when summoned. Fulgence finds that three prisoners remain, still painted to look like six.",
+          "decision": "open",
+          "reason": "The guided feeling is reported, but its cause is not shown. The altered returns and staged count belong to the ongoing transfer of power at the hearing."
+        },
+        {
+          "event": "Elmer describes successive occupants layered in a body and offers to take over Fulgence. Delphina says the visitors lost their substance in transit, use enough paint to weigh zero and need bodies.",
+          "decision": "accepted",
+          "reason": "E728 supplies a possession analogue. Elmer describes prospective co-occupation in words, and Fulgence responds. A completed takeover of Fulgence is never shown."
+        },
+        {
+          "event": "Thelma challenges the returned officials. Madras says her clothing is painted on. The changed Doomdaily speaks for the newcomers and claims the authority to dispose of their case.",
+          "decision": "accepted",
+          "reason": "K1900 covers the culminating imposture in the judge’s office. His announcement ends the story before any verdict or subsequent fate for the town is given."
+        }
+      ],
+      "secondRead": "Thelma recognizes the change in Caleb partly by his newfound vocabulary. Later Madras says her apparent clothes are paint. The judge claims he can function again, and the narrator leaves the identity of the speaker in doubt."
     }
   }
 }
