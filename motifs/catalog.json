@@ -1142,6 +1142,21 @@
       "edition": "First published in Long Night of Waiting by Andre Norton and Other Stories, edited by Roger Elwood (Aurora Publishers, 1974)."
     },
     {
+      "id": "mr-hamadryad",
+      "title": "Mr. Hamadryad",
+      "year": 1974,
+      "commentary": "https://www.arriveateasterwine.com/post/mr-hamadryad-1973-1974",
+      "edition": "First published in Stellar 1, edited by Judy-Lynn del Rey (Ballantine Books, September 1974).",
+      "source": "https://archive.org/details/stellari0000judy"
+    },
+    {
+      "id": "mud-violet",
+      "title": "Mud Violet",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/mud-violet",
+      "edition": "First published in Demon Kind, edited by Roger Elwood (Avon Books, March 1973)."
+    },
+    {
       "id": "name-of-the-snake",
       "title": "Name of the Snake",
       "year": 1964,
@@ -1157,11 +1172,34 @@
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v031n03_1966-09_PDF"
     },
     {
+      "id": "new-people",
+      "title": "New People",
+      "year": 1981,
+      "commentary": "https://www.arriveateasterwine.com/post/new-people-1979-1981",
+      "edition": "First published in Isaac Asimov’s Science Fiction Magazine, vol. 5, no. 3 (March 16, 1981).",
+      "source": "https://archive.org/details/Asimovs_v05n03_1981-03-16"
+    },
+    {
       "id": "nine-hundred-grandmothers",
       "title": "Nine Hundred Grandmothers",
       "year": 1966,
       "commentary": "https://www.arriveateasterwine.com/post/nine-hundred-grandmothers-1964-1966",
       "edition": "Worlds of If 16, no. 2 (February 1966)."
+    },
+    {
+      "id": "nor-limestone-islands",
+      "title": "Nor Limestone Islands",
+      "year": 1971,
+      "commentary": "https://www.arriveateasterwine.com/post/nor-limestone-islands-1971",
+      "edition": "First published in Universe 1, edited by Terry Carr (Ace Books, 1971).",
+      "source": "https://archive.org/details/bwb_T4-APU-369"
+    },
+    {
+      "id": "of-laughter-and-the-love-of-friends",
+      "title": "Of Laughter and the Love of Friends",
+      "year": 1984,
+      "commentary": "https://www.arriveateasterwine.com/post/live-it-again-1958-and-of-laughter-and-the-love-of-friends-1975-1954",
+      "edition": "First published in The Man Who Made Models and Other Stories, Drumm Booklet no. 18 (Chris Drumm, September 1984)."
     },
     {
       "id": "one-at-a-time",
@@ -15390,6 +15428,378 @@
       "degree": "Close parallel"
     },
     {
+      "slug": "mr-hamadryad-01",
+      "story": "mr-hamadryad",
+      "title": "Footsteps outside the club",
+      "sequence": 1,
+      "code": "E402.2",
+      "motif": "Sounds made by invisible animal ghosts",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mr-hamadryad-02",
+      "story": "mr-hamadryad",
+      "title": "A nose that tires the gaze",
+      "sequence": 2,
+      "code": "X916(d)",
+      "motif": "A remarkable nose in a tall tale",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mr-hamadryad-03",
+      "story": "mr-hamadryad",
+      "title": "How the heavy stones were raised",
+      "sequence": 3,
+      "code": "F770",
+      "motif": "Extraordinary buildings and furnishings",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D2120",
+          "motif": "Magical transportation",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamadryad-04",
+      "story": "mr-hamadryad",
+      "title": "Seeds moving on three tables",
+      "sequence": 4,
+      "code": "D1710",
+      "motif": "Possession of magic powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mr-hamadryad-05",
+      "story": "mr-hamadryad",
+      "title": "Caracal steps out of the corridor",
+      "sequence": 5,
+      "code": "D300",
+      "motif": "An animal changes into a person",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mr-hamadryad-06",
+      "story": "mr-hamadryad",
+      "title": "The two designs on the disk",
+      "sequence": 6,
+      "code": "D1760",
+      "motif": "Means of producing magic power",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mr-hamadryad-07",
+      "story": "mr-hamadryad",
+      "title": "The broken covenants before Adam",
+      "sequence": 7,
+      "code": "Q220",
+      "motif": "Impiety is punished",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F251.10",
+          "motif": "Fairies have an ancestry separate from Adam’s",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamadryad-08",
+      "story": "mr-hamadryad",
+      "title": "Angels at human shoulders",
+      "sequence": 8,
+      "code": "V230",
+      "motif": "Angels",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mr-hamadryad-09",
+      "story": "mr-hamadryad",
+      "title": "The puma moves Black Mesa",
+      "sequence": 9,
+      "code": "D1641.2",
+      "motif": "Stones move of their own accord",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1710",
+          "motif": "Possession of magic powers",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamadryad-10",
+      "story": "mr-hamadryad",
+      "title": "A floating pavilion carries the exiles",
+      "sequence": 10,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mr-hamadryad-11",
+      "story": "mr-hamadryad",
+      "title": "Islands break away from the garden",
+      "sequence": 11,
+      "code": "A955",
+      "motif": "Origin of islands",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mr-hamadryad-12",
+      "story": "mr-hamadryad",
+      "title": "The whorls of God’s thumb",
+      "sequence": 12,
+      "code": "A972.1",
+      "motif": "Gods or saints leave impressions in rock",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "A972(c)",
+          "motif": "Finger marks in rock",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamadryad-13",
+      "story": "mr-hamadryad",
+      "title": "The basalt for the next idols",
+      "sequence": 13,
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mr-hamadryad-14",
+      "story": "mr-hamadryad",
+      "title": "The feet beneath Hamadryad’s boots",
+      "sequence": 14,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "mr-hamadryad-15",
+      "story": "mr-hamadryad",
+      "title": "Caracal takes Hamadryad’s place",
+      "sequence": 15,
+      "code": "N130",
+      "motif": "A change of luck or fate",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "mr-hamadryad-16",
+      "story": "mr-hamadryad",
+      "title": "The traveler changes places with himself",
+      "sequence": 16,
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E723",
+          "motif": "Wraiths of a living person separate from the body",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-hylicon",
+      "story": "mud-violet",
+      "title": "Who can see hylicon",
+      "sequence": 1,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mud-violet-lorettas-sight",
+      "story": "mud-violet",
+      "title": "Loretta teaches others to see poltergeists",
+      "sequence": 2,
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F473",
+          "motif": "Poltergeist",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-otherworld-assignment",
+      "story": "mud-violet",
+      "title": "An assignment to visit the poltergeists",
+      "sequence": 3,
+      "code": "F0",
+      "motif": "Journey to other world",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mud-violet-unlocated-voice",
+      "story": "mud-violet",
+      "title": "Loretta answers from an unknown place",
+      "sequence": 4,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mud-violet-pact",
+      "story": "mud-violet",
+      "title": "The visitors agree to follow Loretta",
+      "sequence": 5,
+      "code": "E266.2",
+      "motif": "A ghost drives people to suicide",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mud-violet-coffin-rappings",
+      "story": "mud-violet",
+      "title": "Rapping sounds leave the coffins",
+      "sequence": 6,
+      "code": "E402.1.5",
+      "motif": "An invisible ghost makes a rapping or knocking noise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F473.5",
+          "motif": "A poltergeist makes noises",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-barrys-wake",
+      "story": "mud-violet",
+      "title": "Barry attends his own wake",
+      "sequence": 7,
+      "code": "E545",
+      "motif": "The dead speak",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E599.3",
+          "motif": "A ghost watches its own corpse",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-bedroom-photographs",
+      "story": "mud-violet",
+      "title": "Barnaby photographs the bedroom visitors",
+      "sequence": 8,
+      "code": "E532(c)",
+      "motif": "A ghost appears in a photograph",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E281",
+          "motif": "Ghosts haunt a house",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-living-counterparts",
+      "story": "mud-violet",
+      "title": "Apparitions of two people still alive",
+      "sequence": 9,
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mud-violet-barn-performance",
+      "story": "mud-violet",
+      "title": "The concert that most cannot hear",
+      "sequence": 10,
+      "code": "E402.4",
+      "motif": "The sound of ethereal music",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F473.5",
+          "motif": "A poltergeist makes noises",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-doll-body",
+      "story": "mud-violet",
+      "title": "Loretta’s body becomes a doll",
+      "sequence": 11,
+      "code": "D200",
+      "motif": "A person changes into an object",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mud-violet-lighter",
+      "story": "mud-violet",
+      "title": "A visitor lights Barnaby’s cigar",
+      "sequence": 12,
+      "code": "F473.2",
+      "motif": "A poltergeist makes objects behave contrary to their nature",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E363",
+          "motif": "A ghost returns to help the living",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "mud-violet-third-realm",
+      "story": "mud-violet",
+      "title": "Harry compares the third realm to fairyland",
+      "sequence": 13,
+      "code": "F251.11",
+      "motif": "Fairies occupy a middle condition between heaven and hell",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mud-violet-putty-dwarf",
+      "story": "mud-violet",
+      "title": "The Pied Piper of crooked print",
+      "sequence": 14,
+      "code": "D1427.1",
+      "motif": "A magic pipe compels someone to follow",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "mud-violet-barnabys-answers",
+      "story": "mud-violet",
+      "title": "The girls read answers from Barnaby",
+      "sequence": 15,
+      "code": "F473.3",
+      "motif": "A poltergeist mistreats people",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "mud-violet-five-wounds",
+      "story": "mud-violet",
+      "title": "The five wounded diners",
+      "sequence": 16,
+      "code": "F473.3",
+      "motif": "A poltergeist mistreats people",
+      "degree": "Close parallel"
+    },
+    {
       "slug": "landmaster-calls-the-killing-of-children-selection",
       "story": "name-of-the-snake",
       "title": "Landmaster calls the killing of children selection",
@@ -15471,6 +15881,148 @@
       "degree": "Analogue"
     },
     {
+      "slug": "new-people-01",
+      "story": "new-people",
+      "title": "The walk-on high jumper",
+      "sequence": 1,
+      "code": "X966",
+      "motif": "A tall tale about a remarkable jumper",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-02",
+      "story": "new-people",
+      "title": "Sven measures his throws",
+      "sequence": 2,
+      "code": "X943",
+      "motif": "A tall tale about a remarkable thrower",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-03",
+      "story": "new-people",
+      "title": "A lightweight beats the heavyweights",
+      "sequence": 3,
+      "code": "X941",
+      "motif": "A remarkable lifter",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-04",
+      "story": "new-people",
+      "title": "The Spree siblings on the track",
+      "sequence": 4,
+      "code": "X962*",
+      "motif": "A tall tale about a remarkable runner",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-05",
+      "story": "new-people",
+      "title": "A runner the defense cannot tackle",
+      "sequence": 5,
+      "code": "X1796.2.1*",
+      "motif": "A tall tale about an exceptionally fast ballplayer",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-06",
+      "story": "new-people",
+      "title": "Athletes at the writing desk",
+      "sequence": 6,
+      "code": "F600",
+      "motif": "A person with extraordinary powers",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "new-people-07",
+      "story": "new-people",
+      "title": "The cook and the altar society",
+      "sequence": 7,
+      "code": "G200",
+      "motif": "A witch",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "new-people-08",
+      "story": "new-people",
+      "title": "The two unnamed roots",
+      "sequence": 8,
+      "code": "D965",
+      "motif": "A magic plant",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-09",
+      "story": "new-people",
+      "title": "Ricardo’s distant viewpoint",
+      "sequence": 9,
+      "code": "D1825.2",
+      "motif": "The power to see distant objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-10",
+      "story": "new-people",
+      "title": "The Earth’s three finger holes",
+      "sequence": 10,
+      "code": "A972(c)",
+      "motif": "Finger marks in rock",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-11",
+      "story": "new-people",
+      "title": "Tim cracks the black walnuts",
+      "sequence": 11,
+      "code": "X951",
+      "motif": "A strong man with a remarkable grip",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-12",
+      "story": "new-people",
+      "title": "Roxie envies Tim",
+      "sequence": 12,
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "new-people-13",
+      "story": "new-people",
+      "title": "Six bowls at dawn",
+      "sequence": 13,
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1300",
+          "motif": "A magic object gives extraordinary wisdom",
+          "degree": "Close parallel"
+        }
+      ]
+    },
+    {
+      "slug": "new-people-14",
+      "story": "new-people",
+      "title": "The waitress and her husband’s ribs",
+      "sequence": 14,
+      "code": "X940",
+      "motif": "A tall tale about a person of remarkable strength",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "new-people-15",
+      "story": "new-people",
+      "title": "The committee asks for discretion",
+      "sequence": 15,
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Analogue"
+    },
+    {
       "slug": "the-living-can-vouch-for-it",
       "story": "nine-hundred-grandmothers",
       "title": "Only the living can vouch for it",
@@ -15523,6 +16075,239 @@
       "code": "X913(c)",
       "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
       "degree": "Analogue"
+    },
+    {
+      "slug": "nor-limestone-islands-01",
+      "story": "nor-limestone-islands",
+      "title": "The farmers and the falling limestone",
+      "sequence": 1,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J2259*",
+          "motif": "Absurd lack of logic",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "nor-limestone-islands-02",
+      "story": "nor-limestone-islands",
+      "title": "Basketball-sized hail",
+      "sequence": 2,
+      "code": "X1652*(b)",
+      "motif": "Hailstones as large as watermelons",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "nor-limestone-islands-03",
+      "story": "nor-limestone-islands",
+      "title": "Bluewater’s two island paradises",
+      "sequence": 3,
+      "code": "F111",
+      "motif": "Journey to an earthly paradise",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "A661",
+          "motif": "A blissful upper world",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "nor-limestone-islands-04",
+      "story": "nor-limestone-islands",
+      "title": "Phosphor visits Stutzamutza",
+      "sequence": 4,
+      "code": "F50",
+      "motif": "Access to the upper world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "nor-limestone-islands-05",
+      "story": "nor-limestone-islands",
+      "title": "Lungs suited to the upper air",
+      "sequence": 5,
+      "code": "F540",
+      "motif": "Remarkable physical organs",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "nor-limestone-islands-06",
+      "story": "nor-limestone-islands",
+      "title": "Ice sheets in minutes",
+      "sequence": 6,
+      "code": "X1606.2",
+      "motif": "Tall tales about a quick change from warm weather to cold",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "nor-limestone-islands-07",
+      "story": "nor-limestone-islands",
+      "title": "Final Falls",
+      "sequence": 7,
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "nor-limestone-islands-08",
+      "story": "nor-limestone-islands",
+      "title": "The stone islands among the clouds",
+      "sequence": 8,
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D2137",
+          "motif": "Natural law is suspended",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "nor-limestone-islands-09",
+      "story": "nor-limestone-islands",
+      "title": "Fairday and the weather observers",
+      "sequence": 9,
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "nor-limestone-islands-10",
+      "story": "nor-limestone-islands",
+      "title": "The Cajuns’ stone carriers",
+      "sequence": 10,
+      "code": "D1520",
+      "motif": "A magic object affords miraculous transportation",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "nor-limestone-islands-11",
+      "story": "nor-limestone-islands",
+      "title": "Setting the Pink Pagoda",
+      "sequence": 11,
+      "code": "F770",
+      "motif": "Extraordinary buildings and furnishings",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1030",
+          "motif": "A tall tale about a remarkable person’s building",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "nor-limestone-islands-12",
+      "story": "nor-limestone-islands",
+      "title": "Refusing to see the finished pagoda",
+      "sequence": 12,
+      "code": "J2259*",
+      "motif": "Absurd lack of logic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-01",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The elopement letter",
+      "sequence": 1,
+      "code": "K1700",
+      "motif": "Deception by bluffing",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-02",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The run on the bank",
+      "sequence": 2,
+      "code": "K2310",
+      "motif": "Deception by equivocation",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-03",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "False calls to the Geiers",
+      "sequence": 3,
+      "code": "K1810",
+      "motif": "Deception by disguise",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-04",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The pistol upstairs",
+      "sequence": 4,
+      "code": "K1887",
+      "motif": "Illusory sounds",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-05",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The suits in the fire",
+      "sequence": 5,
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-06",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "Who paid for the sheets",
+      "sequence": 6,
+      "code": "J1540",
+      "motif": "Retorts between husband and wife",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-07",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The patient the doctor chooses",
+      "sequence": 7,
+      "code": "K810",
+      "motif": "A victim is tricked into another’s power and killed",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-08",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "A funeral without a death",
+      "sequence": 8,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-09",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "The sixth Geier joke",
+      "sequence": 9,
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "of-laughter-and-the-love-of-friends-10",
+      "story": "of-laughter-and-the-love-of-friends",
+      "title": "John dies laughing",
+      "sequence": 10,
+      "code": "Q582",
+      "motif": "A fitting death as punishment",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X913(c)",
+          "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "mcskees-breakfast",

@@ -21338,6 +21338,792 @@
           "codes": []
         }
       ]
+    },
+    "mr-hamadryad": {
+      "scenes": [
+        {
+          "event": "Footfalls in Dongola",
+          "decision": "accepted",
+          "codes": [
+            "E402.2"
+          ]
+        },
+        {
+          "event": "The traveler measures a nose",
+          "decision": "accepted",
+          "codes": [
+            "X916(d)"
+          ]
+        },
+        {
+          "event": "A Stony Giant on account",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Lintels and panthers",
+          "decision": "accepted",
+          "codes": [
+            "F770",
+            "D2120"
+          ]
+        },
+        {
+          "event": "Ukali’s hand signals",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Practice at three tables",
+          "decision": "accepted",
+          "codes": [
+            "D1710"
+          ]
+        },
+        {
+          "event": "Coordinates for the blind spot",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The cat comes inside",
+          "decision": "accepted",
+          "codes": [
+            "E402.2",
+            "D300"
+          ]
+        },
+        {
+          "event": "Disks and grains of sand",
+          "decision": "accepted",
+          "codes": [
+            "D1760"
+          ]
+        },
+        {
+          "event": "The faces on the island",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A second club encounter",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Covenants before Adam",
+          "decision": "accepted",
+          "codes": [
+            "Q220",
+            "F251.10"
+          ]
+        },
+        {
+          "event": "Theories about shoulder angels",
+          "decision": "accepted",
+          "codes": [
+            "V230"
+          ]
+        },
+        {
+          "event": "Tongues and snake handling",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The young puma at Black Mesa",
+          "decision": "accepted",
+          "codes": [
+            "D1641.2",
+            "D1710"
+          ]
+        },
+        {
+          "event": "The pavilion at sea",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Fragments of the garden",
+          "decision": "accepted",
+          "codes": [
+            "A955"
+          ]
+        },
+        {
+          "event": "A false name for Madagascar",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Caracal challenges his master",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The thumbprint in sea and land",
+          "decision": "accepted",
+          "codes": [
+            "A972.1",
+            "A972(c)"
+          ]
+        },
+        {
+          "event": "Basalt under the furrows",
+          "decision": "accepted",
+          "codes": [
+            "F800"
+          ]
+        },
+        {
+          "event": "The blow behind the door",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Tar on the shoulders",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The island lurches into shadow",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "Recognition through the bare feet",
+          "decision": "accepted",
+          "codes": [
+            "H50",
+            "B200"
+          ]
+        },
+        {
+          "event": "The exchange of presence",
+          "decision": "accepted",
+          "codes": [
+            "N130"
+          ]
+        },
+        {
+          "event": "The traveler’s two selves",
+          "decision": "accepted",
+          "codes": [
+            "E720",
+            "E723"
+          ]
+        },
+        {
+          "event": "The coconut cartel",
+          "decision": "rejected",
+          "codes": []
+        }
+      ]
+    },
+    "mud-violet": {
+      "scenes": [
+        {
+          "event": "A color at the edge of sight",
+          "decision": "accepted",
+          "codes": [
+            "D1820"
+          ]
+        },
+        {
+          "event": "Seven deaths and an earlier class",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Loretta sees the spirits",
+          "decision": "accepted",
+          "codes": [
+            "D1820",
+            "F473"
+          ]
+        },
+        {
+          "event": "Violet and the figurine maker",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The weekend assignment",
+          "decision": "accepted",
+          "codes": [
+            "F0"
+          ]
+        },
+        {
+          "event": "Barnaby keeps Loretta at home",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The voice beside the body",
+          "decision": "accepted",
+          "codes": [
+            "E545"
+          ]
+        },
+        {
+          "event": "The pact and its aftermath",
+          "decision": "accepted",
+          "codes": [
+            "E266.2"
+          ]
+        },
+        {
+          "event": "Rapping at the funerals",
+          "decision": "accepted",
+          "codes": [
+            "E402.1.5",
+            "F473.5"
+          ]
+        },
+        {
+          "event": "Barry speaks to the priest",
+          "decision": "accepted",
+          "codes": [
+            "E545",
+            "E599.3"
+          ]
+        },
+        {
+          "event": "The bedroom photographs",
+          "decision": "accepted",
+          "codes": [
+            "E281",
+            "E532(c)"
+          ]
+        },
+        {
+          "event": "Violet and the living visitors",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ]
+        },
+        {
+          "event": "An audience asks to come in",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Roy’s equipment",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The barn performance",
+          "decision": "accepted",
+          "codes": [
+            "E402.4",
+            "F473.5"
+          ]
+        },
+        {
+          "event": "The shape on the sofa",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        },
+        {
+          "event": "The lighter and the books",
+          "decision": "accepted",
+          "codes": [
+            "F473.2",
+            "E363"
+          ]
+        },
+        {
+          "event": "Harry’s third realm",
+          "decision": "accepted",
+          "codes": [
+            "F251.11"
+          ]
+        },
+        {
+          "event": "Dust inside Loretta",
+          "decision": "accepted",
+          "codes": [
+            "D200"
+          ]
+        },
+        {
+          "event": "The first written answer",
+          "decision": "accepted",
+          "codes": [
+            "D1427.1"
+          ]
+        },
+        {
+          "event": "Answers drawn from Barnaby",
+          "decision": "accepted",
+          "codes": [
+            "F473.3"
+          ]
+        },
+        {
+          "event": "Five wounds at supper",
+          "decision": "accepted",
+          "codes": [
+            "F473.3"
+          ]
+        },
+        {
+          "event": "A question for Mary",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "new-people": {
+      "scenes": [
+        {
+          "event": "An exceptional year",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The walk-on high jumper",
+          "decision": "accepted",
+          "codes": [
+            "X966"
+          ]
+        },
+        {
+          "event": "Sven measures his throws",
+          "decision": "accepted",
+          "codes": [
+            "X943"
+          ]
+        },
+        {
+          "event": "A lightweight beats the heavyweights",
+          "decision": "accepted",
+          "codes": [
+            "X941"
+          ]
+        },
+        {
+          "event": "The Spree siblings on the track",
+          "decision": "accepted",
+          "codes": [
+            "X962*"
+          ]
+        },
+        {
+          "event": "A runner the defense cannot tackle",
+          "decision": "accepted",
+          "codes": [
+            "X1796.2.1*"
+          ]
+        },
+        {
+          "event": "Athletes at the writing desk",
+          "decision": "accepted",
+          "codes": [
+            "F600"
+          ]
+        },
+        {
+          "event": "The reporter’s instructions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The cook and the altar society",
+          "decision": "accepted",
+          "codes": [
+            "G200"
+          ]
+        },
+        {
+          "event": "The two unnamed roots",
+          "decision": "accepted",
+          "codes": [
+            "D965"
+          ]
+        },
+        {
+          "event": "The whistle and the last shipment",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A warning sent by registered mail",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Tripuill’s map and excavations",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A prisoner beneath the rubble",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Ricardo’s distant viewpoint",
+          "decision": "accepted",
+          "codes": [
+            "D1825.2"
+          ]
+        },
+        {
+          "event": "The Earth’s three finger holes",
+          "decision": "accepted",
+          "codes": [
+            "A972(c)"
+          ]
+        },
+        {
+          "event": "A reprieve for the Earth",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tim cracks the black walnuts",
+          "decision": "accepted",
+          "codes": [
+            "X951"
+          ]
+        },
+        {
+          "event": "Roxie envies Tim",
+          "decision": "accepted",
+          "codes": [
+            "W181"
+          ]
+        },
+        {
+          "event": "Who the new people were",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "A clue in an insult",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Six bowls at dawn",
+          "decision": "accepted",
+          "codes": [
+            "D1030",
+            "D1300"
+          ]
+        },
+        {
+          "event": "The waitress and her husband’s ribs",
+          "decision": "accepted",
+          "codes": [
+            "X940"
+          ]
+        },
+        {
+          "event": "The waitress stays at work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The writ limits the supply",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A feeling like pointed ears",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The committee asks for discretion",
+          "decision": "accepted",
+          "codes": [
+            "C420"
+          ]
+        },
+        {
+          "event": "The coming year",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "nor-limestone-islands": {
+      "scenes": [
+        {
+          "event": "The lapidary and the first statues",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The farmers and the scientist",
+          "decision": "accepted",
+          "codes": [
+            "F960",
+            "J2259*"
+          ]
+        },
+        {
+          "event": "The salesman makes his bid",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The party and the hailstones",
+          "decision": "accepted",
+          "codes": [
+            "X1652*(b)"
+          ]
+        },
+        {
+          "event": "A granite request and an invitation",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The pagoda permit",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Bluewater compares the islands",
+          "decision": "accepted",
+          "codes": [
+            "F111",
+            "A661"
+          ]
+        },
+        {
+          "event": "Johnson on inscriptions",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Phosphor reaches Stutzamutza",
+          "decision": "accepted",
+          "codes": [
+            "F50"
+          ]
+        },
+        {
+          "event": "The islanders and their trumpets",
+          "decision": "accepted",
+          "codes": [
+            "F540"
+          ]
+        },
+        {
+          "event": "How soil reached the terraces",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The whale in the quarry",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A sudden freeze",
+          "decision": "accepted",
+          "codes": [
+            "X1606.2",
+            "X1652*(b)"
+          ]
+        },
+        {
+          "event": "Final Falls and the pink cliff",
+          "decision": "accepted",
+          "codes": [
+            "F960"
+          ]
+        },
+        {
+          "event": "The first article is declined",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Tummley’s cloud theory",
+          "decision": "accepted",
+          "codes": [
+            "F800",
+            "D2137"
+          ]
+        },
+        {
+          "event": "Fairday’s observing career",
+          "decision": "accepted",
+          "codes": [
+            "J50",
+            "F800"
+          ]
+        },
+        {
+          "event": "Freight on the Louisiana route",
+          "decision": "accepted",
+          "codes": [
+            "D1520"
+          ]
+        },
+        {
+          "event": "Fairday in retirement",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The second photographic article",
+          "decision": "accepted",
+          "codes": [
+            "F770",
+            "X1030"
+          ]
+        },
+        {
+          "event": "The capstone goes on last",
+          "decision": "accepted",
+          "codes": [
+            "F770",
+            "X1030"
+          ]
+        },
+        {
+          "event": "The invitation to inspect the pagoda",
+          "decision": "accepted",
+          "codes": [
+            "J2259*"
+          ]
+        },
+        {
+          "event": "The stone on the capstone",
+          "decision": "open",
+          "codes": []
+        }
+      ]
+    },
+    "of-laughter-and-the-love-of-friends": {
+      "scenes": [
+        {
+          "event": "The joker and his wife",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The elopement letter",
+          "decision": "accepted",
+          "codes": [
+            "K1700"
+          ]
+        },
+        {
+          "event": "The mark on the ceiling",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The joke John asks to hear",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The run on the bank",
+          "decision": "accepted",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "False calls to the Geiers",
+          "decision": "accepted",
+          "codes": [
+            "K1810"
+          ]
+        },
+        {
+          "event": "John asks to borrow money",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The pistol upstairs",
+          "decision": "accepted",
+          "codes": [
+            "K1887"
+          ]
+        },
+        {
+          "event": "The family gives a warning",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "A month without a red flag",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The suits in the fire",
+          "decision": "accepted",
+          "codes": [
+            "K1600"
+          ]
+        },
+        {
+          "event": "Who paid for the sheets",
+          "decision": "accepted",
+          "codes": [
+            "J1540"
+          ]
+        },
+        {
+          "event": "The bell in the street",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The patient the doctor chooses",
+          "decision": "accepted",
+          "codes": [
+            "K810"
+          ]
+        },
+        {
+          "event": "A funeral without a death",
+          "decision": "accepted",
+          "codes": [
+            "K1860"
+          ]
+        },
+        {
+          "event": "A joke that cannot be put right",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The sixth Geier joke",
+          "decision": "accepted",
+          "codes": [
+            "Q580"
+          ]
+        },
+        {
+          "event": "John dies laughing",
+          "decision": "accepted",
+          "codes": [
+            "Q582",
+            "X913(c)"
+          ]
+        }
+      ]
     }
   }
 }
