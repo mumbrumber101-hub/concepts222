@@ -23,12 +23,15 @@ SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 MOTIF = re.compile(r"[A-HJ-NP-XZ][0-9]+(?:\.[0-9]+)*\*?(?:\([a-z]+\))*")
 PAGE = re.compile(r"([1-9][0-9]*)(?:[-–]([1-9][0-9]*))?")
 NUMBER_RANGE = r"[0-9]+(?:\s*[-–—]\s*[0-9]+)?"
-NUMBER_LIST = rf"{NUMBER_RANGE}(?:\s*,\s*{NUMBER_RANGE})*"
+NUMBER_LIST = rf"{NUMBER_RANGE}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+){NUMBER_RANGE})*"
 LABELED_LOCATOR = rf"\b(?:(?:on|at|see)\s+)?(?:pp?\.|pages?\b)\s*{NUMBER_LIST}\b"
 PARENTHETICAL_LOCATOR = re.compile(rf"\s*\(\s*{LABELED_LOCATOR}\s*\)", re.I)
 INLINE_LOCATOR = re.compile(rf"(?:\s*[,;:]\s*|\s*){LABELED_LOCATOR}", re.I)
-# The private editions place bare page references after a parenthesized imprint/date.
-EDITION_LOCATOR = re.compile(rf"(?<=\)),\s*{NUMBER_LIST}(?=\s*(?:[.;]|$))")
+# A bare page list can follow an imprint/date. Unlabeled spans after a title or
+# issue may also be pagination. Four-digit year spans are bibliographic data.
+SHORT_SPAN = r"[1-9][0-9]{0,2}\s*[-–—]\s*[0-9]{1,3}"
+EDITION_LOCATOR = re.compile(
+    rf"(?:(?<=\))\s*[,;:]\s*(?![12][0-9]{{3}}\b){NUMBER_LIST}|[,;:]\s*{SHORT_SPAN})(?=\s*(?:[.;]|$))", re.I)
 
 
 def required(data, key, pattern=None):
