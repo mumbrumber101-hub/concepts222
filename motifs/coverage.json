@@ -7527,6 +7527,524 @@
           ]
         }
       ]
+    },
+    "crocodile": {
+      "scenes": [
+        {
+          "event": "The editor in the basement",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Rab on puns and tears",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The newspaper’s instructions",
+          "decision": "open",
+          "codes": [
+            "K2310"
+          ]
+        },
+        {
+          "event": "Two disputed travel permits",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The district boundary",
+          "decision": "accepted",
+          "codes": [
+            "J2460"
+          ]
+        },
+        {
+          "event": "The corn and oat instructions",
+          "decision": "rejected",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "The Turkey Creek escape",
+          "decision": "accepted",
+          "codes": [
+            "K1860",
+            "K2310"
+          ]
+        },
+        {
+          "event": "The recall order",
+          "decision": "accepted",
+          "codes": [
+            "J2470"
+          ]
+        },
+        {
+          "event": "The industries still at work",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The signal",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The appeal to TED",
+          "decision": "accepted",
+          "codes": [
+            "W154",
+            "K551"
+          ]
+        },
+        {
+          "event": "Florin’s last visit",
+          "decision": "open",
+          "codes": [
+            "K810"
+          ]
+        }
+      ]
+    },
+    "day-of-the-glacier": {
+      "scenes": [
+        {
+          "event": "The Sunday freeze",
+          "decision": "accepted",
+          "codes": [
+            "X1606.2"
+          ]
+        },
+        {
+          "event": "The interruptions on the air",
+          "decision": "rejected",
+          "codes": [
+            "J2346"
+          ]
+        },
+        {
+          "event": "The early death notices",
+          "decision": "rejected",
+          "codes": [
+            "M341.1"
+          ]
+        },
+        {
+          "event": "Three chartered planes",
+          "decision": "accepted",
+          "codes": [
+            "M340"
+          ]
+        },
+        {
+          "event": "The buried cities",
+          "decision": "accepted",
+          "codes": [
+            "X1653.4*",
+            "X1653.3"
+          ]
+        },
+        {
+          "event": "The length of the interglacial",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The mammoths and the Angus cattle",
+          "decision": "accepted",
+          "codes": [
+            "X1622.2*"
+          ]
+        },
+        {
+          "event": "The valley comes into sight",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Andreyev’s prisoners",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Food and fuel in the valley",
+          "decision": "rejected",
+          "codes": [
+            "X1115(b)"
+          ]
+        },
+        {
+          "event": "Violet and Gilluly",
+          "decision": "rejected",
+          "codes": [
+            "T255"
+          ]
+        },
+        {
+          "event": "Questions from the commander",
+          "decision": "accepted",
+          "codes": [
+            "D2143"
+          ]
+        },
+        {
+          "event": "Andreyev’s final order",
+          "decision": "rejected",
+          "codes": [
+            "J2460"
+          ]
+        },
+        {
+          "event": "The surrender broadcasts",
+          "decision": "accepted",
+          "codes": [
+            "D2143"
+          ]
+        }
+      ]
+    },
+    "days-of-grass-days-of-straw": {
+      "scenes": [
+        {
+          "event": "The buckskin city",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The rival herds",
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ]
+        },
+        {
+          "event": "Eagles beneath the mountain",
+          "decision": "open",
+          "codes": [
+            "D2135.0.2"
+          ]
+        },
+        {
+          "event": "The trainer’s blessing",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "An answer in fiery print",
+          "decision": "accepted",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "The telephone exchange",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The battle with the bulls",
+          "decision": "accepted",
+          "codes": [
+            "B200",
+            "B210"
+          ]
+        },
+        {
+          "event": "The tune of Cottonwood Creek",
+          "decision": "accepted",
+          "codes": [
+            "D2151.2"
+          ]
+        },
+        {
+          "event": "The rain and sun dances",
+          "decision": "accepted",
+          "codes": [
+            "D2143.1"
+          ]
+        },
+        {
+          "event": "The empty place on the mountain",
+          "decision": "accepted",
+          "codes": [
+            "F50",
+            "H1411.1"
+          ]
+        },
+        {
+          "event": "The day in May",
+          "decision": "open",
+          "codes": [
+            "D1610"
+          ]
+        },
+        {
+          "event": "Visitors at breakfast",
+          "decision": "accepted",
+          "codes": [
+            "D2000"
+          ]
+        },
+        {
+          "event": "Sheldrake and dragon sauce",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "The mountain and the sea",
+          "decision": "accepted",
+          "codes": [
+            "D1641.2"
+          ]
+        },
+        {
+          "event": "The day on a separate skin",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "The evidence of the ice ages",
+          "decision": "open",
+          "codes": [
+            "D2143.5"
+          ]
+        },
+        {
+          "event": "The ascent Buford missed",
+          "decision": "open",
+          "codes": [
+            "F50"
+          ]
+        },
+        {
+          "event": "Adrian in two places",
+          "decision": "accepted",
+          "codes": [
+            "V225"
+          ]
+        },
+        {
+          "event": "The fall into the symposium",
+          "decision": "accepted",
+          "codes": [
+            "H1411.1",
+            "F50"
+          ]
+        },
+        {
+          "event": "The straw man and the falling head",
+          "decision": "accepted",
+          "codes": [
+            "H1411.1",
+            "B210"
+          ]
+        }
+      ]
+    },
+    "dig-a-crooked-hole": {
+      "scenes": [
+        {
+          "event": "Scene 1",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 2",
+          "decision": "accepted",
+          "codes": [
+            "X1084.4*",
+            "D1314.2.2"
+          ]
+        },
+        {
+          "event": "Scene 3",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 4",
+          "decision": "open",
+          "codes": [
+            "X1084.2*(d)"
+          ]
+        },
+        {
+          "event": "Scene 5",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Scene 6",
+          "decision": "accepted",
+          "codes": [
+            "D1817"
+          ]
+        },
+        {
+          "event": "Scene 7",
+          "decision": "rejected",
+          "codes": [
+            "K443"
+          ]
+        },
+        {
+          "event": "Scene 8",
+          "decision": "accepted",
+          "codes": [
+            "K580",
+            "K581"
+          ]
+        },
+        {
+          "event": "Scene 9",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 10",
+          "decision": "accepted",
+          "codes": [
+            "D1785",
+            "D1812"
+          ]
+        },
+        {
+          "event": "Scene 11",
+          "decision": "accepted",
+          "codes": [
+            "D1300"
+          ]
+        },
+        {
+          "event": "Scene 12",
+          "decision": "open",
+          "codes": [
+            "K2100"
+          ]
+        },
+        {
+          "event": "Scene 13",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Scene 14",
+          "decision": "accepted",
+          "codes": [
+            "B576"
+          ]
+        },
+        {
+          "event": "Scene 15",
+          "decision": "accepted",
+          "codes": [
+            "B530",
+            "J2346(p)",
+            "D1300"
+          ]
+        },
+        {
+          "event": "Scene 16",
+          "decision": "accepted",
+          "codes": [
+            "B292"
+          ]
+        }
+      ]
+    },
+    "the-doggone-highly-scientific-door": {
+      "scenes": [
+        {
+          "event": "The first two attempts",
+          "decision": "accepted",
+          "codes": [
+            "D1600"
+          ]
+        },
+        {
+          "event": "A regular on opening day",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "King joins Elroy",
+          "decision": "accepted",
+          "codes": [
+            "X1215.8(af)",
+            "D1785"
+          ]
+        },
+        {
+          "event": "King and the cyclist",
+          "decision": "accepted",
+          "codes": [
+            "X1215.7"
+          ]
+        },
+        {
+          "event": "The rule at the gate",
+          "decision": "accepted",
+          "codes": [
+            "D1600"
+          ]
+        },
+        {
+          "event": "The other entrances",
+          "decision": "accepted",
+          "codes": [
+            "X1215.8(af)"
+          ]
+        },
+        {
+          "event": "The teacher and her class",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Curtis at the throwing booth",
+          "decision": "accepted",
+          "codes": [
+            "X943"
+          ]
+        },
+        {
+          "event": "The state law",
+          "decision": "open",
+          "codes": [
+            "J2010"
+          ]
+        },
+        {
+          "event": "Elroy buys supper",
+          "decision": "rejected",
+          "codes": []
+        },
+        {
+          "event": "Whizzer explains the seven doors",
+          "decision": "accepted",
+          "codes": [
+            "D1310",
+            "D1610"
+          ]
+        },
+        {
+          "event": "The last two prizes",
+          "decision": "open",
+          "codes": []
+        },
+        {
+          "event": "Elroy’s supper",
+          "decision": "accepted",
+          "codes": [
+            "D130",
+            "J2013(b)"
+          ]
+        }
+      ]
     }
   }
 }

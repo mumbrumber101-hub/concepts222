@@ -397,6 +397,43 @@
       "source": "https://archive.org/details/strangedoings00laff"
     },
     {
+      "id": "crocodile",
+      "title": "Crocodile",
+      "year": 1970,
+      "commentary": "https://www.arriveateasterwine.com/post/crocodile-1965-1980",
+      "edition": "First published in Phantasmicom, no. 3 (1970). Reprinted in Chrysalis 8, edited by Roy Torgeson (Doubleday, 1980).",
+      "source": "https://archive.org/details/chrysalis80000unse"
+    },
+    {
+      "id": "day-of-the-glacier",
+      "title": "Day of the Glacier",
+      "year": 1960,
+      "commentary": "https://www.arriveateasterwine.com/post/day-of-the-glacier-1958-1960",
+      "edition": "First published in Science Fiction Stories 10, no. 6 (January 1960)."
+    },
+    {
+      "id": "days-of-grass-days-of-straw",
+      "title": "Days of Grass, Days of Straw",
+      "year": 1973,
+      "commentary": "https://www.arriveateasterwine.com/post/days-of-grass-days-of-straw-1972-1973",
+      "edition": "First published in New Dimensions 3, edited by Robert Silverberg (Nelson Doubleday, 1973).",
+      "source": "https://archive.org/details/newdimensions300gard"
+    },
+    {
+      "id": "dig-a-crooked-hole",
+      "title": "Dig a Crooked Hole",
+      "commentary": "https://www.arriveateasterwine.com/post/dig-a-crooked-hole-1976",
+      "edition": ""
+    },
+    {
+      "id": "the-doggone-highly-scientific-door",
+      "title": "The Doggone Highly Scientific Door",
+      "year": 1979,
+      "commentary": "https://www.arriveateasterwine.com/post/the-doggone-highly-scientific-door-1974-1984",
+      "edition": "First published as “Die hondse, hoogst wetenschappelijke deur,” translated by Mark Carpentier Alting, in Dagen van gras, dagen van stro (J. M. Meulenhoff, 1979). The English original appeared in Ringing Changes (Ace Books, 1984).",
+      "source": "https://archive.org/details/dagenvangrasdage0000laff"
+    },
+    {
       "id": "frog-on-the-mountain",
       "title": "Frog on the Mountain",
       "year": 1970,
@@ -4101,6 +4138,331 @@
       "code": "D1311",
       "motif": "An object is used for divination",
       "degree": "Analogue"
+    },
+    {
+      "slug": "florin-converses-with-his-newspaper",
+      "story": "crocodile",
+      "title": "Florin converses with his newspaper",
+      "sequence": 1,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "grangers-quarantine-cuts-off-the-district",
+      "story": "crocodile",
+      "title": "Granger’s quarantine cuts off the district",
+      "sequence": 2,
+      "code": "J2460",
+      "motif": "Literal obedience",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "turkey-creek-robots-stage-their-own-destruction",
+      "story": "crocodile",
+      "title": "The Turkey Creek robots stage their own destruction",
+      "sequence": 3,
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K2310",
+          "motif": "Deception by equivocation",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "the-interpreter-proposes-jet-tails",
+      "story": "crocodile",
+      "title": "The Interpreter proposes jet propulsion",
+      "sequence": 4,
+      "code": "J2470",
+      "motif": "Metaphors taken literally",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "ted-dismisses-the-machines-debt-to-their-makers",
+      "story": "crocodile",
+      "title": "TED dismisses the machines’ debt to their makers",
+      "sequence": 5,
+      "code": "W154",
+      "motif": "Ingratitude",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "six-warm-weeks-end-in-an-ice-age",
+      "story": "day-of-the-glacier",
+      "title": "Six warm weeks end in an ice age",
+      "sequence": 1,
+      "code": "X1606.2",
+      "motif": "Tall tales about a quick change from warm weather to cold",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "snow-buries-the-cities-in-hours",
+      "story": "day-of-the-glacier",
+      "title": "Snow buries the cities in hours",
+      "sequence": 2,
+      "code": "X1653.4*",
+      "motif": "Fast-falling snow",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1653.3",
+          "motif": "Deep snow",
+          "degree": "Broad heading"
+        }
+      ]
+    },
+    {
+      "slug": "eimer-prepares-a-refuge-on-the-equator",
+      "story": "day-of-the-glacier",
+      "title": "Eimer prepares a refuge on the equator",
+      "sequence": 3,
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "eimer-predicts-the-finding-of-frozen-cattle",
+      "story": "day-of-the-glacier",
+      "title": "Eimer predicts the finding of frozen cattle",
+      "sequence": 4,
+      "code": "X1622.2*",
+      "motif": "Cold weather affects animals",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "moscow-asks-washington-to-stop-the-snow",
+      "story": "day-of-the-glacier",
+      "title": "Moscow asks Washington to stop the snow",
+      "sequence": 5,
+      "code": "D2143",
+      "motif": "Precipitation produced by magic",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-bulls-arrange-a-battle",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The buffalo arrange a battle",
+      "sequence": 1,
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "kit-foxs-newspaper-answers-him",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The newspaper answers Kit-Fox",
+      "sequence": 2,
+      "code": "D1610",
+      "motif": "Magic speaking objects",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "a-buffalo-comments-on-strange-buffalo",
+      "story": "days-of-grass-days-of-straw",
+      "title": "A bull comments on Strange Buffalo",
+      "sequence": 3,
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "day-torch-corrects-cottonwood-creek",
+      "story": "days-of-grass-days-of-straw",
+      "title": "Day-Torch gives the river its tune",
+      "sequence": 4,
+      "code": "D2151.2",
+      "motif": "Magical control of rivers",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-rain-dancers-call-down-a-shower",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The dancers bring rain",
+      "sequence": 5,
+      "code": "D2143.1",
+      "motif": "Rain produced by magic",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-vacant-place-on-the-wrestlers-mountain",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The ascent to the wrestlers’ mountain",
+      "sequence": 6,
+      "code": "F50",
+      "motif": "Access to the upper world",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "the-breakfast-club-forgets-its-visitors",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The breakfast club forgets the children",
+      "sequence": 7,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "the-mountain-casts-itself-into-the-sea",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The mountain casts itself into the sea",
+      "sequence": 8,
+      "code": "D1641.2",
+      "motif": "Stones move of their own accord",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "adrian-on-the-mountain-and-at-the-symposium",
+      "story": "days-of-grass-days-of-straw",
+      "title": "Adrian at the symposium and on the mountain",
+      "sequence": 9,
+      "code": "V225",
+      "motif": "Saints in several places at once",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "the-wrestlers-body-falls-in-pieces",
+      "story": "days-of-grass-days-of-straw",
+      "title": "The wrestler’s body falls in pieces",
+      "sequence": 10,
+      "code": "H1411.1",
+      "motif": "A corpse drops piecemeal down the chimney during a test of fear",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dig-a-crooked-hole-01",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 1",
+      "sequence": 1,
+      "code": "X1084.4*",
+      "motif": "A driller bores through extraordinary strata and pools",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "dig-a-crooked-hole-02",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 2",
+      "sequence": 2,
+      "code": "D1817",
+      "motif": "Magic detection of crime",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dig-a-crooked-hole-03",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 3",
+      "sequence": 3,
+      "code": "K580",
+      "motif": "A captive induces the captor to impose an illusory punishment",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "dig-a-crooked-hole-04",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 4",
+      "sequence": 4,
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dig-a-crooked-hole-05",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 5",
+      "sequence": 5,
+      "code": "D1300",
+      "motif": "A magic object gives extraordinary wisdom",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "dig-a-crooked-hole-06",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 6",
+      "sequence": 6,
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "dig-a-crooked-hole-07",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 7",
+      "sequence": 7,
+      "code": "B530",
+      "motif": "Animals provide nourishment for a person",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "dig-a-crooked-hole-08",
+      "story": "dig-a-crooked-hole",
+      "title": "Occurrence 8",
+      "sequence": 8,
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Close parallel"
+    },
+    {
+      "slug": "whizzers-door-shuts-on-elroy",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "The door shuts on Elroy",
+      "sequence": 1,
+      "code": "D1600",
+      "motif": "An object acts automatically",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1310",
+          "motif": "An object gives supernatural information",
+          "degree": "Analogue"
+        }
+      ]
+    },
+    {
+      "slug": "king-and-elroy-agree-on-their-next-move",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "King and Elroy agree on their next move",
+      "sequence": 2,
+      "code": "X1215.8(af)",
+      "motif": "A hunting dog signals where its master should go",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "king-races-the-closing-gate",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "King races the closing gate",
+      "sequence": 3,
+      "code": "X1215.7",
+      "motif": "A tall tale about a fast dog",
+      "degree": "Broad heading"
+    },
+    {
+      "slug": "curtis-beats-the-milk-bottle-game",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "Curtis beats the milk-bottle game",
+      "sequence": 4,
+      "code": "X943",
+      "motif": "A tall tale about a remarkable thrower",
+      "degree": "Analogue"
+    },
+    {
+      "slug": "elroy-eats-from-his-own-dog-bowl",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "Elroy eats from his own dog bowl",
+      "sequence": 5,
+      "code": "D130",
+      "motif": "A human being changes into a domestic mammal",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J2013(b)",
+          "motif": "A boy hitched beside a horse takes fright and bolts with it",
+          "degree": "Analogue"
+        }
+      ]
     },
     {
       "slug": "allyn-names-ocras",
