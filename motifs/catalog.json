@@ -4,7 +4,7 @@
       "id": "all-the-people",
       "title": "All the People",
       "year": 1961,
-      "edition": "Galaxy Magazine 19, no. 4 (April 1961), 152–62.",
+      "edition": "Galaxy Magazine 19, no. 4 (April 1961).",
       "commentary": "https://www.arriveateasterwine.com/post/all-the-people-1960-1961",
       "source": "https://archive.org/details/Galaxy_v19n04_1961-04/page/n76/mode/1up"
     },
@@ -12,23 +12,39 @@
       "id": "configuration-of-the-north-shore",
       "title": "Configuration of the North Shore",
       "year": 1969,
-      "edition": "Feast of Laughter: An Appreciation of R. A. Lafferty, vol. 3, edited by Kevin Cheek (Ktistec Press, 2015), 325–39.",
+      "edition": "Feast of Laughter: An Appreciation of R. A. Lafferty, vol. 3, edited by Kevin Cheek (Ktistec Press, 2015).",
       "commentary": "https://www.arriveateasterwine.com/post/configuration-of-the-north-shore-19671969-and-the-oceanic-novels",
       "source": "https://drive.google.com/file/d/1QfQSiK102JKtMhoRsuefJumi7FEM2v8P/view"
+    },
+    {
+      "id": "frog-on-the-mountain",
+      "title": "Frog on the Mountain",
+      "year": 1970,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in the 1970 Ace edition.",
+      "commentary": "https://www.arriveateasterwine.com/post/frog-on-the-mountain-1970",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=76"
     },
     {
       "id": "ghost-in-the-corn-crib",
       "title": "Ghost in the Corn Crib",
       "year": 1973,
-      "edition": "The Haunt of Horror 1, no. 1 (June 1973), 110–15.",
+      "edition": "The Haunt of Horror 1, no. 1 (June 1973).",
       "commentary": "https://www.arriveateasterwine.com/post/ghost-in-the-corn-crib-1959-1973",
       "source": "https://archive.org/details/Haunt_Of_Horror_v01n01_1973-06"
+    },
+    {
+      "id": "ginny-wrapped-in-the-sun",
+      "title": "Ginny Wrapped in the Sun",
+      "year": 1967,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 25, no. 6 (August 1967).",
+      "commentary": "https://www.arriveateasterwine.com/post/ginny-wrapped-in-the-sun-1967",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=31"
     },
     {
       "id": "groaning-hinges-of-the-world",
       "title": "Groaning Hinges of the World",
       "year": 1971,
-      "edition": "Does Anyone Else Have Something Further to Add? Stories About Secret Places and Mean Men (Charles Scribner’s Sons, 1974), 139–50. First published in The Ruins of Earth, edited by Thomas M. Disch (G. P. Putnam’s Sons, 1971).",
+      "edition": "Does Anyone Else Have Something Further to Add? Stories About Secret Places and Mean Men (Charles Scribner’s Sons, 1974). First published in The Ruins of Earth, edited by Thomas M. Disch (G. P. Putnam’s Sons, 1971).",
       "commentary": "https://www.arriveateasterwine.com/post/groaning-hinges-of-the-world-1968-1971",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Does%20Anyone%20Else%20Have%20Something%20Further.pdf"
     },
@@ -36,15 +52,23 @@
       "id": "hog-belly-honey",
       "title": "Hog-Belly Honey",
       "year": 1965,
-      "edition": "The Magazine of Fantasy and Science Fiction 29, no. 3 (September 1965), 95–102.",
+      "edition": "The Magazine of Fantasy and Science Fiction 29, no. 3 (September 1965).",
       "commentary": "https://www.arriveateasterwine.com/post/hog-belly-honey-1961-1965",
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v029n03_1965-09_PDF/page/n93/mode/1up"
+    },
+    {
+      "id": "land-of-the-great-horses",
+      "title": "Land of the Great Horses",
+      "year": 1967,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Dangerous Visions (1967).",
+      "commentary": "https://www.arriveateasterwine.com/post/lafferty-and-magic-realism",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=22"
     },
     {
       "id": "narrow-valley",
       "title": "Narrow Valley",
       "year": 1966,
-      "edition": "The Magazine of Fantasy and Science Fiction 31, no. 3 (September 1966), 77–88.",
+      "edition": "The Magazine of Fantasy and Science Fiction 31, no. 3 (September 1966).",
       "commentary": "https://www.arriveateasterwine.com/post/narrow-valley-1966-1966",
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v031n03_1966-09_PDF/page/n75/mode/1up"
     },
@@ -52,7 +76,7 @@
       "id": "nine-hundred-grandmothers",
       "title": "Nine Hundred Grandmothers",
       "year": 1966,
-      "edition": "Worlds of If 16, no. 2 (February 1966), 70–78.",
+      "edition": "Worlds of If 16, no. 2 (February 1966).",
       "commentary": "https://www.arriveateasterwine.com/post/nine-hundred-grandmothers-1964-1966",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1966_02.pdf#page=70"
     },
@@ -60,15 +84,23 @@
       "id": "one-at-a-time",
       "title": "One at a Time",
       "year": 1964,
-      "edition": "Orbit 4, edited by Damon Knight (Berkley Medallion, 1969), 149–62. An earlier version appeared in Debonair in November 1964.",
+      "edition": "Orbit 4, edited by Damon Knight (Berkley Medallion, 1969). An earlier version appeared in Debonair in November 1964.",
       "commentary": "https://www.arriveateasterwine.com/post/one-at-a-time-1963-1968",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/I-J-K/Knight_ed%20-%20Orbit%204.pdf"
+    },
+    {
+      "id": "primary-education-of-the-camiroi",
+      "title": "Primary Education of the Camiroi",
+      "year": 1966,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy Magazine 25, no. 2 (December 1966).",
+      "commentary": "https://www.arriveateasterwine.com/post/the-camiroi",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=121"
     },
     {
       "id": "seven-day-terror",
       "title": "Seven-Day Terror",
       "year": 1962,
-      "edition": "Worlds of If 12, no. 1 (March 1962), 123–28.",
+      "edition": "Worlds of If 12, no. 1 (March 1962).",
       "commentary": "https://www.arriveateasterwine.com/post/seven-day-terror-1962-and-exposition",
       "source": "https://archive.org/details/1962-03_IF_modified/page/n94/mode/1up"
     },
@@ -76,7 +108,7 @@
       "id": "the-six-fingers-of-time",
       "title": "The Six Fingers of Time",
       "year": 1960,
-      "edition": "If 10, no. 4 (September 1960), 108–30.",
+      "edition": "If 10, no. 4 (September 1960).",
       "commentary": "https://www.arriveateasterwine.com/post/the-six-fingers-of-time-1959-1960",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/SF/IF/IF_1960_09.pdf"
     },
@@ -84,7 +116,7 @@
       "id": "slow-tuesday-night",
       "title": "Slow Tuesday Night",
       "year": 1965,
-      "edition": "Galaxy 23, no. 4 (April 1965), 130–36.",
+      "edition": "Galaxy 23, no. 4 (April 1965).",
       "commentary": "https://www.arriveateasterwine.com/post/slow-tuesday-night-1964-1965",
       "source": "https://archive.org/details/Galaxy_v23n04_1965-04/page/n130/mode/1up"
     },
@@ -92,7 +124,7 @@
       "id": "snuffles",
       "title": "Snuffles",
       "year": 1960,
-      "edition": "Galaxy Magazine 19, no. 2 (December 1960), 86–109.",
+      "edition": "Galaxy Magazine 19, no. 2 (December 1960).",
       "commentary": "https://www.arriveateasterwine.com/post/snuffles-and-plato",
       "source": "https://archive.org/details/Galaxy_v19n02_1960-12/page/n43/mode/1up"
     },
@@ -100,15 +132,23 @@
       "id": "thou-whited-wall",
       "title": "Thou Whited Wall",
       "year": 1977,
-      "edition": "The Magazine of Fantasy and Science Fiction 52, no. 1 (January 1977), 59–70.",
+      "edition": "The Magazine of Fantasy and Science Fiction 52, no. 1 (January 1977).",
       "commentary": "https://www.arriveateasterwine.com/post/thou-whited-wall-1974",
       "source": "https://archive.org/details/Fantasy_Science_Fiction_v052n01_1977-01"
+    },
+    {
+      "id": "thus-we-frustrate-charlemagne",
+      "title": "Thus We Frustrate Charlemagne",
+      "year": 1967,
+      "edition": "Nine Hundred Grandmothers (Ace Books, January 1982 printing). First published in Galaxy 25, no. 3 (February 1967).",
+      "commentary": "https://www.arriveateasterwine.com/post/thus-we-frustrate-charlemagne",
+      "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Nine%20Hundred%20Grandmothers.pdf#page=173"
     },
     {
       "id": "the-transcendent-tigers",
       "title": "The Transcendent Tigers",
       "year": 1964,
-      "edition": "Worlds of Tomorrow 1, no. 6 (February 1964), 125–33.",
+      "edition": "Worlds of Tomorrow 1, no. 6 (February 1964).",
       "commentary": "https://www.arriveateasterwine.com/post/the-transcendent-tigers-1962",
       "source": "https://archive.org/details/Worlds_of_Tomorrow_v01n06_1964-02_LennyS-EXciter/page/n132/mode/1up"
     },
@@ -116,7 +156,7 @@
       "id": "the-ugly-sea",
       "title": "The Ugly Sea",
       "year": 1961,
-      "edition": "Strange Doings (Charles Scribner’s Sons, 1972), 242–59. First published in The Literary Review 5, no. 1 (autumn 1961), 31–43.",
+      "edition": "Strange Doings (Charles Scribner’s Sons, 1972). First published in The Literary Review 5, no. 1 (autumn 1961).",
       "commentary": "https://www.arriveateasterwine.com/post/the-ugly-sea-1957-1961",
       "source": "https://s3.us-west-1.wasabisys.com/luminist/EB/L/Lafferty%20-%20Strange%20Doings.pdf#page=251"
     }
@@ -129,8 +169,6 @@
       "incident": "Anthony Trotz tells Adrian that Greta Harandash is home with a cold in Kalamazoo. Later he tells Wellington that a girl in Beirut is just going to bed. His knowledge extends to every birth and death. Seven arrivals without a birth alert him to the invaders.",
       "code": "D1813",
       "motif": "Magic knowledge of events in a distant place",
-      "bp": 116,
-      "pages": "155, 157, 159, 161",
       "degree": "Analogue",
       "note": "In Baughman’s adjoining D1813.1, a dream can disclose what is happening elsewhere. Trotz receives his knowledge while awake. His brain is an accumulator at the center that registers the aura of every living person.",
       "sequence": 1
@@ -142,10 +180,8 @@
       "incident": "Children and dogs have found an apparent stranger to torment outside the center. From above, Trotz recognizes an invader. He sees the stranger kill a child by pointing a finger and refuses to tell Colonel Cooper where the invaders are.",
       "code": "D2061",
       "motif": "Magic murder",
-      "bp": 123,
-      "pages": "161–62",
       "degree": "Broad heading",
-      "note": "Baughman gives the death-dealing glance on this page. Lafferty uses a gesture whose power he leaves unexplained. Thompson’s fuller index lists the precise gesture under D2061.2.3, murder by pointing.",
+      "note": "Baughman also records the death-dealing glance. Lafferty uses a gesture whose power he leaves unexplained. Thompson’s fuller index lists the precise gesture under D2061.2.3, murder by pointing.",
       "sequence": 2
     },
     {
@@ -155,8 +191,6 @@
       "incident": "In Miller’s dream the water runs over the edge of the world. His ship balances on a narrow wedge of water until the wedge can no longer carry it. Miller steps out and walks on a strip of water narrower than his boots. The ship drops away.",
       "code": "D2125.1",
       "motif": "Magic power to walk on water",
-      "bp": 130,
-      "pages": "331–32",
       "degree": "Close parallel",
       "note": "Miller says he always knew he could walk on water if he had to. Lafferty makes him do it over a visible abyss, and still he falls short of the shore.",
       "sequence": 1
@@ -168,8 +202,6 @@
       "incident": "Miller reaches a break in the path. An emperor penguin calls to him from the land beyond. Its brothers have gone for more water to mend the path, and he must wait till tomorrow.",
       "code": "B211",
       "motif": "Animal uses human speech",
-      "bp": 82,
-      "pages": "332",
       "degree": "Close parallel",
       "note": "The penguin speaks to Miller as someone might address a traveler at a washed-out bridge. Its news keeps him outside just long enough for Rousse to glimpse the shape of the shore.",
       "sequence": 2
@@ -181,11 +213,80 @@
       "incident": "Rousse takes the dream voyage for himself. A monokeros warns that whoever passes it will die. Rousse passes, hears a moan, and learns of his own death. He reads the stele and enters the shore.",
       "code": "F0",
       "motif": "Journey to other world",
-      "bp": 203,
-      "pages": "337–39",
       "degree": "Broad heading",
       "note": "Baughman’s heading describes the journey. The price Rousse pays to finish it appears in the inscription on the last page. Anyone who reads the words gives up the return.",
       "sequence": 3
+    },
+    {
+      "slug": "allyn-names-ocras",
+      "story": "frog-on-the-mountain",
+      "title": "Allyn names his murderer",
+      "incident": "Allyn appears to Garamask in a dream and names his guide Ocras as the man who killed him. Garamask checks the account of the wound and asks at Mountain-Foot whether there really was a guide of that name.",
+      "code": "E231.1",
+      "motif": "A ghost names its murderer",
+      "degree": "Close parallel",
+      "note": "The dead man volunteers the name and asks for vengeance, but never answers Garamask’s questions. The hunter must discover for himself what has become of Ocras.",
+      "sequence": 1,
+      "parallels": [
+        {
+          "code": "D1810.8.2.3",
+          "motif": "Murder disclosed in a dream",
+          "degree": "Close parallel",
+          "note": "The official account attributes Allyn’s death to the fourth prey. The dream supplies the guide’s name before Garamask learns it from anyone on Paravath."
+        }
+      ]
+    },
+    {
+      "slug": "part-of-sinek-passes-into-garamask",
+      "story": "frog-on-the-mountain",
+      "title": "Sinek’s spirit passes into the hunter",
+      "incident": "A boulder Chavo sends toward Garamask knocks Sinek off the mountain. As the panther falls to its death, part of its spirit passes into Garamask.",
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Broad heading",
+      "note": "There are many sineks on Domba, but only one is Sinek. Garamask recognizes him by the spirit that fills him. He receives a share of it when Sinek falls.",
+      "sequence": 2
+    },
+    {
+      "slug": "chavo-makes-the-stones-dance",
+      "story": "frog-on-the-mountain",
+      "title": "The stones dance to Chavo’s playing",
+      "incident": "Garamask notices little rocks dancing on the slope and asks whether they are animals. Chavo plays his hittur again. The rocks dance, and Chavo explains that his dark companion can also shake a bush like the wind.",
+      "code": "D1641.2.6*",
+      "motif": "Stones dance",
+      "degree": "Close parallel",
+      "note": "The Oganta can project a second, invisible self. Chavo claims the dancing stones as his own performance.",
+      "sequence": 3,
+      "parallels": [
+        {
+          "code": "F473.2",
+          "motif": "A poltergeist makes objects behave contrary to their nature",
+          "degree": "Close parallel",
+          "note": "Garamask thinks Chavo has a poltergeist. Chavo explains that he is himself the poltergeist as well as the visible musician."
+        }
+      ]
+    },
+    {
+      "slug": "allyn-warns-garamask-on-the-mountain",
+      "story": "frog-on-the-mountain",
+      "title": "Allyn warns Garamask on the mountain",
+      "incident": "Allyn returns to warn Garamask about Chavo. On a later night he describes Shasos’s attack and advises Garamask to weaken the bridge once he is across. At the summit Garamask cuts partway through his climbing line. It breaks beneath Chavo’s three companions.",
+      "code": "E363.3",
+      "motif": "A ghost warns the living",
+      "degree": "Close parallel",
+      "note": "Allyn speaks from the experience of his own fatal hunt. His instructions can be exact about an animal and riddling about a man. Garamask has to work out what the bridge is.",
+      "sequence": 4
+    },
+    {
+      "slug": "four-rogha-from-one",
+      "story": "frog-on-the-mountain",
+      "title": "Four Rogha from one",
+      "incident": "Chavo explains that he and the other Oganta have lost the power to mature into Rogha unaided. Four of them can achieve the change by eating the back-brains of one Rogha. Treorai, himself once the Oganta Ocras, is due to be killed and eaten.",
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Broad heading",
+      "note": "The Rogha and the Oganta are the adult and immature forms of one species. Ocras discovered a second way to mature when he killed the human Allyn. Chavo hopes to repeat that experiment with Garamask.",
+      "sequence": 5
     },
     {
       "slug": "old-shep-smells-the-ghost",
@@ -194,8 +295,6 @@
       "incident": "Jimmy Latterdale says Old Shep has seen the ghost. His visitor points out that the dog is lying in the shade of the very corn crib he is supposed to fear. The next morning Shep growls at Jimmy Johnston. He recognizes the ghost’s smell on the boy.",
       "code": "B733",
       "motif": "Animals can perceive spirits",
-      "bp": 85,
-      "pages": "110, 115",
       "degree": "Close parallel",
       "note": "The boys dispute what happened at midnight. The narrator gives the last word to the dog, who knows from the scent that Johnston had the dead man’s rope around his neck.",
       "sequence": 1
@@ -207,8 +306,6 @@
       "incident": "One of the boys recalls his father’s story about livery stables. A horse would be taken from its stall and ridden all night. Nobody saw who took it or brought it back. In the morning the horse was hot and lathered.",
       "code": "F473.4.1",
       "motif": "A spirit wears out horses or mules by riding them at night",
-      "bp": 229,
-      "pages": "111",
       "degree": "Close parallel",
       "note": "Baughman records the night ride in Mississippi. The boy contributes it after hearing about Johnny, a saddle pony found three days after the ghost supposedly frightened him. The exhausted stable horse belongs to the father’s separate story.",
       "sequence": 2
@@ -220,11 +317,31 @@
       "incident": "George says the ghost forced a harvest hand to hang himself. In Jimmy Johnston’s account of the midnight visit, the dead man gives him a rope and orders him to pull himself up. He takes the rope back on learning that the boy’s name is Johnston. He wants Johnson.",
       "code": "E266.2",
       "motif": "A ghost drives people to suicide",
-      "bp": 141,
-      "pages": "112, 114–15",
       "degree": "Close parallel",
       "note": "George claims the ghost has driven a dozen others to hang themselves, then reduces the count to three or four. Johnston’s story supplies the ghost’s instructions and the mistake that saves him.",
       "sequence": 3
+    },
+    {
+      "slug": "ginny-outshouts-susanna-shonk",
+      "story": "ginny-wrapped-in-the-sun",
+      "title": "Ginny wins the shouting contest",
+      "incident": "When Minden calls her the loudest little girl in the world, Ginny says she won the title yesterday. Susanna Shonk had claimed it for herself. After an hour of hollering, Susanna is home with a sore throat. Ginny is still in full voice.",
+      "code": "X937(a)",
+      "motif": "An extraordinarily loud voice",
+      "degree": "Close parallel",
+      "note": "One of Baughman’s examples, X937(aa), measures a girl’s scream by the five miles it carries. Ginny measures hers against another girl’s endurance. Her father and Minden hear what she can still do the following day.",
+      "sequence": 1
+    },
+    {
+      "slug": "agar-offers-to-take-ginnys-place",
+      "story": "ginny-wrapped-in-the-sun",
+      "title": "Agar volunteers to take Ginny’s place",
+      "incident": "Agar knows the searchers will look on Doolen’s Mountain for the woman they intend to kill. She plans to wait where they expect to find that woman, hoping they will kill her and call off the search.",
+      "code": "K527",
+      "motif": "Escape by substituting another person for the intended victim",
+      "degree": "Analogue",
+      "note": "The searchers have ruled Ginny out as the unborn child because she is four. They have overlooked the possibility that she is the mother. Agar counts on their mistake. The story ends before the hunters encounter either sister on the mountain.",
+      "sequence": 2
     },
     {
       "slug": "the-fishermans-head",
@@ -233,8 +350,6 @@
       "incident": "The Jilolos fasten the Obi fisherman’s severed head to their prow. It calls out the shoals, directs the canoe to the landing, and tells the people on shore to stack their weapons. Later it explains the turnover to its countrymen.",
       "code": "V229.22",
       "motif": "A saint’s severed head calls to the people searching for it",
-      "bp": 392,
-      "pages": "142–44",
       "degree": "Analogue",
       "note": "In the Suffolk tradition the searchers follow the head’s voice to find it. Lafferty’s fisherman is still alive. His captors exploit a voice his neighbors know and trust.",
       "sequence": 1
@@ -246,8 +361,6 @@
       "incident": "The Jilolos carry off Obi men and eat their flesh. They wonder how they ever contented themselves with fish, pig and fruit.",
       "code": "G10",
       "motif": "Cannibalism",
-      "bp": 238,
-      "pages": "144–45",
       "degree": "Broad heading",
       "note": "The Obi fisherman remembers that the islanders once joked about tales of their ancestors eating one another. The turnover makes those old tales current again.",
       "sequence": 2
@@ -259,8 +372,6 @@
       "incident": "Two sea-eagles answer the Dutchman’s questions. One carries his instructions to Berebere. The next morning both birds dive at once, giving the distant crews the signal to turn the hinges.",
       "code": "B211",
       "motif": "Animal uses human speech",
-      "bp": 82,
-      "pages": "147–48",
       "degree": "Close parallel",
       "note": "The birds explain how high they must fly to see each other and the men below. Their conversation settles how crews beyond sight of one another can heave together.",
       "sequence": 3
@@ -272,8 +383,6 @@
       "incident": "Joe tells Maurice how he used to multiply twenty-place numbers against the best computer a town could offer. A gadget in his pocket jammed the relays long enough to give him a one-second start.",
       "code": "K60",
       "motif": "Absurd contest won by deception",
-      "bp": 340,
-      "pages": "97",
       "degree": "Broad heading",
       "note": "Joe really can do the arithmetic. What the carnival audience misses is his invention for slowing down his opponent.",
       "sequence": 1
@@ -285,11 +394,42 @@
       "incident": "The nullifier clears wrappers and unwanted belongings from the booth. Joe counts 9,358 visitors in, 9,297 out, and 44 still there. Its judgments about what to discard have disposed of seventeen people.",
       "code": "X1025(ea)",
       "motif": "A great engine draws in people who come too near",
-      "bp": 443,
-      "pages": "99–101",
       "degree": "Analogue",
       "note": "In the Texas Paul Bunyan story a steam engine sucks men into its injectors. Joe and Maurice’s machine also takes the bystanders at its demonstration, but it selects its victims by judging their usefulness.",
       "sequence": 2
+    },
+    {
+      "slug": "the-carnival-worker-smells-that-the-land-has-returned",
+      "story": "land-of-the-great-horses",
+      "title": "A Nebraska carnival worker smells the return of a plateau in India",
+      "incident": "A carnival worker lifts his head, smells the air and tells his fellows the land has come back. In Galveston a sailor tells Margaret, who is already seeking passage to Karachi, that he felt the same thing that morning.",
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "degree": "Analogue",
+      "note": "The characters know of a particular event overseas before news reaches them. Baughman gives a dream as one means at D1813.1. Both men are awake, and Lafferty attributes their knowledge to a homing instinct implanted by the Visitors.",
+      "sequence": 1
+    },
+    {
+      "slug": "the-visitors-bring-back-the-missing-highland",
+      "story": "land-of-the-great-horses",
+      "title": "The Visitors put the missing highland back",
+      "incident": "Smirnov closes his inquiry into a missing slice of Earth. The Visitors have put some ten thousand square miles of land back where they found it. Their marker occupied its place for over a thousand years.",
+      "code": "X1611.1.11*(a)",
+      "motif": "A farmer expects his missing farm to be back next week",
+      "degree": "Analogue",
+      "note": "In the Oklahoma tall tale a farmer postpones plowing because his farm has gone north and he expects it back next week. Both stories treat the ground itself as something that can go away and come back. Wind displaces Baughman’s farm. Lafferty’s Visitors remove a whole plateau to study it and actually return it.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-visitors-carry-off-los-angeles",
+      "story": "land-of-the-great-horses",
+      "title": "The Visitors carry off Los Angeles",
+      "incident": "Three days of tremors give the population time to evacuate. After a whistle from the sky, the surface of Los Angeles disappears together with everything built on it. The next century’s encyclopedia describes its former inhabitants as a wandering people.",
+      "code": "X1611.1.10*(a)",
+      "motif": "Tornado carries town thirty miles away",
+      "degree": "Analogue",
+      "note": "A Nevada tall tale moves an entire town as one object. Lafferty gives that action to the Visitors, who take the city as their next specimen. Its residents have already left.",
+      "sequence": 3
     },
     {
       "slug": "big-saddles-fire",
@@ -298,8 +438,6 @@
       "incident": "Clarence Big-Saddle burns cedar bark and jack-oak leaves and calls out a word he has improvised. Lightning answers. Years later his son and Willy McGilly renew the enchantment with another fire and another improvised word.",
       "code": "D1787",
       "motif": "Magic results from burning",
-      "bp": 113,
-      "pages": "77–78, 87–88",
       "degree": "Close parallel",
       "note": "Baughman identifies the means of working the spell. Both Clarences substitute materials and words. The spell still holds the land against an intruder.",
       "sequence": 1
@@ -311,8 +449,6 @@
       "incident": "The Rampart children run for minutes across a ditch five feet wide. When the family finally drives out, their camper is flat as paper and widens again on the road.",
       "code": "X1521",
       "motif": "Remarkably narrow valleys",
-      "bp": 547,
-      "pages": "82, 88",
       "degree": "Close parallel",
       "note": "West Virginia and Ozark tellers describe valleys so narrow that dogs wag their tails up and down. Lafferty gives the exaggeration a condition. The valley narrows to an intruder while its owner keeps his acreage.",
       "sequence": 2
@@ -324,10 +460,8 @@
       "incident": "In Nokoma’s house Ceran asks whether anyone is older. One grandmother calls in smaller elders, then takes him down to the ancestors on the shelves. He continues after she asks him to turn back. One grandmother fits in his palm, another on his fingertip. The oldest is the size of a bee.",
       "code": "X1739.4*",
       "motif": "A person shrinks",
-      "bp": 582,
-      "pages": "74–78",
       "degree": "Broad heading",
-      "note": "Baughman’s tale type 726, The Oldest on the Farm (p. 16), supplies the closer parallel. Stith Thompson calls the repeated referral to an older ancestor F571.2. In the Norwegian tale “The Father of the Family” (George Dasent, trans., Tales from the Fjeld, pp. 176–78), the oldest father fits inside a horn on the wall. He grants lodging to the traveller with ‘Yes, my child.’ Ceran claims kinship to obtain the secret of origins. The ultimate grandmother answers, ‘No, no, you are no child of mine.’",
+      "note": "Baughman’s tale type 726, The Oldest on the Farm, supplies the closer parallel. Stith Thompson calls the repeated referral to an older ancestor F571.2. In the Norwegian tale “The Father of the Family” (George Dasent, trans., Tales from the Fjeld), the oldest father fits inside a horn on the wall. He grants lodging to the traveller with ‘Yes, my child.’ Ceran claims kinship to obtain the secret of origins. The ultimate grandmother answers, ‘No, no, you are no child of mine.’",
       "sequence": 1
     },
     {
@@ -337,8 +471,6 @@
       "incident": "The ultimate grandmother says she would have a stranger’s death on her conscience if her account of the beginning made him die laughing. Ceran begs to take the risk. The grandmothers keep the joke to themselves, and he leaves in tears and laughter.",
       "code": "X913(c)",
       "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
-      "bp": 411,
-      "pages": "78",
       "degree": "Analogue",
       "note": "Pecos Bill dies at the sight of the outsider playing cowboy. On Proavitus the outsider himself is mortal, and the grandmother invokes his possible death as a reason to withhold the joke.",
       "sequence": 2
@@ -350,10 +482,19 @@
       "incident": "Smokehouse counts two dozen eggs, twelve hamburgers and a fourth plate of spaghetti. Sour John measures McSkee against Big Bucket Bulg. Twelve years later McSkee wants another fifty years in the grave to work up an appetite.",
       "code": "X931(e)",
       "motif": "Capacity of the remarkable eater",
-      "bp": 416,
-      "pages": "150, 161",
       "degree": "Close parallel",
       "note": "The tally lets the company judge McSkee against other prodigious eaters. McSkee counts his years in the grave by the time it takes to get hungry again.",
+      "sequence": 1
+    },
+    {
+      "slug": "four-words-in-thirty-pages",
+      "story": "primary-education-of-the-camiroi",
+      "title": "Four words missed in thirty pages",
+      "incident": "Philoxenus tells the visitors about a third-grader made to put away a book and repeat it after reading it too quickly. In thirty pages he misses four words. He also misunderstands one statement later in the book.",
+      "code": "X1014*",
+      "motif": "Lie: remarkable memory",
+      "degree": "Close parallel",
+      "note": "Baughman’s example turns on how early a person can remember. Philoxenus measures how little a pupil may forget. He considers the four missing words grounds to doubt how well the boy will remember the book forty years later.",
       "sequence": 1
     },
     {
@@ -363,8 +504,6 @@
       "incident": "Clarissa times a hammer blow to the mayor’s gold watch so that the vanished cat reappears just as she strikes. She keeps the supplies she has obtained for the ceremony.",
       "code": "K1970",
       "motif": "Sham miracles",
-      "bp": 362,
-      "pages": "127–28",
       "degree": "Close parallel",
       "note": "Clarissa knows when the seven days will expire. A real disappearance makes her sham restoration convincing.",
       "sequence": 1
@@ -376,8 +515,6 @@
       "incident": "After the cat reappears, Clarissa announces that each missing person or object will return exactly seven days after it vanished. The missing things begin to come back.",
       "code": "M300",
       "motif": "Prophecies",
-      "bp": 367,
-      "pages": "128",
       "degree": "Broad heading",
       "note": "Clarissa can name the interval because she knows which kind of disappearer her brother made. She lets the mayor hear her prediction before explaining how she knew.",
       "sequence": 2
@@ -389,8 +526,6 @@
       "incident": "Vincent sets the brake in a moving taxi. The driver later reports a ghost of extraordinary swiftness. Dr. Mason suggests to Vincent that he has been sleepwalking, then cites the injured driver as a reason to doubt his own explanation.",
       "code": "J1782.7",
       "motif": "Sleepwalker mistaken for a ghost",
-      "bp": 314,
-      "pages": "111–12, 115–17",
       "degree": "Analogue",
       "note": "In Baughman a witness takes a sleepwalker for a ghost. In Lafferty the driver supplies the ghost and the physician suggests the sleepwalker. The driver’s account makes Mason doubt that Vincent dreamed the episode.",
       "sequence": 1
@@ -402,8 +537,6 @@
       "incident": "Already balding at thirty, Vincent considers whether walking at three hundred miles an hour has blown the hair off his head. He dismisses the thought because he feels ordinary air pressure in either state.",
       "code": "X1796.2*(a)",
       "motif": "A runner goes so fast that the wind peels his nose",
-      "bp": 595,
-      "pages": "127",
       "degree": "Analogue",
       "note": "The Texas runner’s speed raises a wind that injures his face. Vincent tries the same tall-tale reasoning on his own hair loss. The explanation he dismisses lets the reader see an early sign of his real age.",
       "sequence": 2
@@ -415,8 +548,6 @@
       "incident": "When Milly Maltby and Vincent exchange written messages, her half second gives him half a minute to compose a reply. After he dies, Dr. Mason records that Vincent had the body of a man of ninety at the age of thirty.",
       "code": "D1890",
       "motif": "Magic aging",
-      "bp": 121,
-      "pages": "129–30",
       "degree": "Broad heading",
       "note": "Milly’s timing shows where the added years came from. Vincent’s body has lived through the intervals that hardly registered for her.",
       "sequence": 3,
@@ -424,7 +555,6 @@
         {
           "code": "F377(d)",
           "motif": "A man held by fairy music for years returns home and crumbles to death",
-          "bp": 221,
           "degree": "Analogue",
           "note": "In the Welsh account the years pass at home while the man is enchanted. Lafferty reverses the direction of the discrepancy. The extra years belong to Vincent, who spends them in the same rooms as his contemporaries."
         }
@@ -437,8 +567,6 @@
       "incident": "The night shift erects hundred-story buildings, occupies them and tears them down as soon as they go out of fashion. In eight hours the city is almost completely rebuilt at least three times.",
       "code": "X988*(b)",
       "motif": "Paul Bunyan builds a derrick in one day",
-      "bp": 433,
-      "pages": "135–36",
       "degree": "Analogue",
       "note": "A Texas oilfield tale measures Bunyan’s prowess by the time it takes him to put up a derrick. Lafferty makes a whole city capable of the same kind of feat. Each new building goes out of fashion almost as fast as it goes up.",
       "sequence": 1,
@@ -446,7 +574,6 @@
         {
           "code": "G303.9.1.4(a)",
           "motif": "The Devil builds the Roman wall in one night",
-          "bp": 287,
           "degree": "Analogue",
           "note": "In the English legend, a single night’s work accounts for a wall later generations can still see. Lafferty gives the work to the night shift. By morning its earliest buildings have already been torn down."
         }
@@ -459,8 +586,6 @@
       "incident": "While Brian and Georgina are fleeing, Brian hears Snuffles ask why he takes him for a bear. Brian answers aloud. Georgina asks what he means, then tells him she too can hear Snuffles.",
       "code": "D1785",
       "motif": "Telepathy",
-      "bp": 113,
-      "pages": "99–100",
       "degree": "Close parallel",
       "note": "The two hear different things. Georgina says Snuffles has offered to spare her if she helps him catch Brian. Brian tries to account for both voices by exhaustion and the fruit they have eaten.",
       "sequence": 1
@@ -472,8 +597,6 @@
       "incident": "Snuffles explains to Brian that the birds on Bellota have hair because he did not know how to make feathers. He had no model to work from.",
       "code": "A2200",
       "motif": "Origin of an animal characteristic",
-      "bp": 74,
-      "pages": "103",
       "degree": "Broad heading",
       "note": "The explanation comes from the maker himself. What looks like an anatomical curiosity to the landing party records the limits of his skill.",
       "sequence": 2
@@ -485,8 +608,6 @@
       "incident": "Snuffles tells Brian that he waited for the visitors to withdraw their claim that Bellota was made for fun. He says their jeering warrants death. At the supply dump he kills Brian and Georgina.",
       "code": "Q221",
       "motif": "A personal offense against a god is punished",
-      "bp": 379,
-      "pages": "103, 109",
       "degree": "Close parallel",
       "note": "Snuffles takes the slight personally because he made Bellota. He remembers his mistakes in making it and still expects its visitors to praise him.",
       "sequence": 3
@@ -498,8 +619,6 @@
       "incident": "The cameras barely catch the Rooky Duke’s hand as it signs a prime wall ahead of the human artists. The spectators can identify him by what he leaves on the wall.",
       "code": "E422.1.11.3",
       "motif": "Ghost as hand or hands",
-      "bp": 172,
-      "pages": "60",
       "degree": "Analogue",
       "note": "Baughman records the apparition of a hand in Cornwall. Lafferty calls the Duke’s hands electric or ectoplasmic. Their work goes out on camera and determines the order of the betting.",
       "sequence": 1
@@ -511,10 +630,30 @@
       "incident": "Joe Snow tells Evangeline to keep his white inscription in mind. By evening her mind will have darkened enough to make it legible. At the sewage plant she can read the words.",
       "code": "M300",
       "motif": "Prophecies",
-      "bp": 367,
-      "pages": "68, 70",
       "degree": "Broad heading",
       "note": "Joe predicts a change in the reader. The writing can stay white because Evangeline herself will supply the contrast.",
+      "sequence": 2
+    },
+    {
+      "slug": "the-sausage-and-the-third-wish",
+      "story": "thus-we-frustrate-charlemagne",
+      "title": "It takes the third wish to get the sausage off",
+      "incident": "In the story the three experimenters tell through Epikt, a wife wishes for a sausage. Her angry husband wishes it would stick to her nose forever. He spends their last wish getting it off.",
+      "code": "J2071",
+      "motif": "Three foolish wishes",
+      "degree": "Close parallel",
+      "note": "The machines mention the sausage before anyone tells the tale. Once the experimenters hear how the husband uses the third wish, they use their third intervention to undo an earlier one. Gregory calls the tale old and says he made it up that morning.",
+      "sequence": 1
+    },
+    {
+      "slug": "three-voices-behind-epikts-mask",
+      "story": "thus-we-frustrate-charlemagne",
+      "title": "Three people give the ghost its voice",
+      "incident": "Gregory asks the ghost Epikt for help, walks behind its woven mask and answers himself through a speaking tube. Valery and Aloysius take their turns behind the mask to tell the tale none of them finishes alone.",
+      "code": "K1971",
+      "motif": "Man behind statue (tree) speaks and pretends to be God (spirit)",
+      "degree": "Analogue",
+      "note": "Baughman places the hidden speaker among sham miracles. Lafferty lets everyone see who is taking a turn, and the narrator insists that the mask really is the first Ktistec machine.",
       "sequence": 2
     },
     {
@@ -524,8 +663,6 @@
       "incident": "Carnadine drives a needle into New Orleans on a map. A gigantic shaft strikes the city itself.",
       "code": "D1782.1",
       "motif": "Magic by imitating the desired action",
-      "bp": 113,
-      "pages": "133",
       "degree": "Close parallel",
       "note": "The needle’s movement on the map is repeated at the scale of the city. How cleanly the shaft strikes depends on Carnadine’s rhyme.",
       "sequence": 1,
@@ -533,7 +670,6 @@
         {
           "code": "D2061.2.2.3(ba)",
           "motif": "Wax image stuck with pins",
-          "bp": 123,
           "degree": "Analogue",
           "note": "In the Devon variant pins pierce a wax image of the victim. Carnadine’s map stands for a city."
         }
@@ -546,8 +682,6 @@
       "incident": "Moysha hurries back after hearing that Bonny’s first husband has died. She has already married Polycarp Melish. She tells Moysha to come earlier next year, when she expects to be a widow twice over. Polycarp dies in an accident in his ship’s engine room.",
       "code": "M341",
       "motif": "Death prophesied",
-      "bp": 368,
-      "pages": "254–55",
       "degree": "Close parallel",
       "note": "Bonny says she warned Polycarp of the seamen’s belief about marrying a woman with a disability. He married her anyway. She wants him to live even as she arranges for Moysha to return.",
       "sequence": 1
@@ -559,8 +693,6 @@
       "incident": "After Polycarp dies, Moysha asks Sour John and his talking bird whether he should go home to marry Bonny. The bird answers “Sampah,” meaning rubbish. Moysha goes home.",
       "code": "B211",
       "motif": "Animal uses human speech",
-      "bp": 82,
-      "pages": "255–56",
       "degree": "Close parallel",
       "note": "Sour John can translate the bird’s word. What he cannot tell is whether the bird thinks the superstition is rubbish or thinks marrying Bonny is a foolish way to die.",
       "sequence": 2
