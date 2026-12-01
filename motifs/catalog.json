@@ -630,7 +630,7 @@
       "firstPublication": "First published as a separately titled story in Episodes of the Argo (United Mythologies Press, 1990).",
       "commentary": "https://www.arriveateasterwine.com/post/argo-cycle-8-the-books-and-stories#viewer-i3tix8932",
       "review": {
-        "scenes": 11
+        "scenes": 14
       }
     },
     {
@@ -6722,6 +6722,22 @@
       "sceneNumber": 9
     },
     {
+      "slug": "disembodied-minds-enter-the-housings",
+      "story": "buckets-full-of-brains",
+      "title": "Disembodied minds enter the housings",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "E720",
+          "text": "A formerly disembodied intelligence takes up residence in a physical form. The speakers describe their forms as housings."
+        }
+      ],
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Analogue",
+      "sceneNumber": 4
+    },
+    {
       "slug": "oliver-finds-the-cone-his-siblings-miss",
       "story": "by-the-sea-shore",
       "title": "Oliver finds the shell his six siblings walk past",
@@ -7130,6 +7146,88 @@
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
       "sceneNumber": 11
+    },
+    {
+      "slug": "prescott-cannot-wash-the-blood-from-his-hands",
+      "story": "the-casey-machine",
+      "title": "Prescott cannot wash the blood from his hands",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "E422.1.11.5.1",
+          "text": "Baughman’s stain persists after bloodshed. Here Casey passes the stain and what Prescott understands as guilt to his ghostly counterpart."
+        },
+        {
+          "code": "D1318.5",
+          "text": "The blood marks the guilt that Prescott says Casey has passed on to him. The witnesses see Casey’s clean hands. Whether the display deceives God remains Prescott’s question."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
+        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+      },
+      "code": "E422.1.11.5.1",
+      "motif": "Ineradicable bloodstain after a bloody tragedy",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1318.5",
+          "motif": "Blood indicates guilt or innocence",
+          "degree": "Analogue"
+        }
+      ],
+      "sceneNumber": 13
+    },
+    {
+      "slug": "a-prospective-tenant-sees-the-orange-ghost-hands",
+      "story": "the-casey-machine",
+      "title": "A prospective tenant sees the Orange Ghost Hands",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "E422.1.11.3",
+          "text": "The hands are the form in which Prescott appears to this prospective tenant."
+        },
+        {
+          "code": "E421.1.1",
+          "text": "The rental agent asks why she alone can see and speak to the whole figure. The prospective tenant has glimpsed only the hands."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
+        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+      },
+      "code": "E422.1.11.3",
+      "motif": "Ghost as hand or hands",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E421.1.1",
+          "motif": "Ghost visible to one person alone",
+          "degree": "Analogue"
+        }
+      ],
+      "sceneNumber": 14
+    },
+    {
+      "slug": "casey-gives-prescott-a-ghostly-body-of-his-own",
+      "story": "the-casey-machine",
+      "title": "Casey gives Prescott a ghostly body of his own",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "E723",
+          "text": "The ghostly person can act apart from the man who produced him. The account makes no claim that they look alike."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
+        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+      },
+      "code": "E723",
+      "motif": "Wraiths of a living person separate from the body",
+      "degree": "Analogue",
+      "sceneNumber": 12
     },
     {
       "slug": "chombo-carries-his-donkey",
@@ -10069,6 +10167,38 @@
       "sceneNumber": 22
     },
     {
+      "slug": "draoi-bargains-for-a-single-year-of-riches",
+      "story": "flaming-arrow",
+      "title": "Draoi bargains for a single year of riches",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "M201",
+          "text": "Draoi gives the terms and describes their fulfillment. He leaves the other party unnamed."
+        }
+      ],
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Broad heading",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "the-familiar-mouse-studies-in-the-empty-library",
+      "story": "flaming-arrow",
+      "title": "The familiar mouse studies in the empty library",
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "The mouse pursues its own course of reading while it prepares for the fletcher’s return."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 24
+    },
+    {
       "slug": "valery-and-the-falling-flesh",
       "story": "flaming-ducks-and-giant-bread",
       "title": "Flesh falls at Valery’s feet",
@@ -10556,6 +10686,22 @@
       "sceneNumber": 23
     },
     {
+      "slug": "the-slate-man-returns-to-the-cave-to-give-a-performance",
+      "story": "the-forty-seventh-island",
+      "title": "The slate man returns to the cave to give a performance",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "The narrator identifies the walking performer himself as slate. The shadows he casts belong to his performance."
+        }
+      ],
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "sceneNumber": 23
+    },
+    {
       "slug": "allyn-names-ocras",
       "story": "frog-on-the-mountain",
       "title": "Allyn names his murderer",
@@ -11015,6 +11161,22 @@
       "motif": "A soul leaves or enters a body",
       "degree": "Analogue",
       "sceneNumber": 25
+    },
+    {
+      "slug": "roy-and-austro-take-the-body-while-the-examiners-look-away",
+      "story": "the-funny-face-murders",
+      "title": "Roy and Austro take the body while the examiners look away",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "K341",
+          "text": "Baughman’s thief distracts the owner of the property. Here the deceived men have custody of the body."
+        }
+      ],
+      "code": "K341",
+      "motif": "Goods are stolen while the owner’s attention is elsewhere",
+      "degree": "Analogue",
+      "sceneNumber": 15
     },
     {
       "slug": "the-rooms-behind-henrys-shop",
@@ -12159,6 +12321,22 @@
       "sceneNumber": 20
     },
     {
+      "slug": "cromwell-describes-his-centuries-in-purgatory",
+      "story": "great-tom-fool",
+      "title": "Cromwell describes his centuries in Purgatory",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "Q520",
+          "text": "The suffering is Cromwell’s own account of the penance that followed his death."
+        }
+      ],
+      "code": "Q520",
+      "motif": "Penances",
+      "degree": "Broad heading",
+      "sceneNumber": 11
+    },
+    {
       "slug": "the-fishermans-head",
       "story": "groaning-hinges-of-the-world",
       "title": "The fisherman’s head pilots the canoe",
@@ -13122,9 +13300,22 @@
       "story": "heart-grow-fonder",
       "title": "Jean’s place among the replacements",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "K1223.3",
+          "text": "Jean tells Henry that on two occasions the woman with whom he thought he was leaving his wife was Jean herself. Body exchange supplies the substitution. The story leaves any agreement between the two women unreported."
+        }
+      ],
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1223.3",
+          "motif": "Wife substitutes for mistress",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 19
     },
     {
@@ -14577,9 +14768,22 @@
       "story": "how-many-miles-to-babylon",
       "title": "The Pyramid Lords insist on an answer",
       "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "D1610",
+          "text": "The Pyramid Lords set their golden bells to ask God for a pact. God twice answers the bells. Their petition precedes the account of their punishment."
+        }
+      ],
       "code": "Q551.3.4",
       "motif": "Transformation into stone as punishment",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1610",
+          "motif": "Magic speaking objects",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 36
     },
     {
@@ -14631,6 +14835,54 @@
       "motif": "Prophecies",
       "degree": "Broad heading",
       "sceneNumber": 45
+    },
+    {
+      "slug": "the-islanders-await-finns-return",
+      "story": "how-many-miles-to-babylon",
+      "title": "The islanders await Finn’s return",
+      "sequence": 25,
+      "assignmentGlosses": [
+        {
+          "code": "A580",
+          "text": "The expected return belongs to the tradition recounted here. Accounts differ about Finn’s manner of life between appearances."
+        }
+      ],
+      "code": "A580",
+      "motif": "The expected return of a culture hero or divinity",
+      "degree": "Analogue",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "the-blood-of-martyrs-grass-returns",
+      "story": "how-many-miles-to-babylon",
+      "title": "The Blood-of-Martyrs Grass returns",
+      "sequence": 26,
+      "assignmentGlosses": [
+        {
+          "code": "F970",
+          "text": "The return of this distinctive grass marks a change in the location of the holy place."
+        }
+      ],
+      "code": "F970",
+      "motif": "Extraordinary behavior of trees and plants",
+      "degree": "Broad heading",
+      "sceneNumber": 38
+    },
+    {
+      "slug": "passengers-are-shrunk-for-transport",
+      "story": "how-many-miles-to-babylon",
+      "title": "Passengers are shrunk for transport",
+      "sequence": 27,
+      "assignmentGlosses": [
+        {
+          "code": "X1739.4*",
+          "text": "The commercial account attests actual human shrinkage within the story."
+        }
+      ],
+      "code": "X1739.4*",
+      "motif": "A person shrinks",
+      "degree": "Analogue",
+      "sceneNumber": 28
     },
     {
       "slug": "how-they-gave-it-back-01",
@@ -15034,6 +15286,12 @@
       "story": "ill-see-it-done-and-then-ill-die",
       "title": "The two senses of completion",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "J2470",
+          "text": "Gifford says that finishing Rambo will make his life complete. When he finishes the work, he protests that he meant the other sense of the phrase and dies."
+        }
+      ],
       "code": "L430",
       "motif": "Arrogance repaid",
       "degree": "Close parallel",
@@ -15041,6 +15299,11 @@
         {
           "code": "N384",
           "motif": "Death from fright",
+          "degree": "Analogue"
+        },
+        {
+          "code": "J2470",
+          "motif": "Metaphors taken literally",
           "degree": "Analogue"
         }
       ],
@@ -15145,9 +15408,22 @@
       "story": "ifrit",
       "title": "Room to ride in a gallon bottle",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "F802.1",
+          "text": "Henry seeds his estate inside the bottle with pebbles to supply its mountains. He later describes those mountains as part of the completed landscape. The scale is that of the world inside his bottle."
+        }
+      ],
       "code": "D1652",
       "motif": "An inexhaustible object renews itself or expands",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F802.1",
+          "motif": "Big rocks grow from little rocks",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 22
     },
     {
@@ -15165,9 +15441,22 @@
       "story": "ifrit",
       "title": "The lions above Henry’s estate",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "J2470",
+          "text": "Henry dismisses the warning about lions in the sky because lions do not fly around his neighborhood. From inside the bottle he finally sees the mother cat and her kittens overhead."
+        }
+      ],
       "code": "M340",
       "motif": "Unfavorable prophecies",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J2470",
+          "motif": "Metaphors taken literally",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 21
     },
     {
@@ -16448,6 +16737,16 @@
       "story": "jack-bangs-eyes",
       "title": "George enforces his warning",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "C943",
+          "text": "George enforces the prohibition on looking by injuring Jack’s eyes. The bodily blinding fulfills the threat, while Jack’s extraordinary sight survives."
+        },
+        {
+          "code": "W181",
+          "text": "George tells Jack that he has taken both his girl and his money. Rivalry over the woman is one of the two grievances he names before the attack."
+        }
+      ],
       "code": "C312.1",
       "motif": "A prohibition against a man looking at a naked woman",
       "degree": "Analogue",
@@ -16456,6 +16755,16 @@
           "code": "F235.4.1(a)",
           "motif": "A fairy puts out the eye with which a midwife can see him",
           "degree": "Analogue"
+        },
+        {
+          "code": "C943",
+          "motif": "Loss of sight for breaking a taboo",
+          "degree": "Analogue"
+        },
+        {
+          "code": "W181",
+          "motif": "Jealousy",
+          "degree": "Broad heading"
         }
       ],
       "sceneNumber": 25
@@ -16920,9 +17229,22 @@
       "story": "junkyard-thoughts",
       "title": "The pawnbroker seen walking at night",
       "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D300",
+          "text": "Junkyard says that when he walks in his sleep he sometimes looks like Jack Cass. He offers the likeness as an explanation for reports of the dead pawnbroker walking at night."
+        }
+      ],
       "code": "J1782.7",
       "motif": "Sleepwalker mistaken for a ghost",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D300",
+          "motif": "An animal changes into a person",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 22
     },
     {
@@ -16954,6 +17276,22 @@
       "motif": "A snake’s hypnotic stare keeps a person from moving",
       "degree": "Analogue",
       "sceneNumber": 29
+    },
+    {
+      "slug": "a-luminous-ghost-dog-walks-in-the-local-legend",
+      "story": "junkyard-thoughts",
+      "title": "A luminous ghost dog walks in the local legend",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "E521.2",
+          "text": "The ghost dog belongs to the legend the interviewer reports. Its identification with Junkyard remains uncertain."
+        }
+      ],
+      "code": "E521.2",
+      "motif": "The ghost of a dog",
+      "degree": "Analogue",
+      "sceneNumber": 23
     },
     {
       "slug": "lavare-01",
@@ -18827,9 +19165,22 @@
       "story": "the-man-who-lost-his-magic",
       "title": "The householders call for their gold",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D2120",
+          "text": "The hoard arrives audibly when called. Coins disappear from Jacob’s hands when someone calls elsewhere. Jacob understands the households to share a single hoard, though he later questions its reality."
+        }
+      ],
       "code": "D1273",
       "motif": "A spoken formula works as a charm",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2120",
+          "motif": "Magical transportation",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -18985,6 +19336,22 @@
         }
       ],
       "sceneNumber": 24
+    },
+    {
+      "slug": "the-sorcerer-meets-giant-gog-on-noahs-ark",
+      "story": "the-man-who-lost-his-magic",
+      "title": "The sorcerer meets Giant Gog on Noah’s ark",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "F531",
+          "text": "The encounter on the ark concerns the living giant. The surviving bones are the subject of a later episode."
+        }
+      ],
+      "code": "F531",
+      "motif": "A giant",
+      "degree": "Broad heading",
+      "sceneNumber": 9
     },
     {
       "slug": "the-man-who-made-models-01",
@@ -19785,9 +20152,22 @@
       "story": "marsilia-v",
       "title": "The men disappear into the earth",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "K656",
+          "text": "Littlejohn leads the withdrawing party beside the fern bed and counts on the pursuers taking it for a shortcut. They sink in the quicksand. Baughman’s captors are lured into water."
+        }
+      ],
       "code": "F942",
       "motif": "A man sinks into the earth",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K656",
+          "motif": "Captors lured into drowning themselves",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 19
     },
     {
@@ -20246,9 +20626,22 @@
       "story": "milly",
       "title": "Milly’s cards make Spoormand fear a forced marriage",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "K1700",
+          "text": "Milly’s third card raises the prospect of a shotgun wedding. Her friends know that the father whose shotgun she invokes does not exist."
+        }
+      ],
       "code": "N334",
       "motif": "A game or joke ends in an accidental death",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1700",
+          "motif": "Deception by bluffing",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 15
     },
     {
@@ -21006,6 +21399,22 @@
       "motif": "A prohibition against telling a secret",
       "degree": "Analogue",
       "sceneNumber": 27
+    },
+    {
+      "slug": "a-week-for-the-giant-is-millions-of-years-on-earth",
+      "story": "new-people",
+      "title": "A week for the giant is millions of years on Earth",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "F377",
+          "text": "The two scales of elapsed time are explicit in Ricardo’s story. The giant’s return for the ball is still in the future."
+        }
+      ],
+      "code": "F377",
+      "motif": "Supernatural lapse of time in fairyland",
+      "degree": "Analogue",
+      "sceneNumber": 17
     },
     {
       "slug": "the-living-can-vouch-for-it",
@@ -22664,6 +23073,22 @@
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Analogue",
       "sceneNumber": 19
+    },
+    {
+      "slug": "kradzesh-takes-the-credit-for-the-crisley-communicator",
+      "story": "one-eyed-mocking-bird",
+      "title": "Kradzesh takes the credit for the Crisley Communicator",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "K1950",
+          "text": "Kradzesh acquires a reputation for an achievement that belongs to someone else."
+        }
+      ],
+      "code": "K1950",
+      "motif": "Sham prowess",
+      "degree": "Analogue",
+      "sceneNumber": 1
     },
     {
       "slug": "the-only-tune-that-he-could-play-01",
@@ -24437,6 +24862,41 @@
       "motif": "Penances",
       "degree": "Analogue",
       "sceneNumber": 27
+    },
+    {
+      "slug": "casey-borrows-the-collectors-issues-to-burn-them",
+      "story": "promontory-goats",
+      "title": "Casey borrows the collector’s issues to burn them",
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "K300",
+          "text": "Casey obtains someone else’s copies by promising to give them back."
+        }
+      ],
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading",
+      "sceneNumber": 1
+    },
+    {
+      "slug": "the-commentators-report-the-theft-of-caseys-body",
+      "story": "promontory-goats",
+      "title": "The commentators report the theft of Casey’s body",
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "K300",
+          "text": "The two accounts report one theft. The notice beside the grave makes a further claim about resurrection."
+        }
+      ],
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        23,
+        28
+      ]
     },
     {
       "slug": "puddle-on-the-floor-01",
@@ -28885,9 +29345,22 @@
       "story": "thieving-bear-planet",
       "title": "The bears send a pierced doll of Dixie",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "Gladys tries to shut the doll’s mouth. The doll bites her hard enough to draw blood and opens its mouth again."
+        }
+      ],
       "code": "D2061.2.2.3(ba)",
       "motif": "Wax image stuck with pins",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -28959,6 +29432,22 @@
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
       "sceneNumber": 23
+    },
+    {
+      "slug": "the-seven-dead-dixies-jump-up-and-run-away",
+      "story": "thieving-bear-planet",
+      "title": "The seven dead Dixies jump up and run away",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "K1860",
+          "text": "The bodies that seemed to confirm Dixie’s death were part of the bears’ deception."
+        }
+      ],
+      "code": "K1860",
+      "motif": "Deception by feigned death",
+      "degree": "Close parallel",
+      "sceneNumber": 9
     },
     {
       "slug": "arutinov-forecasts-two-new-faculties",

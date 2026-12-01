@@ -1478,7 +1478,7 @@
             },
             {
               "code": "G256*(a)",
-              "decision": "considered"
+              "decision": "setAside"
             }
           ]
         },
@@ -1570,7 +1570,7 @@
             },
             {
               "code": "X937(aa)",
-              "decision": "considered"
+              "decision": "setAside"
             }
           ]
         },
@@ -2785,7 +2785,7 @@
           "codeDecisions": [
             {
               "code": "F473",
-              "decision": "considered"
+              "decision": "setAside"
             }
           ]
         },
@@ -5512,7 +5512,7 @@
           "codeDecisions": [
             {
               "code": "G294*(a)",
-              "decision": "considered"
+              "decision": "setAside"
             }
           ]
         },
@@ -9753,9 +9753,16 @@
         },
         {
           "event": "The request to remain unplugged",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "E720"
+          ],
+          "codeDecisions": [
+            {
+              "code": "E720",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The birdhouse comparison",
@@ -10541,6 +10548,55 @@
           "codeDecisions": [
             {
               "code": "D2000",
+              "decision": "accepted"
+            }
+          ]
+        },
+        {
+          "event": "Casey gives Prescott a ghostly body",
+          "decision": "accepted",
+          "codes": [
+            "E723"
+          ],
+          "codeDecisions": [
+            {
+              "code": "E723",
+              "decision": "accepted"
+            }
+          ]
+        },
+        {
+          "event": "Casey washes his hands",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.5.1",
+            "D1318.5"
+          ],
+          "codeDecisions": [
+            {
+              "code": "E422.1.11.5.1",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1318.5",
+              "decision": "accepted"
+            }
+          ]
+        },
+        {
+          "event": "The Orange Ghost Hands apartment",
+          "decision": "accepted",
+          "codes": [
+            "E422.1.11.3",
+            "E421.1.1"
+          ],
+          "codeDecisions": [
+            {
+              "code": "E422.1.11.3",
+              "decision": "accepted"
+            },
+            {
+              "code": "E421.1.1",
               "decision": "accepted"
             }
           ]
@@ -12207,7 +12263,7 @@
           "codeDecisions": [
             {
               "code": "D1311",
-              "decision": "considered"
+              "decision": "setAside"
             },
             {
               "code": "J1772",
@@ -16468,9 +16524,16 @@
         },
         {
           "event": "The year of the Golden Plover",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "M201"
+          ],
+          "codeDecisions": [
+            {
+              "code": "M201",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The two skies",
@@ -16723,11 +16786,16 @@
           "event": "The mouse practices thunder",
           "decision": "accepted",
           "codes": [
-            "M300"
+            "M300",
+            "B200"
           ],
           "codeDecisions": [
             {
               "code": "M300",
+              "decision": "accepted"
+            },
+            {
+              "code": "B200",
               "decision": "accepted"
             }
           ]
@@ -17792,7 +17860,8 @@
           "decision": "accepted",
           "codes": [
             "K2310",
-            "E422.1.10.1"
+            "E422.1.10.1",
+            "F990"
           ],
           "codeDecisions": [
             {
@@ -17801,6 +17870,10 @@
             },
             {
               "code": "E422.1.10.1",
+              "decision": "accepted"
+            },
+            {
+              "code": "F990",
               "decision": "accepted"
             }
           ]
@@ -18475,9 +18548,16 @@
         },
         {
           "event": "The museum substitution",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "K341"
+          ],
+          "codeDecisions": [
+            {
+              "code": "K341",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The gift of second sight",
@@ -21144,9 +21224,16 @@
         },
         {
           "event": "Cromwell’s profession on the scaffold",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "Q520"
+          ],
+          "codeDecisions": [
+            {
+              "code": "Q520",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "More’s obscure years and private plays",
@@ -23216,11 +23303,16 @@
           "event": "Jean describes two escapes",
           "decision": "accepted",
           "codes": [
-            "K1810"
+            "K1810",
+            "K1223.3"
           ],
           "codeDecisions": [
             {
               "code": "K1810",
+              "decision": "accepted"
+            },
+            {
+              "code": "K1223.3",
               "decision": "accepted"
             }
           ]
@@ -25412,9 +25504,16 @@
         },
         {
           "event": "Angela’s account of the visits",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "A580"
+          ],
+          "codeDecisions": [
+            {
+              "code": "A580",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The hunters on the shore",
@@ -25640,9 +25739,16 @@
         },
         {
           "event": "Entries in the public contest",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "X1739.4*"
+          ],
+          "codeDecisions": [
+            {
+              "code": "X1739.4*",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The wrestler at the arranged meeting",
@@ -25723,11 +25829,16 @@
           "event": "The Pyramid Lords insist on an answer",
           "decision": "accepted",
           "codes": [
-            "Q551.3.4"
+            "Q551.3.4",
+            "D1610"
           ],
           "codeDecisions": [
             {
               "code": "Q551.3.4",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1610",
               "decision": "accepted"
             }
           ]
@@ -25747,9 +25858,16 @@
         },
         {
           "event": "The red-flecked grass returns",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "F970"
+          ],
+          "codeDecisions": [
+            {
+              "code": "F970",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Collins passes the bounty hunters",
@@ -26667,7 +26785,8 @@
           "decision": "accepted",
           "codes": [
             "L430",
-            "N384"
+            "N384",
+            "J2470"
           ],
           "codeDecisions": [
             {
@@ -26676,6 +26795,10 @@
             },
             {
               "code": "N384",
+              "decision": "accepted"
+            },
+            {
+              "code": "J2470",
               "decision": "accepted"
             }
           ]
@@ -26943,11 +27066,16 @@
           "event": "A friend’s warning at parting",
           "decision": "accepted",
           "codes": [
-            "M340"
+            "M340",
+            "J2470"
           ],
           "codeDecisions": [
             {
               "code": "M340",
+              "decision": "accepted"
+            },
+            {
+              "code": "J2470",
               "decision": "accepted"
             }
           ]
@@ -26957,7 +27085,8 @@
           "decision": "accepted",
           "codes": [
             "D450",
-            "D1652"
+            "D1652",
+            "F802.1"
           ],
           "codeDecisions": [
             {
@@ -26966,6 +27095,10 @@
             },
             {
               "code": "D1652",
+              "decision": "accepted"
+            },
+            {
+              "code": "F802.1",
               "decision": "accepted"
             }
           ]
@@ -29570,7 +29703,9 @@
           "decision": "accepted",
           "codes": [
             "C312.1",
-            "F235.4.1(a)"
+            "F235.4.1(a)",
+            "C943",
+            "W181"
           ],
           "codeDecisions": [
             {
@@ -29579,6 +29714,14 @@
             },
             {
               "code": "F235.4.1(a)",
+              "decision": "accepted"
+            },
+            {
+              "code": "C943",
+              "decision": "accepted"
+            },
+            {
+              "code": "W181",
               "decision": "accepted"
             }
           ]
@@ -30358,20 +30501,32 @@
           "event": "The pawnbroker seen walking at night",
           "decision": "accepted",
           "codes": [
-            "J1782.7"
+            "J1782.7",
+            "D300"
           ],
           "codeDecisions": [
             {
               "code": "J1782.7",
+              "decision": "accepted"
+            },
+            {
+              "code": "D300",
               "decision": "accepted"
             }
           ]
         },
         {
           "event": "The light on the dog’s coat",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "E521.2"
+          ],
+          "codeDecisions": [
+            {
+              "code": "E521.2",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Two bites interrupt the shooting",
@@ -33792,11 +33947,16 @@
           "event": "The householders call for their gold",
           "decision": "accepted",
           "codes": [
-            "D1273"
+            "D1273",
+            "D2120"
           ],
           "codeDecisions": [
             {
               "code": "D1273",
+              "decision": "accepted"
+            },
+            {
+              "code": "D2120",
               "decision": "accepted"
             }
           ]
@@ -33856,11 +34016,16 @@
           "event": "Noah puts the beasts to sleep",
           "decision": "accepted",
           "codes": [
-            "D1960"
+            "D1960",
+            "F531"
           ],
           "codeDecisions": [
             {
               "code": "D1960",
+              "decision": "accepted"
+            },
+            {
+              "code": "F531",
               "decision": "accepted"
             }
           ]
@@ -35514,11 +35679,16 @@
           "event": "The men disappear into the earth",
           "decision": "accepted",
           "codes": [
-            "F942"
+            "F942",
+            "K656"
           ],
           "codeDecisions": [
             {
               "code": "F942",
+              "decision": "accepted"
+            },
+            {
+              "code": "K656",
               "decision": "accepted"
             }
           ]
@@ -36339,11 +36509,16 @@
           "event": "Scene 15",
           "decision": "accepted",
           "codes": [
-            "N334"
+            "N334",
+            "K1700"
           ],
           "codeDecisions": [
             {
               "code": "N334",
+              "decision": "accepted"
+            },
+            {
+              "code": "K1700",
               "decision": "accepted"
             }
           ]
@@ -37307,9 +37482,16 @@
         },
         {
           "event": "A reprieve for the Earth",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "F377"
+          ],
+          "codeDecisions": [
+            {
+              "code": "F377",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Tim cracks the black walnuts",
@@ -39638,9 +39820,16 @@
       "scenes": [
         {
           "event": "Kradzesh takes credit for an invention",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "K1950"
+          ],
+          "codeDecisions": [
+            {
+              "code": "K1950",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Toby sets the tiny nation a deadline",
@@ -42415,9 +42604,16 @@
       "scenes": [
         {
           "event": "Glauch tries to reconstruct Casey’s work",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ],
+          "codeDecisions": [
+            {
+              "code": "K300",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Casey appoints himself the Devil’s advocate",
@@ -42709,9 +42905,16 @@
         },
         {
           "event": "The followers put a notice beside the open grave",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ],
+          "codeDecisions": [
+            {
+              "code": "K300",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Casey questions the source of his older memories",
@@ -42753,9 +42956,16 @@
         },
         {
           "event": "Glauch connects the missing body with an advertisement",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "K300"
+          ],
+          "codeDecisions": [
+            {
+              "code": "K300",
+              "decision": "accepted"
+            }
+          ]
         }
       ]
     },
@@ -49772,11 +49982,16 @@
           "event": "The bears send a pierced doll of Dixie",
           "decision": "accepted",
           "codes": [
-            "D2061.2.2.3(ba)"
+            "D2061.2.2.3(ba)",
+            "F990"
           ],
           "codeDecisions": [
             {
               "code": "D2061.2.2.3(ba)",
+              "decision": "accepted"
+            },
+            {
+              "code": "F990",
               "decision": "accepted"
             }
           ]
@@ -49785,11 +50000,16 @@
           "event": "Seven apparent corpses run off",
           "decision": "accepted",
           "codes": [
-            "D2061.2.2.3(ba)"
+            "D2061.2.2.3(ba)",
+            "K1860"
           ],
           "codeDecisions": [
             {
               "code": "D2061.2.2.3(ba)",
+              "decision": "accepted"
+            },
+            {
+              "code": "K1860",
               "decision": "accepted"
             }
           ]
