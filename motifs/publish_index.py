@@ -172,7 +172,7 @@ def static_readings(catalog):
         sid = s['id']
         label = formatted_title(s)
         scope = s['review'].get('scopeNote')
-        partial = ' · Partial reading' if s['review'].get('partial') else ''
+        partial = ' · Partial reading. '+escape(scope) if scope else ''
         directory.append(f'<li><a href="readings.html#{sid}">{label}</a>{partial}</li>')
         parts = [f'<section id="{sid}"><h2>{label}</h2>']
         citation_text = ' '.join(dict.fromkeys(x for x in (s.get('firstPublication'),s.get('edition')) if x))

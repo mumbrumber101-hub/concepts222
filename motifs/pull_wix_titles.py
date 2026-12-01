@@ -1,4 +1,5 @@
 """Read the public title metadata from Wix as native-shaped items for the catalog exporter."""
+import argparse
 import json
 import os
 import sys
@@ -52,6 +53,7 @@ def read_titles(query_page):
 
 
 def main():
+    argparse.ArgumentParser(description=__doc__).parse_args()
     key = os.environ.get("WIX_API_KEY")
     if not key:
         sys.exit("Set WIX_API_KEY to a Wix API key with Read Data Items permission.")

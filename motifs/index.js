@@ -80,10 +80,11 @@ function linkToRecord(s) { return "coverage.html#review-"+encodeURIComponent(s.i
 function checkLabel(s){return s.review?.partial?' <span class="thin">·</span> <strong class="partial">Partial reading</strong>':"";}
 function storyCard(s,variant=null) {
   const count=byStory.get(s.id).length,year=publicationYearLabel(s);
+  const scope=s.review?.partial && s.review.scopeNote?'<p class="othername">'+escape(s.review.scopeNote)+'</p>':"";
   const alternate=variant?'<p class="othername">Earlier title “'+textPart(variant.title)+'”</p>':"";
   return '<a class="tile" href="'+route("story",variant?.id||s.id)+'"><div><h3>'+titleHTML(s)+'</h3>'+alternate+
     '<div class="metadata">'+(year?year+'<span class="thin">·</span>':'')+plural(count,"occurrence")+checkLabel(s)+
-    '</div></div><span class="arrow" aria-hidden="true">→</span></a>';
+    '</div>'+scope+'</div><span class="arrow" aria-hidden="true">→</span></a>';
 }
 function motifCard(m) {
   return '<a class="motifline" href="'+route("motif",m.code)+'"><span class="code">'+escape(m.code)+'</span><h3>'+escape(m.name)+
