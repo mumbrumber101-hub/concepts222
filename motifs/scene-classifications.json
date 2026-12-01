@@ -7914,12 +7914,12 @@
   ],
   "configuration-of-the-north-shore": [
     {
-      "sceneKey": "736a2588b3ace1a6af03573becaaf222bb2ce0d77011c7b663c7fab8be606420",
-      "editorialKey": "5b892e7bed811090fb2dfb1c2fdf8b062430ccfe64d3ac0e818fa43b189fb0a3",
+      "sceneKey": "0f5acc0cc7e66f00336b779538f42749e824324c5a2a6b387d37a25d0c80f25f",
+      "editorialKey": "13b96c3288b7f507b6541f13a3619fe69f62a72aaf014fe2144d438c391fa50a",
       "codes": [
         {
           "code": "H1300",
-          "decision": "considered"
+          "decision": "accepted"
         }
       ]
     },
@@ -8086,11 +8086,15 @@
       ]
     },
     {
-      "sceneKey": "3b03edc628ed7eea92dbddde5ad5be8a0793510ac2ae62609438aa61c77c8a63",
-      "editorialKey": "69d9bb25663a73366ecc5dfb16fc8641c337a25d4150281834d260890c3c10d1",
+      "sceneKey": "ec4aea8423a54fff5c2d719e16d8767592c93d3d994ad2441c62e09bba548cfd",
+      "editorialKey": "202df44781ec5fd97d217757b1d5bf9aaf6cad020faaa7872ac58368276e91af",
       "codes": [
         {
           "code": "F0",
+          "decision": "accepted"
+        },
+        {
+          "code": "B211",
           "decision": "accepted"
         }
       ]

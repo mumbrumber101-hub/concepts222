@@ -7651,6 +7651,38 @@
       "sceneNumber": 16
     },
     {
+      "slug": "miller-searches-for-the-north-shore",
+      "story": "configuration-of-the-north-shore",
+      "title": "Miller searches for the North Shore",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "H1300",
+          "text": "Miller seeks one particular shore. His searches of maps and actual seas continue the quest he makes in dreams."
+        }
+      ],
+      "code": "H1300",
+      "motif": "A quest for something unique",
+      "degree": "Broad heading",
+      "sceneNumber": 1
+    },
+    {
+      "slug": "the-monokeros-warns-rousse-at-the-pass",
+      "story": "configuration-of-the-north-shore",
+      "title": "The monokeros warns Rousse at the pass",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "B211",
+          "text": "The monokeros speaks to Rousse twice at the pass. It warns him before he crosses and explains the sound of his death afterward."
+        }
+      ],
+      "code": "B211",
+      "motif": "Animal uses human speech",
+      "degree": "Close parallel",
+      "sceneNumber": 17
+    },
+    {
       "slug": "magdalen-locates-the-buck",
       "story": "continued-on-next-rock",
       "title": "Magdalen locates the hidden buck",

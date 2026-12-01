@@ -11643,14 +11643,14 @@
       "scenes": [
         {
           "event": "Miller describes the missing shore",
-          "decision": "open",
+          "decision": "accepted",
           "codes": [
             "H1300"
           ],
           "codeDecisions": [
             {
               "code": "H1300",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -11868,11 +11868,16 @@
           "event": "The pass and the stele",
           "decision": "accepted",
           "codes": [
-            "F0"
+            "F0",
+            "B211"
           ],
           "codeDecisions": [
             {
               "code": "F0",
+              "decision": "accepted"
+            },
+            {
+              "code": "B211",
               "decision": "accepted"
             }
           ]
