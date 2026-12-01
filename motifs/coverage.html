@@ -11,37 +11,43 @@
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--serif)}a{color:var(--green);text-underline-offset:.17em}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a4542e;outline-offset:3px}header{border-bottom:1px solid var(--line)}main,.bar{max-width:1160px;margin:auto;padding-inline:clamp(18px,4.4vw,64px)}.bar{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:21px;color:var(--ink);text-decoration:none}.bar nav,.small,footer,.source,.filter{font:14px/1.55 var(--sans)}.skip{position:absolute;left:-150vw}.skip:focus{left:12px;top:6px;padding:8px;background:var(--paper)}
 .intro{padding:clamp(28px,5vw,62px) 0 20px}.intro h1{font:normal clamp(35px,5.1vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.intro p{max-width:760px;color:var(--muted);font-size:18px;margin:0}.summary-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0;padding-block:18px;gap:18px}.summary-counts dd{font:normal clamp(28px,3.5vw,42px)/1.1 var(--serif);margin:0 0 3px}.summary-counts dt{color:var(--muted);font:13px/1.45 var(--sans)}.summary-counts>div{display:flex;flex-direction:column-reverse}.scope{margin:12px 0 26px;color:var(--muted)}h2{font:normal clamp(25px,3.2vw,36px)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 10px}p{margin:7px 0 11px}details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding-block:11px;overflow-wrap:anywhere}summary::marker{color:var(--green)}section{margin:28px 0}.method{margin:15px 0 30px;color:var(--muted)}.method summary{font:600 15px/1.5 var(--sans);color:var(--ink)}.method p{max-width:850px}.method[open]{padding-bottom:8px}.review summary,.group>summary{font-size:20px}.review:target{border-top:2px solid var(--green)}.review summary .small{color:var(--muted);margin-left:.65em}.review-body{margin:0 0 21px clamp(0px,2.5vw,27px)}.source{color:var(--muted);margin:3px 0 9px}.links{display:flex;gap:8px 20px;flex-wrap:wrap}.scenes{padding-left:1.6em;margin:12px 0}.scenes li{padding:9px 0;border-top:1px solid var(--line)}.scenes li::marker{color:var(--muted);font:13px var(--sans)}.decision{font-weight:650;color:var(--green)}.decision.rejected{color:var(--wine)}.decision.open{color:var(--ink)}.event{margin:2px 0}.reason{color:var(--muted)}.group{padding-bottom:0}.group[open]{padding-bottom:15px}.group>summary{font-weight:normal}.group-list{margin:10px 0;padding-left:2.2em}.group-list li{padding:4px 0}.item{display:flex;justify-content:space-between;align-items:baseline;gap:8px 22px}.item .small{color:var(--muted);text-align:right;flex-shrink:0}.inventory{list-style:none;margin:12px 0;padding:0}.inventory li{border-top:1px solid var(--line);padding:8px 0}.inventory .small{font-size:13px}.filter{display:flex;gap:10px 22px;align-items:flex-end;flex-wrap:wrap}.filter label{display:grid;gap:4px}.filter input,.filter select{background:#fff;color:var(--ink);border:1px solid #8e8a7c;border-radius:3px;padding:8px 10px;min-height:42px;font:15px var(--sans);max-width:100%}.filter input{width:clamp(190px,43vw,350px)}footer{margin:30px 0 24px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
 @media(max-width:600px){.brand{font-size:19px}.bar nav{font-size:13px}.summary-counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.intro p{font-size:16px}.item{display:block}.item .small{display:block;text-align:left}.review summary .small{display:block;margin:.18em 0 0 1.2em}.filter label{width:100%}.filter input,.filter select{width:100%}}
+.filter{margin:18px 0 8px}.filter label{font-weight:600}.filter input,.filter select{font-weight:400}.filter button{font:inherit;color:var(--green);background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:8px 12px;min-height:42px;cursor:pointer}.filter button:focus-visible{outline:3px solid #a4542e;outline-offset:3px}.code-line{margin:3px 0;font:14px/1.55 var(--sans);color:var(--muted)}.code-line strong{font-weight:600;color:var(--ink)}.scenes li{scroll-margin-top:12px}.scenes li:target,.scenes li:focus-visible{background:var(--panel);outline:2px solid var(--green);outline-offset:2px}.variant-row{border-top:1px solid var(--line);padding:11px 0}.review,.variant-row{scroll-margin-top:12px}.variant-row:focus{outline:2px solid var(--green)}.review summary:focus-visible{outline-offset:-2px}.review-body .links a{padding-block:3px}.method{margin:12px 0 18px}.method .summary-counts{margin:8px 0 12px}
 </style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to coverage</a>
 <header><div class="bar"><a class="brand" href="https://www.arriveateasterwine.com/">Arrive at Easterwine</a><nav aria-label="Index navigation"><a href="./">Folklore motif index</a></nav></div></header>
 <main id="main">
-<div class="intro"><h1>Short Story Coverage</h1><p>The register lists each story’s scenes in order, the decisions reached, and the Baughman codes considered. A partial reading covers the available portion of an incomplete text.</p></div>
+<div class="intro"><h1>Short Story Coverage</h1><p>Find a story’s reading record, follow its scenes in order, and see which comparisons were accepted, considered, or set aside.</p></div>
 <p id="load" class="small" role="status">Loading the coverage record…</p>
-<noscript><p>JavaScript displays the coverage record. <a href="coverage.json">Read the review data</a> or <a href="catalog.json">read the published entries</a>.</p></noscript>
+<noscript><p><a href="coverage.json">Read the review data</a> or <a href="catalog.json">read the published entries</a>.</p></noscript>
 <div id="content" hidden>
-<dl class="summary-counts" id="counts" aria-label="Coverage of the listed short stories"></dl>
-<p class="scope small" id="scope"></p>
-<details class="method"><summary>How the stories are read</summary>
-<p>The reading order follows the collection listed below. Stories without published motif entries come first. Earlier entries are then revisited in the course of a whole-story reading. The remaining stories follow the order of the Works list.</p>
-<p>Each reading begins by dividing the action into scenes and recording what happens. Each plausible comparison is checked under related headings and against particular variants in Ernest W. Baughman’s <cite>Type and Motif-Index of the Folktales of England and North America</cite> (1966). The public register gives each scene’s decision and the motif codes considered. A scene number identifies the incident when a public heading is unavailable.</p>
-<p>A <strong>close parallel</strong> shares the defining feature of the numbered entry. An <strong>analogue</strong> shares a feature but differs in the agent, action, or outcome. A <strong>broad heading</strong> places the incident in a family of motifs. A scene can yield several comparisons or none. The index counts published occurrences separately from the scenes logged here.</p></details>
+<form class="filter" id="reading-filter" role="search" aria-label="Find a reading">
+<label for="filter">Find a story<input id="filter" name="q" type="search" placeholder="Story or working title" aria-controls="readings"></label>
+<label for="state">Review status<select id="state" name="status" aria-controls="readings"><option value="">All statuses</option><option value="whole">Whole-story reading</option><option value="partial">Partial reading</option><option value="variant">Working title</option><option value="entries">Entries only</option><option value="awaiting">Awaiting review</option></select></label>
+<button type="reset" id="clear-filter" hidden>Clear filters</button>
+</form>
+<p id="matches" class="small" role="status" aria-live="polite" aria-atomic="true"></p>
+<p id="link-status" class="small" role="status" hidden></p>
+<details class="method" id="overview"><summary>Coverage totals and reading method</summary>
+<dl class="summary-counts" id="counts" aria-label="Coverage of the listed short stories"></dl><p class="scope small" id="scope"></p>
+<p>Each reading follows the story scene by scene. A partial reading covers the available portion of an incomplete text. A scene number identifies an incident that has no public heading.</p>
+<p>The scene decision records whether the passage adds an occurrence or leaves a question open. <strong>No new occurrence</strong> means the scene adds no separate entry. A scene can support an occurrence already indexed elsewhere in the story. An individual code marked <strong>Accepted</strong> identifies a comparison supported by that scene. <strong>Considered</strong> records a comparison examined without a settled outcome. <strong>Set aside</strong> records a comparison the reading explicitly excludes. A code links to the motif index when a published occurrence uses it.</p>
+<p>The classifications follow Ernest W. Baughman’s <cite>Type and Motif-Index of the Folktales of England and North America</cite> (1966). A close parallel shares the defining feature of a numbered entry. An analogue differs in its agent, action, or outcome. A broad heading identifies a family of incidents.</p></details>
 <section aria-labelledby="readings-heading"><h2 id="readings-heading">Reading records</h2><div id="readings"></div></section>
 <section aria-label="Reading order and story inventory">
 <details class="group" id="collection"><summary id="queueLabel">Collection reading order</summary><div id="collectionInfo"></div><ol class="group-list" id="queue"></ol></details>
 <details class="group" id="inventory"><summary id="inventoryLabel">Master Works inventory</summary>
-<div class="filter"><label for="filter">Find a story<input id="filter" type="search" placeholder="Story title"></label>
-<label for="state">Review status<select id="state"><option value="">All statuses</option><option value="whole">Whole-story reading</option><option value="partial">Partial reading</option><option value="variant">Working title</option><option value="entries">Entries only</option><option value="awaiting">Awaiting review</option></select></label></div>
-<p id="matches" class="small" role="status"></p><ul class="inventory" id="works"></ul></details></section>
+<ul class="inventory" id="works"></ul></details></section>
 </div><footer><a href="./">Return to the folklore motif index</a></footer>
 </main>
+<script src="bibliography.js?v=1"></script>
 <script>
 "use strict";
 const el = id => document.getElementById(id);
 function node(tag, text, css) {
   const element = document.createElement(tag);
-  if (text !== undefined) element.textContent = text;
+  if (text !== undefined) element.append(text);
   if (css) element.className = css;
   return element;
 }
@@ -68,34 +74,65 @@ function sceneCodes(scene) {
   if (!Array.isArray(values)) return [];
   return [...new Set(values.filter(code => typeof code === "string" && motifCode.test(code)))];
 }
-function revealHash() {
-  let id;
-  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-  const target = document.getElementById(id);
-  if (target instanceof HTMLDetailsElement) {
-    target.open = true;
-    target.scrollIntoView({block:"start"});
+const dispositionLabels = {accepted:"Accepted", considered:"Considered", setAside:"Set aside"};
+const sceneLabels = {accepted:"Accepted", open:"Open question", rejected:"No new occurrence"};
+const folded = text => text.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘']/g,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+
+function renderScene(scene, indexedCodes, storyId, number, occurrences) {
+  const item = node("li"), meta = node("div",undefined,"small");
+  item.id = "scene-"+storyId+"-"+number;
+  item.tabIndex = -1;
+  meta.append("Scene decision · ",node("span",sceneLabels[scene.decision] || scene.decision,"decision "+scene.decision));
+  const permalink = link("Scene link","#"+item.id);
+  permalink.setAttribute("aria-label","Link to scene "+number);
+  meta.append(" · ",permalink);
+  item.append(meta,node("p",scene.event,"event"));
+  const decisions = new Map();
+  for (const ref of scene.codeDecisions || []) {
+    if (Object.hasOwn(dispositionLabels,ref.decision)) decisions.set(ref.code,ref.decision);
   }
+  const codes = sceneCodes(scene);
+  for (const [status,label] of Object.entries(dispositionLabels)) {
+    const matching = codes.filter(code => (decisions.get(code) || "considered") === status);
+    if (!matching.length) continue;
+    const line = node("p",undefined,"code-line");
+    line.append(node("strong",label), " · ");
+    matching.forEach((code,i) => {
+      if (i) line.append(", ");
+      if (indexedCodes.has(code)) line.append(link(code,"./#motif/"+encodeURIComponent(code)));
+      else line.append(code);
+    });
+    item.append(line);
+  }
+  if (occurrences?.length) {
+    const links = node("p",undefined,"links small");
+    links.append(node("strong",occurrences.length === 1 ? "Motif entry" : "Motif entries"));
+    for (const row of occurrences) links.append(link(row.title,"./#occurrence/"+encodeURIComponent(row.slug)));
+    item.append(links);
+  }
+  return item;
 }
-addEventListener("hashchange", revealHash);
-document.addEventListener("click", event => {
-  const a = event.target.closest("a");
-  if (a && a.hash === location.hash && a.pathname === location.pathname && a.hash) {
-    requestAnimationFrame(revealHash);
+function render(data,catalog) {
+  const {inventory,reviews,collection} = data;
+  const inventoryById = new Map(inventory.map(story => [story.id,story]));
+  const catalogById = new Map(catalog.stories.map(story => [story.id,story]));
+  const queueById = new Map(collection.queue.map(story => [story.id,story]));
+  const records = new Map(), counts = new Map(), storyMotifs = new Map(), indexedCodes = new Set(), byScene = new Map();
+  for (const row of catalog.occurrences) {
+    counts.set(row.story,(counts.get(row.story) || 0)+1);
+    if (!storyMotifs.has(row.story)) storyMotifs.set(row.story,new Map());
+    for (const ref of [row,...(row.parallels || [])]) {
+      storyMotifs.get(row.story).set(ref.code,ref.motif);
+      indexedCodes.add(ref.code);
+    }
+    const sceneNumbers = new Set([row.sceneNumber, ...(Array.isArray(row.sceneNumbers) ? row.sceneNumbers : [])]);
+    for (const number of sceneNumbers) {
+      if (!Number.isSafeInteger(number) || number < 1) continue;
+      const key = row.story+"/"+number;
+      if (!byScene.has(key)) byScene.set(key,[]);
+      byScene.get(key).push(row);
+    }
   }
-});
-function render(data, catalog) {
-  const {inventory, reviews, collection} = data;
-  const counts = new Map();
-  const storyMotifs = new Map();
-  for (const occurrence of catalog.occurrences) {
-    counts.set(occurrence.story, (counts.get(occurrence.story) || 0) + 1);
-    if (!storyMotifs.has(occurrence.story)) storyMotifs.set(occurrence.story, new Map());
-    const motifs = storyMotifs.get(occurrence.story);
-    for (const ref of [occurrence, ...(occurrence.parallels || [])]) motifs.set(ref.code, ref.motif);
-  }
-  const inventoryById = new Map(inventory.map(s => [s.id, s]));
-  const catalogById = new Map(catalog.stories.map(s => [s.id,s]));
   function stateOf(id) {
     if (inventoryById.get(id)?.sameAs) return "variant";
     if (reviews[id]?.partial) return "partial";
@@ -112,82 +149,200 @@ function render(data, catalog) {
     return reviews[id].scenes.some(s => s.decision === "open") ? "Read · open question" : "Read · no match recorded";
   }
   const totals = {whole:0,partial:0,entries:0,awaiting:0,variant:0};
-  inventory.forEach(s => totals[stateOf(s.id)]++);
-  for (const [text, value] of [["Titles listed",inventory.length],["Whole-story readings",totals.whole],["Partial readings",totals.partial],["Entries only",totals.entries],["Awaiting review",totals.awaiting],["Working titles",totals.variant]]) {
+  inventory.forEach(story => totals[stateOf(story.id)]++);
+  for (const [label,value] of [["Titles listed",inventory.length],["Whole-story readings",totals.whole],["Partial readings",totals.partial],["Entries only",totals.entries],["Awaiting review",totals.awaiting],["Working titles",totals.variant]]) {
     const group = node("div");
-    group.append(node("dt",text),node("dd",String(value))); el("counts").append(group);
+    group.append(node("dt",label),node("dd",String(value)));
+    el("counts").append(group);
   }
-  el("scope").append("Coverage follows the ", link("Works short-story list", data.inventorySource), data.inventoryAsOf ? " as of " + data.inventoryAsOf + ". " : ". ", "Working titles refer to the reading under the published title.");
-  const reviewIds = [...new Set([...collection.queue.map(s=>s.id), ...inventory.map(s=>s.id), ...Object.keys(reviews)])].filter(id=>Object.hasOwn(reviews,id));
-  for (const id of reviewIds) {
-    const review = reviews[id], inventoryItem = inventoryById.get(id);
-    const publication = catalogById.get(id);
-    const story = publication || collection.queue.find(s=>s.id===id) || inventoryItem;
-    const title = story?.title || id, total = counts.get(id) || 0;
-    const detail = node("details",undefined,"review"), summary = node("summary",title);
-    detail.id = "review-" + id;
-    let countLabel = plural(review.scenes.length,"scene") + " · " + plural(total,"published occurrence");
-    if (review.partial) countLabel = "Partial reading · " + countLabel;
-    if (!total) countLabel += review.scenes.some(s=>s.decision==="open") ? " · open question" : " · no match recorded";
-    summary.append(node("span",countLabel,"small"));
+  el("scope").append("Coverage follows the ",link("Works short-story list",data.inventorySource),data.inventoryAsOf ? " as of "+data.inventoryAsOf+". " : ". ","Working titles lead to the reading under the published title.");
+
+  function formatted(html) {
+    const template = document.createElement("template");
+    template.innerHTML = html;
+    return template.content;
+  }
+  function workTitle(story) {
+    return formatted(MotifBibliography.titleHTML(catalogById.get(story.id) || story));
+  }
+  function reviewBody(id) {
+    const review = reviews[id], publication = catalogById.get(id);
     const body = node("div",undefined,"review-body");
     if (review.scopeNote) body.append(node("p",review.scopeNote,"scope"));
-    if (publication?.edition) body.append(node("p",publication.edition,"source"));
+    if (publication) {
+      for (const html of [MotifBibliography.publicationHTML(publication),MotifBibliography.editionHTML(publication)]) {
+        if (html) body.append(node("p",formatted(html),"source"));
+      }
+    }
     const links = node("p",undefined,"links small");
     links.append(link("Link to this reading",reviewLink(id)));
     if (publication?.source) links.append(link("Publication record",publication.source));
-    if (inventoryItem?.url) links.append(link("Story commentary",inventoryItem.url));
-    if (total) links.append(link("View motif entries",entryLink(id)));
+    const commentary = publication?.commentary || inventoryById.get(id)?.url;
+    if (commentary) links.append(link("Story commentary",commentary));
+    if (counts.has(id)) links.append(link("View motif entries",entryLink(id)));
     body.append(links);
-    if (storyMotifs.has(id)) {
-      const refs = node("p", undefined, "source");
+    const motifs = storyMotifs.get(id);
+    if (motifs) {
+      const refs = node("p",undefined,"source");
       refs.append("Indexed motifs · ");
-      const items = Array.from(storyMotifs.get(id));
-      items.forEach(([code, label], i) => {
+      Array.from(motifs).forEach(([code,label],i) => {
         if (i) refs.append(" · ");
-        refs.append(link(code + " " + label, "./#motif/" + encodeURIComponent(code)));
+        refs.append(link(code+" "+label,"./#motif/"+encodeURIComponent(code)));
       });
       body.append(refs);
     }
     const list = node("ol",undefined,"scenes");
-    for (const s of review.scenes) {
-      const li=node("li"), meta=node("div",undefined,"small");
-      const names={accepted:"Accepted",rejected:"Rejected",open:"Open question"};
-      meta.append(node("span",names[s.decision] || s.decision,"decision " + s.decision));
-      li.append(meta,node("p",s.event,"event"));
-      const codes = sceneCodes(s);
-      if (codes.length) li.append(node("p","Motif codes considered: " + codes.join(", ") + ".","reason"));
-      list.append(li);
-    }
+    review.scenes.forEach((scene,i) => list.append(renderScene(scene,indexedCodes,id,i+1,byScene.get(id+"/"+(i+1)))));
     body.append(list);
-    detail.append(summary,body); el("readings").append(detail);
+    return body;
   }
-  if (!reviewIds.length) el("readings").append(node("p","Whole-story readings will appear here as they are completed."));
-  function storyLine(story) {
-    const row=node("div",undefined,"item"), li=node("li"), state=stateOf(story.id);
-    const variantTarget = inventoryById.get(inventoryById.get(story.id)?.sameAs);
-    if (variantTarget) {
-      row.append(node("span",story.title),node("span","Working title","small"));
-      li.append(row,"See ",link(variantTarget.title,reviewLink(variantTarget.id)),".");
-      return li;
+  function addBody(record,id) {
+    if (!record.querySelector(".review-body")) record.append(reviewBody(id));
+  }
+  function summaryFor(id) {
+    const review = reviews[id], story = catalogById.get(id) || inventoryById.get(id) || queueById.get(id);
+    const record = node("details",undefined,"review"), summary = node("summary",workTitle(story || {id,title:id}));
+    record.id = "review-"+id;
+    const count = counts.get(id) || 0;
+    let description = plural(review.scenes.length,"scene")+" · "+plural(count,"published occurrence");
+    if (review.partial) description = "Partial reading · "+description;
+    if (!count) description += review.scenes.some(s => s.decision === "open") ? " · open question" : " · no match recorded";
+    summary.append(node("span",description,"small"));
+    record.append(summary);
+    record.addEventListener("toggle",() => {if (record.open) addBody(record,id);});
+    return record;
+  }
+  function storyLine(story,tag="li") {
+    const li = node(tag), row = node("div",undefined,"item");
+    const target = inventoryById.get(story.id)?.sameAs;
+    if (target) {
+      row.append(node("span",workTitle(story)),node("span","Working title","small"));
+      li.append(row,"See ",link(workTitle(inventoryById.get(target) || {id:target,title:target}),reviewLink(target)),".");
+    } else {
+      const dest = Object.hasOwn(reviews,story.id) ? reviewLink(story.id) : counts.has(story.id) ? entryLink(story.id) : inventoryById.get(story.id)?.url;
+      row.append(dest ? link(workTitle(story),dest) : node("span",workTitle(story)),node("span",stateText(story.id),"small"));
+      li.append(row);
     }
-    const dest=Object.hasOwn(reviews,story.id)?reviewLink(story.id):state==="entries"?entryLink(story.id):inventoryById.get(story.id)?.url;
-    row.append(dest?link(story.title,dest):node("span",story.title),node("span",stateText(story.id),"small"));
-    li.append(row);return li;
+    return li;
   }
-  el("queueLabel").textContent=collection.title + " · " + plural(collection.queue.length,"title") + " in collection order";
+  const ids = [...new Set([...inventoryById.keys(),...Object.keys(reviews)])];
+  const summaries = document.createDocumentFragment();
+  for (const id of ids) {
+    const info = inventoryById.get(id) || catalogById.get(id) || queueById.get(id) || {id,title:id};
+    const record = Object.hasOwn(reviews,id) ? summaryFor(id) : storyLine(info,"div");
+    if (!(record instanceof HTMLDetailsElement)) {
+      record.className = "variant-row";
+      record.id = "review-"+id;
+    }
+    summaries.append(record);
+    records.set(id,{element:record,title:folded(info.title),state:stateOf(id)});
+  }
+  el("readings").append(summaries);
+
+  el("queueLabel").replaceChildren(node("cite",collection.title)," · "+plural(collection.queue.length,"title")+" in collection order");
   if (collection.edition) el("collectionInfo").append(node("p",collection.edition,"source"));
-  el("queue").append(...collection.queue.map(storyLine));
-  el("inventoryLabel").textContent="Master Works inventory · " + plural(inventory.length,"title");
-  const folded = s => s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/['’]/g,"").toLowerCase();
-  function filterList() {
-    const query=folded(el("filter").value.trim()), state=el("state").value;
-    const result=inventory.filter(s=>(!state || stateOf(s.id)===state) && folded(s.title).includes(query));
-    el("works").replaceChildren(...result.map(storyLine));
-    el("matches").textContent=result.length ? result.length + " of " + plural(inventory.length,"title") + " shown." : "No titles match this search.";
+  el("inventoryLabel").textContent = "Master Works inventory · "+plural(inventory.length,"title");
+  function populateDirectory(holder,list,stories) {
+    if (el(holder).open && !el(list).childElementCount) el(list).append(...stories.map(story => storyLine(story)));
   }
-  el("filter").addEventListener("input",filterList);el("state").addEventListener("change",filterList);filterList();
-  el("content").hidden=false;el("load").hidden=true;requestAnimationFrame(revealHash);
+  el("collection").addEventListener("toggle",() => populateDirectory("collection","queue",collection.queue));
+  el("inventory").addEventListener("toggle",() => populateDirectory("inventory","works",inventory));
+
+  const filter = el("filter"), state = el("state");
+  function restoreFilters() {
+    const params = new URLSearchParams(location.search);
+    filter.value = params.get("q") || "";
+    const status = params.get("status") || "";
+    state.value = Array.from(state.options).some(option => option.value === status) ? status : "";
+  }
+  function applyFilter(updateUrl=false) {
+    const query = folded(filter.value);
+    let shown = 0;
+    for (const record of records.values()) {
+      const visible = (!state.value || state.value === record.state) && (!query || record.title.includes(query));
+      if (record.element.hidden === visible) record.element.hidden = !visible;
+      if (visible) shown++;
+    }
+    el("matches").textContent = shown ? shown+" of "+plural(records.size,"title")+" shown." : "No titles match these filters.";
+    el("clear-filter").hidden = !filter.value && !state.value;
+    if (updateUrl) {
+      const url = new URL(location.href);
+      for (const [key,value] of [["q",filter.value.trim()],["status",state.value]]) {
+        if (value) url.searchParams.set(key,value);
+        else url.searchParams.delete(key);
+      }
+      const selected = readingRoute()?.storyId;
+      if (selected && (!records.has(selected) || records.get(selected).element.hidden)) url.hash="";
+      if (url.href !== location.href) history.replaceState(null,"",url);
+      el("link-status").hidden = true;
+    }
+  }
+  function readingRoute() {
+    let hash;
+    try {hash=decodeURIComponent(location.hash);} catch {hash=location.hash;}
+    if (hash.startsWith("#review-")) return {storyId:hash.slice(8)};
+    if (!hash.startsWith("#scene-")) return null;
+    const scene = hash.match(/^#scene-(.+)-([1-9]\d*)$/);
+    return scene ? {storyId:scene[1],number:Number(scene[2])} : {storyId:"",number:0};
+  }
+  function revealHash(moveFocus=true) {
+    const route = readingRoute();
+    const requested = route?.storyId;
+    const targetId = inventoryById.get(requested)?.sameAs || requested;
+    const target = records.get(targetId)?.element;
+    const status = el("link-status");
+    status.hidden=true;
+    if (route && (!target || ("number" in route && (!Number.isSafeInteger(route.number) || !reviews[targetId]?.scenes[route.number-1])))) {
+      status.textContent="This link does not match a reading or a scene.";
+      status.hidden=false;
+      if (moveFocus) filter.focus();
+      return;
+    }
+    if (!target) {
+      const group = ["#collection","#inventory","#overview"].includes(location.hash) ? el(location.hash.slice(1)) : null;
+      if (group) {group.open=true;group.scrollIntoView({block:"start"});}
+      return;
+    }
+    if (target.hidden) {
+      filter.value="";state.value="";applyFilter(true);
+    }
+    if (targetId !== requested) {
+      const url = new URL(location.href);
+      url.hash = route.number ? "#scene-"+targetId+"-"+route.number : reviewLink(targetId);
+      history.replaceState(null,"",url);
+    }
+    if (target instanceof HTMLDetailsElement) {
+      addBody(target,targetId);
+      target.open=true;
+      if (route.number) {
+        const scene=el("scene-"+targetId+"-"+route.number);
+        if (moveFocus) scene.focus({preventScroll:true});
+        scene.scrollIntoView({block:"start"});
+        return;
+      }
+      if (moveFocus) target.querySelector("summary").focus({preventScroll:true});
+    } else if (moveFocus) {
+      target.tabIndex=-1;target.focus({preventScroll:true});
+    }
+    target.scrollIntoView({block:"start"});
+  }
+  filter.addEventListener("input",() => applyFilter(true));
+  state.addEventListener("change",() => applyFilter(true));
+  el("reading-filter").addEventListener("submit",event => event.preventDefault());
+  el("reading-filter").addEventListener("reset",event => {
+    event.preventDefault();filter.value="";state.value="";applyFilter(true);filter.focus();
+  });
+  addEventListener("hashchange",() => {restoreFilters();applyFilter();revealHash();});
+  addEventListener("popstate",() => {restoreFilters();applyFilter();});
+  document.addEventListener("click",event => {
+    const anchor = event.target.closest("a");
+    if (anchor && anchor.href === location.href && location.hash) {
+      event.preventDefault();revealHash();
+    }
+  });
+  restoreFilters();applyFilter();
+  el("content").hidden=false;el("load").hidden=true;
+  if (location.hash) requestAnimationFrame(() => revealHash());
 }
 async function fetchJson(name) {
   const response=await fetch(name);

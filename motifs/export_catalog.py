@@ -115,6 +115,11 @@ def public_occurrence(data, story_id):
                  note=data.get("note") or "", sequence=integer(data, "sequence"))
     if not isinstance(entry["note"], str):
         raise ValueError("note must be text")
+    if data.get("publicGloss"):
+        gloss = required(data, "publicGloss")
+        if len(gloss) > 700:
+            raise ValueError("publicGloss is longer than a short reader-facing note")
+        entry["publicGloss"] = gloss
     if "publicOccurrenceHeading" in data:
         entry["publicOccurrenceHeading"] = data["publicOccurrenceHeading"]
     page_number(entry["pages"], "story")
@@ -170,11 +175,17 @@ def checked_public(record):
     return record
 
 
-def public_catalog(catalog):
+def public_catalog(catalog, *, title_metadata=None):
     """Export the public story and motif fields. Keep evidence fields private."""
     stories = []
     unpublished = set()
     for original in catalog["stories"]:
+        if title_metadata is not None:
+            story = dict(title_metadata[original["id"]])
+            if not story["edition"] and not story.get("firstPublication"):
+                unpublished.add(story["id"])
+            stories.append(story)
+            continue
         story = pick(original, ("id", "title", "year", "commentary"))
         story["edition"] = public_edition(original.get("edition", ""))
         if not story["edition"]:
@@ -189,7 +200,7 @@ def public_catalog(catalog):
     reference_keys = ("code", "motif", "degree")
     entries = []
     for row in catalog["occurrences"]:
-        entry = pick(row, ("slug", "story", "title", "sequence", *reference_keys))
+        entry = pick(row, ("slug", "story", "title", "sequence", "publicGloss", *reference_keys))
         if row.get("parallels"):
             entry["parallels"] = [pick(ref, reference_keys) for ref in row["parallels"]]
         if (row["story"] in unpublished or "publicOccurrenceHeading" in row
@@ -202,19 +213,32 @@ def public_catalog(catalog):
                 raise ValueError(f"{row['slug']} needs a short publicOccurrenceHeading describing the event")
             entry["title"] = heading.strip()
         entries.append(entry)
-    for variant in TITLE_VARIANTS:
-        for story in stories:
-            if story["id"] == variant["story"]:
-                story.setdefault("variants", []).append(pick(variant, ("id", "title")))
+    if title_metadata is None:
+        for variant in TITLE_VARIANTS:
+            for story in stories:
+                if story["id"] == variant["story"]:
+                    story.setdefault("variants", []).append(pick(variant, ("id", "title")))
     return checked_public({"stories": stories, "occurrences": entries})
 
 
-def public_coverage(register):
-    """Publish short scene headings, decision categories, and validated motif codes."""
+def public_coverage(register, classifications=None):
+    """Project the reading register and any audited, per-code classifications."""
+    import hashlib
+
+    def fingerprint(fields):
+        data = json.dumps(fields, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        return hashlib.sha256(data).hexdigest()
+
+    if classifications is None:
+        audit_path = Path(__file__).with_name("scene-classifications.json")
+        classifications = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
+    if not isinstance(classifications, dict):
+        raise ValueError("expected motif classifications grouped by story")
+
     result = pick(register, ("inventorySource", "inventoryAsOf"))
     result["inventory"] = [pick(item, ("id", "title", "url")) for item in register["inventory"]]
     by_id = {item["id"]: item for item in result["inventory"]}
-    for variant in TITLE_VARIANTS:
+    for variant in register.get("titleVariants", TITLE_VARIANTS):
         item = by_id.get(variant["id"])
         if item is not None:
             target = by_id[variant["story"]]
@@ -228,6 +252,9 @@ def public_coverage(register):
     code_in_text = re.compile(r"(?<![\w.])" + MOTIF.pattern + r"(?![\w(])")
     for slug, original in register["reviews"].items():
         edition = public_edition(original.get("edition", ""))
+        audit = classifications.get(slug)
+        if slug in classifications and (not isinstance(audit, list) or len(audit) != len(original["scenes"])):
+            raise ValueError(f"{slug}: classifications do not match the scene count")
         scenes = []
         for number, row in enumerate(original["scenes"], 1):
             # Only a separately edited heading can become a public scene label.
@@ -245,7 +272,26 @@ def public_coverage(register):
             codes = list(dict.fromkeys(code_in_text.findall(row["reason"])))
             if not all(MOTIF.fullmatch(code) for code in codes):
                 raise ValueError("invalid public motif code")
-            scenes.append({"event": event, "decision": row["decision"], "codes": codes})
+            decisions = row.get("codeDecisions")
+            location = f"{slug}, scene {number}"
+            if audit is not None:
+                entry = audit[number - 1]
+                if not isinstance(entry, dict) or entry.get("sceneKey") != fingerprint([event, row["decision"], codes]):
+                    raise ValueError(f"{location}: classifications do not match the current public scene")
+                if "editorialKey" in entry and entry["editorialKey"] != fingerprint([row["event"], row["decision"], row["reason"]]):
+                    raise ValueError(f"{location}: editorial scene changed since classifications were checked")
+                if not isinstance(entry.get("codes"), list) or (decisions is not None and decisions != entry["codes"]):
+                    raise ValueError(f"{location}: conflicting or missing classifications")
+                decisions = entry["codes"]
+            if decisions is None:
+                decisions = [{"code": code, "decision": "considered"} for code in codes]
+            if (not isinstance(decisions, list)
+                    or any(not isinstance(item, dict) or set(item) != {"code", "decision"}
+                           or item["decision"] not in ("accepted", "considered", "setAside")
+                           for item in decisions)
+                    or [item["code"] for item in decisions] != codes):
+                raise ValueError(f"{location}: invalid or out-of-order per-code classifications")
+            scenes.append({"event": event, "decision": row["decision"], "codes": codes, "codeDecisions": decisions})
         result["reviews"][slug] = {"scenes": scenes}
         if original.get("publicScopeNote"):
             if not original.get("partial") or len(original["publicScopeNote"]) > 300:
@@ -257,7 +303,9 @@ def public_coverage(register):
     return checked_public(result)
 
 
-def export(payload, *, with_locators=False):
+def export(payload, *, with_locators=False, title_metadata=None):
+    if with_locators and title_metadata is not None:
+        raise ValueError("use the original occurrence metadata for a private locator export")
     if isinstance(payload, dict):
         paging = payload.get("pagingMetadata") or {}
         if paging.get("hasNext") or (paging.get("offset") or 0) > 0:
@@ -266,7 +314,8 @@ def export(payload, *, with_locators=False):
     if not isinstance(payload, list):
         raise ValueError("expected a list of Wix items or an object containing dataItems")
 
-    stories, occurrences = {}, {}
+    stories = dict(title_metadata or {})
+    occurrences = {}
     for index, item in enumerate(payload, 1):
         if not isinstance(item, dict) or not isinstance(item.get("data"), dict):
             raise ValueError(f"item {index} has no Wix data object")
@@ -274,10 +323,16 @@ def export(payload, *, with_locators=False):
         if data.get("editorialStatus") != "Reviewed":
             continue
         try:
-            story = public_story(data)
-            if stories.setdefault(story["id"], story) != story:
-                raise ValueError(f"inconsistent story metadata for {story['id']}")
-            entry = public_occurrence(data, story["id"])
+            if title_metadata is None:
+                story = public_story(data)
+                if stories.setdefault(story["id"], story) != story:
+                    raise ValueError(f"inconsistent story metadata for {story['id']}")
+                sid = story["id"]
+            else:
+                sid = required(data, "storyId", SLUG)
+                if sid not in title_metadata:
+                    raise ValueError(f"missing title record for {sid}")
+            entry = public_occurrence(data, sid)
             if entry["slug"] in occurrences:
                 raise ValueError(f"duplicate occurrence slug {entry['slug']}")
             occurrences[entry["slug"]] = entry
@@ -291,7 +346,7 @@ def export(payload, *, with_locators=False):
     rank = {s["id"]: i for i, s in enumerate(ordered)}
     entries = sorted(occurrences.values(), key=lambda o: (rank[o["story"]], o["sequence"], o["slug"]))
     catalog = dict(stories=ordered, occurrences=entries)
-    return catalog if with_locators else public_catalog(catalog)
+    return catalog if with_locators else public_catalog(catalog, title_metadata=title_metadata)
 
 
 if __name__ == "__main__":

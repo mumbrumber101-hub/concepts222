@@ -1,10 +1,41 @@
-# Publishing a motif index batch
+# Publishing the folklore motif index
 
-Publish each completed five-story reading under Reference → Motif Index before closing the round.
+The [public reader](https://mumbrumber101-hub.github.io/concepts222/motifs/) opens from Reference → Motif Index on Arrive at Easterwine. Its title directory and motif directory lead to the same readings. The [coverage register](https://mumbrumber101-hub.github.io/concepts222/motifs/coverage.html) records every examined scene, including scenes that produced no new occurrence.
 
-1. Export the Reviewed Wix rows with `python3 export_catalog.py < reviewed.json > catalog.json`. Produce the public register with `python3 export_catalog.py --coverage < editorial-coverage.json > coverage.json`.
-2. Keep bibliographical citations and the site's commentary links. Project occurrence IDs, story IDs, scene order and headings, and the primary and related motif codes, labels and degrees. Give each occurrence a heading that identifies the action in the story. For a work without a public edition, write the heading in your own words in the Reviewed Wix item’s `publicOccurrenceHeading` field (up to 10 words and 64 characters). The exporter also accepts this field as an override for published works. The sequence number records the occurrence’s place in the story. Keep incident narratives and comparison notes in the editorial record. Archive editions link to the item’s catalog record. A verified FANAC issue may link directly to its scan without a page locator. The public register stores scene headings, decision categories, and Baughman codes. Store the codes as an array of validated identifiers. For an incomplete source, set `partial: true` on the editorial review. Start the second-reading note with “Partial reading.” so that the same scope survives a round trip through the cumulative scene CSV. Use publicScopeNote for a short, page-free explanation of what a partial reading covers. Working titles in title-variants.json point to the existing story and its reading. The Coverage page takes publication citations from the public catalog. Give a published work a short, separately edited scene heading in `publicLabel` when one is available. Use its scene number otherwise. Works without a public edition always use scene numbers. The exporter never takes a caption from an editorial event description. Keep detailed evidence and reasoning, primary texts, page references, private source URLs, and internal reading checks in the editorial record.
-3. Verify prior occurrence IDs, story links, scene order, decisions, and codes. Publish the two public JSON files together on the Pages branch.
-4. Wait for deployment. Open the index through the site's Reference menu, follow a new entry, and check the live files, whole-story and scene totals before reporting publication.
+## Title and occurrence records
 
-[Motif Index](https://mumbrumber101-hub.github.io/concepts222/motifs/) · [Coverage](https://mumbrumber101-hub.github.io/concepts222/motifs/coverage.html)
+Edit a title once in the Wix CMS collection `LaffertyMotifTitles`. The Wix item ID is the stable story ID. Set the work type, verified publication information, public edition and commentary links, and reading status on this item. Use the publication field for a documented printing and indicate a translation, later edition, or backdated imprint where relevant. Leave an unknown date blank. Put an alternative title in the canonical record’s aliases array. Use optional titleParts for italic spans embedded within a title. A partial reading requires scopeNote. The count on each title tile comes from its reviewed occurrences.
+
+Use `LaffertyMotifOccurrences` for the editorial occurrence records. Each reviewed occurrence retains its stable slug, sequence, primary motif code, degree of correspondence, and any related motif assignments. Use publicOccurrenceHeading for a short reader-facing heading and optional publicGloss for a separately edited note. The private incident, classification rationale, source locators, and reading notes belong in the editorial master.
+
+## Publishing a release
+
+From this directory, retrieve the complete, ordered title snapshot with the Wix connector or `python3 pull_wix_titles.py --help`. Supply API credentials only to the server-side pull script. The website serves the verified release snapshot. Editing Wix metadata takes effect on the public reader after the next build and Pages publication.
+
+For changes confined to title metadata, run:
+
+```sh
+python3 publish_index.py --titles /path/to/wix-titles.json
+```
+
+For a reading release, export all reviewed occurrences and the complete private editorial register, update the two classification files described below, then run:
+
+```sh
+python3 publish_index.py --titles /path/to/wix-titles.json \
+  --occurrences /path/to/reviewed-occurrences.json \
+  --register /path/to/editorial-register.json
+```
+
+The builder writes catalog.json, coverage.json, title-variants.json, the directory in index.html, and the JavaScript-free readings.html. Use --output for staging. A title-only staging build needs the current catalog.json and coverage.json in the staging directory.
+
+## Editorial judgments and links
+
+The scene decision describes whether an editorial reading recorded a new occurrence. Each code mentioned in the same scene has its own disposition: accepted, considered, or set aside. A scene that produced no new occurrence can corroborate one already indexed. Record code decisions explicitly in scene-classifications.json. Its fingerprints bind the decision to the reviewed scene and its rationale. Keep the full rationale in the private editorial record. Use an edited publicLabel for a published work when appropriate and numbered scenes otherwise. For partial texts, preserve the partial marker and public limits of the reading.
+
+Map a published occurrence slug to its one-based scene number in occurrence-scenes.json. For a continuous or recurring episode supported by multiple scenes, give their numbers as an ordered array. An unresolved placement links to the complete reading. Verify the episode against the private incident and scene notes. A code may recur in several scenes. The builder checks that the target belongs to the same work and accepts the occurrence’s primary code.
+
+Keep #story/ID, #motif/CODE, #occurrence/SLUG, and existing coverage anchors stable. Compare links carry the selected pair in the compare query parameter. Before publishing, check prior IDs, scene order, edition links, alias resolution, public projections, and that every occurrence has its correct scene. Commit the generated files and both crosswalks together. After Pages deployment, follow the Wix Reference link in desktop and mobile views and test a title, a motif, a comparison, and a coverage scene.
+
+## Wix title repeater
+
+The Classic editor contains a saved dynamic list page called Lafferty Motif Titles (List), with a read-only dataset on LaffertyMotifTitles. The native repeater displays the title, work type, and Commentary link. Optional page code in wix-title-repeater.js adds canonical reading links, occurrence counts from the published snapshot, and the partial-reading scope. The file header documents the four page element IDs. Attaching this page code requires Velo. Publishing a Wix Classic revision releases all saved site edits together.
