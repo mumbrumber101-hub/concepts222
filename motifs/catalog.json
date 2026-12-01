@@ -6148,10 +6148,26 @@
       "story": "bird-master",
       "title": "The Whistling Elk announces the night of deaths",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "B147",
+          "text": "The whistling of the ghost animal announces deaths in the neighborhood that night. The quoted account distinguishes the elk from the man called Whistling Elk."
+        }
+      ],
       "code": "E574(i)",
       "motif": "A ghost animal appears as a death omen",
       "degree": "Close parallel",
-      "sceneNumber": 7
+      "parallels": [
+        {
+          "code": "B147",
+          "motif": "Animals furnish omens",
+          "degree": "Broad heading"
+        }
+      ],
+      "sceneNumbers": [
+        1,
+        7
+      ]
     },
     {
       "slug": "the-bird-master-leaves-his-summer-bones",
@@ -6467,6 +6483,12 @@
       "story": "bridlegoose",
       "title": "Bridlegoose’s parrot case strengthens Myra’s claim",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B211",
+          "text": "In the cited precedent, Bridlegoose’s parrot was awarded damages after a broom cost it its tail feathers. The court held that the parrot’s obscene speech could not justify its eviction by force."
+        }
+      ],
       "code": "K1655.2*",
       "motif": "A man uses a lawyer’s objection to an unwritten bargain against him",
       "degree": "Analogue",
@@ -6475,6 +6497,11 @@
           "code": "J1169",
           "motif": "Clever pleading",
           "degree": "Broad heading"
+        },
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Close parallel"
         }
       ],
       "sceneNumber": 5
@@ -6504,6 +6531,12 @@
       "story": "bright-coins-in-never-ending-stream",
       "title": "The robin answers Matthew",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B530",
+          "text": "The robin gives Matthew permission to eat the half-worm he needs to survive. The offer is made before the story ends. The reader does not see him eat."
+        }
+      ],
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
@@ -6512,6 +6545,11 @@
           "code": "B300",
           "motif": "Helpful animal",
           "degree": "Broad heading"
+        },
+        {
+          "code": "B530",
+          "motif": "Animals provide nourishment for a person",
+          "degree": "Analogue"
         }
       ],
       "sceneNumber": 8
@@ -7962,6 +8000,22 @@
       "motif": "An object is used for divination",
       "degree": "Analogue",
       "sceneNumber": 15
+    },
+    {
+      "slug": "steinleser-tries-to-decipher-an-osage-orange",
+      "story": "continued-on-next-rock",
+      "title": "Steinleser tries to decipher an Osage orange",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "J1772",
+          "text": "The grooves on the fruit resemble the writing Steinleser expects to see on a stone."
+        }
+      ],
+      "code": "J1772",
+      "motif": "One object is mistaken for another",
+      "degree": "Close parallel",
+      "sceneNumber": 13
     },
     {
       "slug": "florin-converses-with-his-newspaper",
@@ -10123,9 +10177,22 @@
       "story": "flaming-ducks-and-giant-bread",
       "title": "The meals at Joan’s court",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "C200",
+          "text": "Joan gives her people sulfur as a condiment because they are forbidden to eat salt."
+        }
+      ],
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "C200",
+          "motif": "A prohibition against eating",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 17
     },
     {
@@ -10565,6 +10632,22 @@
       ],
       "code": "H1300",
       "motif": "A quest for something unique",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
+      "slug": "garamask-knows-the-king-bear-by-his-smell",
+      "story": "frog-on-the-mountain",
+      "title": "Garamask knows the king bear by his smell",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "B730",
+          "text": "The individual bear’s odor carries his identity before he can be seen."
+        }
+      ],
+      "code": "B730",
+      "motif": "Fanciful color or smell of animals",
       "degree": "Broad heading",
       "sceneNumber": 8
     },
@@ -11239,6 +11322,38 @@
       "sceneNumber": 16
     },
     {
+      "slug": "the-country-boy-forbids-digging-at-the-grave",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The country boy forbids digging at the grave",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "C523",
+          "text": "The prohibition concerns digging at this particular spot. The boys leave it untested."
+        }
+      ],
+      "code": "C523",
+      "motif": "Taboo against digging",
+      "degree": "Broad heading",
+      "sceneNumber": 10
+    },
+    {
+      "slug": "old-sheps-howl-sends-the-boys-running",
+      "story": "ghost-in-the-corn-crib",
+      "title": "Old Shep’s howl sends the boys running",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "B521",
+          "text": "The boys use the dog’s call as the agreed warning to flee."
+        }
+      ],
+      "code": "B521",
+      "motif": "Animals warn people of danger",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "ginny-outshouts-susanna-shonk",
       "story": "ginny-wrapped-in-the-sun",
       "title": "Ginny wins the shouting contest",
@@ -11507,9 +11622,22 @@
       "story": "goldfish",
       "title": "Mathilde at the window",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J2301",
+          "text": "Leo sees Mathilde rehearse her scream and tidy the scene. Even after her lover confesses, Leo still trusts his wife and tells her who he is."
+        }
+      ],
       "code": "K1500",
       "motif": "Deception connected with adultery",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J2301",
+          "motif": "Gullible husbands",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -11559,9 +11687,22 @@
       "story": "gray-ghost-a-reminiscence",
       "title": "The club’s handshake",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "K1870",
+          "text": "Dugan hides beneath the hand-hole and seizes the new boy’s arm. The boy believes the Devil is pulling him into Hell until someone who knows the trick intervenes."
+        }
+      ],
       "code": "H1400",
       "motif": "A test of fear",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1870",
+          "motif": "Illusions",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -11711,6 +11852,22 @@
         }
       ],
       "sceneNumber": 22
+    },
+    {
+      "slug": "diehard-gives-hector-a-bolt-of-lightning",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard gives Hector a bolt of lightning",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "D2149.1.1",
+          "text": "The dead soldier grants a particular sign on request. A witch produces the bolt in Baughman’s entry."
+        }
+      ],
+      "code": "D2149.1.1",
+      "motif": "A witch produces lightning",
+      "degree": "Analogue",
+      "sceneNumber": 19
     },
     {
       "slug": "great-day-in-the-morning-01",
@@ -13205,6 +13362,22 @@
       "sceneNumber": 25
     },
     {
+      "slug": "the-guardian-bird-steals-the-otoole-diamond",
+      "story": "heart-of-stone-dear",
+      "title": "The guardian bird steals the O’Toole Diamond",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "K300",
+          "text": "The bird steals a jewel belonging to someone else during its recovery of the scattered shrine stone."
+        }
+      ],
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading",
+      "sceneNumber": 22
+    },
+    {
       "slug": "barnabys-forecast-for-the-rocket",
       "story": "the-hellaceous-rocket-of-harry-odonovan",
       "title": "Barnaby forecasts the fall",
@@ -13506,9 +13679,22 @@
       "story": "holy-woman",
       "title": "The blind man’s guide dog",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X100",
+          "text": "The blind dog and the blind man know the streets so well that neither ever discovers the other’s blindness."
+        }
+      ],
       "code": "K130",
       "motif": "A worthless animal is sold",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X100",
+          "motif": "Humor of disability",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -16166,9 +16352,22 @@
       "story": "ishmael-into-the-barrens",
       "title": "The straight run",
       "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "J21",
+          "text": "Ishmael’s mother tells him to run straight so the predictive sights will miss him. He sees that they do. A stray shot kills him after the advice has proved sound on the point she made."
+        }
+      ],
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J21",
+          "motif": "Advice borne out by experience",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 37
     },
     {
@@ -16187,6 +16386,22 @@
         }
       ],
       "sceneNumber": 39
+    },
+    {
+      "slug": "ishmael-senses-the-hunters-smelling-him",
+      "story": "ishmael-into-the-barrens",
+      "title": "Ishmael senses the hunters smelling him",
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "F647",
+          "text": "The hunter and the quarry can each detect the other at a distance. Ishmael’s special sense gives him warning even of the wire."
+        }
+      ],
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Broad heading",
+      "sceneNumber": 36
     },
     {
       "slug": "jack-bangs-eyes-01",
@@ -18887,6 +19102,22 @@
         }
       ],
       "sceneNumber": 23
+    },
+    {
+      "slug": "wanted-men-hide-on-the-model-makers-display-table",
+      "story": "the-man-who-made-models",
+      "title": "Wanted men hide on the model maker’s display table",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "K500",
+          "text": "Wrackwolf identifies the public display as the means of concealment in the earlier cases."
+        }
+      ],
+      "code": "K500",
+      "motif": "Escape from death or danger by deception",
+      "degree": "Broad heading",
+      "sceneNumber": 10
     },
     {
       "slug": "the-man-who-never-was-01",
@@ -26592,6 +26823,22 @@
       "sceneNumber": 13
     },
     {
+      "slug": "the-rental-man-hires-out-his-only-clock",
+      "story": "six-leagues-from-lop",
+      "title": "The rental man hires out his only clock",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X250",
+          "text": "The shoemaker’s second rental deprives him of the means to settle the first customer’s bill."
+        }
+      ],
+      "code": "X250",
+      "motif": "Jokes about other artisans and tradesmen",
+      "degree": "Broad heading",
+      "sceneNumber": 2
+    },
+    {
       "slug": "the-skinny-people-of-leptophlebo-street-01",
       "story": "the-skinny-people-of-leptophlebo-street",
       "title": "Canute mistakes Hoxie for a young man",
@@ -26863,6 +27110,25 @@
       "motif": "Sudden aging on return from fairyland",
       "degree": "Analogue",
       "sceneNumber": 18
+    },
+    {
+      "slug": "the-four-men-imitate-welkins-parachuteless-jump",
+      "story": "sky",
+      "title": "The four men imitate Welkin’s parachuteless jump",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J2401",
+          "text": "Imitating the feat kills the men who saw Welkin perform it safely."
+        }
+      ],
+      "code": "J2401",
+      "motif": "Fatal imitation",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        8,
+        17
+      ]
     },
     {
       "slug": "slippery-01",
@@ -27166,6 +27432,22 @@
       "motif": "Foolish boasting brings trouble on the speaker",
       "degree": "Close parallel",
       "sceneNumber": 15
+    },
+    {
+      "slug": "the-horse-traders-salve-lasts-only-until-the-sale",
+      "story": "smoe-and-the-implicit-clay",
+      "title": "The horse trader’s salve lasts only until the sale",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "K134",
+          "text": "The temporary cure conceals the defect from a prospective buyer. The legend supplies the trick as a customary practice."
+        }
+      ],
+      "code": "K134",
+      "motif": "Deceptive horse sale or trade",
+      "degree": "Close parallel",
+      "sceneNumber": 6
     },
     {
       "slug": "snake-cabin-01",
@@ -27688,6 +27970,22 @@
       "sceneNumber": 17
     },
     {
+      "slug": "thieves-take-the-dublin-elks-front-teeth",
+      "story": "something-rich-and-strange",
+      "title": "Thieves take the Dublin elk’s front teeth",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "K300",
+          "text": "The theft and resale belong to the account of the elk. The speculation about imitation teeth concerns other merchandise."
+        }
+      ],
+      "code": "K300",
+      "motif": "Thefts and cheats",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "a-special-condition-in-summit-city-two-languages",
       "story": "a-special-condition-in-summit-city",
       "title": "Fenwick describes a marriage conducted in two languages",
@@ -28048,6 +28346,22 @@
         }
       ],
       "sceneNumber": 13
+    },
+    {
+      "slug": "sharon-invites-the-ghosts-to-stay",
+      "story": "square-and-above-board",
+      "title": "Sharon invites the ghosts to stay",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "H1430",
+          "text": "Sharon treats the ghosts as neighbors with whom she expects to live."
+        }
+      ],
+      "code": "H1430",
+      "motif": "Fearless dealings with ghosts",
+      "degree": "Close parallel",
+      "sceneNumber": 16
     },
     {
       "slug": "st-poleanders-eve-01",
@@ -28721,9 +29035,22 @@
       "story": "this-boding-itch",
       "title": "Buford cuts off his own head",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "Buford’s severed head speaks after his body has slumped. Its independent life ends when the leopard destroys it."
+        }
+      ],
       "code": "X1726",
       "motif": "A man cuts off his own head",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E780",
+          "motif": "A bodily organ lives independently of the body",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 18
     },
     {
@@ -28745,6 +29072,22 @@
       "motif": "A fairy puts out the eye with which a midwife can see him",
       "degree": "Analogue",
       "sceneNumber": 19
+    },
+    {
+      "slug": "the-apes-laugh-over-their-palms",
+      "story": "this-boding-itch",
+      "title": "The apes laugh over their palms",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "The animals respond to the sight of their own palms with knowing laughter."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 13
     },
     {
       "slug": "gahn-fills-the-suggestion-accumulator",
@@ -29454,9 +29797,22 @@
       "story": "tongues-of-the-matagorda",
       "title": "Melas uncovers his children in the deer pits",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "N320",
+          "text": "Melas means to kill deer. On five occasions he unearths human bodies, among them his daughter and son."
+        }
+      ],
       "code": "D300",
       "motif": "An animal changes into a person",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N320",
+          "motif": "A person is killed unwittingly",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 15
     },
     {
@@ -29464,9 +29820,22 @@
       "story": "tongues-of-the-matagorda",
       "title": "Five men turn the cloud toward the bay",
       "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D1766",
+          "text": "Castillo prays to the Holy Ghost. At Esteban’s suggestion the five men pray, command and cajole together, and the cloud turns and rains. No single speaker is credited with the result."
+        }
+      ],
       "code": "D2143.1",
       "motif": "Rain produced by magic",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1766",
+          "motif": "Magic results produced by religious ceremony",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 18
     },
     {
@@ -30816,9 +31185,22 @@
       "story": "whittle-come-back",
       "title": "Whittle’s arrival brings out the confession",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "J1141",
+          "text": "The corpse is moved to the accomplices’ door. Their response to the apparent return of their victim is recorded and incriminates them."
+        }
+      ],
       "code": "E231.5",
       "motif": "A ghost returns and makes the murderer confess",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J1141",
+          "motif": "A confession is obtained by a ruse",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 13
     },
     {
@@ -31176,9 +31558,22 @@
       "story": "you-cant-go-back",
       "title": "The moon children win by yielding in a tug-of-war",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "The moon children loop the rope around Last Chance Tree when the visitors are on the slope. The seven Earth children use the anchored rope to climb to safety."
+        }
+      ],
       "code": "K70",
       "motif": "A contest of strength won by deception",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -31186,9 +31581,22 @@
       "story": "you-cant-go-back",
       "title": "Young clouds agree when to start a shower",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D2143.1",
+          "text": "Three young clouds speak in turn, then descend to start the shower. The clouds themselves decide when to send the rain."
+        }
+      ],
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2143.1",
+          "motif": "Rain produced by magic",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 9
     },
     {
