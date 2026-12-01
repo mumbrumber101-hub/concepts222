@@ -10,11 +10,12 @@ const families = {
   R:"Captives and fugitives", S:"Unnatural cruelty", T:"Sex", U:"The nature of life",
   V:"Religion", W:"Traits of character", X:"Humor", Z:"Miscellaneous groups of motifs"
 };
-function familyFilterLabel(letter) {
+function familyLabel(letter) {
   return letter === "K" ? "Deception" : families[letter];
 }
 const featureCode = "E422.1.11.3";
 const featurePair = ["old-halloweens-on-the-guna-slopes-06", "the-rooky-dukes-writing-hand"];
+const phoneDirectory = window.matchMedia("(max-width:700px)");
 const directorySize = 32;
 const byId = new Map(), byAlias = new Map(), bySlug = new Map(), byStory = new Map(), byCode = new Map();
 const titleIndex = new Map(), namesByStory = new Map(), codeIndex = new Map(), searchWords = new Map();
@@ -128,20 +129,36 @@ function directoryIntro(isTitle) {
   return '<header class="hero"><div><p class="kicker">R. A. Lafferty · Short fiction</p><h1>The <i>Motif</i> Index</h1>'+
     '<p class="lead">A catalogue of scenes in Lafferty’s fiction and their parallels in Ernest W. Baughman’s folktale index.</p></div>'+feature+'</header>';
 }
+function positionTitleFeature(feature) {
+  if (!feature) return;
+  const focusedLink=feature.contains(document.activeElement) ? document.activeElement : null;
+  if (phoneDirectory.matches) {
+    const cards=document.getElementById("cards");
+    const tiles=cards.querySelectorAll(".shelf .tile");
+    const browsing=!document.getElementById("search").value.trim();
+    const anchor=browsing && tiles.length ? tiles[Math.min(3,tiles.length)-1] : cards;
+    if (anchor.nextElementSibling !== feature) anchor.after(feature);
+  } else {
+    const hero=main.querySelector(".hero");
+    if (feature.parentElement !== hero) hero.append(feature);
+  }
+  if (focusedLink && focusedLink !== document.activeElement) focusedLink.focus({preventScroll:true});
+}
 function directory(state){
   const isTitle=state.kind==="titles",keys=isTitle?[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ","#"]:Object.keys(families);
   if(state.letter!=="All"&&!keys.includes(state.letter))state.letter="All";
   const keysUsed=new Set(isTitle?[...stories.map(initial),...[...byId.values()].flatMap(s=>(s.variants||[]).map(initial))]:motifs.map(m=>m.code[0]));
   const buttons=["All",...keys].map(ch=>{
-    const label=isTitle||ch==="All"?ch:familyFilterLabel(ch);
+    const label=isTitle||ch==="All"?ch:familyLabel(ch);
     const allLabel=ch==="All"?' aria-label="All '+(isTitle?"titles":"codes")+'"':"";
     return '<button type="button" data-letter="'+ch+'" aria-pressed="'+(ch===state.letter)+'"'+allLabel+
       (ch==="All"||keysUsed.has(ch)?"":" disabled")+'>'+escape(label)+'</button>';
   }).join("");
   const label=isTitle?"Search titles, scenes or motif codes":"Search motif names, codes or titles";
-  main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div><h2>'+(isTitle?"Story titles":"Motif codes")+
-    '</h2><p class="numbers">'+(isTitle?plural(stories.length,"title")+' · '+plural(bySlug.size,"occurrence"):plural(motifs.length,"code")+
-    ' · '+plural(motifs.reduce((n,m)=>n+m.items.size,0),"motif assignment"))+'</p></div><form class="searchform" role="search"><div class="searchwrap">'+
+  main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div>'+
+    (isTitle?'<h2>Story titles</h2>':'<h2 class="sr">Motif entries</h2>')+
+    '<p class="numbers">'+(isTitle?plural(stories.length,"title")+' · '+plural(bySlug.size,"occurrence"):"")+
+    '</p></div><form class="searchform" role="search"><div class="searchwrap">'+
     '<span class="glass" aria-hidden="true"></span><label for="search" class="sr">'+label+'</label>'+
     '<input type="search" id="search" placeholder="'+(isTitle?'Title, scene, or motif code':'Motif, code, or title')+'" value="'+escape(state.q)+'" autocomplete="off" spellcheck="false">'+
     '<button class="lookup" type="submit" aria-label="Open exact match or show search results">Go</button></div></form></div>'+
@@ -149,6 +166,7 @@ function directory(state){
     '<div class="letters'+(isTitle?'':' motif-families')+'" id="directory-letters" role="group" aria-label="'+(isTitle?'Initial letter':'Motif family')+'">'+buttons+
     '</div><p class="statusline" id="results" role="status"></p><div id="cards"></div></section>';
   const input=document.getElementById("search"),cards=document.getElementById("cards");
+  const feature=main.querySelector(".exhibit");
   const letterToggle=main.querySelector(".letter-toggle");
   function updateToggleLabel(){
     if(isTitle){
@@ -156,7 +174,7 @@ function directory(state){
       return;
     }
     const showFamily=state.letter!=="All" && letterToggle.getAttribute("aria-expanded")==="false";
-    letterToggle.textContent=showFamily?familyFilterLabel(state.letter):"Browse motif families";
+    letterToggle.textContent=showFamily?familyLabel(state.letter):"Browse motif families";
   }
   function expandLetters(open){
     letterToggle.setAttribute("aria-expanded",String(open));
@@ -179,6 +197,15 @@ function directory(state){
   main.querySelector("form").onsubmit=e=>{e.preventDefault();if(target)navigate(target);else{const first=cards.querySelector("a");if(first)first.focus();}};
   function draw() {
     updateToggleLabel();
+    if(!isTitle){
+      const all=state.letter==="All";
+      const heading=all?"Index of motifs":familyLabel(state.letter);
+      const entries=all?motifs:motifs.filter(m=>m.code[0]===state.letter);
+      main.querySelector("h1").textContent=heading;
+      document.title=heading+" · Arrive at Easterwine";
+      main.querySelector(".numbers").textContent=plural(entries.length,"code")+" · "+
+        plural(entries.reduce((n,m)=>n+m.items.size,0),"motif assignment");
+    }
     for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(state.letter===b.dataset.letter));
     const q=normalize(state.q),words=q.split(" ").filter(Boolean);
     const exactWorks=titleIndex.get(q);
@@ -244,8 +271,11 @@ function directory(state){
     }
     if(!hitCount&&!group.length&&!extra)fragments.push('<p class="empty">No matching entries. <button type="button" id="resetSearch">Clear search</button></p>');
     cards.innerHTML=fragments.join("");
-    document.getElementById("results").textContent=q?(hitCount>1?hitCount+" exact matches for “"+state.q+"”.":hitCount?"Exact match for “"+state.q+"”.":group.length||extra?"Search results for “"+state.q+"”.":"No matching titles, motifs or occurrences.") :
-      state.letter!=="All"?(isTitle?state.letter+' · ':"")+plural(group.length,isTitle?"title":"code"):"";
+    positionTitleFeature(feature);
+    const results=document.getElementById("results");
+    results.classList.toggle("sr",!isTitle&&!q);
+    results.textContent=q?(hitCount>1?hitCount+" exact matches for “"+state.q+"”.":hitCount?"Exact match for “"+state.q+"”.":group.length||extra?"Search results for “"+state.q+"”.":"No matching titles, motifs or occurrences.") :
+      state.letter!=="All"?(isTitle?state.letter:familyLabel(state.letter))+' · '+plural(group.length,isTitle?"title":"code"):"";
     for(const id of ["more","moreOccurrences"]){const button=document.getElementById(id);if(button)button.onclick=()=>{
       const prior=state.limit;state.limit+=directorySize;updateAddress();draw();
       const selector=id==="moreOccurrences"?".extra-results li a[href^='#occurrence/']":isTitle?".shelf .tile":".motifcards .motifline";
@@ -324,7 +354,7 @@ function storyView(s,slug) {
 function motifView(m){
   const found=stories.filter(s=>m.stories.has(s.id));
   let limit=realNumber(history.state?.expanded,10);
-  main.innerHTML='<header class="detailhead">'+backLink("motifs")+'<p class="kicker">Baughman motif · '+escape(families[m.code[0]]||"")+
+  main.innerHTML='<header class="detailhead">'+backLink("motifs")+'<p class="kicker">Baughman motif · '+escape(familyLabel(m.code[0])||"")+
     '</p><h1>'+escape(m.name)+'</h1><p class="detailmeta"><span class="code">'+escape(m.code)+'</span><span class="thin">/</span>'+
     plural(found.length,"story","stories")+'<span class="thin">/</span>'+plural(m.items.size,"occurrence")+
     '</p></header><section class="directory"><h2 class="secttitle">Across the stories</h2><div id="matches"></div></section>';
@@ -404,6 +434,7 @@ async function init(){
   window.addEventListener("popstate",()=>{if(lastHash!==location.hash)renderPage({restore:history.state?.position});});
   window.addEventListener("hashchange",()=>{if(lastHash!==location.hash)renderPage({restore:history.state?.position});});
   window.addEventListener("pagehide",()=>storePosition());
+  phoneDirectory.addEventListener("change",()=>positionTitleFeature(main.querySelector(".exhibit")));
   renderPage({initialPage:true,restore:history.state?.position});
 }
 init().catch(()=>{

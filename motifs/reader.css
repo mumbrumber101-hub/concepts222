@@ -850,6 +850,12 @@ h1,h2,h3,a,p {
     gap:0 12px;
     align-items:center;
   }
+  .tiles > .exhibit {
+    margin:6px 0 2px;
+  }
+  #cards + .exhibit {
+    margin-top:18px;
+  }
   .feature .kicker {
     font-size:9px;
   }

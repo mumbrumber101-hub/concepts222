@@ -9,7 +9,7 @@
 <style>
 :root{--ink:#231f1a;--green:#284a3f;--wine:#77382e;--paper:#fcfbf7;--panel:#f2f1e9;--line:#cdc9bc;--muted:#605e53;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--serif)}a{color:var(--green);text-underline-offset:.17em}a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a4542e;outline-offset:3px}header{border-bottom:1px solid var(--line)}main,.bar{max-width:1160px;margin:auto;padding-inline:clamp(18px,4.4vw,64px)}.bar{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:21px;color:var(--ink);text-decoration:none}.bar nav,.small,footer,.source,.filter{font:14px/1.55 var(--sans)}.skip{position:absolute;left:-150vw}.skip:focus{left:12px;top:6px;padding:8px;background:var(--paper)}
-.intro{padding:clamp(28px,5vw,62px) 0 20px}.intro h1{font:normal clamp(35px,5.1vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.intro p{max-width:760px;color:var(--muted);font-size:18px;margin:0}.summary-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0;padding-block:18px;gap:18px}.summary-counts dd{font:normal clamp(28px,3.5vw,42px)/1.1 var(--serif);margin:0 0 3px}.summary-counts dt{color:var(--muted);font:13px/1.45 var(--sans)}.summary-counts>div{display:flex;flex-direction:column-reverse}.scope{margin:12px 0 26px;color:var(--muted)}h2{font:normal clamp(25px,3.2vw,36px)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 10px}p{margin:7px 0 11px}details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding-block:11px;overflow-wrap:anywhere}summary::marker{color:var(--green)}section{margin:28px 0}.method{margin:15px 0 30px;color:var(--muted)}.method summary{font:600 15px/1.5 var(--sans);color:var(--ink)}.method p{max-width:850px}.method[open]{padding-bottom:8px}.review summary,.group>summary{font-size:20px}.review:target{border-top:2px solid var(--green)}.review summary .small{color:var(--muted);margin-left:.65em}.review-body{margin:0 0 21px clamp(0px,2.5vw,27px)}.source{color:var(--muted);margin:3px 0 9px}.links{display:flex;gap:8px 20px;flex-wrap:wrap}.scenes{padding-left:1.6em;margin:12px 0}.scenes li{padding:9px 0;border-top:1px solid var(--line)}.scenes li::marker{color:var(--muted);font:13px var(--sans)}.decision{font-weight:650;color:var(--green)}.decision.rejected{color:var(--wine)}.decision.open{color:var(--ink)}.event{margin:2px 0}.reason{color:var(--muted)}.group{padding-bottom:0}.group[open]{padding-bottom:15px}.group>summary{font-weight:normal}.group-list{margin:10px 0;padding-left:2.2em}.group-list li{padding:4px 0}.item{display:flex;justify-content:space-between;align-items:baseline;gap:8px 22px}.item .small{color:var(--muted);text-align:right;flex-shrink:0}.inventory{list-style:none;margin:12px 0;padding:0}.inventory li{border-top:1px solid var(--line);padding:8px 0}.inventory .small{font-size:13px}.filter{display:flex;gap:10px 22px;align-items:flex-end;flex-wrap:wrap}.filter label{display:grid;gap:4px}.filter input,.filter select{background:#fff;color:var(--ink);border:1px solid #8e8a7c;border-radius:3px;padding:8px 10px;min-height:42px;font:15px var(--sans);max-width:100%}.filter input{width:clamp(190px,43vw,350px)}footer{margin:30px 0 24px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
+.intro{padding:clamp(28px,5vw,62px) 0 20px}.intro h1{font:normal clamp(35px,5.1vw,64px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.intro p{max-width:760px;color:var(--muted);font-size:18px;margin:0}.summary-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0;padding-block:18px;gap:18px}.summary-counts dd{font:normal clamp(28px,3.5vw,42px)/1.1 var(--serif);margin:0 0 3px}.summary-counts dt{color:var(--muted);font:13px/1.45 var(--sans)}.summary-counts>div{display:flex;flex-direction:column-reverse}.scope{margin:12px 0 26px;color:var(--muted)}h2{font:normal clamp(25px,3.2vw,36px)/1.2 var(--serif);letter-spacing:-.025em;margin:0 0 10px}p{margin:7px 0 11px}details{border-top:1px solid var(--line)}summary{cursor:pointer;min-height:44px;padding-block:11px;overflow-wrap:anywhere}summary::marker{color:var(--green)}section{margin:28px 0}.method{margin:15px 0 30px;color:var(--muted)}.method summary{font:600 15px/1.5 var(--sans);color:var(--ink)}.method p{max-width:850px}.method[open]{padding-bottom:8px}.review summary,.group>summary{font-size:20px}.review:target{border-top:2px solid var(--green)}.review summary .small{color:var(--muted);margin-left:.65em}.review-body{margin:0 0 21px clamp(0px,2.5vw,27px)}.source{color:var(--muted);margin:3px 0 9px}.links{display:flex;gap:8px 20px;flex-wrap:wrap}.scenes{list-style:none;padding:0;margin:12px 0}.scenes li{padding:12px clamp(8px,1.5vw,16px);border-top:1px solid var(--line)}.scene-heading{margin:0 0 5px;font:normal 21px/1.26 var(--serif);overflow-wrap:anywhere}.scene-context{display:block;color:var(--muted);font:14px/1.55 var(--sans)}.scene-heading .event{display:block;margin-top:3px}.decision{font-weight:650;color:var(--green)}.decision.rejected{color:var(--wine)}.decision.open{color:var(--ink)}.reason{color:var(--muted)}.group{padding-bottom:0}.group[open]{padding-bottom:15px}.group>summary{font-weight:normal}.group-list{margin:10px 0;padding-left:2.2em}.group-list li{padding:4px 0}.item{display:flex;justify-content:space-between;align-items:baseline;gap:8px 22px}.item .small{color:var(--muted);text-align:right;flex-shrink:0}.inventory{list-style:none;margin:12px 0;padding:0}.inventory li{border-top:1px solid var(--line);padding:8px 0}.inventory .small{font-size:13px}.filter{display:flex;gap:10px 22px;align-items:flex-end;flex-wrap:wrap}.filter label{display:grid;gap:4px}.filter input,.filter select{background:#fff;color:var(--ink);border:1px solid #8e8a7c;border-radius:3px;padding:8px 10px;min-height:42px;font:15px var(--sans);max-width:100%}.filter input{width:clamp(190px,43vw,350px)}footer{margin:30px 0 24px;padding-top:14px;border-top:1px solid var(--line)}[hidden]{display:none!important}
 @media(max-width:600px){.brand{font-size:19px}.bar nav{font-size:13px}.summary-counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.intro p{font-size:16px}.item{display:block}.item .small{display:block;text-align:left}.review summary .small{display:block;margin:.18em 0 0 1.2em}.filter label{width:100%}.filter input,.filter select{width:100%}}
 .filter{margin:18px 0 8px}.filter label{font-weight:600}.filter input,.filter select{font-weight:400}.filter button{font:inherit;color:var(--green);background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:8px 12px;min-height:42px;cursor:pointer}.filter button:focus-visible{outline:3px solid #a4542e;outline-offset:3px}.code-line{margin:3px 0;font:14px/1.55 var(--sans);color:var(--muted)}.code-line strong{font-weight:600;color:var(--ink)}.scenes li{scroll-margin-top:12px}.scenes li:target,.scenes li:focus-visible{background:var(--panel);outline:2px solid var(--green);outline-offset:2px}.variant-row{border-top:1px solid var(--line);padding:11px 0}.review,.variant-row{scroll-margin-top:12px}.variant-row:focus{outline:2px solid var(--green)}.review summary:focus-visible{outline-offset:-2px}.review-body .links a{padding-block:3px}.method{margin:12px 0 18px}.method .summary-counts{margin:8px 0 12px}
 </style>
@@ -78,25 +78,36 @@ const dispositionLabels = {accepted:"Accepted", considered:"Considered", setAsid
 const sceneLabels = {accepted:"Accepted", open:"Open question", rejected:"No new occurrence"};
 const folded = text => text.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘']/g,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 
-function renderScene(scene, indexedCodes, storyId, number, occurrences) {
-  const item = node("li"), meta = node("div",undefined,"small");
+function renderScene(scene, indexedCodes, storyId, storyTitle, number, occurrences) {
+  const item = node("li");
   item.id = "scene-"+storyId+"-"+number;
   item.tabIndex = -1;
-  meta.append("Scene decision · ",node("span",sceneLabels[scene.decision] || scene.decision,"decision "+scene.decision));
-  const permalink = link("Scene link","#"+item.id);
-  permalink.setAttribute("aria-label","Link to scene "+number);
-  meta.append(" · ",permalink);
-  item.append(meta,node("p",scene.event,"event"));
+  const heading = node("h3",undefined,"scene-heading");
+  heading.id = item.id+"-heading";
+  item.setAttribute("aria-labelledby",heading.id);
+  const context = node("span",undefined,"scene-context");
+  const sceneName = "Scene "+number;
+  context.append(link(storyTitle,reviewLink(storyId))," · ",link(sceneName,"#"+item.id));
+  heading.append(context);
+  if (scene.event && scene.event !== sceneName) heading.append(node("span",scene.event,"event"));
+  item.append(heading);
   const decisions = new Map();
   for (const ref of scene.codeDecisions || []) {
     if (Object.hasOwn(dispositionLabels,ref.decision)) decisions.set(ref.code,ref.decision);
   }
   const codes = sceneCodes(scene);
+  const allAccepted = scene.decision === "accepted" && codes.length > 0 && codes.every(code => decisions.get(code) === "accepted");
+  if (!allAccepted) {
+    const overall = node("p",undefined,"code-line");
+    if (codes.length) overall.append("Scene decision · ");
+    overall.append(node("span",sceneLabels[scene.decision] || scene.decision,"decision "+scene.decision));
+    item.append(overall);
+  }
   for (const [status,label] of Object.entries(dispositionLabels)) {
     const matching = codes.filter(code => (decisions.get(code) || "considered") === status);
     if (!matching.length) continue;
     const line = node("p",undefined,"code-line");
-    line.append(node("strong",label), " · ");
+    line.append(allAccepted ? node("span",label,"decision accepted") : node("strong",label), " · ");
     matching.forEach((code,i) => {
       if (i) line.append(", ");
       if (indexedCodes.has(code)) line.append(link(code,"./#motif/"+encodeURIComponent(code)));
@@ -192,7 +203,9 @@ function render(data,catalog) {
       body.append(refs);
     }
     const list = node("ol",undefined,"scenes");
-    review.scenes.forEach((scene,i) => list.append(renderScene(scene,indexedCodes,id,i+1,byScene.get(id+"/"+(i+1)))));
+    list.setAttribute("role","list");
+    const title = workTitle(publication || inventoryById.get(id) || queueById.get(id) || {id,title:id});
+    review.scenes.forEach((scene,i) => list.append(renderScene(scene,indexedCodes,id,title.cloneNode(true),i+1,byScene.get(id+"/"+(i+1)))));
     body.append(list);
     return body;
   }
