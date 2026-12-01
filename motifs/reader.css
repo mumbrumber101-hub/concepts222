@@ -350,6 +350,19 @@ h1,h2,h3,a,p {
   margin-right:5px;
 }
 
+.letters.motif-families {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));
+  align-items:stretch;
+  gap:2px 6px;
+}
+
+.motif-families button,.motif-families button:first-child {
+  margin:0;
+  padding-inline:8px;
+  text-align:left;
+}
+
 .letters button:disabled {
   opacity:.4;
   cursor:default;
@@ -890,6 +903,9 @@ h1,h2,h3,a,p {
     margin-top:0;
     gap:2px;
     padding-bottom:10px;
+  }
+  .letters.motif-families {
+    grid-template-columns:repeat(2,minmax(0,1fr));
   }
   .letters button {
     min-width:0;
