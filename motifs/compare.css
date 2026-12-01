@@ -26,6 +26,8 @@
 .mt-label, .mt-degree { color:var(--muted,#605e53); }
 .mt-label { display:block; font-weight:650; }
 .mt-degree { display:block; }
+.mt-gloss { margin: .35em 0 .8em; line-height: 1.45; }
+.mt-edition strong { display: block; }
 .mt-feedback:empty, .mt-reader-status:empty { margin:0; }
 .mt-feedback:not(:empty), .mt-reader-status:not(:empty) { margin:8px 0; }
 .mt-edition { margin:10px 0; }

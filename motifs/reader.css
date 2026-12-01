@@ -211,10 +211,14 @@ h1,h2,h3,a,p {
   margin:13px 0 7px;
 }
 
-.featurecode {
-  font-family:var(--mono);
-  font-size:12px;
-  color:#d1ddca;
+.feature-listing {
+  display:inline-flex;
+  align-items:center;
+  margin-top:3px;
+  min-height:32px;
+  font-size:13px;
+  color:var(--leaf);
+  text-underline-offset:3px;
 }
 
 .featurefoot {
@@ -317,6 +321,9 @@ h1,h2,h3,a,p {
   color:#5c6157;
 }
 
+.letter-toggle {
+  display:none;
+}
 .letters {
   display:flex;
   gap:3px;
@@ -496,6 +503,13 @@ h1,h2,h3,a,p {
 .aliasnote {
   border-color:var(--leaf);
 }
+.aliasnote p+p { margin-top:.45em; }
+.form-source {
+  margin-inline-start:.5em;
+  font:13px var(--sans);
+  color:var(--leaf);
+  text-underline-offset:3px;
+}
 
 .detailgrid {
   border-top:1px solid #46574a;
@@ -543,6 +557,10 @@ h1,h2,h3,a,p {
   gap:9px;
   align-items:baseline;
   flex-wrap:wrap;
+}
+.ref .gloss {
+  flex-basis:100%;
+  margin:0 0 4px;
 }
 
 .ref a,.textlink {
@@ -761,16 +779,16 @@ h1,h2,h3,a,p {
     width:calc(100% - 32px);
   }
   .bar {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    gap:0 8px;
     height:auto;
-    min-height:52px;
-    flex-wrap:wrap;
-    gap:0 16px;
-    position:relative;
-    padding-top:8px;
+    padding-top:3px;
   }
   .brand {
     font-size:20px;
     gap:9px;
+    min-height:44px;
   }
   .book {
     transform:scale(.82);
@@ -786,9 +804,11 @@ h1,h2,h3,a,p {
     border:0;
   }
   .nav {
+    grid-column:1/-1;
+    grid-row:2;
     width:100%;
     margin-left:0;
-    height:36px;
+    min-height:44px;
     gap:21px;
   }
   .nav a {
@@ -826,8 +846,9 @@ h1,h2,h3,a,p {
     grid-column:1;
     grid-row:2;
   }
-  .featurecode {
-    display:none;
+  .feature-listing {
+    min-height:44px;
+    margin-top:0;
   }
   .featurefoot {
     grid-column:2;
@@ -858,19 +879,54 @@ h1,h2,h3,a,p {
   }
   .searchwrap {
     width:100%;
-    height:41px;
+    height:46px;
+  }
+  .searchwrap input {
+    font-size:16px;
   }
   .letters {
-    margin-top:13px;
-    gap:1px;
-    padding-bottom:12px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(44px,1fr));
+    margin-top:0;
+    gap:2px;
+    padding-bottom:10px;
   }
   .letters button {
-    min-width:25px;
-    padding:6px 5px;
-    line-height:14px;
-    font-size:12px;
+    min-width:0;
+    min-height:44px;
+    padding:4px;
+    line-height:20px;
+    font-size:14px;
   }
+  .letters button:first-child {
+    padding-inline:4px;
+    margin:0;
+  }
+  .letter-toggle {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+    min-height:44px;
+    margin-top:6px;
+    padding:0 4px;
+    border:0;
+    border-bottom:1px solid var(--line);
+    background:transparent;
+    color:var(--forest);
+    font-size:14px;
+  }
+  .letter-toggle::after {
+    content:"";
+    width:7px;
+    height:7px;
+    margin-right:6px;
+    border-right:1.5px solid currentColor;
+    border-bottom:1.5px solid currentColor;
+    transform:rotate(45deg);
+  }
+  .letter-toggle[aria-expanded=true]::after { transform:rotate(225deg); }
+  .letter-toggle[aria-expanded=false]+.letters { display:none; }
   .shelf {
     grid-template-columns:23px 1fr;
     gap:10px;
@@ -893,7 +949,7 @@ h1,h2,h3,a,p {
     margin-bottom:4px;
   }
   .metadata {
-    font-size:11px;
+    font-size:13px;
   }
   .load {
     margin-left:33px;
@@ -998,20 +1054,6 @@ h1,h2,h3,a,p {
   text-underline-offset:3px;
 }
 
-@media(min-width:360px) and (max-width:700px) {
-  .letters {
-    display:grid;
-    grid-template-columns:repeat(14,minmax(0,1fr));
-  }
-  .letters button {
-    min-width:0;
-  }
-  .letters button:first-child {
-    padding-inline:2px;
-    margin:0;
-  }
-}
-
 .bar .compare-trigger {
   background:transparent;
   border:1px solid #98a796;
@@ -1089,7 +1131,7 @@ h1,h2,h3,a,p {
   max-width:760px;
 }
 
-.exact h3,.extra-results h3 {
+.exact>h3,.extra-results>h3 {
   font:600 12px var(--sans);
   color:var(--leaf);
   letter-spacing:.03em;
@@ -1133,7 +1175,7 @@ h1,h2,h3,a,p {
   font:13px var(--sans);
 }
 
-.gloss {
+.gloss,.scene-edition {
   font-size:14px;
   line-height:1.5;
   margin:8px 0;
@@ -1194,11 +1236,15 @@ main :focus-visible {
 
 @media(max-width:700px) {
   .bar .compare-trigger {
-    position:absolute;
-    right:0;
-    top:8px;
-    font-size:12px;
-    padding:5px 8px;
+    grid-column:2;
+    grid-row:1;
+    min-height:44px;
+    font-size:13px;
+    padding:6px 10px;
+  }
+  .lookup {
+    min-width:44px;
+    padding-inline:7px;
   }
   .bar .nav {
     gap:16px;

@@ -11,7 +11,7 @@ COLLECTION = "LaffertyMotifTitles"
 QUERY_URL = "https://www.wixapis.com/wix-data/v2/items/query"
 SITE_ID = "d85aedc1-a24f-4e02-93a3-74601030f211"
 FIELDS = (
-    "title", "titleParts", "workType", "publicationYear", "firstPublication", "edition",
+    "title", "titleParts", "workType", "publicationYear", "firstPublication", "edition", "publicationVariants",
     "sourceUrl", "commentaryUrl", "aliases", "readingStatus", "scopeNote",
 )
 

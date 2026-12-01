@@ -32,6 +32,29 @@ def public_url(value, key):
     return value
 
 
+def published_forms(data):
+    forms = data.get('publicationVariants')
+    if forms is None:
+        return []
+    if not isinstance(forms, list):
+        raise ValueError('publicationVariants must be an array')
+    output = []
+    seen = set()
+    for form in forms:
+        if not isinstance(form, dict) or form.get('type') not in {'publication', 'translation'}:
+            raise ValueError('expected a documented publication or translation title')
+        title = ex.required(form, 'title')
+        key = (title.casefold(),form['type'])
+        if key in seen:
+            raise ValueError(f'duplicate publication form: {title}')
+        seen.add(key)
+        item = dict(title=title, type=form['type'], source=public_url(ex.required(form,'source'),'title source'))
+        if form.get('citation'):
+            item['citation'] = ex.public_note(form,'citation')
+        output.append(item)
+    return output
+
+
 def title_records(rows):
     if not isinstance(rows, list) or not rows:
         raise ValueError('expected a complete Wix title item list')
@@ -60,6 +83,9 @@ def title_records(rows):
             if ''.join(p['text'] for p in parts) != story['title']:
                 raise ValueError(f'title markup does not reproduce {sid}')
             story['titleParts'] = parts
+        forms = published_forms(data)
+        if forms:
+            story['publicationVariants'] = forms
         for alias in data.get('aliases') or []:
             aid = ex.required(alias, 'id', ex.SLUG)
             if aid == sid or aid in variants or aid in titles:
@@ -181,6 +207,10 @@ def static_readings(catalog):
             if s.get('source'):
                 citation = f'<a href="{escape(s["source"],quote=True)}">{citation}</a>'
             parts.append(f'<p>{citation}</p>')
+        for form in s.get('publicationVariants', []):
+            kind = 'Published as' if form['type']=='publication' else 'Translated as'
+            source = escape(form.get('citation') or 'Source')
+            parts.append(f'<p>{kind} “{marked_text(form["title"])}” · <a href="{escape(form["source"],quote=True)}">{source}</a></p>')
         if scope:
             parts.append('<p><strong>Partial reading.</strong> '+escape(scope)+'</p>')
         links = [f'<a href="./#story/{sid}">Interactive reading</a>']
@@ -188,9 +218,22 @@ def static_readings(catalog):
             links.append(f'<a href="{escape(s["commentary"],quote=True)}">Story commentary</a>')
         parts.append('<p>'+' · '.join(links)+'</p><ol>')
         for o in by_story[sid]:
-            refs = [f'{escape(t["code"])} · {escape(t["motif"])} ({escape(t["degree"])})' for t in (o,*o.get('parallels',[]))]
-            gloss = '<br>'+escape(o['publicGloss']) if o.get('publicGloss') else ''
-            parts.append(f'<li id="entry-{o["slug"]}"><strong>{escape(o["title"])}</strong>'+gloss+'<br>'+'<br>'.join(refs)+'</li>')
+            notes = {g['code']:g['text'] for g in o.get('assignmentGlosses', [])}
+            if o.get('publicGloss'):
+                notes.setdefault(o['code'],o['publicGloss'])
+            lines = []
+            for ref in (o,*o.get('parallels',[])):
+                line = f'{escape(ref["code"])} · {escape(ref["motif"])} ({escape(ref["degree"])})'
+                if ref['code'] in notes:
+                    line += '<br>'+escape(notes[ref['code']])
+                lines.append(line)
+            if o.get('supportingEdition'):
+                w = o['supportingEdition']
+                edition = '<strong>Edition for this scene</strong> · '+format_publication(w['citation'],matcher)
+                if w.get('note'):
+                    edition += ' '+format_publication(w['note'],matcher)
+                lines.append(edition)
+            parts.append(f'<li id="entry-{o["slug"]}"><strong>{escape(o["title"])}</strong><br>'+'<br>'.join(lines)+'</li>')
         parts.append('</ol><p><a href="./">Title directory</a></p></section>')
         sections.append('\n'.join(parts))
     page = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Story readings | Folklore Motif Index</title><style>body{max-width:46rem;margin:2rem auto;padding:0 1.2rem;font:1.1rem/1.5 Georgia,serif;color:#243129;background:#fcfaf4}h2{font-weight:normal}section{border-top:1px solid #b3b8aa;margin:2rem 0}a{color:#284a3f}li{margin:.55rem 0}</style></head><body><header><a href="./">The Motif Index</a></header><main><h1>Story readings</h1>'''

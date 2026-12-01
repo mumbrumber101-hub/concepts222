@@ -3,6 +3,7 @@
   "use strict";
   let entries, works, trigger, dialog, notice;
   let selected = new Set();
+  let selectionBeforeFeature = null;
   const storageKey = "motif-comparison:" + location.pathname;
   const escape = value => String(value ?? "").replace(/[&<>"']/g,
     c => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"}[c]));
@@ -13,6 +14,18 @@
     if (first) fields.push(window.MotifReader.publicationHTML(story));
     if (edition && edition !== first) fields.push(window.MotifReader.editionHTML(story));
     return fields;
+  }
+
+  function glossFor(occurrence, ref) {
+    const gloss = occurrence.assignmentGlosses?.find(item => item.code === ref.code);
+    return gloss?.text || (ref.code === occurrence.code ? occurrence.publicGloss || "" : "");
+  }
+
+  function supportingEditionHTML(occurrence) {
+    const edition = occurrence.supportingEdition;
+    if (!edition?.citation) return "";
+    const render = value => window.MotifReader.editionHTML({edition:value});
+    return [render(edition.citation), render(edition.note)].filter(Boolean).join(" ");
   }
 
   function indexURL(published = false) {
@@ -68,7 +81,9 @@
     const story = works.get(occurrence.story);
     const url = entryURL("occurrence", occurrence.slug, true);
     const title = finishTitle("“" + escape(occurrence.title) + "”");
-    const source = "R. A. Lafferty, " + finishTitle(titleHTML(story)) + " " + publicationLines(story).join(" ");
+    const witness = supportingEditionHTML(occurrence);
+    const publication = witness ? "Text cited from " + witness : publicationLines(story).join(" ");
+    const source = "R. A. Lafferty, " + finishTitle(titleHTML(story)) + " " + publication;
     const references = [occurrence, ...(occurrence.parallels || [])].map((ref, i) =>
       (i ? "Related" : "Primary") + " · " + escape(ref.code) + " · " +
       escape(ref.motif) + " · " + escape(ref.degree));
@@ -80,22 +95,26 @@
       text: lines.map(plainText).join("\n")};
   }
 
-  function refRow(ref, type) {
+  function refRow(occurrence, ref, type) {
+    const gloss = glossFor(occurrence,ref);
     return '<li><span class="mt-label">' + type + '</span> <a href="' +
       escape(entryURL("motif", ref.code)) + '">' + escape(ref.code) + " · " +
-      escape(ref.motif) + '</a> <span class="mt-degree">' + escape(ref.degree) + '</span></li>';
+      escape(ref.motif) + '</a> <span class="mt-degree">' + escape(ref.degree) + '</span>' +
+      (gloss ? '<p class="mt-gloss">' + escape(gloss) + '</p>' : '') + '</li>';
   }
 
   function comparisonCard(slug) {
     const o = entries.get(slug), s = works.get(o.story), key = escape(slug), name = escape(o.title);
+    const witness = supportingEditionHTML(o);
     const edition = publicationLines(s).join(" ");
     const sourceLink = s.source && /^https?:\/\//i.test(s.source)
       ? '<a href="' + escape(s.source) + '">' + edition + '</a>' : edition;
     return '<article class="mt-item"><p class="mt-story"><a href="' +
       escape(entryURL("story", s.id)) + '">' + titleHTML(s) + '</a></p><h3><a href="' +
       escape(entryURL("occurrence", slug)) + '">' + name + '</a></h3><ul class="mt-refs">' +
-      refRow(o,"Primary") + (o.parallels || []).map(r => refRow(r,"Related")).join("") + '</ul>' +
-      (edition ? '<p class="mt-edition">' + sourceLink + '</p>' : '') +
+      refRow(o,o,"Primary") + (o.parallels || []).map(r => refRow(o,r,"Related")).join("") + '</ul>' +
+      (witness ? '<p class="mt-edition"><strong>Edition for this scene</strong> ' + witness + '</p>' :
+        edition ? '<p class="mt-edition">' + sourceLink + '</p>' : '') +
       '<div class="mt-item-actions">' + copyButton("citation",key,"Copy citation","Copy citation for " + name) +
       " " + copyButton("link",key,"Copy link","Copy link to " + name) + '</div></article>';
   }
@@ -132,14 +151,24 @@
   function readLocation() {
     const url = new URL(location.href);
     if (!url.searchParams.has("compare")) {
+      const restoreFocus = dialog.open || selectionBeforeFeature !== null;
+      const wasFeatured = selectionBeforeFeature !== null;
       if (dialog.open) dialog.close();
+      if (wasFeatured) {
+        selected = selectionBeforeFeature;
+        selectionBeforeFeature = null;
+      }
       update();
+      if (restoreFocus) focusOpener(wasFeatured);
       return;
     }
     const ids = url.searchParams.getAll("compare").flatMap(value => value.split(","));
+    const featured = history.state?.motifComparisonOpened === "featured";
+    if (featured && selectionBeforeFeature === null) selectionBeforeFeature = new Set(selected);
+    if (!featured) selectionBeforeFeature = null;
     selected = new Set(ids.filter(id => entries.has(id)));
     const bad = ids.some(id => !entries.has(id));
-    remember();
+    if (!featured) remember();
     update();
     if (selected.size < 2) {
       url.searchParams.delete("compare");
@@ -154,25 +183,29 @@
     drawDialog(bad ? "Some entries in this link are unavailable. The available entries are shown." : "");
   }
 
-  function openComparison() {
-    if (selected.size < 2 || dialog.open) return;
+  function openComparison(ids, featured = false) {
+    if (ids.size < 2 || dialog.open) return;
     const url = new URL(location.href);
-    url.searchParams.set("compare", [...selected].join(","));
-    history.pushState({...history.state, motifComparisonOpened:true}, "", url);
-    drawDialog();
+    url.searchParams.set("compare", [...ids].join(","));
+    history.pushState({...history.state, motifComparisonOpened:featured ? "featured" : true}, "", url);
+    readLocation();
+  }
+
+  function focusOpener(featured) {
+    const opener = featured ? document.querySelector("a[data-feature-comparison]") : trigger;
+    opener?.focus({preventScroll:true});
   }
 
   function dismiss() {
     if (!dialog.open) return;
-    dialog.close();
     if (history.state?.motifComparisonOpened) {
       history.back();
     } else {
       const url = new URL(location.href);
       url.searchParams.delete("compare");
       history.replaceState(history.state, "", url);
+      readLocation();
     }
-    trigger.focus({preventScroll:true});
   }
 
   async function copy(value, host) {
@@ -251,15 +284,25 @@
       announce(selected.size + (selected.size === 1 ? " entry selected. Choose another to compare." : " entries selected."));
     });
     document.addEventListener("click", event => {
+      const feature = event.target.closest("a[data-feature-comparison]");
+      if (feature && !event.defaultPrevented && event.button === 0 && !event.ctrlKey &&
+          !event.metaKey && !event.altKey && !event.shiftKey) {
+        const ids = new Set((new URL(feature.href).searchParams.get("compare") || "").split(","));
+        if (ids.size >= 2 && [...ids].every(id => entries.has(id))) {
+          event.preventDefault();
+          openComparison(ids,true);
+        }
+        return;
+      }
       const button = event.target.closest("button[data-mt-copy]");
       if (button) copyAction(button);
       else if (event.target.closest("[data-mt-close]")) dismiss();
     });
     dialog.addEventListener("cancel", event => { event.preventDefault(); dismiss(); });
-    trigger.addEventListener("click", openComparison);
+    trigger.addEventListener("click", () => openComparison(selected));
     window.addEventListener("popstate", readLocation);
     readLocation();
   }
 
-  window.MotifTools = {init, controls};
+  window.MotifTools = {init, controls, glossFor, supportingEditionHTML};
 })();

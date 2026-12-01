@@ -23,7 +23,7 @@
 <noscript><p><a href="coverage.json">Read the review data</a> or <a href="catalog.json">read the published entries</a>.</p></noscript>
 <div id="content" hidden>
 <form class="filter" id="reading-filter" role="search" aria-label="Find a reading">
-<label for="filter">Find a story<input id="filter" name="q" type="search" placeholder="Story or working title" aria-controls="readings"></label>
+<label for="filter">Find a story<input id="filter" name="q" type="search" placeholder="Story, working or publication title" aria-controls="readings"></label>
 <label for="state">Review status<select id="state" name="status" aria-controls="readings"><option value="">All statuses</option><option value="whole">Whole-story reading</option><option value="partial">Partial reading</option><option value="variant">Working title</option><option value="entries">Entries only</option><option value="awaiting">Awaiting review</option></select></label>
 <button type="reset" id="clear-filter" hidden>Clear filters</button>
 </form>
@@ -235,7 +235,8 @@ function render(data,catalog) {
       record.id = "review-"+id;
     }
     summaries.append(record);
-    records.set(id,{element:record,title:folded(info.title),state:stateOf(id)});
+    const forms = [info.title,...(catalogById.get(id)?.publicationVariants || []).map(form=>form.title)];
+    records.set(id,{element:record,title:forms.map(folded).join(" | "),state:stateOf(id)});
   }
   el("readings").append(summaries);
 

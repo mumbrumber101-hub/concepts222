@@ -350,7 +350,7 @@
     {
       "id": "episodes-of-the-argo",
       "title": "Episodes of the Argo",
-      "url": "https://www.arriveateasterwine.com/argo-cycle"
+      "url": "https://www.arriveateasterwine.com/post/the-argo-cycle-a-guide-to-the-series"
     },
     {
       "id": "euremas-dam",
@@ -410,7 +410,7 @@
     {
       "id": "from-the-thunder-colts-mouth",
       "title": "From the Thunder-Colt's Mouth",
-      "url": "https://www.arriveateasterwine.com/argo-cycle"
+      "url": "https://www.arriveateasterwine.com/post/1974-from-the-thunder-colt-s-mouth"
     },
     {
       "id": "the-funny-face-murders",
@@ -1327,6 +1327,12 @@
       "id": "you-cant-go-back",
       "title": "You Can't Go Back",
       "url": "https://www.arriveateasterwine.com/post/you-can-t-go-back-1981"
+    },
+    {
+      "id": "and-what-big-tears-the-dinosaurs",
+      "title": "And What Big Tears the Dinosaur’s",
+      "url": "https://www.arriveateasterwine.com/post/what-big-tears-the-dinosaur-s-1983",
+      "sameAs": "what-big-tears-the-dinosaurs"
     }
   ],
   "collection": {

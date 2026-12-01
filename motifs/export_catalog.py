@@ -107,6 +107,40 @@ def public_story(data):
     return story
 
 
+def public_note(obj, key):
+    value = required(obj, key)
+    if len(value) > 700:
+        raise ValueError(f"{key} is longer than a short reader-facing note")
+    return value
+
+
+def occurrence_notes(data, entry, parallels):
+    witness = data.get("supportingEdition")
+    if witness is not None:
+        if not isinstance(witness, dict):
+            raise ValueError("supportingEdition must contain a publication citation")
+        edition = {"citation": public_note(witness, "citation")}
+        if witness.get("note"):
+            edition["note"] = public_note(witness, "note")
+        entry["supportingEdition"] = edition
+    glosses = data.get("assignmentGlosses")
+    if glosses is None:
+        return
+    if not isinstance(glosses, list):
+        raise ValueError("assignmentGlosses must be an array")
+    assigned = {entry["code"], *(ref["code"] for ref in parallels)}
+    notes = {}
+    for item in glosses:
+        if not isinstance(item, dict):
+            raise ValueError("expected a code and a reader-facing explanation")
+        code = required(item, "code", MOTIF)
+        if code not in assigned or code in notes:
+            raise ValueError(f"unassigned or repeated gloss code: {code}")
+        notes[code] = public_note(item, "text")
+    if notes:
+        entry["assignmentGlosses"] = [{"code": code, "text": text} for code, text in notes.items()]
+
+
 def public_occurrence(data, story_id):
     entry = dict(slug=required(data, "slug", SLUG), story=story_id, title=required(data, "scene"),
                  incident=required(data, "incident"), code=required(data, "motifId", MOTIF),
@@ -116,16 +150,14 @@ def public_occurrence(data, story_id):
     if not isinstance(entry["note"], str):
         raise ValueError("note must be text")
     if data.get("publicGloss"):
-        gloss = required(data, "publicGloss")
-        if len(gloss) > 700:
-            raise ValueError("publicGloss is longer than a short reader-facing note")
-        entry["publicGloss"] = gloss
+        entry["publicGloss"] = public_note(data, "publicGloss")
     if "publicOccurrenceHeading" in data:
         entry["publicOccurrenceHeading"] = data["publicOccurrenceHeading"]
     page_number(entry["pages"], "story")
     parallels = related_motifs(data.get("relatedMotifs") or "")
     if parallels:
         entry["parallels"] = parallels
+    occurrence_notes(data, entry, parallels)
     return entry
 
 
@@ -200,7 +232,7 @@ def public_catalog(catalog, *, title_metadata=None):
     reference_keys = ("code", "motif", "degree")
     entries = []
     for row in catalog["occurrences"]:
-        entry = pick(row, ("slug", "story", "title", "sequence", "publicGloss", *reference_keys))
+        entry = pick(row, ("slug", "story", "title", "sequence", "publicGloss", "assignmentGlosses", "supportingEdition", *reference_keys))
         if row.get("parallels"):
             entry["parallels"] = [pick(ref, reference_keys) for ref in row["parallels"]]
         if (row["story"] in unpublished or "publicOccurrenceHeading" in row
