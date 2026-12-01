@@ -1780,14 +1780,19 @@
         },
         {
           "event": "Pursuit of the king bear",
-          "decision": "rejected",
+          "decision": "accepted",
           "codes": [
-            "B765.14"
+            "B765.14",
+            "H1300"
           ],
           "codeDecisions": [
             {
               "code": "B765.14",
               "decision": "setAside"
+            },
+            {
+              "code": "H1300",
+              "decision": "accepted"
             }
           ]
         },
@@ -1845,14 +1850,14 @@
         },
         {
           "event": "New glasses for Miss Munch",
-          "decision": "open",
+          "decision": "accepted",
           "codes": [
             "X912(i)"
           ],
           "codeDecisions": [
             {
               "code": "X912(i)",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -2076,7 +2081,7 @@
       "scenes": [
         {
           "event": "A missionary charge beyond Earth",
-          "decision": "open",
+          "decision": "accepted",
           "codes": [
             "X916(i)",
             "X916(ia)"
@@ -2084,7 +2089,7 @@
           "codeDecisions": [
             {
               "code": "X916(i)",
-              "decision": "considered"
+              "decision": "accepted"
             },
             {
               "code": "X916(ia)",
@@ -2452,9 +2457,16 @@
       "scenes": [
         {
           "event": "The dog recognizes Homer’s scent",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "H50"
+          ],
+          "codeDecisions": [
+            {
+              "code": "H50",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Another Homer comes home",
@@ -2577,14 +2589,19 @@
       "scenes": [
         {
           "event": "Epikt and Smirnov’s investigation",
-          "decision": "rejected",
+          "decision": "accepted",
           "codes": [
-            "H472"
+            "H472",
+            "C420"
           ],
           "codeDecisions": [
             {
               "code": "H472",
               "decision": "setAside"
+            },
+            {
+              "code": "C420",
+              "decision": "accepted"
             }
           ]
         },
@@ -2734,11 +2751,16 @@
           "event": "The worms in Valery’s hearing",
           "decision": "accepted",
           "codes": [
-            "X936(b)"
+            "X936(b)",
+            "F647"
           ],
           "codeDecisions": [
             {
               "code": "X936(b)",
+              "decision": "accepted"
+            },
+            {
+              "code": "F647",
               "decision": "accepted"
             }
           ]
@@ -2842,9 +2864,16 @@
         },
         {
           "event": "Truman above the street orator",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "D1501"
+          ],
+          "codeDecisions": [
+            {
+              "code": "D1501",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Truman’s descent through the crowd",
@@ -3365,7 +3394,7 @@
             },
             {
               "code": "D1813",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -4302,7 +4331,8 @@
           "decision": "accepted",
           "codes": [
             "K426",
-            "D1960"
+            "D1960",
+            "E1"
           ],
           "codeDecisions": [
             {
@@ -4312,6 +4342,10 @@
             {
               "code": "D1960",
               "decision": "setAside"
+            },
+            {
+              "code": "E1",
+              "decision": "accepted"
             }
           ]
         }
@@ -4546,25 +4580,35 @@
           "event": "An introduction to Wreckville",
           "decision": "accepted",
           "codes": [
-            "F251.10"
+            "F251.10",
+            "A1650"
           ],
           "codeDecisions": [
             {
               "code": "F251.10",
+              "decision": "accepted"
+            },
+            {
+              "code": "A1650",
               "decision": "accepted"
             }
           ]
         },
         {
           "event": "Catherine’s dissatisfied customers",
-          "decision": "rejected",
+          "decision": "accepted",
           "codes": [
-            "K134"
+            "K134",
+            "K250.2*"
           ],
           "codeDecisions": [
             {
               "code": "K134",
               "decision": "setAside"
+            },
+            {
+              "code": "K250.2*",
+              "decision": "accepted"
             }
           ]
         },
@@ -5042,7 +5086,8 @@
           "decision": "accepted",
           "codes": [
             "Z11.1",
-            "H1023.2"
+            "H1023.2",
+            "Q500"
           ],
           "codeDecisions": [
             {
@@ -5052,6 +5097,10 @@
             {
               "code": "H1023.2",
               "decision": "setAside"
+            },
+            {
+              "code": "Q500",
+              "decision": "accepted"
             }
           ]
         }
@@ -5086,9 +5135,16 @@
         },
         {
           "event": "Leo goes looking for more",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "H1300"
+          ],
+          "codeDecisions": [
+            {
+              "code": "H1300",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "A reel mistaken for a movie",
@@ -6132,9 +6188,16 @@
         },
         {
           "event": "The pause around Duffey",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "D2137"
+          ],
+          "codeDecisions": [
+            {
+              "code": "D2137",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The sound of Teresa approaching",
@@ -6334,9 +6397,16 @@
         },
         {
           "event": "The Locals bring down fish",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "D2143"
+          ],
+          "codeDecisions": [
+            {
+              "code": "D2143",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Water keeps the dancers ahead",
@@ -7230,11 +7300,16 @@
           "event": "The epigraph asks about mourning",
           "decision": "accepted",
           "codes": [
-            "J1818"
+            "J1818",
+            "B200"
           ],
           "codeDecisions": [
             {
               "code": "J1818",
+              "decision": "accepted"
+            },
+            {
+              "code": "B200",
               "decision": "accepted"
             }
           ]
@@ -8637,9 +8712,16 @@
         },
         {
           "event": "The gray shape gives way",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "J1785"
+          ],
+          "codeDecisions": [
+            {
+              "code": "J1785",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Jimmy opens the door",
@@ -8737,7 +8819,8 @@
           "decision": "accepted",
           "codes": [
             "X1651.3.1*",
-            "D1717"
+            "D1717",
+            "B292"
           ],
           "codeDecisions": [
             {
@@ -8746,6 +8829,10 @@
             },
             {
               "code": "D1717",
+              "decision": "accepted"
+            },
+            {
+              "code": "B292",
               "decision": "accepted"
             }
           ]
@@ -9716,11 +9803,16 @@
           "event": "Oliver’s find on the beach",
           "decision": "accepted",
           "codes": [
-            "L140"
+            "L140",
+            "L10"
           ],
           "codeDecisions": [
             {
               "code": "L140",
+              "decision": "accepted"
+            },
+            {
+              "code": "L10",
               "decision": "accepted"
             }
           ]
@@ -10131,7 +10223,8 @@
           "decision": "accepted",
           "codes": [
             "E723",
-            "X1215.11(a)"
+            "X1215.11(a)",
+            "H50"
           ],
           "codeDecisions": [
             {
@@ -10140,6 +10233,10 @@
             },
             {
               "code": "X1215.11(a)",
+              "decision": "accepted"
+            },
+            {
+              "code": "H50",
               "decision": "accepted"
             }
           ]
@@ -12778,7 +12875,7 @@
             },
             {
               "code": "K581",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -13714,14 +13811,14 @@
         },
         {
           "event": "What the missing man feels",
-          "decision": "open",
+          "decision": "accepted",
           "codes": [
             "D1785"
           ],
           "codeDecisions": [
             {
               "code": "D1785",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -13802,7 +13899,8 @@
           "decision": "accepted",
           "codes": [
             "F379.5*(a)",
-            "D2000"
+            "D2000",
+            "D1960"
           ],
           "codeDecisions": [
             {
@@ -13811,6 +13909,10 @@
             },
             {
               "code": "D2000",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1960",
               "decision": "accepted"
             }
           ]
@@ -14375,11 +14477,16 @@
           "event": "Conrad requests the mallet",
           "decision": "accepted",
           "codes": [
-            "E411.10"
+            "E411.10",
+            "P511"
           ],
           "codeDecisions": [
             {
               "code": "E411.10",
+              "decision": "accepted"
+            },
+            {
+              "code": "P511",
               "decision": "accepted"
             }
           ]
@@ -14389,7 +14496,8 @@
           "decision": "accepted",
           "codes": [
             "G262",
-            "E402.1.1.8*"
+            "E402.1.1.8*",
+            "P511"
           ],
           "codeDecisions": [
             {
@@ -14398,6 +14506,10 @@
             },
             {
               "code": "E402.1.1.8*",
+              "decision": "accepted"
+            },
+            {
+              "code": "P511",
               "decision": "accepted"
             }
           ]
@@ -14853,11 +14965,16 @@
           "event": "Birds above the frozen ship",
           "decision": "accepted",
           "codes": [
-            "X1622.2*"
+            "X1622.2*",
+            "D2137"
           ],
           "codeDecisions": [
             {
               "code": "X1622.2*",
+              "decision": "accepted"
+            },
+            {
+              "code": "D2137",
               "decision": "accepted"
             }
           ]
@@ -15108,11 +15225,16 @@
           "event": "The escort of horn players",
           "decision": "accepted",
           "codes": [
-            "B147"
+            "B147",
+            "B200"
           ],
           "codeDecisions": [
             {
               "code": "B147",
+              "decision": "accepted"
+            },
+            {
+              "code": "B200",
               "decision": "accepted"
             }
           ]
@@ -15204,11 +15326,16 @@
           "event": "Gunboat joins the argument",
           "decision": "accepted",
           "codes": [
-            "B211"
+            "B211",
+            "B211.1.7"
           ],
           "codeDecisions": [
             {
               "code": "B211",
+              "decision": "accepted"
+            },
+            {
+              "code": "B211.1.7",
               "decision": "accepted"
             }
           ]
@@ -15230,11 +15357,16 @@
           "event": "The angel at the riverbank",
           "decision": "accepted",
           "codes": [
-            "E723.1"
+            "E723.1",
+            "F377"
           ],
           "codeDecisions": [
             {
               "code": "E723.1",
+              "decision": "accepted"
+            },
+            {
+              "code": "F377",
               "decision": "accepted"
             }
           ]
@@ -15901,9 +16033,16 @@
         },
         {
           "event": "A request for a cure",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "B200"
+          ],
+          "codeDecisions": [
+            {
+              "code": "B200",
+              "decision": "accepted"
+            }
+          ]
         }
       ]
     },
@@ -16860,11 +16999,16 @@
           "event": "Joan’s court of love",
           "decision": "accepted",
           "codes": [
-            "G303.5"
+            "G303.5",
+            "T91.2.1"
           ],
           "codeDecisions": [
             {
               "code": "G303.5",
+              "decision": "accepted"
+            },
+            {
+              "code": "T91.2.1",
               "decision": "accepted"
             }
           ]
@@ -17235,7 +17379,7 @@
           "codeDecisions": [
             {
               "code": "F456",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -17319,7 +17463,8 @@
           "codes": [
             "F456",
             "F456.4.1",
-            "E547"
+            "E547",
+            "Q521"
           ],
           "codeDecisions": [
             {
@@ -17332,6 +17477,10 @@
             },
             {
               "code": "E547",
+              "decision": "accepted"
+            },
+            {
+              "code": "Q521",
               "decision": "accepted"
             }
           ]
@@ -20544,7 +20693,8 @@
           "decision": "accepted",
           "codes": [
             "D2135.0.2",
-            "D2137"
+            "D2137",
+            "X1651.4.2*"
           ],
           "codeDecisions": [
             {
@@ -20553,6 +20703,10 @@
             },
             {
               "code": "D2137",
+              "decision": "accepted"
+            },
+            {
+              "code": "X1651.4.2*",
               "decision": "accepted"
             }
           ]
@@ -21409,9 +21563,16 @@
         },
         {
           "event": "The wrestlers’ display",
-          "decision": "rejected",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "N320"
+          ],
+          "codeDecisions": [
+            {
+              "code": "N320",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Three pieces of wall",
@@ -22051,9 +22212,16 @@
         },
         {
           "event": "An examiner arrives",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "D1785"
+          ],
+          "codeDecisions": [
+            {
+              "code": "D1785",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "The damaged examiner",
@@ -22461,7 +22629,8 @@
           "decision": "accepted",
           "codes": [
             "D1785",
-            "J1782"
+            "J1782",
+            "D1813"
           ],
           "codeDecisions": [
             {
@@ -22470,6 +22639,10 @@
             },
             {
               "code": "J1782",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1813",
               "decision": "accepted"
             }
           ]
@@ -23154,11 +23327,16 @@
           "event": "The name of the stone",
           "decision": "accepted",
           "codes": [
-            "C430"
+            "C430",
+            "V130"
           ],
           "codeDecisions": [
             {
               "code": "C430",
+              "decision": "accepted"
+            },
+            {
+              "code": "V130",
               "decision": "accepted"
             }
           ]
@@ -23167,11 +23345,16 @@
           "event": "The wrestler prepares",
           "decision": "accepted",
           "codes": [
-            "H1562.2"
+            "H1562.2",
+            "D838"
           ],
           "codeDecisions": [
             {
               "code": "H1562.2",
+              "decision": "accepted"
+            },
+            {
+              "code": "D838",
               "decision": "accepted"
             }
           ]
@@ -23799,9 +23982,16 @@
         },
         {
           "event": "Jack’s trade in relics",
-          "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "decision": "accepted",
+          "codes": [
+            "V130"
+          ],
+          "codeDecisions": [
+            {
+              "code": "V130",
+              "decision": "accepted"
+            }
+          ]
         },
         {
           "event": "Martha proposes gin rummy",
@@ -24618,11 +24808,21 @@
           "event": "Lí Ban invokes an earlier fast",
           "decision": "accepted",
           "codes": [
-            "E0"
+            "E0",
+            "V70",
+            "D1766"
           ],
           "codeDecisions": [
             {
               "code": "E0",
+              "decision": "accepted"
+            },
+            {
+              "code": "V70",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1766",
               "decision": "accepted"
             }
           ]
@@ -24725,7 +24925,8 @@
           "decision": "accepted",
           "codes": [
             "X931(e)",
-            "X931(b)"
+            "X931(b)",
+            "X1723.1(cc)"
           ],
           "codeDecisions": [
             {
@@ -24734,6 +24935,10 @@
             },
             {
               "code": "X931(b)",
+              "decision": "accepted"
+            },
+            {
+              "code": "X1723.1(cc)",
               "decision": "accepted"
             }
           ]
@@ -27686,11 +27891,16 @@
           "event": "The groves of Mamre",
           "decision": "accepted",
           "codes": [
-            "D1300"
+            "D1300",
+            "D1402"
           ],
           "codeDecisions": [
             {
               "code": "D1300",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1402",
               "decision": "accepted"
             }
           ]
@@ -31094,7 +31304,8 @@
           "decision": "accepted",
           "codes": [
             "D2149.1.1",
-            "X1617*"
+            "X1617*",
+            "D1761"
           ],
           "codeDecisions": [
             {
@@ -31103,6 +31314,10 @@
             },
             {
               "code": "X1617*",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1761",
               "decision": "accepted"
             }
           ]
@@ -31984,7 +32199,8 @@
           "decision": "accepted",
           "codes": [
             "F471",
-            "F420.1.4"
+            "F420.1.4",
+            "D535"
           ],
           "codeDecisions": [
             {
@@ -31993,6 +32209,10 @@
             },
             {
               "code": "F420.1.4",
+              "decision": "accepted"
+            },
+            {
+              "code": "D535",
               "decision": "accepted"
             }
           ]
@@ -32045,11 +32265,16 @@
           "event": "The children sought for the spring",
           "decision": "accepted",
           "codes": [
-            "S260"
+            "S260",
+            "S264"
           ],
           "codeDecisions": [
             {
               "code": "S260",
+              "decision": "accepted"
+            },
+            {
+              "code": "S264",
               "decision": "accepted"
             }
           ]
@@ -32422,11 +32647,16 @@
           "event": "The cloud above Kansas City",
           "decision": "accepted",
           "codes": [
-            "A661"
+            "A661",
+            "F50"
           ],
           "codeDecisions": [
             {
               "code": "A661",
+              "decision": "accepted"
+            },
+            {
+              "code": "F50",
               "decision": "accepted"
             }
           ]
@@ -33524,7 +33754,7 @@
           "codeDecisions": [
             {
               "code": "E780",
-              "decision": "considered"
+              "decision": "accepted"
             }
           ]
         },
@@ -34085,7 +34315,8 @@
           "decision": "accepted",
           "codes": [
             "K100",
-            "D2031"
+            "D2031",
+            "K130"
           ],
           "codeDecisions": [
             {
@@ -34094,6 +34325,10 @@
             },
             {
               "code": "D2031",
+              "decision": "accepted"
+            },
+            {
+              "code": "K130",
               "decision": "accepted"
             }
           ]
@@ -41326,11 +41561,16 @@
           "event": "Stephen takes a coffin for a dark tavern",
           "decision": "accepted",
           "codes": [
-            "J1772"
+            "J1772",
+            "F1068"
           ],
           "codeDecisions": [
             {
               "code": "J1772",
+              "decision": "accepted"
+            },
+            {
+              "code": "F1068",
               "decision": "accepted"
             }
           ]
@@ -41430,8 +41670,15 @@
         {
           "event": "Man and rattler wake together",
           "decision": "open",
-          "codes": [],
-          "codeDecisions": []
+          "codes": [
+            "F1068"
+          ],
+          "codeDecisions": [
+            {
+              "code": "F1068",
+              "decision": "accepted"
+            }
+          ]
         }
       ]
     },
@@ -44981,11 +45228,16 @@
           "event": "The ghosts feed the fire that cooks the fish",
           "decision": "accepted",
           "codes": [
-            "E363.6"
+            "E363.6",
+            "X1764*(b)"
           ],
           "codeDecisions": [
             {
               "code": "E363.6",
+              "decision": "accepted"
+            },
+            {
+              "code": "X1764*(b)",
               "decision": "accepted"
             }
           ]
@@ -47229,7 +47481,8 @@
           "codes": [
             "H50",
             "K735",
-            "K1510"
+            "K1510",
+            "H310"
           ],
           "codeDecisions": [
             {
@@ -47242,6 +47495,10 @@
             },
             {
               "code": "K1510",
+              "decision": "accepted"
+            },
+            {
+              "code": "H310",
               "decision": "accepted"
             }
           ]
@@ -47316,11 +47573,16 @@
           "event": "Three days later Manuel returns shrunken and old",
           "decision": "accepted",
           "codes": [
-            "D1896"
+            "D1896",
+            "H50"
           ],
           "codeDecisions": [
             {
               "code": "D1896",
+              "decision": "accepted"
+            },
+            {
+              "code": "H50",
               "decision": "accepted"
             }
           ]
@@ -50044,11 +50306,16 @@
           "event": "Scene 11",
           "decision": "accepted",
           "codes": [
-            "X1411.1.1(g)"
+            "X1411.1.1(g)",
+            "F910"
           ],
           "codeDecisions": [
             {
               "code": "X1411.1.1(g)",
+              "decision": "accepted"
+            },
+            {
+              "code": "F910",
               "decision": "accepted"
             }
           ]
@@ -51139,11 +51406,16 @@
           "event": "Scene 13",
           "decision": "accepted",
           "codes": [
-            "E363"
+            "E363",
+            "D1712"
           ],
           "codeDecisions": [
             {
               "code": "E363",
+              "decision": "accepted"
+            },
+            {
+              "code": "D1712",
               "decision": "accepted"
             }
           ]
@@ -52985,11 +53257,16 @@
           "event": "The president’s pilot lands on the drowned city",
           "decision": "accepted",
           "codes": [
-            "F944"
+            "F944",
+            "F944(a)"
           ],
           "codeDecisions": [
             {
               "code": "F944",
+              "decision": "setAside"
+            },
+            {
+              "code": "F944(a)",
               "decision": "accepted"
             }
           ]
@@ -53796,12 +54073,17 @@
           "event": "The whistle on the ranch wall",
           "decision": "accepted",
           "codes": [
-            "D1420"
+            "D1420",
+            "D810"
           ],
           "codeDecisions": [
             {
               "code": "D1420",
               "decision": "considered"
+            },
+            {
+              "code": "D810",
+              "decision": "accepted"
             }
           ]
         },
