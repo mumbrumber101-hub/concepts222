@@ -186,7 +186,7 @@ function directory(state){
     const hash=format(state);history.replaceState(history.state,"",hash);lastHash=hash;
   }
   function selectLetter(ch) {
-    state.letter=ch;state.limit=directorySize;state.q="";input.value="";updateAddress();draw();
+    state.letter=ch;state.limit=directorySize;state.q="";input.value="";updateAddress();draw();societyFeature?.contextualLink(main, state);
   }
   for(const b of main.querySelectorAll("[data-letter]"))b.onclick=()=>{
     selectLetter(b.dataset.letter);
@@ -394,6 +394,7 @@ function renderPage({restore,initialPage=false}={}) {
   else if(o)storyView(byId.get(o.story),o.slug);
   else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)));
   else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#titles">Browse story titles</a> or <a class="textlink" href="#motifs">browse motif codes</a>.</p></section>';
+  societyFeature?.contextualLink(main, r);
   const heading=main.querySelector("h1");heading.tabIndex=-1;
   document.title=heading.textContent+" · Arrive at Easterwine";
   if(document.getElementById("dialog").open)return;
@@ -412,10 +413,16 @@ function renderPage({restore,initialPage=false}={}) {
     }
   });
 }
+let societyFeature;
 async function init(){
+  const society = import("./society.js?v=1").then(module => module.loadSociety()).catch(() => null);
   const response=await fetch("catalog.json",{cache:"no-cache"});
   if(!response.ok)throw Error("Could not load catalogue.");
   const data=await response.json();
+  societyFeature = await society;
+  if (societyFeature) {
+    try { societyFeature.integrate(data); } catch { societyFeature = null; }
+  }
   indexData(data);
   window.MotifTools.init({stories:data.stories,occurrences:data.occurrences,button:document.getElementById("compare"),dialog:document.getElementById("dialog")});
   history.scrollRestoration="manual";
