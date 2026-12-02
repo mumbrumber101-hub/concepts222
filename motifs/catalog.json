@@ -7164,7 +7164,7 @@
       ],
       "supportingEdition": {
         "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
-        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+        "note": "This episode appears in the compilation’s addenda. The 1990 United Mythologies Press printing of Episodes of the Argo ends before the addenda."
       },
       "code": "E422.1.11.5.1",
       "motif": "Ineradicable bloodstain after a bloody tragedy",
@@ -7195,7 +7195,7 @@
       ],
       "supportingEdition": {
         "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
-        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+        "note": "This episode appears in the compilation’s addenda. The 1990 United Mythologies Press printing of Episodes of the Argo ends before the addenda."
       },
       "code": "E422.1.11.3",
       "motif": "Ghost as hand or hands",
@@ -7222,7 +7222,7 @@
       ],
       "supportingEdition": {
         "citation": "The Man Who Talled Tales, version 5.1 (The Books of Sand), “Addenda” to “The Casey Machine.”",
-        "note": "Newton Prescott narrates this episode in the addendum following the story in this edition."
+        "note": "This episode appears in the compilation’s addenda. The 1990 United Mythologies Press printing of Episodes of the Argo ends before the addenda."
       },
       "code": "E723",
       "motif": "Wraiths of a living person separate from the body",
@@ -7772,10 +7772,26 @@
       "sceneNumber": 9
     },
     {
+      "slug": "rock-head-speaks-from-two-hampers",
+      "story": "condillacs-statue",
+      "title": "Rock-Head speaks from two hampers",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "The revolutionaries pull Rock-Head’s brain and sensory organs out of his granite body. Carried in two hampers on a mule, he asks what will become of his wrens and argues with the men about property."
+        }
+      ],
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel",
+      "sceneNumber": 10
+    },
+    {
       "slug": "the-wrens-pay-the-shrikes",
       "story": "condillacs-statue",
       "title": "The wrens pay the shrikes",
-      "sequence": 5,
+      "sequence": 6,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -9643,10 +9659,26 @@
       ]
     },
     {
+      "slug": "brisco-tries-to-buy-tickets-from-peggys-corpse",
+      "story": "ewe-lamb",
+      "title": "Brisco tries to buy tickets from Peggy",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J1769.2",
+          "text": "Brisco asks the woman in the booth for two tickets. When she fails to take his money he asks about the change, then realizes she is dead. Earlier customers had dealt with Beth impersonating Peggy."
+        }
+      ],
+      "code": "J1769.2",
+      "motif": "A dead person is thought to be alive",
+      "degree": "Close parallel",
+      "sceneNumber": 1
+    },
+    {
       "slug": "brisco-volunteers-for-the-detector",
       "story": "ewe-lamb",
       "title": "Brisco volunteers for the detector",
-      "sequence": 1,
+      "sequence": 2,
       "code": "H210",
       "motif": "Test of guilt or innocence",
       "degree": "Broad heading",
@@ -9656,7 +9688,7 @@
       "slug": "marion-offers-to-place-a-bet",
       "story": "ewe-lamb",
       "title": "Marion offers to place a bet",
-      "sequence": 2,
+      "sequence": 3,
       "code": "N0",
       "motif": "Wagers and gambling",
       "degree": "Broad heading",
@@ -9666,7 +9698,7 @@
       "slug": "ori-measures-the-distance",
       "story": "ewe-lamb",
       "title": "Ori measures the distance",
-      "sequence": 3,
+      "sequence": 4,
       "code": "J2470",
       "motif": "Metaphors taken literally",
       "degree": "Close parallel",
@@ -9676,7 +9708,7 @@
       "slug": "johns-traces-a-coffee-cup",
       "story": "ewe-lamb",
       "title": "Johns traces a coffee cup",
-      "sequence": 4,
+      "sequence": 5,
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
       "degree": "Broad heading",
@@ -9686,7 +9718,7 @@
       "slug": "johns-reads-the-other-book-of-kings",
       "story": "ewe-lamb",
       "title": "Johns reads the other Book of Kings",
-      "sequence": 5,
+      "sequence": 6,
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
       "degree": "Broad heading",
@@ -9696,7 +9728,7 @@
       "slug": "beth-calls-ori-her-lamb",
       "story": "ewe-lamb",
       "title": "Beth calls Ori her lamb",
-      "sequence": 6,
+      "sequence": 7,
       "code": "W181",
       "motif": "Jealousy",
       "degree": "Broad heading",
@@ -9706,7 +9738,7 @@
       "slug": "beth-takes-peggys-place-at-the-window",
       "story": "ewe-lamb",
       "title": "Beth takes Peggy’s place at the window",
-      "sequence": 7,
+      "sequence": 8,
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Close parallel",
@@ -10514,6 +10546,10 @@
         {
           "code": "Q521",
           "text": "The workers must repeat simple tasks in a place of recompense. Their groans register the tedium, though the story assigns no particular fault to an individual worker."
+        },
+        {
+          "code": "X1082",
+          "text": "Lemuel explains that his workers manufacture mineral deposits in the workshop and transfer them to Earth. They have just been set to work on orichalcum."
         }
       ],
       "code": "F456",
@@ -10534,6 +10570,11 @@
           "code": "Q521",
           "motif": "Tedious penances",
           "degree": "Analogue"
+        },
+        {
+          "code": "X1082",
+          "motif": "A remarkable manufacturer",
+          "degree": "Broad heading"
         }
       ],
       "sceneNumbers": [
@@ -12341,10 +12382,30 @@
       "story": "groaning-hinges-of-the-world",
       "title": "The fisherman’s head pilots the canoe",
       "sequence": 1,
-      "code": "V229.22",
-      "motif": "A saint’s severed head calls to the people searching for it",
-      "degree": "Analogue",
-      "sceneNumber": 5
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "The fisherman remains alive on the prow after his head is cut off. He pilots the canoe and answers his neighbors before he dies."
+        },
+        {
+          "code": "V229.22",
+          "text": "The Suffolk saint calls to the people looking for his head. The fisherman’s countrymen already know where he is."
+        }
+      ],
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "V229.22",
+          "motif": "A saint’s severed head calls to the people searching for it",
+          "degree": "Analogue"
+        }
+      ],
+      "sceneNumbers": [
+        5,
+        8
+      ]
     },
     {
       "slug": "the-jilolos-eat-their-neighbors",
@@ -12361,10 +12422,26 @@
       "story": "groaning-hinges-of-the-world",
       "title": "The sea-eagles give the signal",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "The birds coordinate two crews that cannot see one another. One carries explicit instructions to the other crew."
+        }
+      ],
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
-      "sceneNumber": 17
+      "parallels": [
+        {
+          "code": "B292",
+          "motif": "An animal works in a person’s service",
+          "degree": "Broad heading"
+        }
+      ],
+      "sceneNumbers": [
+        17,
+        18
+      ]
     },
     {
       "slug": "the-knot-at-the-edge-of-the-turnover",
@@ -14614,9 +14691,26 @@
       "story": "how-many-miles-to-babylon",
       "title": "The head at the Spanish Steps",
       "sequence": 5,
-      "code": "V229.22",
-      "motif": "A saint’s severed head calls to the people searching for it",
-      "degree": "Analogue",
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "Paul XI’s head answers the crowd from a pike. After his tongue is cut out, a tongue of fire lets him speak once more."
+        },
+        {
+          "code": "V229.22",
+          "text": "Both severed heads speak. Paul addresses a crowd gathered at the pike. In the Suffolk account the voice helps searchers find the head."
+        }
+      ],
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "V229.22",
+          "motif": "A saint’s severed head calls to the people searching for it",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 13
     },
     {
@@ -15587,10 +15681,34 @@
       "sceneNumber": 20
     },
     {
+      "slug": "the-manufacturer-in-the-seven-foot-shack",
+      "story": "in-our-block",
+      "title": "The manufacturer in the seven-foot shack",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X1082",
+          "text": "Art sees enough cartons come out of the shack to fill a trailer. Later the men see twenty-foot lengths of rigid pipe come out of the same seven-foot building."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "If, July 1965.",
+        "note": "The first magazine printing supplies the measurements of the shack and pipe."
+      },
+      "code": "X1082",
+      "motif": "A remarkable manufacturer",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        4,
+        9
+      ]
+    },
+    {
       "slug": "the-stenographer-sends-her-customers-outside",
       "story": "in-our-block",
       "title": "The stenographer sends her customers outside",
-      "sequence": 1,
+      "sequence": 2,
       "code": "F348.8",
       "motif": "The person for whom a fairy works must not watch the fairy at work",
       "degree": "Analogue",
@@ -15600,7 +15718,7 @@
       "slug": "cold-beer-in-the-empty-bar",
       "story": "in-our-block",
       "title": "Cold beer in the empty bar",
-      "sequence": 2,
+      "sequence": 3,
       "code": "G296*",
       "motif": "Witch produces food or drink by magic means",
       "degree": "Analogue",
@@ -15610,7 +15728,7 @@
       "slug": "the-stenographers-other-tongue",
       "story": "in-our-block",
       "title": "The stenographer’s other tongue",
-      "sequence": 3,
+      "sequence": 4,
       "code": "X1006*(d)",
       "motif": "A bookkeeper’s split pencil makes two entries and charges a customer twice",
       "degree": "Analogue",
@@ -16506,10 +16624,26 @@
       "sceneNumber": 16
     },
     {
+      "slug": "the-inspector-warns-janine-about-a-flower-worker",
+      "story": "ishmael-into-the-barrens",
+      "title": "The flower worker punished for talking",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "The inspector says another flower worker lost her tongue for talking too much with a sweeper. He tells Janine what happened as a warning."
+        }
+      ],
+      "code": "Q580",
+      "motif": "The punishment fits the offense",
+      "degree": "Close parallel",
+      "sceneNumber": 17
+    },
+    {
       "slug": "morgan-recognizes-his-last-morning",
       "story": "ishmael-into-the-barrens",
       "title": "Morgan’s last morning",
-      "sequence": 8,
+      "sequence": 9,
       "code": "M341.1",
       "motif": "Prophecy: death at certain time",
       "degree": "Analogue",
@@ -16519,7 +16653,7 @@
       "slug": "morgan-judges-the-instigator-by-his-fruits",
       "story": "ishmael-into-the-barrens",
       "title": "A test by results",
-      "sequence": 9,
+      "sequence": 10,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Close parallel",
@@ -16529,7 +16663,7 @@
       "slug": "morgan-draws-the-hunt-inward",
       "story": "ishmael-into-the-barrens",
       "title": "Morgan draws the hunt the wrong way",
-      "sequence": 10,
+      "sequence": 11,
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
@@ -16539,7 +16673,7 @@
       "slug": "stones-in-the-valley-grieve-for-rome",
       "story": "ishmael-into-the-barrens",
       "title": "Rocks grieve for Rome",
-      "sequence": 11,
+      "sequence": 12,
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Close parallel",
@@ -16549,17 +16683,50 @@
       "slug": "pauls-apple-tree-fruits-in-november",
       "story": "ishmael-into-the-barrens",
       "title": "Apples in November",
-      "sequence": 12,
-      "code": "F815.1",
-      "motif": "Plants reach maturity with extraordinary speed",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "F971",
+          "text": "At Paul’s prayer a dead apple tree puts out leaves, blossoms and fruit in November."
+        },
+        {
+          "code": "F815.1",
+          "text": "The tree passes through a season’s growth while Paul watches."
+        }
+      ],
+      "code": "F971",
+      "motif": "A tree blossoms and bears fruit miraculously",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F815.1",
+          "motif": "Plants reach maturity with extraordinary speed",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 25
+    },
+    {
+      "slug": "paul-answers-the-critics-of-the-institutional-church",
+      "story": "ishmael-into-the-barrens",
+      "title": "Paul answers the critics of the institutional Church",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "J1262",
+          "text": "Paul recalls answering critics who objected to the institutional Church. Asked what God had done to the Church, he supplied the verb “instituted.”"
+        }
+      ],
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
+      "degree": "Close parallel",
+      "sceneNumber": 26
     },
     {
       "slug": "the-valley-breakfast-and-wine",
       "story": "ishmael-into-the-barrens",
       "title": "Breakfast at the stone",
-      "sequence": 13,
+      "sequence": 15,
       "code": "D1030",
       "motif": "Magic food",
       "degree": "Analogue",
@@ -16569,7 +16736,13 @@
       "slug": "ishmael-whistles-before-birth",
       "story": "ishmael-into-the-barrens",
       "title": "A whistle before birth",
-      "sequence": 14,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "T550.2",
+          "text": "Janine and her son agree when his long gestation will end. He can answer her before birth and is agile as soon as he is born."
+        }
+      ],
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Close parallel",
@@ -16578,6 +16751,11 @@
           "code": "X912(i)",
           "motif": "Extraordinary deeds of a precocious child",
           "degree": "Analogue"
+        },
+        {
+          "code": "T550.2",
+          "motif": "A child born in unusual circumstances has extraordinary powers",
+          "degree": "Close parallel"
         }
       ],
       "sceneNumber": 29
@@ -16586,7 +16764,7 @@
       "slug": "ishmael-passes-for-a-dog",
       "story": "ishmael-into-the-barrens",
       "title": "A child who passes for a dog",
-      "sequence": 15,
+      "sequence": 17,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -16596,7 +16774,7 @@
       "slug": "ishmael-guides-children-to-the-barrens",
       "story": "ishmael-into-the-barrens",
       "title": "A three-year-old guides the children out",
-      "sequence": 16,
+      "sequence": 18,
       "code": "R100",
       "motif": "Rescues",
       "degree": "Broad heading",
@@ -16613,7 +16791,7 @@
       "slug": "ishmael-impersonates-peelers-son",
       "story": "ishmael-into-the-barrens",
       "title": "Peeler follows his apparent son",
-      "sequence": 17,
+      "sequence": 19,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -16630,7 +16808,7 @@
       "slug": "janine-foresees-her-last-day-with-ishmael",
       "story": "ishmael-into-the-barrens",
       "title": "Janine foresees their parting",
-      "sequence": 18,
+      "sequence": 20,
       "code": "D1812",
       "motif": "Magic power of prophecy",
       "degree": "Close parallel",
@@ -16640,7 +16818,7 @@
       "slug": "ishmaels-straight-run",
       "story": "ishmael-into-the-barrens",
       "title": "The straight run",
-      "sequence": 19,
+      "sequence": 21,
       "assignmentGlosses": [
         {
           "code": "J21",
@@ -16663,7 +16841,7 @@
       "slug": "janine-leaves-in-the-sweepers-cart",
       "story": "ishmael-into-the-barrens",
       "title": "Janine’s death is entered in error",
-      "sequence": 20,
+      "sequence": 22,
       "code": "K1860",
       "motif": "Deception by feigned death",
       "degree": "Close parallel",
@@ -16680,7 +16858,7 @@
       "slug": "ishmael-senses-the-hunters-smelling-him",
       "story": "ishmael-into-the-barrens",
       "title": "Ishmael senses the hunters smelling him",
-      "sequence": 21,
+      "sequence": 23,
       "assignmentGlosses": [
         {
           "code": "F647",
@@ -18518,10 +18696,26 @@
       "sceneNumber": 19
     },
     {
+      "slug": "the-jet-draws-the-geese-into-its-intake",
+      "story": "magazine-section",
+      "title": "The jet draws geese into its intake",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X1767.2*(c)",
+          "text": "Baughman’s chimney draws geese inside when its draft reverses. Woolybear’s jet draws in four geese and their winged leader through an intake working in its usual direction."
+        }
+      ],
+      "code": "X1767.2*(c)",
+      "motif": "A reversed chimney draft draws geese inside",
+      "degree": "Analogue",
+      "sceneNumber": 2
+    },
+    {
       "slug": "magazine-section-01",
       "story": "magazine-section",
       "title": "The flock leader speaks",
-      "sequence": 1,
+      "sequence": 2,
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Analogue",
@@ -18531,7 +18725,7 @@
       "slug": "magazine-section-02",
       "story": "magazine-section",
       "title": "Angela identifies the drawing",
-      "sequence": 2,
+      "sequence": 3,
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Close parallel",
@@ -18541,7 +18735,7 @@
       "slug": "magazine-section-03",
       "story": "magazine-section",
       "title": "The Kansas flyers land in Illinois",
-      "sequence": 3,
+      "sequence": 4,
       "code": "X1611.1.5.1*(e)",
       "motif": "The wind blows people from Vancouver to Alberta",
       "degree": "Analogue",
@@ -18551,7 +18745,7 @@
       "slug": "magazine-section-04",
       "story": "magazine-section",
       "title": "The cloud above Kansas City",
-      "sequence": 4,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "F50",
@@ -18574,17 +18768,30 @@
       "slug": "magazine-section-05",
       "story": "magazine-section",
       "title": "The good giant of Stone County",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X916(a)",
+          "text": "Horace Goodjohn Christopher has a dog’s face and a human voice. His neighbors later object to images that show his face as it looked."
+        }
+      ],
       "code": "F531.5.1",
       "motif": "A giant is friendly to people",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X916(a)",
+          "motif": "A tall tale about a remarkable head",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 14
     },
     {
       "slug": "magazine-section-06",
       "story": "magazine-section",
       "title": "The giant’s deep pockets",
-      "sequence": 6,
+      "sequence": 7,
       "code": "D1450",
       "motif": "A magic object supplies treasure",
       "degree": "Close parallel",
@@ -18601,7 +18808,7 @@
       "slug": "magazine-section-07",
       "story": "magazine-section",
       "title": "Nine tenths from the mill",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D1652.5.3",
       "motif": "An inexhaustible measure of meal or flour",
       "degree": "Analogue",
@@ -18611,7 +18818,7 @@
       "slug": "magazine-section-08",
       "story": "magazine-section",
       "title": "A wolverine calls the others together",
-      "sequence": 8,
+      "sequence": 9,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -18621,7 +18828,13 @@
       "slug": "magazine-section-09",
       "story": "magazine-section",
       "title": "A dream locates the bones",
-      "sequence": 9,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D1810.8.2.2",
+          "text": "The dealer says he dreamed the exact spot where he would find the giant’s remains. In Baughman the missing person drowned. The giant died in an attack by wolverines."
+        }
+      ],
       "code": "D1810.8",
       "motif": "Magic knowledge from a dream",
       "degree": "Close parallel",
@@ -18629,6 +18842,11 @@
         {
           "code": "V222",
           "motif": "A miraculous sign reveals a saint",
+          "degree": "Analogue"
+        },
+        {
+          "code": "D1810.8.2.2",
+          "motif": "A dream reveals where a drowned body lies",
           "degree": "Analogue"
         }
       ],
@@ -18638,7 +18856,7 @@
       "slug": "magazine-section-10",
       "story": "magazine-section",
       "title": "Relics from the giant’s bones",
-      "sequence": 10,
+      "sequence": 11,
       "code": "V130",
       "motif": "Sacred objects used in worship",
       "degree": "Broad heading",
@@ -18648,7 +18866,7 @@
       "slug": "magazine-section-11",
       "story": "magazine-section",
       "title": "Nine paychecks at the mill",
-      "sequence": 11,
+      "sequence": 12,
       "code": "K300",
       "motif": "Thefts and cheats",
       "degree": "Broad heading",
@@ -18658,10 +18876,23 @@
       "slug": "magazine-section-12",
       "story": "magazine-section",
       "title": "Three men at the highway junction",
-      "sequence": 12,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "E723.4",
+          "text": "Woolybear wishes he could return to each of his three wives. Three men set out for the three states. Baughman’s double is a wraith. Woolybear’s travelers have bodies, and the story ends before any reunion."
+        }
+      ],
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E723.4",
+          "motif": "A double carries out a wish beyond the person’s reach",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 29
     },
     {
@@ -21136,10 +21367,26 @@
       "sceneNumber": 7
     },
     {
+      "slug": "landmaster-thanks-barnaby-for-his-verdict",
+      "story": "name-of-the-snake",
+      "title": "Landmaster takes Barnaby’s verdict as a compliment",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "J1262",
+          "text": "Barnaby calls the renaming of evil its ultimate form. Landmaster treats the word “ultimate” as praise and says a lower classification would offend him."
+        }
+      ],
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussion",
+      "degree": "Close parallel",
+      "sceneNumber": 8
+    },
+    {
       "slug": "landmaster-tells-a-joke-about-the-chiefs-wife",
       "story": "name-of-the-snake",
       "title": "Landmaster tells a joke about a cannibal chief’s wife",
-      "sequence": 2,
+      "sequence": 3,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Broad heading",
@@ -21149,7 +21396,7 @@
       "slug": "the-analoi-boil-and-eat-their-missionary-guest",
       "story": "name-of-the-snake",
       "title": "The Analoi boil and eat their missionary guest",
-      "sequence": 3,
+      "sequence": 4,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Analogue",
@@ -21159,7 +21406,7 @@
       "slug": "the-analoi-have-tails",
       "story": "name-of-the-snake",
       "title": "The Analoi have tails",
-      "sequence": 4,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "X916(i)",
@@ -21765,6 +22012,12 @@
       "story": "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired",
       "title": "Roxie brings word up the mountain",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "Lonnie says his town relies on Roxie, a talking crow, to carry messages from Flatland. He plans to send word of his own return by her."
+        }
+      ],
       "code": "X1252(b)",
       "motif": "An intelligent crow in a tall tale",
       "degree": "Close parallel",
@@ -21773,6 +22026,11 @@
           "code": "B211",
           "motif": "Animal uses human speech",
           "degree": "Close parallel"
+        },
+        {
+          "code": "B292",
+          "motif": "An animal works in a person’s service",
+          "degree": "Broad heading"
         }
       ],
       "sceneNumber": 3
@@ -24650,10 +24908,26 @@
       "story": "promontory-goats",
       "title": "Casey offers to suffer in the Devil’s place",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J1262",
+          "text": "Schoolmates tell Casey the Devil’s possible redemption is a private matter. Casey replies that the fall was public and the redemption should be public too."
+        }
+      ],
       "code": "M210",
       "motif": "Bargain with the devil",
       "degree": "Analogue",
-      "sceneNumber": 3
+      "parallels": [
+        {
+          "code": "J1262",
+          "motif": "Repartee based on doctrinal discussion",
+          "degree": "Close parallel"
+        }
+      ],
+      "sceneNumbers": [
+        2,
+        3
+      ]
     },
     {
       "slug": "promontory-goats-02",
@@ -30527,20 +30801,52 @@
       "sceneNumber": 8
     },
     {
+      "slug": "selene-kisses-the-dead-party-guest",
+      "story": "two-for-four-ninety-nine",
+      "title": "Selene kisses the dead party guest",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J1769.2",
+          "text": "Selene kisses and speaks to a man seated on the sofa. She remarks on how cold he is. Boris tells her he is dead."
+        }
+      ],
+      "code": "J1769.2",
+      "motif": "A dead person is thought to be alive",
+      "degree": "Close parallel",
+      "sceneNumber": 2
+    },
+    {
       "slug": "two-for-four-ninety-nine-01",
       "story": "two-for-four-ninety-nine",
       "title": "Gravel supplants the amethysts",
-      "sequence": 1,
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "K316",
+          "text": "Rusty gets into buildings through their fireplaces to steal jewels. The soot is on his feathers. His later trip down Selene’s chimney returns property to Daw’s pockets."
+        }
+      ],
       "code": "K476",
       "motif": "A cheat substitutes worthless goods for valuable ones",
       "degree": "Close parallel",
-      "sceneNumber": 4
+      "parallels": [
+        {
+          "code": "K316",
+          "motif": "Theft through a chimney",
+          "degree": "Close parallel"
+        }
+      ],
+      "sceneNumbers": [
+        4,
+        14
+      ]
     },
     {
       "slug": "two-for-four-ninety-nine-02",
       "story": "two-for-four-ninety-nine",
       "title": "Dusty diverts Artless at the window",
-      "sequence": 2,
+      "sequence": 3,
       "code": "K341",
       "motif": "Goods are stolen while the owner’s attention is elsewhere",
       "degree": "Close parallel",
@@ -30550,7 +30856,7 @@
       "slug": "two-for-four-ninety-nine-03",
       "story": "two-for-four-ninety-nine",
       "title": "Selene points the police toward the sleeping Alice",
-      "sequence": 3,
+      "sequence": 4,
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
@@ -30560,7 +30866,7 @@
       "slug": "two-for-four-ninety-nine-04",
       "story": "two-for-four-ninety-nine",
       "title": "Mary survives the death of Violet Lonsdale",
-      "sequence": 4,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "E723",
@@ -30576,7 +30882,7 @@
       "slug": "two-for-four-ninety-nine-05",
       "story": "two-for-four-ninety-nine",
       "title": "Mary supplies the detectives with questions",
-      "sequence": 5,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "E363",
@@ -30603,7 +30909,7 @@
       "slug": "two-for-four-ninety-nine-06",
       "story": "two-for-four-ninety-nine",
       "title": "Austro finds the chimney soot on Rusty",
-      "sequence": 6,
+      "sequence": 7,
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
       "degree": "Broad heading",
@@ -30613,17 +30919,33 @@
       "slug": "two-for-four-ninety-nine-07",
       "story": "two-for-four-ninety-nine",
       "title": "Rusty retains a detective with a ruby",
-      "sequence": 7,
+      "sequence": 8,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
       "sceneNumber": 15
     },
     {
+      "slug": "rusty-returns-his-employers-belongings",
+      "story": "two-for-four-ninety-nine",
+      "title": "Rusty returns his employer’s belongings",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "Austro says Rusty did odd jobs for Jack Daw. The detectives credit the grackle with putting Daw’s things back in his pockets. Rattigan confirms where the police found them."
+        }
+      ],
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
       "slug": "two-for-four-ninety-nine-08",
       "story": "two-for-four-ninety-nine",
       "title": "Rattigan jails the grackle with the detectives",
-      "sequence": 8,
+      "sequence": 10,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -31504,9 +31826,22 @@
       "story": "when-all-the-lands-pour-out-again",
       "title": "A disciple finds walnuts on an apple tree",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "F971",
+          "text": "A disciple reports that fruit trees flowered and bore a second crop that year. He also reports finding walnuts on an apple tree."
+        }
+      ],
       "code": "X1472",
       "motif": "A tree bears unusual fruit",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F971",
+          "motif": "A tree blossoms and bears fruit miraculously",
+          "degree": "Close parallel"
+        }
+      ],
       "sceneNumber": 14
     },
     {
