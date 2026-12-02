@@ -77,6 +77,7 @@
   "another-couple-offers-rooms-at-the-avalon": 14,
   "anteros-eats-the-deer-he-says-he-was": 6,
   "anteros-identifies-the-buried-finds": 4,
+  "anteross-blast-brings-down-stones-from-the-night-sky": 5,
   "anthony-the-badger-guards-the-cave-bones": 6,
   "antoinette-dresses-frederiks-wounds": 22,
   "argos-fractured-mirrors-change-the-view": 31,
@@ -729,6 +730,10 @@
   "lake-yahola-drains-through-its-bed": 1,
   "lamberts-recording-of-the-spokelspuk": 2,
   "landing-in-the-garden": 5,
+  "landmaster-asks-how-barnaby-can-bring-salvation": [
+    2,
+    3
+  ],
   "landmaster-calls-the-killing-of-children-selection": 7,
   "landmaster-tells-a-joke-about-the-chiefs-wife": 10,
   "landmaster-thanks-barnaby-for-his-verdict": 8,
@@ -2321,6 +2326,7 @@
   "the-two-rites-before-midnight": 19,
   "the-unborn-traveler-leaves-and-returns": 4,
   "the-unborn-visitor-at-the-trefoil-lectures": 12,
+  "the-under-warden-takes-karl-back-to-the-prison-band": 16,
   "the-unpowered-movements-hold-the-spy-still": 3,
   "the-unseen-rider-at-the-livery-stable": 5,
   "the-used-car-lot-bargain": 5,

@@ -8056,10 +8056,26 @@
       ]
     },
     {
+      "slug": "anteross-blast-brings-down-stones-from-the-night-sky",
+      "story": "continued-on-next-rock",
+      "title": "Anteros brings down stones from the night sky",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "A970",
+          "text": "The narrator answers an old question about the dark color of stones that fall from the sky. Only the night sky sheds pieces, and some take until daylight to reach the ground. Anteros sets off his charge in daylight and brings several down."
+        }
+      ],
+      "code": "A970",
+      "motif": "Origin of rocks and stones",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
       "slug": "the-bead-spitter-accounts-for-the-beads",
       "story": "continued-on-next-rock",
       "title": "The Bead-spitter accounts for the glass beads",
-      "sequence": 6,
+      "sequence": 7,
       "code": "D1454",
       "motif": "Parts of the human body furnish treasure",
       "degree": "Analogue",
@@ -8069,7 +8085,7 @@
       "slug": "robert-foresees-the-badger",
       "story": "continued-on-next-rock",
       "title": "Robert anticipates the badger",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D1825.7",
       "motif": "A person sees an incident before it happens",
       "degree": "Close parallel",
@@ -8079,7 +8095,7 @@
       "slug": "the-kiowa-stone-sets-the-morning",
       "story": "continued-on-next-rock",
       "title": "The third inscription names the morning",
-      "sequence": 8,
+      "sequence": 9,
       "code": "M341.1",
       "motif": "Prophecy: death at certain time",
       "degree": "Close parallel",
@@ -8089,7 +8105,7 @@
       "slug": "the-fog-erases-the-camps-memories",
       "story": "continued-on-next-rock",
       "title": "The fog takes the diggers’ memories",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -8099,7 +8115,7 @@
       "slug": "the-diggers-uncover-anteros-in-basalt",
       "story": "continued-on-next-rock",
       "title": "The diggers uncover Anteros in basalt",
-      "sequence": 10,
+      "sequence": 11,
       "code": "D231",
       "motif": "A person turns to stone",
       "degree": "Analogue",
@@ -8109,7 +8125,7 @@
       "slug": "steinleser-reads-the-future-rock",
       "story": "continued-on-next-rock",
       "title": "Steinleser reads the future rock",
-      "sequence": 11,
+      "sequence": 12,
       "code": "D1311",
       "motif": "An object is used for divination",
       "degree": "Analogue",
@@ -8119,7 +8135,7 @@
       "slug": "steinleser-tries-to-decipher-an-osage-orange",
       "story": "continued-on-next-rock",
       "title": "Steinleser tries to decipher an Osage orange",
-      "sequence": 12,
+      "sequence": 13,
       "assignmentGlosses": [
         {
           "code": "J1772",
@@ -8779,10 +8795,26 @@
       "sceneNumber": 11
     },
     {
+      "slug": "the-under-warden-takes-karl-back-to-the-prison-band",
+      "story": "the-effigy-histories",
+      "title": "The under-warden takes Karl back to the prison band",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "R300",
+          "text": "The under-warden identifies Karl as a runaway from the juvenile institute and takes him away in front of the federal marshals. The prison band needs its star player back. The inventors later visit Karl in confinement."
+        }
+      ],
+      "code": "R300",
+      "motif": "Refuges and recapture",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
       "slug": "karl-picks-up-wisdom-through-experience",
       "story": "the-effigy-histories",
       "title": "Karl picks up wisdom through experience",
-      "sequence": 7,
+      "sequence": 8,
       "code": "J10",
       "motif": "Wisdom acquired from experience",
       "degree": "Broad heading",
@@ -8793,9 +8825,22 @@
       "story": "the-emperors-shoestrings",
       "title": "Justin finds a smaller table under his own",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F235",
+          "text": "Justin asks his five companions to look beneath their table. They glance down and seem to see nothing unusual where he can see six diners and their waitress."
+        }
+      ],
       "code": "F239.4.3",
       "motif": "Fairies are tiny",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F235",
+          "motif": "Visibility of fairies",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 2
     },
     {
@@ -8826,9 +8871,22 @@
       "story": "the-emperors-shoestrings",
       "title": "Berthold sees the window people",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "F370",
+          "text": "An old woman tells Berthold that the people in the windows sometimes invite passersby up, and that those who accept never come back down. Berthold sees the occupied windows himself. The visits are the woman’s report."
+        }
+      ],
       "code": "F235.2",
       "motif": "Fairies are visible only at certain times",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F370",
+          "motif": "Visit to fairyland",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -21418,10 +21476,29 @@
       "sceneNumber": 22
     },
     {
+      "slug": "landmaster-asks-how-barnaby-can-bring-salvation",
+      "story": "name-of-the-snake",
+      "title": "Landmaster asks how Barnaby can bring salvation",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J1262",
+          "text": "When Barnaby asks how there can be salvation without sin, Landmaster claims that the Analoi already have salvation and the priest’s own people lack it. He asks how Barnaby can give them something his people do not possess."
+        }
+      ],
+      "code": "J1262",
+      "motif": "Repartee based on doctrinal discussions",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        2,
+        3
+      ]
+    },
+    {
       "slug": "landmaster-calls-the-killing-of-children-selection",
       "story": "name-of-the-snake",
       "title": "Landmaster calls the killing of children selection",
-      "sequence": 1,
+      "sequence": 2,
       "code": "J1499.12*",
       "motif": "Euphemisms about murder",
       "degree": "Close parallel",
@@ -21431,7 +21508,7 @@
       "slug": "landmaster-thanks-barnaby-for-his-verdict",
       "story": "name-of-the-snake",
       "title": "Landmaster takes Barnaby’s verdict as a compliment",
-      "sequence": 2,
+      "sequence": 3,
       "assignmentGlosses": [
         {
           "code": "J1262",
@@ -21447,7 +21524,7 @@
       "slug": "landmaster-tells-a-joke-about-the-chiefs-wife",
       "story": "name-of-the-snake",
       "title": "Landmaster tells a joke about a cannibal chief’s wife",
-      "sequence": 3,
+      "sequence": 4,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Broad heading",
@@ -21457,7 +21534,7 @@
       "slug": "the-analoi-boil-and-eat-their-missionary-guest",
       "story": "name-of-the-snake",
       "title": "The Analoi boil and eat their missionary guest",
-      "sequence": 4,
+      "sequence": 5,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Analogue",
@@ -21467,7 +21544,7 @@
       "slug": "the-analoi-have-tails",
       "story": "name-of-the-snake",
       "title": "The Analoi have tails",
-      "sequence": 5,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "X916(i)",
