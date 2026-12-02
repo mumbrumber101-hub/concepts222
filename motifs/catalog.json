@@ -8246,10 +8246,26 @@
       "sceneNumber": 14
     },
     {
+      "slug": "eagles-fly-beneath-the-mountain",
+      "story": "days-of-grass-days-of-straw",
+      "title": "Eagles fly beneath the mountain",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "D2137",
+          "text": "Kit-Fox sees eagles flying through the gap under the mountain. Strange Buffalo expects the mountain to settle when the wrestling ends."
+        }
+      ],
+      "code": "D2137",
+      "motif": "Natural law suspended",
+      "degree": "Broad heading",
+      "sceneNumber": 3
+    },
+    {
       "slug": "the-bulls-arrange-a-battle",
       "story": "days-of-grass-days-of-straw",
       "title": "The buffalo arrange a battle",
-      "sequence": 1,
+      "sequence": 2,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -8259,7 +8275,7 @@
       "slug": "kit-foxs-newspaper-answers-him",
       "story": "days-of-grass-days-of-straw",
       "title": "The newspaper answers Kit-Fox",
-      "sequence": 2,
+      "sequence": 3,
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Analogue",
@@ -8269,7 +8285,7 @@
       "slug": "a-buffalo-comments-on-strange-buffalo",
       "story": "days-of-grass-days-of-straw",
       "title": "A bull comments on Strange Buffalo",
-      "sequence": 3,
+      "sequence": 4,
       "code": "B210",
       "motif": "A speaking animal supplies the point of a joke",
       "degree": "Close parallel",
@@ -8279,7 +8295,7 @@
       "slug": "day-torch-corrects-cottonwood-creek",
       "story": "days-of-grass-days-of-straw",
       "title": "Day-Torch gives the river its tune",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D2151.2",
       "motif": "Magical control of rivers",
       "degree": "Close parallel",
@@ -8289,17 +8305,30 @@
       "slug": "the-rain-dancers-call-down-a-shower",
       "story": "days-of-grass-days-of-straw",
       "title": "The dancers bring rain",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D2140",
+          "text": "The rain dance leaves the ground muddy. The company then dances for sun until the mud dries and the dancers themselves begin to burn."
+        }
+      ],
       "code": "D2143.1",
       "motif": "Rain produced by magic",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2140",
+          "motif": "Magic control of the elements",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "the-vacant-place-on-the-wrestlers-mountain",
       "story": "days-of-grass-days-of-straw",
       "title": "The ascent to the wrestlers’ mountain",
-      "sequence": 6,
+      "sequence": 7,
       "code": "F50",
       "motif": "Access to the upper world",
       "degree": "Broad heading",
@@ -8309,7 +8338,7 @@
       "slug": "the-breakfast-club-forgets-its-visitors",
       "story": "days-of-grass-days-of-straw",
       "title": "The breakfast club forgets the children",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -8319,7 +8348,7 @@
       "slug": "the-mountain-casts-itself-into-the-sea",
       "story": "days-of-grass-days-of-straw",
       "title": "The mountain casts itself into the sea",
-      "sequence": 8,
+      "sequence": 9,
       "code": "D1641.2",
       "motif": "Stones move of their own accord",
       "degree": "Analogue",
@@ -8329,7 +8358,7 @@
       "slug": "adrian-on-the-mountain-and-at-the-symposium",
       "story": "days-of-grass-days-of-straw",
       "title": "Adrian at the symposium and on the mountain",
-      "sequence": 9,
+      "sequence": 10,
       "code": "V225",
       "motif": "Saints in several places at once",
       "degree": "Analogue",
@@ -8339,7 +8368,7 @@
       "slug": "the-wrestlers-body-falls-in-pieces",
       "story": "days-of-grass-days-of-straw",
       "title": "The wrestler’s body falls in pieces",
-      "sequence": 10,
+      "sequence": 11,
       "code": "H1411.1",
       "motif": "A corpse drops piecemeal down the chimney during a test of fear",
       "degree": "Analogue",
@@ -8348,6 +8377,22 @@
         19,
         20
       ]
+    },
+    {
+      "slug": "buford-strange-comes-apart-in-their-hands",
+      "story": "days-of-grass-days-of-straw",
+      "title": "Buford Strange comes apart in their hands",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "When Christopher and Vincent try to lift their colleague, one arm comes off. The man who has been arguing with them turns out to be a scarecrow stuffed with bloody straw."
+        }
+      ],
+      "code": "F990",
+      "motif": "Inanimate object acts as if living",
+      "degree": "Broad heading",
+      "sceneNumber": 20
     },
     {
       "slug": "dig-a-crooked-hole-01",
@@ -8527,10 +8572,26 @@
       "sceneNumber": 4
     },
     {
+      "slug": "the-engine-drowns-out-riddles-warning",
+      "story": "dorg",
+      "title": "The engine drowns out Riddle’s warning",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "The engine gets louder just as Riddle starts to disclose what engines do to people. The narrator says they always drown out that part of the conversation. The timing makes the engine seem intent on keeping its secret."
+        }
+      ],
+      "code": "F990",
+      "motif": "Inanimate object acts as if living",
+      "degree": "Analogue",
+      "sceneNumber": 5
+    },
+    {
       "slug": "the-party-meets-the-animal-from-the-strip",
       "story": "dorg",
       "title": "The party meets the animal from the strip",
-      "sequence": 3,
+      "sequence": 4,
       "code": "X1788.2*",
       "motif": "A painted animal acts as if it were alive",
       "degree": "Analogue",
@@ -8540,7 +8601,7 @@
       "slug": "the-first-female-dorg-comes-from-the-males-side",
       "story": "dorg",
       "title": "The first female comes from the male’s side",
-      "sequence": 4,
+      "sequence": 5,
       "code": "A1700",
       "motif": "Creation of animals",
       "degree": "Broad heading",
@@ -8550,7 +8611,7 @@
       "slug": "the-first-female-dorg-founds-the-herds",
       "story": "dorg",
       "title": "The first female founds the herds",
-      "sequence": 5,
+      "sequence": 6,
       "code": "X1235(c)",
       "motif": "The extraordinarily fertile cow",
       "degree": "Analogue",
@@ -8560,7 +8621,7 @@
       "slug": "the-flocks-feed-on-the-rocky-hills",
       "story": "dorg",
       "title": "The flocks feed on the rocky hills",
-      "sequence": 6,
+      "sequence": 7,
       "code": "X1288.1*(ea)",
       "motif": "Grasshoppers eat a stone fence",
       "degree": "Analogue",
@@ -8570,7 +8631,7 @@
       "slug": "dordogne-redraws-the-bellies",
       "story": "dorg",
       "title": "Dordogne redraws the bellies",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D1782.1",
       "motif": "Magic by imitating the desired action",
       "degree": "Analogue",
