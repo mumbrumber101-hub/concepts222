@@ -156,9 +156,8 @@ function directory(state){
   }).join("");
   const label=isTitle?"Search titles, scenes or motif codes":"Search motif names, codes or titles";
   main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div>'+
-    (isTitle?'<h2>Story titles</h2>':'<h2 class="sr">Motif entries</h2>')+
-    '<p class="numbers">'+(isTitle?plural(stories.length,"title")+' · '+plural(bySlug.size,"occurrence"):"")+
-    '</p></div><form class="searchform" role="search"><div class="searchwrap">'+
+    (isTitle?'<h2>Story titles</h2>':'<h2 class="sr">Motif entries</h2><p class="numbers"></p>')+
+    '</div><form class="searchform" role="search"><div class="searchwrap">'+
     '<span class="glass" aria-hidden="true"></span><label for="search" class="sr">'+label+'</label>'+
     '<input type="search" id="search" placeholder="'+(isTitle?'Title, scene, or motif code':'Motif, code, or title')+'" value="'+escape(state.q)+'" autocomplete="off" spellcheck="false">'+
     '<button class="lookup" type="submit" aria-label="Open exact match or show search results">Go</button></div></form></div>'+
@@ -203,8 +202,7 @@ function directory(state){
       const entries=all?motifs:motifs.filter(m=>m.code[0]===state.letter);
       main.querySelector("h1").textContent=heading;
       document.title=heading+" · Arrive at Easterwine";
-      main.querySelector(".numbers").textContent=plural(entries.length,"code")+" · "+
-        plural(entries.reduce((n,m)=>n+m.items.size,0),"motif assignment");
+      main.querySelector(".numbers").textContent=plural(entries.length,"code");
     }
     for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(state.letter===b.dataset.letter));
     const q=normalize(state.q),words=q.split(" ").filter(Boolean);
