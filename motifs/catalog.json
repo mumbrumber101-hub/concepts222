@@ -4161,10 +4161,19 @@
       "story": "ahoy-the-whale",
       "title": "Joshua’s first orders as duke include bronzing a desk",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "L144",
+          "text": "Joshua, the intern who fills in for the janitor, sees only the cover of Hadrian’s paper before announcing that he understands it all. Within minutes he outranks the scientists who did the work and orders Mose’s desk bronzed."
+        }
+      ],
       "code": "L144",
       "motif": "Ignorant surpasses learned man",
       "degree": "Analogue",
-      "sceneNumber": 5
+      "sceneNumbers": [
+        4,
+        5
+      ]
     },
     {
       "slug": "the-audience-jeers-at-its-own-reflection",
@@ -4201,6 +4210,12 @@
       "story": "all-but-the-words",
       "title": "Energine’s lonely-hearts letter gets the first answer",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "L140",
+          "text": "Smirnov’s team has spent twelve years trying to contact another mind. Given her turn at the transmitter, Energine draws on her experience with lonely-hearts letters. Albert answers within the hour."
+        }
+      ],
       "code": "L140",
       "motif": "The unpromising surpasses the promising",
       "degree": "Close parallel",
@@ -4329,6 +4344,10 @@
         {
           "code": "P510",
           "text": "A circuit judge orders the Hollow Earth people to restore the water to the Yahola Reservoir. He cuts off its other sources of water and orders the rain controllers to keep the rain away. The carriers are still bringing buckets at the end."
+        },
+        {
+          "code": "Z11.1",
+          "text": "In Baughman’s tale the locusts carry off the corn one grain at a time. The people refilling Lake Yahola carry two buckets on each trip, and the last sentence leaves them still climbing."
         }
       ],
       "code": "Z11.1",
@@ -4349,7 +4368,10 @@
           "degree": "Broad heading"
         }
       ],
-      "sceneNumber": 10
+      "sceneNumbers": [
+        5,
+        10
+      ]
     },
     {
       "slug": "leo-buys-the-garnets",
@@ -4987,6 +5009,12 @@
       "story": "anamnesis",
       "title": "Teresa asks God to improve Duffey’s looks",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "V222",
+          "text": "Teresa asks God to improve Duffey’s looks. As his friends watch his face change, she asks God to stop before Duffey grows vain. His friends have already suspected her of being a saint."
+        }
+      ],
       "code": "V222",
       "motif": "A miraculous sign reveals a saint",
       "degree": "Close parallel",
@@ -5037,6 +5065,12 @@
       "story": "anamnesis",
       "title": "The reader is already holding the proof",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "Z13",
+          "text": "The narrator imagines a reader asking for proof that Duffey’s world still exists. The answer is the chapbook in the reader’s hands, which the narrator says can be found only in that world."
+        }
+      ],
       "code": "Z13",
       "motif": "A catch tale prompts the listener to ask the question that will draw a ridiculous answer",
       "degree": "Analogue",
@@ -5196,6 +5230,10 @@
         {
           "code": "Q410",
           "text": "Anyone who refuses the concert’s rites, including throwing children into Moloch’s furnace, is pronounced mad and handed over to animals to be killed. The bears later protect one particular group of eleven."
+        },
+        {
+          "code": "S260",
+          "text": "People suspected of siding with the pilgrims must prove their loyalty by throwing children into Moloch’s furnace. Some are asked to give up their own children. Anyone who refuses is sent into the arena with the animals."
         }
       ],
       "code": "S260",
@@ -6314,6 +6352,12 @@
       "story": "been-a-long-long-time",
       "title": "The monkeys are still typing",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "Z11",
+          "text": "When Kitabel discovers an error near the end of Shakespeare’s poems, the monkeys go on typing. The narrator brings the story up to the present, where each new attempt and each visit of the bird to the stone could furnish another episode."
+        }
+      ],
       "code": "Z11",
       "motif": "Endless tales",
       "degree": "Analogue",
@@ -7126,6 +7170,10 @@
         {
           "code": "L10",
           "text": "Four-year-old Oliver finds the shell his six older siblings pass by. He alone can hear it. No formal contest has been set."
+        },
+        {
+          "code": "L140",
+          "text": "Oliver trails six older children who know their shells. A whistle leads him to a shell bigger than his head on the very stretch of beach they have just searched."
         }
       ],
       "code": "L140",
@@ -7135,7 +7183,10 @@
         {
           "code": "L10",
           "motif": "Victorious youngest son",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1
+          ]
         }
       ],
       "sceneNumber": 1
@@ -7772,6 +7823,12 @@
       "story": "claudius-and-charles",
       "title": "Atrox recounts the Crystal Insect’s fall",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "V236",
+          "text": "Atrox recounts the fall of the Crystal Insect as the fall of an angel."
+        }
+      ],
       "code": "V236",
       "motif": "Fallen angels",
       "degree": "Broad heading",
@@ -7868,10 +7925,19 @@
       "story": "cliffs-that-laughed",
       "title": "Galli teaches the narrator how to frame a tale",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "Z10",
+          "text": "Galli asks his listeners to imagine a rising flute as he begins his tale. The soldier he teaches closes his own account with a song and the sound of the flute descending."
+        }
+      ],
       "code": "Z10",
       "motif": "A formula frames the telling of a tale",
       "degree": "Broad heading",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        15
+      ]
     },
     {
       "slug": "willy-jones-takes-margaret-from-the-dutch-ship",
@@ -7914,6 +7980,12 @@
       "story": "cliffs-that-laughed",
       "title": "Willy cannot tell his wife from his daughter",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "T410.1",
+          "text": "Willy comes home after twenty years and tries to embrace a woman he takes for his wife. She knocks him down and says she is his daughter, and he never settles which Margaret met him on the shore."
+        }
+      ],
       "code": "T410.1",
       "motif": "A man learns that the woman he wants to marry is a close relative",
       "degree": "Analogue",
@@ -8543,10 +8615,17 @@
       "story": "continued-on-next-rock",
       "title": "Magdalen refuses the courtship on the stones",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "Magdalen recognizes Anteros’s courtship in the inscriptions Steinleser deciphers. The script changes from one stone to the next, but the suitor still offers her riches, and she still refuses him."
+        }
+      ],
       "code": "T70",
       "motif": "The scorned lover",
       "degree": "Broad heading",
       "sceneNumbers": [
+        3,
         5,
         7,
         9,
@@ -8873,6 +8952,12 @@
       "story": "days-of-grass-days-of-straw",
       "title": "Adrian at the symposium and on the mountain",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "V225",
+          "text": "Adrian tells the scholars he is on the mountain even as he sits among them. They see him vanish from the symposium. Buford questions Adrian’s account of how he could occupy both places at once."
+        }
+      ],
       "code": "V225",
       "motif": "Saints in several places at once",
       "degree": "Analogue",
@@ -9720,6 +9805,12 @@
       "story": "end-of-the-line",
       "title": "A rat springs the trap that fatally injures John",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "Z510*",
+          "text": "In Baughman’s fraternity tales a candidate dies during initiation. Billy says a rat sprang the trap that fatally injured John during the final test for admission to the boys’ club."
+        }
+      ],
       "code": "Z510*",
       "motif": "The fatal fraternity initiation",
       "degree": "Close parallel",
@@ -10736,6 +10827,12 @@
       "story": "fall-of-pebble-stones",
       "title": "Susie names the pebble angel",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "V230",
+          "text": "Susie Daylight says an angel leaves pebbles under the eaves to show that it guards an inhabited house. When more pebbles fall, Sorel takes them as a sign that the angel likes the mention in his book."
+        }
+      ],
       "code": "V230",
       "motif": "Angels",
       "degree": "Broad heading",
@@ -11163,6 +11260,12 @@
       "story": "flaming-ducks-and-giant-bread",
       "title": "The April newborns",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "T550.2",
+          "text": "Valery hears that children from a single birth are already walking and talking while their mother is still in labor. In the older story Epikt reconstructs, Joan walks, speaks and names herself on the day she is born."
+        }
+      ],
       "code": "X912(i)",
       "motif": "Extraordinary deeds of a precocious child",
       "degree": "Close parallel",
@@ -11170,7 +11273,13 @@
         {
           "code": "T550.2",
           "motif": "A child born in unusual circumstances has extraordinary powers",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2,
+            9,
+            15,
+            28
+          ]
         }
       ],
       "sceneNumber": 2
@@ -11989,6 +12098,12 @@
       "story": "from-the-thunder-colts-mouth",
       "title": "The Thunder Colt in its egg",
       "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "In the final game the performers push a living person through an opening in the Thunder Colt’s egg. The colt eats the victim before lightning splits the shell. Roundhead sees the awakening of his people in the performance."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -12462,6 +12577,12 @@
       "story": "get-off-the-world",
       "title": "Battleby survives and recovers half his savings",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Three men have the power to order Battleby’s death. The clerk plays his part in Willy’s scheme against them, survives and gets half his savings back from the people who helped him."
+        }
+      ],
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Broad heading",
@@ -13497,7 +13618,11 @@
         {
           "code": "V229.22",
           "motif": "A saint’s severed head calls to the people searching for it",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            8
+          ]
         }
       ],
       "sceneNumbers": [
@@ -13966,10 +14091,19 @@
       "story": "the-hand-with-one-hundred-fingers",
       "title": "The choice of two scapegoats",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "The outcasts agree to turn their hatred on one of their own in the hope that the rest can survive. When the third wave of stench comes, they single out both Babcocks and leave them behind."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
-      "sceneNumber": 17
+      "sceneNumbers": [
+        14,
+        17
+      ]
     },
     {
       "slug": "the-hand-with-one-hundred-fingers-08",
@@ -14415,6 +14549,12 @@
       "story": "haruspex",
       "title": "The volunteers stay with the prisoners",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "Twelve thousand volunteers offer to take the prisoners’ place. The invaders accept the volunteers and keep the original prisoners too."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
@@ -14447,6 +14587,12 @@
       "story": "haruspex",
       "title": "Cecelia gives her testimony",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "When her attackers seize her, Cecelia tells them that giving her life may be her best way to fight them. An hour later the Hazh-Bazh and his nephews examine her organs and decide to withdraw."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
@@ -14660,7 +14806,10 @@
         {
           "code": "V130",
           "motif": "Sacred objects used in worship",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2
+          ]
         }
       ],
       "sceneNumber": 2
@@ -15630,6 +15779,12 @@
       "story": "horns-on-their-heads",
       "title": "The white horns",
       "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "V222",
+          "text": "At first the horns look like shapes in the children’s hair. When they shine white at the children’s temples, the narrator names Moses as their model."
+        }
+      ],
       "code": "V222",
       "motif": "A miraculous sign reveals a saint",
       "degree": "Analogue",
@@ -15684,7 +15839,10 @@
         {
           "code": "V70",
           "motif": "Religious feasts and fasts",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5
+          ]
         },
         {
           "code": "D1766",
@@ -16003,7 +16161,10 @@
         {
           "code": "V229.22",
           "motif": "A saint’s severed head calls to the people searching for it",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
         }
       ],
       "sceneNumber": 13
@@ -16052,6 +16213,12 @@
       "story": "how-many-miles-to-babylon",
       "title": "Offerings before the doors close",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "At the gathering the assembly offers children to Moloch. A voice from the furnace gives the name of Little Hugh of Lincoln."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -16142,7 +16309,10 @@
         {
           "code": "Z21",
           "motif": "Chains based on numbers",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            27
+          ]
         }
       ],
       "sceneNumber": 27
@@ -16684,10 +16854,19 @@
       "story": "i-dont-like-you",
       "title": "Fell describes his anger at Doris’s rejection",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "In confessing to Doris’s murder, Fell describes his anger at her rejection."
+        }
+      ],
       "code": "T70",
       "motif": "The scorned lover",
       "degree": "Close parallel",
-      "sceneNumber": 26
+      "sceneNumbers": [
+        24,
+        26
+      ]
     },
     {
       "slug": "i-dont-like-you-11",
@@ -16788,6 +16967,10 @@
         {
           "code": "J2470",
           "text": "Gifford says that finishing Rambo will make his life complete. When he finishes the work, he protests that he meant the other sense of the phrase and dies."
+        },
+        {
+          "code": "L430",
+          "text": "Gifford appoints himself the man to perfect Rambo and says the work will complete his life. When he declares the job finished, he realizes what else his words could mean. He dies while trying to take them back."
         }
       ],
       "code": "L430",
@@ -18304,7 +18487,10 @@
         {
           "code": "T550.2",
           "motif": "A child born in unusual circumstances has extraordinary powers",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            29
+          ]
         }
       ],
       "sceneNumber": 29
@@ -18888,6 +19074,12 @@
       "story": "junkyard-thoughts",
       "title": "The pawnbroker beats the seeded player",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "L140",
+          "text": "Kress is seeded eleventh in the country at chess. After Jack checkmates him, Kress admits that he regularly loses to the pawnbroker. Jack gives some of the credit to the dog who coaches him."
+        }
+      ],
       "code": "L140",
       "motif": "The unpromising surpasses the promising",
       "degree": "Close parallel",
@@ -19618,6 +19810,12 @@
       "story": "le-hot-sport",
       "title": "Roland declares a debt paid",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "After Caspar dies, Roland declares that his cousin has paid the family’s debt. Roland gives up the family name that marked them as scapegoats and announces another that means flame."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
@@ -19693,6 +19891,12 @@
       "story": "le-hot-sport",
       "title": "One tune for wedding and funeral",
       "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "V60",
+          "text": "George’s family comes for his body playing the tune he played at Frank’s wedding. Frank recognizes it and finds himself keeping time."
+        }
+      ],
       "code": "V60",
       "motif": "Funeral rites",
       "degree": "Broad heading",
@@ -20210,6 +20414,10 @@
         {
           "code": "S264",
           "text": "Crescentia means to give the children to a spring. The town prevents this attempt. Cliveden connects earlier drownings with her belief about what the water wanted."
+        },
+        {
+          "code": "S260",
+          "text": "Crescentia sets out to find children to give the spring. Cliveden says she believes the springs want children. The townspeople keep watch, and she takes no one on this visit."
         }
       ],
       "code": "S260",
@@ -20219,7 +20427,10 @@
         {
           "code": "S264",
           "motif": "Sacrifices to rivers and seas",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            25
+          ]
         }
       ],
       "sceneNumber": 25
@@ -20514,6 +20725,10 @@
         {
           "code": "D1810.8.2.2",
           "text": "The dealer says he dreamed the exact spot where he would find the giant’s remains. In Baughman the missing person drowned. The giant died in an attack by wolverines."
+        },
+        {
+          "code": "V222",
+          "text": "A church-goods salesman says he dreamed where Saint Christopher’s bones lay. Both he and Woolybear take the discovery of the giant’s bones at that spot as a sign that the giant was the saint."
         }
       ],
       "code": "D1810.8",
@@ -20523,7 +20738,10 @@
         {
           "code": "V222",
           "motif": "A miraculous sign reveals a saint",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            20
+          ]
         },
         {
           "code": "D1810.8.2.2",
@@ -20538,6 +20756,12 @@
       "story": "magazine-section",
       "title": "Relics from the giant’s bones",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "V130",
+          "text": "Woolybear watches the salesman cut the giant’s bones into relics of Saint Christopher. The salesman offers Woolybear a part in selling them."
+        }
+      ],
       "code": "V130",
       "motif": "Sacred objects used in worship",
       "degree": "Broad heading",
@@ -21131,7 +21355,10 @@
         {
           "code": "Z80",
           "motif": "Formulistic rimes",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
         }
       ],
       "sceneNumber": 3
@@ -21161,6 +21388,12 @@
       "story": "the-man-who-lost-his-magic",
       "title": "Methuselah’s burial at sea",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "V60",
+          "text": "The sorcerer says Methuselah sailed aboard Noah’s Ark and had long wanted a burial at sea. He claims he helped bury the old man there."
+        }
+      ],
       "code": "V60",
       "motif": "Funeral rites",
       "degree": "Broad heading",
@@ -21171,6 +21404,12 @@
       "story": "the-man-who-lost-his-magic",
       "title": "Jacob remembers Dorothy Wild",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "When the sorcerer asks Jacob to compare himself with his brother William, Jacob remembers that Dorothy Wild chose William and married him."
+        }
+      ],
       "code": "T70",
       "motif": "The scorned lover",
       "degree": "Close parallel",
@@ -22098,6 +22337,12 @@
       "story": "marsilia-v",
       "title": "The barefaced lieutenant",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "L100",
+          "text": "Littlejohn’s men have moustaches and their lieutenant has a smooth upper lip. They do impressions of him with his butterfly net. The battery’s future rescuer first appears as the butt of its jokes."
+        }
+      ],
       "code": "L100",
       "motif": "The unpromising hero",
       "degree": "Close parallel",
@@ -22138,6 +22383,12 @@
       "story": "marsilia-v",
       "title": "The lieutenant claims his command",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "L140",
+          "text": "Littlejohn recognizes the fern in the clearing and sees a danger the more experienced soldiers have missed. The men think his order could get them killed, but Rand backs the lieutenant and lets him lead."
+        }
+      ],
       "code": "L140",
       "motif": "The unpromising surpasses the promising",
       "degree": "Analogue",
@@ -22181,6 +22432,12 @@
       "story": "marsilia-v",
       "title": "Rand understands the warning",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "All eighteen men reach safety. When Rand asks how Littlejohn knew about the quicksand, the lieutenant reminds him that he had explained what lay under the fern. Rand admits he heard the warning and paid it no attention."
+        }
+      ],
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Close parallel",
@@ -22475,6 +22732,12 @@
       "story": "mcgruders-marvels",
       "title": "The showman’s unit passes its test",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "L140",
+          "text": "The commission had dismissed McGruder as a bidder. When the colonel tests the showman’s first unit in the laboratory, it works. McGruder has delivered ahead of all three accredited firms."
+        }
+      ],
       "code": "L140",
       "motif": "The unpromising surpasses the promising",
       "degree": "Close parallel",
@@ -22545,6 +22808,12 @@
       "story": "mcgruders-marvels",
       "title": "The colonels lose their advantage",
       "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "L400",
+          "text": "The colonels expect McGruder’s units to give them power everywhere. Once the agreement over peanuts breaks down, even the units they already have stop working or disappear. Schachmeister foresees the loss of a third of the country."
+        }
+      ],
       "code": "L400",
       "motif": "Pride brought low",
       "degree": "Close parallel",
@@ -22825,6 +23094,12 @@
       "story": "mr-hamadryad",
       "title": "Angels at human shoulders",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "V230",
+          "text": "Hamadryad tells the traveler that other races can see the companions at human shoulders. When the traveler feels his own companion leave, he recognizes it as part of himself."
+        }
+      ],
       "code": "V230",
       "motif": "Angels",
       "degree": "Analogue",
@@ -24175,6 +24450,12 @@
       "story": "oh-tell-me-will-it-freeze-tonight",
       "title": "Three men draw for the bird’s victim",
       "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "When the bird comes to South-Forty’s house, the three men cut cards to decide which of them it will take. South-Forty draws the low card, and the bird kills him and carries him off."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -24209,6 +24490,12 @@
       "story": "oh-tell-me-will-it-freeze-tonight",
       "title": "The bird waits for the lowest card",
       "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "This time the bird watches the three men draw and checks Widepicture’s card for itself. He has drawn lowest. Still denying that the bird exists, he is eaten in front of the other two."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -24487,6 +24774,16 @@
       "story": "old-foot-forgot",
       "title": "The burning and the bitter ash",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "V0",
+          "text": "Drague burns his clinic and his home. Others join him in reciting wishes for the clay, fibers and creatures as each returns to the whole."
+        },
+        {
+          "code": "V130",
+          "text": "Drague calls the ashes of the burned buildings holy. He scatters them and tastes a little of the ash himself."
+        }
+      ],
       "code": "V0",
       "motif": "Religious services",
       "degree": "Broad heading",
@@ -24494,7 +24791,10 @@
         {
           "code": "V130",
           "motif": "Sacred objects used in worship",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            9
+          ]
         }
       ],
       "sceneNumber": 9
@@ -24623,7 +24923,10 @@
         {
           "code": "V115",
           "motif": "Church bells",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5
+          ]
         }
       ],
       "sceneNumber": 5
@@ -24757,7 +25060,10 @@
         {
           "code": "S260",
           "motif": "Sacrifices",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            19
+          ]
         }
       ],
       "sceneNumber": 19
@@ -25281,6 +25587,12 @@
       "story": "the-only-tune-that-he-could-play",
       "title": "Tom’s kill surprises the other hog hunters",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "L140",
+          "text": "Cob, Duke and Lion prize strength and steadiness, and rank Tom last among the four friends. On the hog hunt his kill astonishes them. The narrator says Tom often gets the better of his companions at their own sport."
+        }
+      ],
       "code": "L140",
       "motif": "The unpromising surpasses the promising",
       "degree": "Close parallel",
@@ -25301,6 +25613,12 @@
       "story": "the-only-tune-that-he-could-play",
       "title": "The potting sheds supply the sons",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "T510",
+          "text": "Four requests for sons reach the potting sheds at the same time. The boys grow there for weeks or months and come out officially twelve years old."
+        }
+      ],
       "code": "T510",
       "motif": "Miraculous conception",
       "degree": "Analogue",
@@ -25365,6 +25683,12 @@
       "story": "the-only-tune-that-he-could-play",
       "title": "The Last Man and the pig die in the arena",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "An official announces that Tom and his pig are to die with the Last Man. At the festival the crowd sees the Last Man killed first and the pig killed after him."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -25699,6 +26023,12 @@
       "story": "other-kind-of-animal",
       "title": "Joe outlasts the man who killed Rosita",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Joe is already down when Rosita’s killer goes on beating him. The larger man has dismissed the wound Joe gave him. His blows weaken until he collapses, leaving Joe alive."
+        }
+      ],
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Analogue",
@@ -25749,6 +26079,12 @@
       "story": "the-other-side-of-the-moon",
       "title": "The barmaid describes three afternoon dates",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "T400",
+          "text": "Johnny overhears the barmaid describe a married customer who meets three men in succession. According to her account, the first man gives the woman money, and she gives money to the second."
+        }
+      ],
       "code": "T400",
       "motif": "Illicit sexual relations",
       "degree": "Broad heading",
@@ -25779,6 +26115,16 @@
       "story": "pamponia",
       "title": "A girl leaves home and finds another household",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "L102",
+          "text": "In her letter to Pamponia, the schoolgirl reports poor marks and says her parents see little future for her. She sees one for herself in the city and asks the newspaper adviser to find her work and somewhere to live."
+        },
+        {
+          "code": "L160",
+          "text": "After losing her job, the girl finds a home through an unlikely encounter. A vehicle hits her, and its driver takes her into his household. She writes to Pamponia with better prospects than she had when she was out of work."
+        }
+      ],
       "code": "L102",
       "motif": "The unpromising heroine",
       "degree": "Broad heading",
@@ -25786,7 +26132,10 @@
         {
           "code": "L160",
           "motif": "Success of the unpromising hero",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            12
+          ]
         }
       ],
       "sceneNumber": 1
@@ -25876,6 +26225,12 @@
       "story": "pani-planet",
       "title": "The officers honor Raddle at the grave",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "V0",
+          "text": "The officers gather at the grave, speak in praise of General Raddle and post a watch. They believe they have buried their commander."
+        }
+      ],
       "code": "V0",
       "motif": "Religious services",
       "degree": "Broad heading",
@@ -26122,6 +26477,12 @@
       "story": "parthen",
       "title": "Jeannie’s admirers refrain from touching her",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "T300",
+          "text": "The men who adore Jeannie consider it improper even to touch her. They bring that scruple home and cease to sleep with their wives."
+        }
+      ],
       "code": "D1900",
       "motif": "Love induced by magic",
       "degree": "Analogue",
@@ -26129,7 +26490,10 @@
         {
           "code": "T300",
           "motif": "Chastity and celibacy",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5
+          ]
         }
       ],
       "sceneNumber": 5
@@ -26149,6 +26513,16 @@
       "story": "parthen",
       "title": "A husband leaves after his wife touches his hand",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "The narrator tells of a wife who reaches for her husband’s hand. He pulls it away and leaves her for good the next morning."
+        },
+        {
+          "code": "T300",
+          "text": "The men’s newfound abstinence reaches into their marriages. One husband recoils when his wife merely touches his hand."
+        }
+      ],
       "code": "T70",
       "motif": "The scorned lover",
       "degree": "Close parallel",
@@ -26156,7 +26530,10 @@
         {
           "code": "T300",
           "motif": "Chastity and celibacy",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8
@@ -27126,6 +27503,16 @@
       "story": "promontory-goats",
       "title": "Prince Casimir refuses the succession by a vow",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "T300",
+          "text": "In Duffey’s account, Prince Casimir takes a lifelong vow of chastity and defeats his father’s plans for the royal succession."
+        },
+        {
+          "code": "V220",
+          "text": "Duffey identifies the prince as Saint Casimir. He says Casimir protected the poor and gave up the succession by vowing to remain chaste."
+        }
+      ],
       "code": "T300",
       "motif": "Chastity and celibacy",
       "degree": "Close parallel",
@@ -27133,7 +27520,10 @@
         {
           "code": "V220",
           "motif": "Saints",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -28147,6 +28537,12 @@
       "story": "red-headed-future",
       "title": "Ravel hires Jimmy as an outsider to his old firm",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Jimmy’s old firm can now count him as an outsider. That change in his standing gives Ravel a reason to hire him."
+        }
+      ],
       "code": "J1161",
       "motif": "A plea rests on the letter of the law",
       "degree": "Analogue",
@@ -28159,7 +28555,10 @@
         {
           "code": "L160",
           "motif": "Success of the unpromising hero",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16
+          ]
         }
       ],
       "sceneNumber": 15
@@ -28224,7 +28623,10 @@
         {
           "code": "Z39",
           "motif": "Chains involving other events without interrelation of members",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6
+          ]
         }
       ],
       "sceneNumber": 6
@@ -28286,6 +28688,12 @@
       "story": "ride-a-tin-can",
       "title": "Holly recounts how a Shelni woman grows a child",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "T510",
+          "text": "Holly recounts a Shelni tradition in which a woman buys a slip of fungus from a Skokie and plants it. By the next morning she has a child."
+        }
+      ],
       "code": "T510",
       "motif": "Miraculous conception",
       "degree": "Analogue",
@@ -29056,6 +29464,12 @@
       "story": "scorners-seat",
       "title": "John gives his blessing to all four couples",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "T510",
+          "text": "Before he dies, John blesses four couples with fertility. They go off together afterward, and the narrator records the belief that all four women conceived."
+        }
+      ],
       "code": "T510",
       "motif": "Miraculous conception",
       "degree": "Analogue",
@@ -29066,6 +29480,12 @@
       "story": "scorners-seat",
       "title": "The Scorner’s dying cry renews the river",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "After a year and a day in the Scorner’s Seat, the dying Scorner lets out the cry that changes the algae and clears the river. The townspeople depend on a sound that only someone who has suffered through the year in office can make."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
@@ -29086,6 +29506,12 @@
       "story": "scorners-seat",
       "title": "The townspeople divide the Scorner’s body",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "The townspeople divide the dead Scorner’s entrails among the men responsible for the main crops. Each district receives a quarter of his body. They believe his remains will make the land fertile."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Analogue",
@@ -29407,6 +29833,12 @@
       "story": "seven-story-dream",
       "title": "Handle dreams of a wake and walnut shells",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "V60",
+          "text": "Handle tells the captains he dreamed of a candlelit wake in a cabin. The mourners eat walnuts and quarrel over whether to throw the shells in with the corpse."
+        }
+      ],
       "code": "V60",
       "motif": "Funeral rites",
       "degree": "Broad heading",
@@ -29537,10 +29969,19 @@
       "story": "sex-sorcery",
       "title": "Musicians turn Jeb’s interruptions into comic cues",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "L430",
+          "text": "Jeb tries to interrupt the performance. The musicians make his interruptions part of their timing, so his bid for attention supplies the comedy."
+        }
+      ],
       "code": "L430",
       "motif": "Arrogance repaid",
       "degree": "Analogue",
-      "sceneNumber": 15
+      "sceneNumbers": [
+        15,
+        18
+      ]
     },
     {
       "slug": "sex-sorcery-10",
@@ -29564,6 +30005,12 @@
       "story": "sex-sorcery",
       "title": "Jeb welcomes a wax portrait in a pathology museum",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "L430",
+          "text": "Jeb takes his wax portrait as a tribute. He welcomes the distinction even though the institution displaying his likeness is a museum of pathology."
+        }
+      ],
       "code": "L430",
       "motif": "Arrogance repaid",
       "degree": "Analogue",
@@ -30471,6 +30918,12 @@
       "story": "smoe-and-the-implicit-clay",
       "title": "A sermon tells how archangels shaped people from clay",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "V230",
+          "text": "In the sermon, guardian archangels shape individual peoples from clay that has already been made. The preacher leaves the origin of a sixteenth people open."
+        }
+      ],
       "code": "V230",
       "motif": "Angels",
       "degree": "Broad heading",
@@ -31341,6 +31794,12 @@
       "story": "splinters",
       "title": "Little Otto summons Evangeline’s double for a secret affair",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "T400",
+          "text": "Little Otto summons Evangeline’s double for a series of private visits, and the two begin an affair. The lovers are fragments of the people whose lives continue elsewhere."
+        }
+      ],
       "code": "T400",
       "motif": "Illicit sexual relations",
       "degree": "Broad heading",
@@ -31638,7 +32097,10 @@
         {
           "code": "T400",
           "motif": "Illicit sexual relations",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10
+          ]
         }
       ],
       "sceneNumber": 10
@@ -31648,6 +32110,12 @@
       "story": "st-poleanders-eve",
       "title": "The performers offer children to Moloch",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "The performers offer children to Moloch, and Chiara screams. After the show her mother says she killed her daughter. The family still speaks of playing their parts."
+        }
+      ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
@@ -31924,6 +32392,12 @@
       "story": "teresa",
       "title": "Peter reaches his least promising sales territory",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "L100",
+          "text": "Peter comes to his least promising territory as a salesman. His poor prospects at work set the starting point for his change of fortune with Teresa."
+        }
+      ],
       "code": "L100",
       "motif": "The unpromising hero",
       "degree": "Broad heading",
@@ -31964,6 +32438,12 @@
       "story": "teresa",
       "title": "Peter returns to confession",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "V20",
+          "text": "Peter resumes the practice of confessing his sins."
+        }
+      ],
       "code": "V20",
       "motif": "Confession of sins",
       "degree": "Close parallel",
@@ -31974,10 +32454,19 @@
       "story": "teresa",
       "title": "Peter and Teresa prosper together",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Peter began with a poor sales territory. By the time the surviving text breaks off, he and Teresa are prospering together."
+        }
+      ],
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Close parallel",
-      "sceneNumber": 15
+      "sceneNumbers": [
+        14,
+        15
+      ]
     },
     {
       "slug": "otto-follows-the-booklet-and-divides",
@@ -32542,6 +33031,12 @@
       "story": "thou-whited-wall",
       "title": "Three artists can mark several walls at once",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "V225",
+          "text": "The Rooky Duke, the Putty Dwarf and the Gloaty Throat can write on several walls in person at once. The Spanish Fly writes in Atlanta and cameras relay his work elsewhere."
+        }
+      ],
       "code": "V225",
       "motif": "Saints in several places at once",
       "degree": "Analogue",
@@ -32685,10 +33180,19 @@
       "story": "thousand-dollar-melon",
       "title": "A question about shrimp sets Willy going again",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "Z10",
+          "text": "A question about how to classify a watermelon gets Willy telling the story of a confidence trick. When someone asks him how to classify a shrimp, Willy gives another precise answer and begins to elaborate just as the story ends."
+        }
+      ],
       "code": "Z10",
       "motif": "A formula frames the telling of a tale",
       "degree": "Close parallel",
-      "sceneNumber": 14
+      "sceneNumbers": [
+        1,
+        14
+      ]
     },
     {
       "slug": "three-for-a-quarrel-01",
@@ -33207,7 +33711,10 @@
         {
           "code": "T550",
           "motif": "Extraordinary or monstrous births",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
         }
       ],
       "sceneNumber": 14
@@ -33767,6 +34274,12 @@
       "story": "the-ultimate-creature",
       "title": "Peter reaches his worst sales territory",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "L100",
+          "text": "Poor sales have brought Peter to Groll’s Planet, his worst assignment yet. He does have an exceptional eye for beauty. When he sees Teresa there, he revises his whole reckoning of the beauties he has seen."
+        }
+      ],
       "code": "L100",
       "motif": "The unpromising hero",
       "degree": "Broad heading",
@@ -33817,6 +34330,12 @@
       "story": "the-ultimate-creature",
       "title": "Peter and Teresa prosper after their marriage",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "The salesman who kept drawing the poorest territories marries Teresa. Their good fortune lasts beyond the wedding. They stay happy together and become more prosperous by their own standards."
+        }
+      ],
       "supportingEdition": {
         "citation": "Does Anyone Else Have Something Further to Add? (Charles Scribner’s Sons, 1974).",
         "note": "The 1967 magazine text records Teresa’s hope of regaining her beauty. The collection confirms that she does."
@@ -33831,6 +34350,12 @@
       "story": "the-ultimate-creature",
       "title": "The children play on the rocks and in the sea",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "T550",
+          "text": "Peter’s fish children swim up and wave to him while his troll children play on the rocks. Teresa hopes one day to have a human child who can play with both."
+        }
+      ],
       "code": "T550",
       "motif": "Extraordinary or monstrous births",
       "degree": "Broad heading",
@@ -34081,10 +34606,19 @@
       "story": "the-vanquished",
       "title": "The Duke gives up after Tom keeps getting up",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "The Duke knocks Tom down twice. Each time Myra urges her husband back into the fight. When Tom rises and strikes a third time, the Duke says he cannot hit him again and leaves."
+        }
+      ],
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Close parallel",
-      "sceneNumber": 9
+      "sceneNumbers": [
+        8,
+        9
+      ]
     },
     {
       "slug": "the-vanquished-05",
@@ -34101,10 +34635,19 @@
       "story": "the-vanquished",
       "title": "Clarence poses a second question from his reader",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "Z10",
+          "text": "Clarence asks which side the vanquished were on and sends his parents looking for a definition. When they bring it home, he asks what a protagonist is, and Clarissa says a protagonist is married to an antagonist."
+        }
+      ],
       "code": "Z10",
       "motif": "A formula frames the telling of a tale",
       "degree": "Close parallel",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        1,
+        11
+      ]
     },
     {
       "slug": "vestige-01",
@@ -34490,6 +35033,10 @@
         {
           "code": "Z13.5*",
           "text": "Shiplap demands the lost city’s name. When Epikt says Chicago, the staff laugh and credit him with inventing a tall tale. The erasure of the city has made its real name sound to them like a punch line."
+        },
+        {
+          "code": "Z13",
+          "text": "After Epikt gives the date, population and location of the lost city, Shiplap asks him to name it. The listeners have forgotten Chicago so completely that its real name strikes them as a punch line."
         }
       ],
       "code": "Z13",
@@ -34499,7 +35046,10 @@
         {
           "code": "Z13.5*",
           "motif": "Tall tale used as a catch tale",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
       "sceneNumber": 7
@@ -34947,6 +35497,12 @@
       "story": "world-abounding",
       "title": "Least Lass explains how she learned to talk",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "T550.2",
+          "text": "Five days into the expedition’s visit, Judy gives birth to a daughter who can already speak. Least Lass explains that she learned by listening to her mother talk before she was born."
+        }
+      ],
       "code": "T550.2",
       "motif": "A child born in unusual circumstances has extraordinary powers",
       "degree": "Close parallel",
@@ -35113,10 +35669,20 @@
       "story": "the-world-as-will-and-wallpaper",
       "title": "William starts the same journey one stencil farther west",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Z17",
+          "text": "When the streets start over at one, William meets Candy Calabash in place of Kandy Kalosh. The account takes him through another water ballet, lunch counter and exhibit hall in the same order as before."
+        }
+      ],
       "code": "Z17",
       "motif": "A tale begins over and repeats",
       "degree": "Analogue",
-      "sceneNumber": 17
+      "sceneNumbers": [
+        2,
+        16,
+        17
+      ]
     },
     {
       "slug": "the-world-as-will-and-wallpaper-wallpaper-answer",

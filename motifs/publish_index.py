@@ -250,10 +250,11 @@ def static_readings(catalog):
                 line = f'{escape(ref["code"])} · {escape(ref["motif"])} ({escape(ref["degree"])})'
                 if ref['code'] in notes:
                     line += '<br>'+escape(notes[ref['code']])
-                if ref is not o and ref.get('sceneNumbers'):
+                numbers = ref.get('sceneNumbers', []) or ([ref['sceneNumber']] if 'sceneNumber' in ref else [])
+                if numbers:
                     line += '<br>'+' · '.join(
                         f'<a href="coverage.html#scene-{sid}-{n}">Reading scene {n}</a>'
-                        for n in ref['sceneNumbers'])
+                        for n in numbers)
                 lines.append(line)
             if o.get('supportingEdition'):
                 w = o['supportingEdition']
