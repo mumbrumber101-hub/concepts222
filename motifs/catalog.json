@@ -5836,10 +5836,30 @@
       "sceneNumber": 11
     },
     {
+      "slug": "chiara-shapes-the-wooded-draw",
+      "story": "animal-fair",
+      "title": "Chiara shapes the wooded draw",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "D1717",
+          "text": "Chiara keeps looking at the wooded draw until, in Laff’s account, others see it as she does. When the narrow ravine opens into a broad landscape, he counts her among the makers. The animals and Austro share in the work."
+        }
+      ],
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
       "slug": "king-cardinal-is-as-big-as-a-turkey",
       "story": "animal-fair",
       "title": "King Cardinal is as big as a turkey",
-      "sequence": 1,
+      "sequence": 2,
       "code": "B870",
       "motif": "Giant animals",
       "degree": "Broad heading",
@@ -5849,7 +5869,7 @@
       "slug": "the-seedman-cannot-see-mary",
       "story": "animal-fair",
       "title": "The Seedman cannot see Mary Mondo",
-      "sequence": 2,
+      "sequence": 3,
       "code": "E421.1",
       "motif": "Invisible ghosts",
       "degree": "Analogue",
@@ -5859,7 +5879,7 @@
       "slug": "the-cartoon-witch-loses-her-last-straw",
       "story": "animal-fair",
       "title": "The cartoon witch loses her last straw",
-      "sequence": 3,
+      "sequence": 4,
       "code": "G242.1",
       "motif": "A witch flies on a broomstick",
       "degree": "Close parallel",
@@ -5869,7 +5889,7 @@
       "slug": "a-wildcat-ends-the-debate",
       "story": "animal-fair",
       "title": "A wildcat ends the debate",
-      "sequence": 4,
+      "sequence": 5,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -5879,7 +5899,7 @@
       "slug": "the-children-find-animals-in-the-brush",
       "story": "animal-fair",
       "title": "The children find animals in the brush",
-      "sequence": 5,
+      "sequence": 6,
       "code": "D2031.23*",
       "motif": "A piece of brush produces an illusion of sheep",
       "degree": "Analogue",
@@ -5896,7 +5916,7 @@
       "slug": "loretta-sheds-sawdust-when-she-winks",
       "story": "animal-fair",
       "title": "Loretta sheds sawdust when she winks",
-      "sequence": 6,
+      "sequence": 7,
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Close parallel",
@@ -5913,7 +5933,7 @@
       "slug": "the-boy-pulls-at-the-roots-of-the-world",
       "story": "animal-fair",
       "title": "The boy pulls at the roots of the world",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D1654.1(a)",
       "motif": "Disturbing a stone brings misfortune until it is put back",
       "degree": "Analogue",
@@ -5923,7 +5943,7 @@
       "slug": "the-beaver-describes-a-restored-brook",
       "story": "animal-fair",
       "title": "A beaver offers to help restore the brook",
-      "sequence": 8,
+      "sequence": 9,
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
@@ -5933,7 +5953,7 @@
       "slug": "mary-pours-lethe-for-both-houses",
       "story": "animal-fair",
       "title": "Mary pours Lethe for both houses",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -5950,17 +5970,49 @@
       "slug": "the-seedman-comes-through-the-wall",
       "story": "animal-fair",
       "title": "The Seedman comes through the wall",
-      "sequence": 10,
+      "sequence": 11,
       "code": "E572",
       "motif": "A ghost walks through solid matter",
       "degree": "Analogue",
       "sceneNumber": 14
     },
     {
+      "slug": "the-lords-repeat-the-seedmans-thoughts",
+      "story": "animal-fair",
+      "title": "The lords repeat the Seedman’s thoughts",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D1785",
+          "text": "Harry offers a new idea about a reserve human race moments after the apparently inaudible Seedman has suggested it. Cris and Drakos likewise voice ideas he has just put to them. Laff wonders whether the visitor reaches their minds directly."
+        }
+      ],
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "sceneNumber": 15
+    },
+    {
+      "slug": "the-animal-fairs-shorten-humanitys-tenure",
+      "story": "animal-fair",
+      "title": "The Animal Fairs shorten humanity’s tenure",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "Austro records the creatures’ decision. The Seedman reports that the Animal Fairs will review humanity’s tenure weekly or even daily. The animals claim they have kept the world in being and warn that other governors could take the lords’ place."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
       "slug": "the-drawn-balance-moves",
       "story": "animal-fair",
       "title": "The drawn balance moves",
-      "sequence": 11,
+      "sequence": 14,
       "code": "X1788.3*",
       "motif": "A painting behaves like the thing it depicts",
       "degree": "Analogue",
@@ -8352,26 +8404,79 @@
       "story": "club-mentiros",
       "title": "A cat-sized spider presides over the club",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "The club has three human visitors. Its president, who lives in a cobweb on the premises, is a spider the size of a cat."
+        }
+      ],
       "code": "X1293*(a)",
       "motif": "A giant spider",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1
+          ]
+        }
+      ],
       "sceneNumber": 1
+    },
+    {
+      "slug": "english-plays-the-drums-to-pieces",
+      "story": "club-mentiros",
+      "title": "English plays the drums to pieces",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "X946",
+          "text": "English says the other musicians have lost the beat. He takes up the slack by playing so hard the drums fall apart. The real drummer arrives just afterward."
+        }
+      ],
+      "code": "X946",
+      "motif": "A strong man boasts of breaking objects",
+      "degree": "Close parallel",
+      "sceneNumber": 4
     },
     {
       "slug": "english-shakes-down-his-cell-walls",
       "story": "club-mentiros",
       "title": "English shakes down his cell walls",
-      "sequence": 2,
+      "sequence": 3,
       "code": "X946",
       "motif": "A strong man boasts of breaking objects",
       "degree": "Close parallel",
       "sceneNumber": 5
     },
     {
+      "slug": "the-club-drinks-gudges-dark-liquor",
+      "story": "club-mentiros",
+      "title": "The club drinks Gudge’s dark liquor",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D1242",
+          "text": "English credits the liquor with his strength. Sachen gives it to a baitfish, and Gudge drinks before his gambling luck turns. Gudge has since bought the distillery. When the three drink together at the club, the narrator says they feel its power."
+        }
+      ],
+      "code": "D1242",
+      "motif": "A magic fluid",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        5,
+        10,
+        13,
+        14
+      ]
+    },
+    {
       "slug": "english-throws-the-money-and-bottle-a-mile",
       "story": "club-mentiros",
       "title": "English throws the money and bottle a mile",
-      "sequence": 3,
+      "sequence": 5,
       "code": "X943",
       "motif": "A tall tale about a remarkable thrower",
       "degree": "Close parallel",
@@ -8381,37 +8486,85 @@
       "slug": "english-weighs-anchor-with-his-hands",
       "story": "club-mentiros",
       "title": "English weighs anchor with his hands",
-      "sequence": 4,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X964",
+          "text": "English gives himself just three short strokes to reach his ship from the beach. He has to swim the distance before he can display his strength with the anchor."
+        }
+      ],
       "code": "X942(bi)",
       "motif": "A strong man carries a four-ton anchor",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X964",
+          "motif": "A tall tale about a remarkable swimmer",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
       "slug": "the-storytellers-vouch-for-one-another",
       "story": "club-mentiros",
       "title": "The storytellers vouch for one another",
-      "sequence": 5,
+      "sequence": 7,
       "code": "X907.1",
       "motif": "A second liar corroborates the first liar’s tale",
       "degree": "Close parallel",
       "sceneNumber": 9
     },
     {
+      "slug": "sachen-sells-four-boatloads-of-fish",
+      "story": "club-mentiros",
+      "title": "Sachen sells four boatloads of fish",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "X1318*",
+          "text": "Sachen calls it a bad day because he has sold only four boatloads of fish. He is still out after dark hoping to fill a fifth when the bottle comes his way."
+        }
+      ],
+      "code": "X1318*",
+      "motif": "A fisherman makes an extraordinary catch",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
       "slug": "sachen-pours-liquor-down-his-baitfish",
       "story": "club-mentiros",
       "title": "Sachen pours liquor down his baitfish",
-      "sequence": 6,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X1303.4*",
+          "text": "Sachen watches the hooked fish grow smaller for months. When the line reaches shore he finds only his baitfish, which he says has eaten the whole twenty-ton catch."
+        }
+      ],
       "code": "X1314*(a)",
       "motif": "A minnow dosed with liquor catches a great sea bass",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1303.4*",
+          "motif": "A fish eats a large animal or object",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
       "sceneNumber": 10
     },
     {
       "slug": "sachens-catch-tows-him-for-months",
       "story": "club-mentiros",
       "title": "Sachen’s catch tows him for months",
-      "sequence": 7,
+      "sequence": 10,
       "code": "X1303.1",
       "motif": "A big fish pulls a man or boat",
       "degree": "Close parallel",
@@ -8421,7 +8574,7 @@
       "slug": "the-bottle-and-money-reach-gudges-windowsill",
       "story": "club-mentiros",
       "title": "The bottle and money reach Gudge’s windowsill",
-      "sequence": 8,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "U60",
@@ -8453,7 +8606,13 @@
       "slug": "the-serpent-on-the-wall-wakes-at-sunrise",
       "story": "club-mentiros",
       "title": "The serpent on the wall stirs at sunrise",
-      "sequence": 9,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "B15.4",
+          "text": "The narrator takes issue with Pliny’s claim that a sea serpent must blink both eyes together. This one winks at English’s story and greets the sunrise with its single eye."
+        }
+      ],
       "code": "B91.5",
       "motif": "Sea serpent",
       "degree": "Close parallel",
@@ -8462,6 +8621,15 @@
           "code": "X1396.1",
           "motif": "A tall tale about a sea serpent",
           "degree": "Close parallel"
+        },
+        {
+          "code": "B15.4",
+          "motif": "Animals with unusual eyes",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8,
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -20402,10 +20570,45 @@
       "sceneNumber": 10
     },
     {
+      "slug": "the-father-names-the-devil-in-the-cradle",
+      "story": "junkyard-thoughts",
+      "title": "The father names the devil in the cradle",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "E728",
+          "text": "Jack says his father saw hatred in the face of his day-old son and named him for the devil he believed was inside him. The father later threatened to beat it out of the boy. Jack blames his father’s death on his other appearance."
+        }
+      ],
+      "code": "E728",
+      "motif": "An evil spirit possesses a person",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        11,
+        12
+      ]
+    },
+    {
+      "slug": "jack-promises-the-swindlers-death",
+      "story": "junkyard-thoughts",
+      "title": "Jack promises the swindler’s death",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "M250",
+          "text": "Jack asks Kress to leave the case. In exchange, he promises that J. Palmer will appear in the guarded house in one hour and shoot himself before witnesses. Kress refuses."
+        }
+      ],
+      "code": "M250",
+      "motif": "Promises connected with death",
+      "degree": "Broad heading",
+      "sceneNumber": 12
+    },
+    {
       "slug": "junkyard-thoughts-06",
       "story": "junkyard-thoughts",
       "title": "The swindler holds Kress with his eyes",
-      "sequence": 6,
+      "sequence": 8,
       "code": "B765.14",
       "motif": "A snake’s hypnotic stare keeps a person from moving",
       "degree": "Analogue",
@@ -20415,7 +20618,7 @@
       "slug": "junkyard-thoughts-07",
       "story": "junkyard-thoughts",
       "title": "Changing appearances in the tunnel",
-      "sequence": 7,
+      "sequence": 9,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -20425,7 +20628,7 @@
       "slug": "junkyard-thoughts-08",
       "story": "junkyard-thoughts",
       "title": "The cash beneath the nails",
-      "sequence": 8,
+      "sequence": 10,
       "code": "N511.1.8",
       "motif": "Treasure buried in a chest, cask, kettle or cannon barrel",
       "degree": "Analogue",
@@ -20435,7 +20638,7 @@
       "slug": "junkyard-thoughts-09",
       "story": "junkyard-thoughts",
       "title": "The third cellar",
-      "sequence": 9,
+      "sequence": 11,
       "code": "K400",
       "motif": "The thief escapes detection",
       "degree": "Broad heading",
@@ -20445,7 +20648,7 @@
       "slug": "junkyard-thoughts-10",
       "story": "junkyard-thoughts",
       "title": "The confession rehearsed on the stair",
-      "sequence": 10,
+      "sequence": 12,
       "code": "K2100",
       "motif": "False accusations",
       "degree": "Analogue",
@@ -20455,17 +20658,36 @@
       "slug": "junkyard-thoughts-11",
       "story": "junkyard-thoughts",
       "title": "Junkyard talks across the chessboard",
-      "sequence": 11,
+      "sequence": 13,
       "code": "B211.1.7",
       "motif": "Speaking dog",
       "degree": "Close parallel",
       "sceneNumber": 21
     },
     {
+      "slug": "junkyard-checkmates-the-detective",
+      "story": "junkyard-thoughts",
+      "title": "Junkyard checkmates the detective",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "X1215.8",
+          "text": "Junkyard plays chess against the nationally ranked detective and checkmates him again. Kress still thinks the dog’s middle game is weak. Junkyard thinks Kress should worry about the endgame."
+        }
+      ],
+      "code": "X1215.8",
+      "motif": "A tall tale about an intelligent dog",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        21,
+        29
+      ]
+    },
+    {
       "slug": "junkyard-thoughts-12",
       "story": "junkyard-thoughts",
       "title": "The pawnbroker seen walking at night",
-      "sequence": 12,
+      "sequence": 15,
       "assignmentGlosses": [
         {
           "code": "D300",
@@ -20488,7 +20710,7 @@
       "slug": "junkyard-thoughts-13",
       "story": "junkyard-thoughts",
       "title": "Two bites interrupt the shooting",
-      "sequence": 13,
+      "sequence": 16,
       "code": "B520",
       "motif": "Animals save a person’s life",
       "degree": "Close parallel",
@@ -20498,7 +20720,7 @@
       "slug": "junkyard-thoughts-14",
       "story": "junkyard-thoughts",
       "title": "The dog remembers a fatal kick",
-      "sequence": 14,
+      "sequence": 17,
       "code": "B330",
       "motif": "Death of a helpful animal",
       "degree": "Close parallel",
@@ -20508,7 +20730,7 @@
       "slug": "junkyard-thoughts-15",
       "story": "junkyard-thoughts",
       "title": "Junkyard tries the blue lenses",
-      "sequence": 15,
+      "sequence": 18,
       "code": "B765.14",
       "motif": "A snake’s hypnotic stare keeps a person from moving",
       "degree": "Analogue",
@@ -20518,27 +20740,41 @@
       "slug": "a-luminous-ghost-dog-walks-in-the-local-legend",
       "story": "junkyard-thoughts",
       "title": "A luminous ghost dog walks in the local legend",
-      "sequence": 16,
+      "sequence": 19,
       "assignmentGlosses": [
         {
           "code": "E521.2",
           "text": "The ghost dog belongs to the legend the interviewer reports. Its identification with Junkyard remains uncertain."
+        },
+        {
+          "code": "E421.3",
+          "text": "Neighbors see what they call a luminous ghost dog at night. Junkyard says he makes his coat glow with the substance J. Palmer used on his hairpiece. He is sure about the glow and unsure whether he is a ghost."
         }
       ],
       "code": "E521.2",
       "motif": "The ghost of a dog",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E421.3",
+          "motif": "Luminous ghosts",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            23
+          ]
+        }
+      ],
       "sceneNumber": 23
     },
     {
       "slug": "cass-is-sentenced-to-hang-for-murder",
       "story": "junkyard-thoughts",
       "title": "Cass is sentenced to hang for murder",
-      "sequence": 17,
+      "sequence": 20,
       "assignmentGlosses": [
         {
           "code": "Q410",
-          "text": "Drumhead Joe learns that J. Palmer Cass has been sentenced to hang for several murders. The execution still lies ahead. Joe wonders whether he can claim the body as next of kin and revive what remains of Jack."
+          "text": "Junkyard tells Kress that J. Palmer Cass has been sentenced to hang for several murders. The execution still lies ahead. Junkyard wonders whether he can claim the body as next of kin and revive what remains of Jack."
         }
       ],
       "code": "Q410",
@@ -20548,6 +20784,22 @@
         26,
         27
       ]
+    },
+    {
+      "slug": "charles-sees-an-empty-pawnshop",
+      "story": "junkyard-thoughts",
+      "title": "Charles sees an empty pawnshop",
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "E421.1.1",
+          "text": "Kress points out Junkyard lounging across the chessboard. Charles, standing beside him, can see neither the dog nor the furniture. The visitors disagree about what is there, and Junkyard gets the last word."
+        }
+      ],
+      "code": "E421.1.1",
+      "motif": "Ghost visible to one person alone",
+      "degree": "Analogue",
+      "sceneNumber": 30
     },
     {
       "slug": "lavare-01",
@@ -26645,10 +26897,26 @@
       "sceneNumber": 3
     },
     {
+      "slug": "the-spiders-prepare-their-young-for-the-change",
+      "story": "once-on-aranea",
+      "title": "The spiders prepare their young for the change",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "B751",
+          "text": "The adults tolerate the young bipeds tearing up their webwork. When a juvenile is ready to change, they wrap it in silk and stock the hood with a dead scutter for it to eat."
+        }
+      ],
+      "code": "B751",
+      "motif": "Animals’ fanciful treatment of their young",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
       "slug": "once-on-aranea-pond-farms",
       "story": "once-on-aranea",
       "title": "Spiders build silk dams and farm the ponds",
-      "sequence": 4,
+      "sequence": 5,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Close parallel",
@@ -26658,17 +26926,34 @@
       "slug": "once-on-aranea-drinking-pool",
       "story": "once-on-aranea",
       "title": "The spiders lure Scarble to a drugged pool",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "R0",
+          "text": "While Scarble sleeps beside the pool, the spiders fasten him to the ground. He wakes able to call out, but their silk holds his head and limbs still while they complete his cocoon."
+        }
+      ],
       "code": "K710",
       "motif": "A victim is enticed into captivity or helplessness",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R0",
+          "motif": "Captivity",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
       "slug": "once-on-aranea-warm-snow",
       "story": "once-on-aranea",
       "title": "Scarble dreams of snow as the spiders bind him",
-      "sequence": 6,
+      "sequence": 7,
       "code": "F1068",
       "motif": "A realistic dream",
       "degree": "Analogue",
@@ -26685,7 +26970,7 @@
       "slug": "once-on-aranea-cyon",
       "story": "once-on-aranea",
       "title": "The spiders put Cyon in Scarble’s cocoon",
-      "sequence": 7,
+      "sequence": 8,
       "code": "B530",
       "motif": "Animals provide nourishment for a person",
       "degree": "Analogue",
@@ -26695,7 +26980,13 @@
       "slug": "once-on-aranea-emperor-song",
       "story": "once-on-aranea",
       "title": "The spiders sing for their promised emperor",
-      "sequence": 8,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "J1760",
+          "text": "Scarble understands that the spiders have taken a visiting man and his dog for one of their own two-legged young and the animal that feeds it. They are right about the change to come. Their mistake concerns who has arrived."
+        }
+      ],
       "code": "B251",
       "motif": "Animals praise or worship",
       "degree": "Close parallel",
@@ -26709,6 +27000,14 @@
           "code": "D1922",
           "motif": "Magic power of hearing",
           "degree": "Analogue"
+        },
+        {
+          "code": "J1760",
+          "motif": "An animal or person is mistaken for something else",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
         }
       ],
       "sceneNumber": 10
@@ -26717,7 +27016,13 @@
       "slug": "once-on-aranea-cutting-the-cocoon",
       "story": "once-on-aranea",
       "title": "Scarble cuts himself free with eight new limb buds",
-      "sequence": 9,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "R200",
+          "text": "Remembering how a spider gets out, Scarble uses the eight new points on his sides to saw through the cocoon from inside."
+        }
+      ],
       "code": "D100",
       "motif": "A human being turns into an animal",
       "degree": "Close parallel",
@@ -26726,6 +27031,14 @@
           "code": "D447",
           "motif": "Parts of an animal or human body are transformed",
           "degree": "Close parallel"
+        },
+        {
+          "code": "R200",
+          "motif": "Escapes and pursuits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            11
+          ]
         }
       ],
       "sceneNumber": 11
@@ -26734,7 +27047,7 @@
       "slug": "once-on-aranea-eight-growths",
       "story": "once-on-aranea",
       "title": "Scarble refuses to part with his new limbs",
-      "sequence": 10,
+      "sequence": 11,
       "code": "D447",
       "motif": "Parts of an animal or human body are transformed",
       "degree": "Close parallel",
@@ -26744,20 +27057,52 @@
       "slug": "once-on-aranea-imperial-command",
       "story": "once-on-aranea",
       "title": "Scarble gives the command to the spiders",
-      "sequence": 11,
+      "sequence": 12,
       "code": "B240",
       "motif": "The king of animals",
       "degree": "Close parallel",
       "sceneNumber": 14
     },
     {
+      "slug": "the-spider-council-keeps-its-emperor-looking-human",
+      "story": "once-on-aranea",
+      "title": "The spider council keeps its emperor looking human",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "Scarble tells Mosca that the spiders’ high council chose to keep their emperor looking human until the military operation was over. Mosca still recognizes his patient when the attack begins."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
       "slug": "once-on-aranea-moscas-dream",
       "story": "once-on-aranea",
       "title": "Mosca dreams of snow while spiders cover him",
-      "sequence": 12,
+      "sequence": 14,
       "code": "F1068",
       "motif": "A realistic dream",
       "degree": "Analogue",
+      "sceneNumber": 15
+    },
+    {
+      "slug": "the-spiders-bind-millions-on-earth",
+      "story": "once-on-aranea",
+      "title": "The spiders bind millions on Earth",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "R0",
+          "text": "Spiders sting millions of people and wind silk around them as they grow drowsy. Mosca discovers he cannot turn his head. The story ends while the captives are still inside their wrappings."
+        }
+      ],
+      "code": "R0",
+      "motif": "Captivity",
+      "degree": "Broad heading",
       "sceneNumber": 15
     },
     {
@@ -34262,9 +34607,26 @@
       "story": "symposium",
       "title": "The alphabet blocks wake and talk",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "Before Kay speaks, the scattered blocks come to their senses and one remembers a previous beginning. A parent attributes their apparent thinking to the way the toys’ coils respond to one another."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            14
+          ]
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -34298,20 +34660,55 @@
       "sceneNumber": 8
     },
     {
+      "slug": "tea-tells-thorn-he-is-absent",
+      "story": "symposium",
+      "title": "Tea tells Thorn he is absent",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J2210",
+          "text": "Tea tells Thorn to his face that he no longer exists. Tea can barely remember the obsolete letter’s name, yet the block keeps answering and the child finds one block too many."
+        }
+      ],
+      "code": "J2210",
+      "motif": "A faulty assumption leads to an absurd conclusion",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        11,
+        13
+      ]
+    },
+    {
       "slug": "letters-spell-riddles-apart-from-the-debate",
       "story": "symposium",
       "title": "Other letters spell riddles at the table’s edge",
-      "sequence": 5,
+      "sequence": 6,
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Broad heading",
       "sceneNumber": 12
     },
     {
+      "slug": "thorns-crony-remembers-larger-atoms",
+      "story": "symposium",
+      "title": "Thorn’s crony remembers larger atoms",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "X1785",
+          "text": "Thorn’s old friend remembers atoms the size of cats. He explains why the change escaped notice by making the measuring stick shrink along with everything it measured."
+        }
+      ],
+      "code": "X1785",
+      "motif": "Lies about stretching or shrinking",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "the-child-calls-the-blocks-back-to-the-box",
       "story": "symposium",
       "title": "The blocks jump back into their box",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D1602",
       "motif": "A magic object returns by itself",
       "degree": "Analogue",
