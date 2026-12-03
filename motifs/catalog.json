@@ -6474,6 +6474,14 @@
         {
           "code": "B147",
           "text": "The whistling of the ghost animal announces deaths in the neighborhood that night. The quoted account distinguishes the elk from the man called Whistling Elk."
+        },
+        {
+          "code": "B871.2",
+          "text": "From the cloud Epikt sees the Elk’s head rise above the tall trees. He suspects it would tower by the same proportion over a stand of toadstools. Only the comparison with the trees comes from what he sees."
+        },
+        {
+          "code": "M341.1",
+          "text": "Before the Elk whistles, the Bird-Master tells Epikt that several neighbors will die the following night. Epikt records the whistle that afternoon and the deaths that night. Valery later counts seven."
         }
       ],
       "code": "E574(i)",
@@ -6484,6 +6492,23 @@
           "code": "B147",
           "motif": "Animals furnish omens",
           "degree": "Broad heading"
+        },
+        {
+          "code": "B871.2",
+          "motif": "Giant wild beasts",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7
+          ]
+        },
+        {
+          "code": "M341.1",
+          "motif": "Prophecy: death at certain time",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            8
+          ]
         }
       ],
       "sceneNumbers": [
@@ -6496,26 +6521,88 @@
       "story": "bird-master",
       "title": "The Bird-Master leaves his summer bones behind",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D2135",
+          "text": "Fire-Island says the Bird-Master flies from North America to Brazil with the birds after shedding his summer bones. The boy tells Epikt that without them he can keep pace even with the swiftest birds. Epikt sees the bones in the cave and does not witness the crossing."
+        }
+      ],
       "code": "E721",
       "motif": "Soul journeys from the body",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2135",
+          "motif": "A magical journey through the air",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            5,
+            7
+          ]
+        }
+      ],
       "sceneNumber": 1
+    },
+    {
+      "slug": "the-mummers-eat-the-entrails-of-a-human-victim",
+      "story": "bird-master",
+      "title": "The Mummers eat the entrails of a human victim",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "G10",
+          "text": "In George Saffron’s account the Mummers eat the entrails of a human victim and call this eating the soul. When the lodge uses an effigy, its members chew straw and corn husks. The account of this year’s festival leaves the contents of the hanging figure uncertain."
+        }
+      ],
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Broad heading",
+      "sceneNumber": 2
     },
     {
       "slug": "the-bird-master-models-a-giant-for-his-flock",
       "story": "bird-master",
       "title": "The Bird-Master models figures for his flock",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "K1870",
+          "text": "The Bird-Master says he formed the Shaggy Giant to frighten Valery and Epikt. The raised foot casts a shadow over both witnesses. When Aloysius makes him dismiss the figure, the giant breaks into clouds of birds and insects."
+        },
+        {
+          "code": "F531.2",
+          "text": "Epikt judges the raised toe to be the size of six elephants and sees its shadow fall on him. The threat comes from the scale of a giant built out of flying creatures. Its foot never strikes."
+        }
+      ],
       "code": "D1782.1",
       "motif": "Magic by imitating the desired action",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1870",
+          "motif": "Illusions",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        },
+        {
+          "code": "F531.2",
+          "motif": "The size of a giant",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
       "sceneNumber": 3
     },
     {
       "slug": "the-bird-master-negotiates-with-his-shoemakers",
       "story": "bird-master",
       "title": "The Bird-Master asks the birds to make more shoes",
-      "sequence": 4,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "B292",
@@ -6538,7 +6625,7 @@
       "slug": "epikt-and-the-bird-master-fish-the-cloud-pond",
       "story": "bird-master",
       "title": "Epikt and the Bird-Master fish a cloud pond",
-      "sequence": 5,
+      "sequence": 6,
       "code": "X1651.3.1*",
       "motif": "Fish swim in fog",
       "degree": "Analogue",
@@ -6548,7 +6635,7 @@
       "slug": "anthony-the-badger-guards-the-cave-bones",
       "story": "bird-master",
       "title": "Anthony the badger guards the bones",
-      "sequence": 6,
+      "sequence": 7,
       "code": "B576",
       "motif": "Animal as guard",
       "degree": "Broad heading",
@@ -6558,17 +6645,49 @@
       "slug": "the-magpie-brings-a-stolen-lighter",
       "story": "bird-master",
       "title": "The magpie brings a stolen lighter",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "Crows bring sticks up to the cloud where the Bird-Master and Epikt are fishing. The boy lays the wood for a fire and a magpie supplies a stolen lighter. The crows’ delivery belongs to the cloud outing that Smirnov disputes."
+        }
+      ],
       "code": "A1415.2.1",
       "motif": "A bird steals fire",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B292",
+          "motif": "An animal works in a person’s service",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            6
+          ]
+        }
+      ],
+      "sceneNumber": 6
+    },
+    {
+      "slug": "spectators-bet-on-anthony-and-gulo",
+      "story": "bird-master",
+      "title": "Spectators bet on Anthony and Gulo",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "N0",
+          "text": "Epikt recalls that people watched Anthony the badger fight Gulo the wolverine outside the cave and bet money on their fights."
+        }
+      ],
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading",
       "sceneNumber": 6
     },
     {
       "slug": "gulo-enters-the-bird-master",
       "story": "bird-master",
       "title": "The Bird-Master names the spirit that entered him",
-      "sequence": 8,
+      "sequence": 10,
       "code": "E728",
       "motif": "An evil spirit possesses a person",
       "degree": "Close parallel",
@@ -6578,7 +6697,7 @@
       "slug": "the-mummers-hang-the-bird-master",
       "story": "bird-master",
       "title": "The Mummers hang the Bird-Master",
-      "sequence": 9,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "S260",
@@ -6597,7 +6716,7 @@
       "slug": "the-cave-bones-bear-the-marks-of-the-fire",
       "story": "bird-master",
       "title": "The cave bones bear the marks of the fire",
-      "sequence": 10,
+      "sequence": 12,
       "code": "G275.14(a)",
       "motif": "A witch is kicked into a fire and the feet of her body at home are burned",
       "degree": "Analogue",
@@ -6607,10 +6726,26 @@
       "slug": "a-mynah-announces-new-bones-for-old",
       "story": "bird-master",
       "title": "A mynah calls out in the cave",
-      "sequence": 11,
+      "sequence": 13,
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
+      "sceneNumber": 12
+    },
+    {
+      "slug": "an-eye-winks-at-diogenes-from-the-ashes",
+      "story": "bird-master",
+      "title": "An eye winks at Diogenes from the ashes",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "Diogenes finds only two eyes and a grin in the ashes. One lidless eye winks. He takes the wink as the Bird-Master’s own, and a moment later the boy is gone."
+        }
+      ],
+      "code": "E780",
+      "motif": "A bodily organ lives independently of the body",
+      "degree": "Analogue",
       "sceneNumber": 12
     },
     {
@@ -15125,30 +15260,91 @@
       "sceneNumber": 3
     },
     {
+      "slug": "al-giour-fractures-the-great-stone",
+      "story": "heart-of-stone-dear",
+      "title": "Al-Giour breaks an earlier manifestation",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "F531.3",
+          "text": "A century before Selim raises his hammer, the Giant Al-Giour succeeds in breaking one of the smaller manifestations of the Great Stone. He is the last person known to have managed it before Selim."
+        }
+      ],
+      "code": "F531.3",
+      "motif": "A giant performs a feat of strength",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
       "slug": "heart-of-stone-dear-04",
       "story": "heart-of-stone-dear",
       "title": "Alfred hears the stones",
-      "sequence": 4,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "D1314",
+          "text": "Stones call Alfred to their own hiding places. He recognizes them in clay and follows their calls through dark buildings. At the museum, a separate key-stone opens the cases."
+        },
+        {
+          "code": "D1785",
+          "text": "Alfred can converse with every manifestation wherever it is. The stone reaches people directly through remembered experience, across differences of language."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1314",
+          "motif": "A magic object indicates the place sought",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9,
+            12
+          ]
+        },
+        {
+          "code": "D1785",
+          "motif": "Telepathy",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "heart-of-stone-dear-05",
       "story": "heart-of-stone-dear",
       "title": "The whole stone in each fragment",
-      "sequence": 5,
+      "sequence": 6,
       "code": "F800",
       "motif": "Extraordinary rocks and stones",
       "degree": "Broad heading",
       "sceneNumber": 8
     },
     {
+      "slug": "alfred-trades-stones-that-preserve-a-panorama",
+      "story": "heart-of-stone-dear",
+      "title": "Alfred trades stones that remember an instant",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "F800",
+          "text": "Alfred trades stones whose surface layers can be lifted off one molecule at a time. Each layer preserves a complete view of a single instant."
+        }
+      ],
+      "code": "F800",
+      "motif": "Extraordinary rocks and stones",
+      "degree": "Broad heading",
+      "sceneNumber": 10
+    },
+    {
       "slug": "heart-of-stone-dear-06",
       "story": "heart-of-stone-dear",
       "title": "The key for the museum cases",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D1550",
       "motif": "A magic object miraculously opens and closes",
       "degree": "Analogue",
@@ -15158,17 +15354,52 @@
       "slug": "heart-of-stone-dear-07",
       "story": "heart-of-stone-dear",
       "title": "The catch in letting Alfred go",
-      "sequence": 7,
+      "sequence": 9,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
       "sceneNumber": 15
     },
     {
+      "slug": "alfred-knows-when-the-egg-in-arabia-is-ready-to-hatch",
+      "story": "heart-of-stone-dear",
+      "title": "Alfred knows when the egg in Arabia is ready to hatch",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D1813",
+          "text": "In America, Alfred knows that the marked egg in Arabia has grown a hundredfold and is ready to hatch. The account places this knowledge beside his conversations with the scattered stones and leaves its source unstated."
+        }
+      ],
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "degree": "Close parallel",
+      "sceneNumber": 16
+    },
+    {
+      "slug": "selim-distributes-the-stones-to-interested-owners",
+      "story": "heart-of-stone-dear",
+      "title": "Selim gives away 239 manifestations",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "D810",
+          "text": "Selim keeps four manifestations and sends the other 239 to people who care about them. Each recipient becomes the owner of a complete original, and some work out how to synthesize the material."
+        }
+      ],
+      "code": "D810",
+      "motif": "Magic object as gift",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        16,
+        18
+      ]
+    },
+    {
       "slug": "heart-of-stone-dear-08",
       "story": "heart-of-stone-dear",
       "title": "The powers missing from synthetic Trislan",
-      "sequence": 8,
+      "sequence": 12,
       "code": "D1502",
       "motif": "A magic object cures particular diseases",
       "degree": "Broad heading",
@@ -15185,17 +15416,36 @@
       "slug": "heart-of-stone-dear-09",
       "story": "heart-of-stone-dear",
       "title": "The owner who foresees the wings",
-      "sequence": 9,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "D1812.4.3*",
+          "text": "An owner who hopes to reproduce the magic senses something coming on wings to take away the time he needs. The bird recovers the scattered originals. When Alfred surrenders the last one, the investigators lose their model."
+        }
+      ],
       "code": "M340",
       "motif": "Unfavorable prophecies",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1812.4.3*",
+          "motif": "Knowledge of impending danger from presentiment",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            19,
+            20,
+            23,
+            25
+          ]
+        }
+      ],
       "sceneNumber": 19
     },
     {
       "slug": "heart-of-stone-dear-10",
       "story": "heart-of-stone-dear",
       "title": "The bird feeds before its flights",
-      "sequence": 10,
+      "sequence": 14,
       "code": "X1250",
       "motif": "Tall tales about birds",
       "degree": "Broad heading",
@@ -15205,17 +15455,33 @@
       "slug": "heart-of-stone-dear-11",
       "story": "heart-of-stone-dear",
       "title": "The bird retrieves the scattered treasure",
-      "sequence": 11,
+      "sequence": 15,
       "code": "B576.2.6*",
       "motif": "A bird guards treasure",
       "degree": "Analogue",
       "sceneNumber": 20
     },
     {
+      "slug": "catherine-orders-alfred-to-steal-from-the-diamond-thief",
+      "story": "heart-of-stone-dear",
+      "title": "Catherine orders Alfred to steal from the thief",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "H1151",
+          "text": "Catherine orders Alfred to steal the O’Toole Diamond from the thief who took it. She chooses him for his supposed skill at stealing diamonds. He eventually gets the jewel by offering the bird a trade."
+        }
+      ],
+      "code": "H1151",
+      "motif": "Theft as a task",
+      "degree": "Close parallel",
+      "sceneNumber": 22
+    },
+    {
       "slug": "heart-of-stone-dear-12",
       "story": "heart-of-stone-dear",
       "title": "The scent of the original thief",
-      "sequence": 12,
+      "sequence": 17,
       "code": "D1654.1(a)",
       "motif": "Disturbing a stone brings misfortune until it is put back",
       "degree": "Analogue",
@@ -15225,7 +15491,13 @@
       "slug": "heart-of-stone-dear-13",
       "story": "heart-of-stone-dear",
       "title": "Selim looks for the bird",
-      "sequence": 13,
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "D1323.4",
+          "text": "Selim polishes Alfred’s garnet into a sphere. When Alfred asks where the bird is, Selim looks into it and sees the bird feeding in Donner’s pasture."
+        }
+      ],
       "code": "D1821.3.7.3",
       "motif": "Crystal gazing",
       "degree": "Close parallel",
@@ -15234,6 +15506,14 @@
           "code": "D1323",
           "motif": "A magic object gives clairvoyance",
           "degree": "Close parallel"
+        },
+        {
+          "code": "D1323.4",
+          "motif": "A sphere gives clairvoyant sight",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            21
+          ]
         }
       ],
       "sceneNumber": 21
@@ -15242,17 +15522,33 @@
       "slug": "heart-of-stone-dear-14",
       "story": "heart-of-stone-dear",
       "title": "The price of the O’Toole diamond",
-      "sequence": 14,
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "The bird understands Alfred’s offer of the last manifestation in exchange for the O’Toole Diamond. It gives up the jewel and takes the agreed payment."
+        }
+      ],
       "code": "J2080",
       "motif": "Foolish bargains",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            25
+          ]
+        }
+      ],
       "sceneNumber": 25
     },
     {
       "slug": "the-guardian-bird-steals-the-otoole-diamond",
       "story": "heart-of-stone-dear",
       "title": "The guardian bird steals the O’Toole Diamond",
-      "sequence": 15,
+      "sequence": 20,
       "assignmentGlosses": [
         {
           "code": "K300",
@@ -16495,20 +16791,52 @@
       "sceneNumber": 17
     },
     {
+      "slug": "crocker-is-shot-for-his-vote",
+      "story": "how-many-miles-to-babylon",
+      "title": "Crocker votes for Hedayat",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "Q410",
+          "text": "Hackenschmidt orders the electors to vote for the straw man. When Stockton Stone Crocker votes for Cardinal Hedayat, Hackenschmidt shoots him on the spot."
+        }
+      ],
+      "code": "Q410",
+      "motif": "Capital punishment",
+      "degree": "Broad heading",
+      "sceneNumber": 18
+    },
+    {
       "slug": "x-answers-hackenschmidt",
       "story": "how-many-miles-to-babylon",
       "title": "X answers the demand for his weapon",
-      "sequence": 10,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "K540",
+          "text": "When Hackenschmidt orders him to stand by the stove to be killed, X reveals that he has his own weapon trained on him. He tells the assembly to let him leave and walks out."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K540",
+          "motif": "Escape by overawing a captor",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            19
+          ]
+        }
+      ],
       "sceneNumber": 19
     },
     {
       "slug": "the-moguls-choice-of-runosake",
       "story": "how-many-miles-to-babylon",
       "title": "The Mogul names a cardinal",
-      "sequence": 11,
+      "sequence": 12,
       "code": "H1020",
       "motif": "Tasks contrary to the laws of nature",
       "degree": "Analogue",
@@ -16522,10 +16850,26 @@
       "sceneNumber": 20
     },
     {
+      "slug": "x-takes-the-call-in-moguls-voice",
+      "story": "how-many-miles-to-babylon",
+      "title": "The first call from Kobe",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "K1900",
+          "text": "Mogul’s operative insists he has already reported the cardinal’s escape to Mogul himself. X confirms the timing, and Mogul concludes that X took the first call in his name and voice."
+        }
+      ],
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading",
+      "sceneNumber": 21
+    },
+    {
       "slug": "the-bells-of-the-sunken-ships",
       "story": "how-many-miles-to-babylon",
       "title": "The bells below the water",
-      "sequence": 12,
+      "sequence": 14,
       "code": "F993",
       "motif": "A sunken bell sounds",
       "degree": "Close parallel",
@@ -16535,17 +16879,33 @@
       "slug": "the-martyr-bell-warns-the-island",
       "story": "how-many-miles-to-babylon",
       "title": "The bronze from the wreck",
-      "sequence": 13,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "D1601.18.1",
+          "text": "The people of Ste. Genevieve cast their persecutors’ bronze cannon into a bell. For four centuries it rings of its own accord when enemies approach the island."
+        }
+      ],
       "code": "E533.2",
       "motif": "A bell tolls by itself",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1601.18.1",
+          "motif": "A bell rings of its own accord",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            24
+          ]
+        }
+      ],
       "sceneNumber": 24
     },
     {
       "slug": "the-argo-sails-against-both-winds",
       "story": "how-many-miles-to-babylon",
       "title": "The Argo brings the Peter-Bell",
-      "sequence": 14,
+      "sequence": 16,
       "code": "D1520",
       "motif": "A magic object affords miraculous transportation",
       "degree": "Analogue",
@@ -16555,7 +16915,7 @@
       "slug": "the-fleece-that-yields-its-gold",
       "story": "how-many-miles-to-babylon",
       "title": "The combings of the Fleece",
-      "sequence": 15,
+      "sequence": 17,
       "code": "D1652",
       "motif": "An inexhaustible object renews itself or expands",
       "degree": "Close parallel",
@@ -16565,11 +16925,15 @@
       "slug": "the-moguls-skipping-rhymes",
       "story": "how-many-miles-to-babylon",
       "title": "The skipping rhymes count down",
-      "sequence": 16,
+      "sequence": 18,
       "assignmentGlosses": [
         {
           "code": "Z21",
           "text": "John Mogul’s first skipping rhyme counts from eleven to ten and foretells Cardinal Ti’s beheading. The next counts from ten to nine and foretells the flaying of Cardinal Artemis. Children skipping rope repeat the verses in their own languages."
+        },
+        {
+          "code": "F540",
+          "text": "Mogul has six digits on each hand. After the first reported death he can hold up all twelve remaining contracts at once. Each further killing folds down another digit."
         }
       ],
       "code": "M341",
@@ -16583,6 +16947,15 @@
           "sceneNumbers": [
             27
           ]
+        },
+        {
+          "code": "F540",
+          "motif": "Remarkable physical organs",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            20,
+            27
+          ]
         }
       ],
       "sceneNumber": 27
@@ -16591,7 +16964,7 @@
       "slug": "a-prince-in-the-role-of-his-double",
       "story": "how-many-miles-to-babylon",
       "title": "A cardinal dressed as his double",
-      "sequence": 17,
+      "sequence": 19,
       "code": "K520",
       "motif": "Death escaped through disguise, shamming or substitution",
       "degree": "Analogue",
@@ -16601,7 +16974,7 @@
       "slug": "the-skeletal-pilot-of-the-argo",
       "story": "how-many-miles-to-babylon",
       "title": "The pilot beneath the golden mask",
-      "sequence": 18,
+      "sequence": 20,
       "code": "E422.1.11.4",
       "motif": "A revenant appears as a skeleton",
       "degree": "Close parallel",
@@ -16615,20 +16988,55 @@
       "sceneNumber": 32
     },
     {
+      "slug": "a-cork-cutter-kills-the-man-who-blesses-it",
+      "story": "how-many-miles-to-babylon",
+      "title": "The cork cutter at the blessing",
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "K910",
+          "text": "At a public blessing in Portugal, a cork cutter starts up and flays the man who has just blessed it. The narrator calls it an arranged accident and leaves open whether the victim wore the cardinal’s own skin."
+        }
+      ],
+      "code": "K910",
+      "motif": "Murder by strategy",
+      "degree": "Close parallel",
+      "sceneNumber": 33
+    },
+    {
       "slug": "the-three-travelers-pose-as-archaeologists",
       "story": "how-many-miles-to-babylon",
       "title": "The travelers pose as archaeologists",
-      "sequence": 19,
+      "sequence": 22,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Broad heading",
       "sceneNumber": 35
     },
     {
+      "slug": "the-stone-reporter-leaves-the-pyramids",
+      "story": "how-many-miles-to-babylon",
+      "title": "The stone reporter leaves the pyramids",
+      "sequence": 23,
+      "assignmentGlosses": [
+        {
+          "code": "D1641.2",
+          "text": "God allows one of the petrified Pyramid Lords to travel every few centuries. Rocky walks and talks while still made of stone and sets out to report on the bells to those still inside the pyramids."
+        }
+      ],
+      "code": "D1641.2",
+      "motif": "Stones move of their own accord",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        35,
+        36
+      ]
+    },
+    {
       "slug": "the-pyramid-lords-are-turned-to-stone",
       "story": "how-many-miles-to-babylon",
       "title": "The Pyramid Lords insist on an answer",
-      "sequence": 20,
+      "sequence": 24,
       "assignmentGlosses": [
         {
           "code": "D1610",
@@ -16667,19 +17075,54 @@
       "slug": "the-dolphins-account-of-the-covenant",
       "story": "how-many-miles-to-babylon",
       "title": "The dolphin speaks of the Covenant",
-      "sequence": 21,
+      "sequence": 25,
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Analogue",
       "sceneNumber": 37
     },
     {
+      "slug": "the-dolphins-bring-their-bell",
+      "story": "how-many-miles-to-babylon",
+      "title": "The dolphins bring their bell",
+      "sequence": 26,
+      "assignmentGlosses": [
+        {
+          "code": "B300",
+          "text": "A group of dolphins tows its great bell toward the gathering. One asks the travelers whether to sound it, then leaves to set it ringing. The men aboard the yacht feel the clang underwater and take heart."
+        }
+      ],
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        37,
+        38
+      ]
+    },
+    {
       "slug": "collins-passes-the-bounty-hunters",
       "story": "how-many-miles-to-babylon",
       "title": "Collins passes the bounty hunters",
-      "sequence": 22,
+      "sequence": 27,
       "code": "K500",
       "motif": "Escape from death or danger by deception",
+      "degree": "Broad heading",
+      "sceneNumber": 39
+    },
+    {
+      "slug": "the-shoals-break-the-bounty-hunters-cordon",
+      "story": "how-many-miles-to-babylon",
+      "title": "The shoals break the bounty hunters’ cordon",
+      "sequence": 28,
+      "assignmentGlosses": [
+        {
+          "code": "F960",
+          "text": "Bounty hunters surround three vessels at Mooring-Stone and move in to kill the travelers. Shoals form and shift so fast that the hunters who know the waters are wrecked and the ring around the rock fails."
+        }
+      ],
+      "code": "F960",
+      "motif": "Extraordinary natural phenomena",
       "degree": "Broad heading",
       "sceneNumber": 39
     },
@@ -16687,17 +17130,33 @@
       "slug": "the-moguls-fingers-in-the-conclave-room",
       "story": "how-many-miles-to-babylon",
       "title": "The fingers in the conclave room",
-      "sequence": 23,
+      "sequence": 29,
+      "assignmentGlosses": [
+        {
+          "code": "E780",
+          "text": "Giwa unwraps the twelve fingers and thumbs he cut from Mogul’s hands. They writhe on their own and rear up together. The narrator likens their gesture to an oath of vengeance."
+        }
+      ],
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E780",
+          "motif": "A bodily organ lives independently of the body",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            40
+          ]
+        }
+      ],
       "sceneNumber": 40
     },
     {
       "slug": "emma-collins-breaks-character",
       "story": "how-many-miles-to-babylon",
       "title": "Emma Collins laughs",
-      "sequence": 24,
+      "sequence": 30,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -16707,7 +17166,7 @@
       "slug": "the-prophecy-of-the-pope-of-bells",
       "story": "how-many-miles-to-babylon",
       "title": "The Pope of Bells and Bay",
-      "sequence": 25,
+      "sequence": 31,
       "code": "M300",
       "motif": "Prophecies",
       "degree": "Broad heading",
@@ -16717,7 +17176,7 @@
       "slug": "the-islanders-await-finns-return",
       "story": "how-many-miles-to-babylon",
       "title": "The islanders await Finn’s return",
-      "sequence": 26,
+      "sequence": 32,
       "assignmentGlosses": [
         {
           "code": "A580",
@@ -16733,7 +17192,7 @@
       "slug": "the-blood-of-martyrs-grass-returns",
       "story": "how-many-miles-to-babylon",
       "title": "The Blood-of-Martyrs Grass returns",
-      "sequence": 27,
+      "sequence": 33,
       "assignmentGlosses": [
         {
           "code": "F970",
@@ -16749,7 +17208,7 @@
       "slug": "passengers-are-shrunk-for-transport",
       "story": "how-many-miles-to-babylon",
       "title": "Passengers are shrunk for transport",
-      "sequence": 28,
+      "sequence": 34,
       "assignmentGlosses": [
         {
           "code": "X1739.4*",
@@ -16765,7 +17224,7 @@
       "slug": "a-new-country-rises-around-the-mooring-rock",
       "story": "how-many-miles-to-babylon",
       "title": "A new country rises around the Mooring-Rock",
-      "sequence": 29,
+      "sequence": 35,
       "assignmentGlosses": [
         {
           "code": "A980",
@@ -26429,16 +26888,65 @@
       "story": "the-other-side-of-the-moon",
       "title": "Johnny promises to avoid the second club",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "J1540",
+          "text": "Johnny promises Sheila he will avoid Club Number Two, then warns her to watch out if he ever finds Number One. She recognizes another joke. On his next visit he breaks the promise exactly as he made it."
+        },
+        {
+          "code": "K1500",
+          "text": "Sheila warns Johnny about the club and gets him to promise he will stay away. The next evening he hears the barmaid describe Sheila’s afternoon dates there and how she gets home before him."
+        }
+      ],
       "code": "M201",
       "motif": "The making of bargains and promises",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1540",
+          "motif": "Retorts between husband and wife",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
+        },
+        {
+          "code": "K1500",
+          "motif": "Deception connected with adultery",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            11,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 7
+    },
+    {
+      "slug": "johnny-returns-to-the-krazy-kat",
+      "story": "the-other-side-of-the-moon",
+      "title": "Johnny returns to the Krazy Kat",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "W137",
+          "text": "Johnny wonders what else he has missed. He decides to ride on if the blonde passenger does, follows her into the club he has promised to avoid and orders a cocktail to find out what it tastes like."
+        }
+      ],
+      "code": "W137",
+      "motif": "Curiosity",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        8,
+        9
+      ]
     },
     {
       "slug": "the-other-side-of-the-moon-05",
       "story": "the-other-side-of-the-moon",
       "title": "The barmaid describes three afternoon dates",
-      "sequence": 5,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "T400",
@@ -26454,7 +26962,7 @@
       "slug": "the-other-side-of-the-moon-06",
       "story": "the-other-side-of-the-moon",
       "title": "Sheila uses the bus to get home first",
-      "sequence": 6,
+      "sequence": 7,
       "code": "K1510",
       "motif": "An unfaithful wife outwits her husband",
       "degree": "Close parallel",
@@ -26464,7 +26972,7 @@
       "slug": "the-other-side-of-the-moon-07",
       "story": "the-other-side-of-the-moon",
       "title": "Johnny hears the barmaid name his wife",
-      "sequence": 7,
+      "sequence": 8,
       "code": "J10",
       "motif": "Wisdom acquired from experience",
       "degree": "Broad heading",
@@ -35387,10 +35895,29 @@
       "sceneNumber": 2
     },
     {
+      "slug": "turtles-answer-a-question-about-florida",
+      "story": "the-weirdest-world",
+      "title": "The turtles answer a question about Florida",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "B210",
+          "text": "Asked whether their world is called Florida, two turtles can only burble about the world and water. George hears the same refrain after his more articulate friends have turned him away."
+        }
+      ],
+      "code": "B210",
+      "motif": "A speaking animal supplies the point of a joke",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        6,
+        20
+      ]
+    },
+    {
       "slug": "the-weirdest-world-billy-moves-his-exhibit-into-the-snake-house",
       "story": "the-weirdest-world",
       "title": "Billy moves his exhibit into the snake house",
-      "sequence": 2,
+      "sequence": 3,
       "code": "R0",
       "motif": "Captivity",
       "degree": "Broad heading",
@@ -35400,7 +35927,7 @@
       "slug": "the-weirdest-world-two-birds-defend-the-design-of-their-nest",
       "story": "the-weirdest-world",
       "title": "Two birds defend the design of their nest",
-      "sequence": 3,
+      "sequence": 4,
       "code": "B210",
       "motif": "A speaking animal supplies the point of a joke",
       "degree": "Close parallel",
@@ -35410,17 +35937,33 @@
       "slug": "the-weirdest-world-pete-remembers-how-snakes-lost-their-legs",
       "story": "the-weirdest-world",
       "title": "Pete remembers how snakes lost their legs",
-      "sequence": 4,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "B210",
+          "text": "George advises Pete to seek counsel about his bad conscience. The python thinks smooth advice was what talked the legs off snakes in the first place."
+        }
+      ],
       "code": "A2210",
       "motif": "An ancestral change explains an animal characteristic",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B210",
+          "motif": "A speaking animal supplies the point of a joke",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "the-weirdest-world-the-singer-supplies-his-own-orchestra",
       "story": "the-weirdest-world",
       "title": "The singer supplies his own orchestra",
-      "sequence": 5,
+      "sequence": 6,
       "code": "X937",
       "motif": "A person with a remarkable voice",
       "degree": "Analogue",
@@ -35430,36 +35973,96 @@
       "slug": "the-weirdest-world-the-visitor-breaks-the-casino-games",
       "story": "the-weirdest-world",
       "title": "The visitor breaks the casino games",
-      "sequence": 6,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "N95.4*",
+          "text": "George watches a round to learn the game, then bets using a way of predicting the winning number that the casino lacks. He is astonished that anyone would wager without first knowing the outcome."
+        }
+      ],
       "code": "N0",
       "motif": "Wagers and gambling",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "N95.4*",
+          "motif": "A player wagers after making sure of the outcome",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            14
+          ]
+        }
+      ],
       "sceneNumber": 14
     },
     {
       "slug": "the-weirdest-world-the-poker-player-sees-both-card-faces",
       "story": "the-weirdest-world",
       "title": "The poker player sees both card faces",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "N0",
+          "text": "After Blackjack closes the casino, he sits down to poker with George. George wins the casino itself and then the reptile ranch when Billy joins the game."
+        }
+      ],
       "code": "X938",
       "motif": "A person of remarkable sight",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
       "slug": "margaret-breaks-her-engagement-when-the-fortune-is-gone",
       "story": "the-weirdest-world",
       "title": "Margaret calls off the wedding when the fortune is gone",
-      "sequence": 8,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "U66.1",
           "text": "Margaret chooses May for the wedding while her intended is rich. After he loses his fortune, she calls it off. He offers to earn the money again, but she tells him his days as an attraction are over."
+        },
+        {
+          "code": "T70",
+          "text": "George pleads with Margaret to remember their days together. She walks away, and after briefly cursing her he admits that he still dreams of her."
+        },
+        {
+          "code": "T91",
+          "text": "The space traveler falls in love with a human singer and she names a wedding month. Once the court has taken his money, Margaret asks how she could marry a blob."
         }
       ],
       "code": "U66.1",
       "motif": "Every woman has her price",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "T70",
+          "motif": "The scorned lover",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            19
+          ]
+        },
+        {
+          "code": "T91",
+          "motif": "Unequals in love",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            13,
+            17,
+            19
+          ]
+        }
+      ],
       "sceneNumbers": [
         17,
         19
@@ -35469,11 +36072,15 @@
       "slug": "the-weirdest-world-the-court-strips-the-visitor-of-his-fortune",
       "story": "the-weirdest-world",
       "title": "The court strips the visitor of his fortune",
-      "sequence": 9,
+      "sequence": 10,
       "assignmentGlosses": [
         {
           "code": "P510",
           "text": "Florida’s appeal court rules that a blob lacks legal personhood and cannot own property. The visitor tries his last appeal and loses his entire fortune."
+        },
+        {
+          "code": "W155(a)",
+          "text": "George’s appeal moves his listeners to tears. He sees greed in their mouths and believes each expects a share of his property. Baughman’s creditor also weeps as he insists on taking the widow’s cow."
         }
       ],
       "code": "U60",
@@ -35484,15 +36091,39 @@
           "code": "P510",
           "motif": "Law courts",
           "degree": "Broad heading"
+        },
+        {
+          "code": "W155(a)",
+          "motif": "A creditor weeps while taking a poor widow’s property",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            18
+          ]
         }
       ],
+      "sceneNumber": 18
+    },
+    {
+      "slug": "summer-turns-to-winter-in-minutes-on-hecube",
+      "story": "the-weirdest-world",
+      "title": "Summer turns to winter in minutes on Hecube",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "X1606.2",
+          "text": "George recalls a planet where summer turns to deep winter in minutes and travelers die in the change. He invokes Hecube to describe how suddenly his own good fortune ends."
+        }
+      ],
+      "code": "X1606.2",
+      "motif": "Tall tales about a quick change from warm weather to cold",
+      "degree": "Analogue",
       "sceneNumber": 18
     },
     {
       "slug": "the-weirdest-world-his-friends-leave-when-his-money-is-gone",
       "story": "the-weirdest-world",
       "title": "His friends leave when his money is gone",
-      "sequence": 10,
+      "sequence": 12,
       "code": "H1558.7.2",
       "motif": "Friends desert a man who reports losing his money",
       "degree": "Analogue",
@@ -35502,10 +36133,40 @@
       "slug": "the-weirdest-world-eustace-and-pete-turn-their-gifts-against-their-friend",
       "story": "the-weirdest-world",
       "title": "Eustace and Pete turn their gifts against their friend",
-      "sequence": 11,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "W165",
+          "text": "Eustace says his sports car gives him a position to protect and he cannot afford to be seen with George. George bought him the car."
+        },
+        {
+          "code": "B210",
+          "text": "Pete tells George he wants his indigestion back. The doctor George paid has cured his stomach, leaving him only his bad conscience for company."
+        }
+      ],
       "code": "W154",
       "motif": "Ingratitude",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "W165",
+          "motif": "False pride",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            16,
+            20
+          ]
+        },
+        {
+          "code": "B210",
+          "motif": "A speaking animal supplies the point of a joke",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            16,
+            20
+          ]
+        }
+      ],
       "sceneNumber": 20
     },
     {
