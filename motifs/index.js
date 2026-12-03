@@ -224,7 +224,8 @@ function directory(state){
     });
     const motifMatches=motifs.filter(m=>(state.letter==="All"||m.code[0]===state.letter) &&
       (matches(normalize([m.code,m.name,families[m.code[0]]].join(" ")))||q&&normalizedCode(m.code).startsWith(normalizedCode(state.q))) && motifHit?.code!==m.code);
-    const group=isTitle?titleMatches:motifMatches, slice=group.slice(0,state.limit);
+    const group=isTitle?titleMatches:motifMatches;
+    const slice=state.letter==="All"?group.slice(0,state.limit):group;
     const fragments=[];
     if(hitCount){
       const heading=hitCount>1?"Choose an exact match":motifHit?"Exact code match":"Exact title match";
