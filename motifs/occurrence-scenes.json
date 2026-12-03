@@ -169,6 +169,8 @@
   "basils-club-companions-turn-against-him": 10,
   "bea-stages-the-witches-bonfire": 4,
   "benny-brings-back-the-tunes": 14,
+  "bentley-promises-clarinda-half-his-estate": 16,
+  "bentley-promises-clarinda-her-choice-of-islands": 8,
   "berthold-sees-the-window-people": 8,
   "beth-calls-ori-her-lamb": {
     "primary": 15,
@@ -274,6 +276,7 @@
     20,
     22
   ],
+  "clarinda-works-for-four-dollars-after-giving-away-her-millions": 17,
   "clarissa-and-the-mayors-watch": 10,
   "clarissa-predicts-the-returns": 11,
   "clela-shows-the-marks-of-the-dream-wolf": 13,
@@ -398,6 +401,7 @@
   "fairbridge-forgets-his-nightly-visits": 1,
   "fairbridge-gives-the-volcano-the-signal": 14,
   "fairbridges-mind-remains-with-his-wife": 15,
+  "fairgoers-bet-on-five-days-of-bicycle-racing": 5,
   "familiar-faces-in-the-frost-glass": 6,
   "father-briton-advises-an-escort": 21,
   "felicity-defends-timothy": 1,
@@ -653,6 +657,7 @@
       ]
     }
   },
+  "helen-hides-in-the-dream-record": 24,
   "helen-recognizes-mary-rainwood": 7,
   "helgas-voice-carries-above-the-din": 8,
   "henry-fills-the-parts-order": 9,
@@ -920,9 +925,27 @@
   "jerry-takes-the-box-of-wagers": 10,
   "jimmy-counts-the-bull-bats": 15,
   "jimmy-dates-the-first-campfire": 12,
-  "jimmy-describes-how-his-father-stuffs-mattresses": 9,
-  "jimmy-distinguishes-coyotes-by-their-voices": 13,
+  "jimmy-describes-how-his-father-stuffs-mattresses": {
+    "primary": 9,
+    "parallels": {
+      "X905": [
+        9
+      ]
+    }
+  },
+  "jimmy-distinguishes-coyotes-by-their-voices": {
+    "primary": 13,
+    "parallels": {
+      "X1710": [
+        13
+      ],
+      "Z21": [
+        13
+      ]
+    }
+  },
   "jimmy-takes-a-goat-for-a-gray-devil": 6,
+  "jimmy-takes-one-wagon-for-a-procession": 14,
   "joan-leaves-home": 16,
   "job-at-the-glass-harp": 2,
   "joe-finds-a-use-for-the-nullifier": 6,
@@ -1417,6 +1440,9 @@
       "U60": [
         6,
         7
+      ],
+      "L400": [
+        7
       ]
     }
   },
@@ -1517,17 +1543,45 @@
   "oh-tell-me-will-it-freeze-tonight-studio-window": 17,
   "oh-tell-me-will-it-freeze-tonight-vanishing-storms": 2,
   "oh-tell-me-will-it-freeze-tonight-widepictures-card": 18,
-  "oh-those-trepidatious-eyes-01": 2,
+  "oh-those-trepidatious-eyes-01": {
+    "primary": 2,
+    "parallels": {
+      "Q410": [
+        2
+      ]
+    }
+  },
   "oh-those-trepidatious-eyes-02": 3,
   "oh-those-trepidatious-eyes-03": 4,
   "oh-those-trepidatious-eyes-04": 5,
   "oh-those-trepidatious-eyes-05": 6,
   "oh-those-trepidatious-eyes-06": 7,
-  "oh-those-trepidatious-eyes-07": 8,
+  "oh-those-trepidatious-eyes-07": {
+    "primary": 8,
+    "parallels": {
+      "X1208": [
+        8
+      ]
+    }
+  },
   "oh-those-trepidatious-eyes-08": 12,
   "oh-those-trepidatious-eyes-09": 13,
-  "oh-those-trepidatious-eyes-10": 14,
-  "oh-those-trepidatious-eyes-11": 15,
+  "oh-those-trepidatious-eyes-10": {
+    "primary": 14,
+    "parallels": {
+      "J2412": [
+        14
+      ]
+    }
+  },
+  "oh-those-trepidatious-eyes-11": {
+    "primary": 15,
+    "parallels": {
+      "W37": [
+        15
+      ]
+    }
+  },
   "oh-whatta-you-do-when-the-well-runs-dry-01": 2,
   "oh-whatta-you-do-when-the-well-runs-dry-02": 4,
   "oh-whatta-you-do-when-the-well-runs-dry-03": 7,
@@ -1839,7 +1893,20 @@
   "posterior-analytics-09": 15,
   "posterior-analytics-10": 16,
   "posterior-analytics-11": 17,
-  "prairie-dogs-pay-their-predators": 3,
+  "prairie-dogs-pay-their-predators": {
+    "primary": 3,
+    "parallels": {
+      "A2200": [
+        3
+      ],
+      "B200": [
+        3
+      ],
+      "Z40": [
+        3
+      ]
+    }
+  },
   "prescott-can-no-longer-read-his-own-casey-journal": 11,
   "prescott-cannot-wash-the-blood-from-his-hands": 13,
   "prescott-fits-the-casey-machines-with-dead-mens-eyes": 5,
@@ -2154,17 +2221,59 @@
   "salts-darts-on-the-slope": 11,
   "sammy-spans-the-distance-between-bases": 7,
   "sammy-tells-stories-on-the-banquet-circuit": 8,
-  "saturday-you-die-01": 1,
-  "saturday-you-die-02": 4,
+  "saturday-you-die-01": {
+    "primary": 1,
+    "parallels": {
+      "C920": [
+        1
+      ]
+    }
+  },
+  "saturday-you-die-02": {
+    "primary": 4,
+    "parallels": {
+      "X907.1": [
+        4
+      ]
+    }
+  },
   "saturday-you-die-03": 6,
   "saturday-you-die-04": 7,
-  "saturday-you-die-05": 8,
-  "saturday-you-die-06": 9,
+  "saturday-you-die-05": {
+    "primary": 8,
+    "parallels": {
+      "X916(m)": [
+        8
+      ]
+    }
+  },
+  "saturday-you-die-06": {
+    "primary": 9,
+    "parallels": {
+      "D475": [
+        9
+      ],
+      "R0": [
+        9
+      ]
+    }
+  },
   "saturday-you-die-07": 10,
   "saturday-you-die-08": 11,
   "saturday-you-die-09": 12,
-  "saturday-you-die-10": 13,
+  "saturday-you-die-10": {
+    "primary": 13,
+    "parallels": {
+      "X938": [
+        13
+      ]
+    }
+  },
   "saturday-you-die-11": 15,
+  "saturday-you-die-baxter-is-blamed": 16,
+  "saturday-you-die-henry-gives-up-his-clothes": 14,
+  "saturday-you-die-pirate-goods-below-the-cave": 9,
+  "saturday-you-die-who-speaks-first": 4,
   "saxon-seaworthy-feigns-death": 10,
   "scorners-seat-01": 3,
   "scorners-seat-02": 5,
@@ -2198,7 +2307,14 @@
   "selenium-ghosts-of-the-eighteen-seventies-09": 15,
   "selenium-ghosts-of-the-eighteen-seventies-10": 15,
   "selenium-ghosts-of-the-eighteen-seventies-11": 18,
-  "selenium-ghosts-of-the-eighteen-seventies-12": 21,
+  "selenium-ghosts-of-the-eighteen-seventies-12": {
+    "primary": 21,
+    "parallels": {
+      "E380": [
+        21
+      ]
+    }
+  },
   "selenium-ghosts-of-the-eighteen-seventies-13": 22,
   "selim-distributes-the-stones-to-interested-owners": [
     16,
@@ -2601,7 +2717,21 @@
   "the-childrens-afternoon-lasts-for-centuries": 11,
   "the-clems-place-two-stones-on-veronicas-grave": 15,
   "the-clown-devil-becomes-joans-lover": 24,
-  "the-comedy-piece-in-the-oganta-collection": 29,
+  "the-collector-buys-bentleys-receiver-as-a-roaster": 2,
+  "the-collector-is-held-to-his-chestnut-roaster-story": [
+    2,
+    23
+  ],
+  "the-comedy-piece-in-the-oganta-collection": {
+    "primary": 29,
+    "parallels": {
+      "X1751*": [
+        1,
+        28,
+        29
+      ]
+    }
+  },
   "the-comet-drives-his-buggy-among-the-stars": 11,
   "the-commentators-report-the-theft-of-caseys-body": [
     23,
@@ -2758,7 +2888,15 @@
   "the-giants-dig-homes-that-fit-them": 13,
   "the-girl-excuses-the-spider-that-bit-her": 1,
   "the-girls-order-mixed-up-engineers": 3,
-  "the-globe-in-georges-hands": 6,
+  "the-globe-in-georges-hands": {
+    "primary": 6,
+    "parallels": {
+      "F990": [
+        5,
+        6
+      ]
+    }
+  },
   "the-golden-fleece-wakes-the-sun-early": 2,
   "the-government-voids-the-inventors-patents": 7,
   "the-great-beaver-omen": 22,
@@ -3065,7 +3203,15 @@
   "the-nine-casino-owners-climb-the-stairs": 8,
   "the-nullifier-at-the-trade-fair": 8,
   "the-nullifier-removes-maurices-appendix": 7,
-  "the-ogantas-changing-weight": 11,
+  "the-ogantas-changing-weight": {
+    "primary": 11,
+    "parallels": {
+      "D1720": [
+        4,
+        11
+      ]
+    }
+  },
   "the-only-tune-that-he-could-play-01": 2,
   "the-only-tune-that-he-could-play-02": 3,
   "the-only-tune-that-he-could-play-03": 7,
@@ -3148,7 +3294,15 @@
   "the-prophecy-of-the-pope-of-bells": 45,
   "the-proverb-machine-talks-back": 12,
   "the-psychologist-warns-against-parting-boy-and-shell": 3,
-  "the-psychologists-crystal-record": 12,
+  "the-psychologists-crystal-record": {
+    "primary": 12,
+    "parallels": {
+      "D1323.4": [
+        15,
+        17
+      ]
+    }
+  },
   "the-pyramid-lords-are-turned-to-stone": {
     "primary": 36,
     "parallels": {
@@ -3289,7 +3443,15 @@
   "the-snow-holds-only-stephens-footprints": 5,
   "the-sorcerer-meets-giant-gog-on-noahs-ark": 9,
   "the-spaltmans-walk-through-an-apartment-wall": 11,
-  "the-speaking-stone-of-the-singling": 28,
+  "the-speaking-stone-of-the-singling": {
+    "primary": 28,
+    "parallels": {
+      "D1413": [
+        27,
+        28
+      ]
+    }
+  },
   "the-spy-wins-his-release-with-a-baseball-pun": 7,
   "the-state-prevents-twenty-one-people-from-becoming-paupers": 7,
   "the-stenographer-sends-her-customers-outside": 2,
@@ -3550,6 +3712,7 @@
   "three-for-a-quarrel-05": 8,
   "three-for-a-quarrel-06": 10,
   "three-for-a-quarrel-07": 13,
+  "three-gods-pronounce-curses-in-bentleys-island-play": 8,
   "three-men-are-appointed-to-die-for-the-cardinals": [
     24,
     25,
@@ -3741,6 +3904,7 @@
   "willy-invents-the-graf-doktor": 4,
   "willy-jones-takes-margaret-from-the-dutch-ship": 3,
   "willys-tablet-names-adams-brothers": 1,
+  "winchilsea-drives-out-the-kitchen-staff": 11,
   "wolsey-translates-the-sales-prompt": 16,
   "x-answers-hackenschmidt": {
     "primary": 19,

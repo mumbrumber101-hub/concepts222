@@ -18081,9 +18081,26 @@
       "story": "in-outraged-stone",
       "title": "A change of weight during leapfrog",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D1720",
+          "text": "The visitors discover that contact with the Oganta lets them grow light or heavy. Christopher tries the newly learned power while an Oganta wears him around her neck."
+        }
+      ],
       "code": "F600",
       "motif": "A person with extraordinary powers",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1720",
+          "motif": "Acquisition of magic powers",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4,
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
@@ -18091,6 +18108,12 @@
       "story": "in-outraged-stone",
       "title": "The globe in George’s hands",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "A floating ball gestures and slips repeatedly from George’s grasp as he demands an answer. An Oganta calls the globes unused persons. George treats this one as a challenger before it breaks in his hands."
+        }
+      ],
       "code": "F800",
       "motif": "Extraordinary rocks and stones",
       "degree": "Broad heading",
@@ -18099,6 +18122,15 @@
           "code": "D450",
           "motif": "One object changes into another",
           "degree": "Analogue"
+        },
+        {
+          "code": "F990",
+          "motif": "An inanimate object acts as if it were alive",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            6
+          ]
         }
       ],
       "sceneNumber": 6
@@ -18128,6 +18160,12 @@
       "story": "in-outraged-stone",
       "title": "The crystal record",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1323.4",
+          "text": "Christopher’s notebook credits the crystal ball with showing past, present and future. The researchers demonstrate a narrower power when they watch a sleeper’s dreams take shape in the globe beside him."
+        }
+      ],
       "code": "D1821.3.7.3",
       "motif": "Crystal gazing",
       "degree": "Close parallel",
@@ -18136,6 +18174,15 @@
           "code": "D1310",
           "motif": "An object gives supernatural information",
           "degree": "Broad heading"
+        },
+        {
+          "code": "D1323.4",
+          "motif": "A sphere gives clairvoyant sight",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15,
+            17
+          ]
         }
       ],
       "sceneNumber": 12
@@ -18178,10 +18225,26 @@
       "sceneNumber": 19
     },
     {
+      "slug": "helen-hides-in-the-dream-record",
+      "story": "in-outraged-stone",
+      "title": "Helen hides in the dream record",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "K520",
+          "text": "Helen crawls into a globe and merges it with her brutal companion’s dream record. She counts on him seeing her as part of his own image and overlooking her as a living target. The refuge becomes her prison."
+        }
+      ],
+      "code": "K520",
+      "motif": "Death escaped through disguise, shamming or substitution",
+      "degree": "Analogue",
+      "sceneNumber": 24
+    },
+    {
       "slug": "bontas-rogha",
       "story": "in-outraged-stone",
       "title": "Bonta’s Rogha",
-      "sequence": 10,
+      "sequence": 11,
       "code": "D700",
       "motif": "A person is disenchanted",
       "degree": "Close parallel",
@@ -18198,20 +18261,55 @@
       "slug": "the-speaking-stone-of-the-singling",
       "story": "in-outraged-stone",
       "title": "The speaking stone",
-      "sequence": 11,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D1413",
+          "text": "The voice in the stone begs Margaret to use her hands to free her. She can speak and change expression inside the globe, but cannot get herself out. Margaret takes her for part of the record."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1413",
+          "motif": "A magic object holds a person fast",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            27,
+            28
+          ]
+        }
+      ],
       "sceneNumber": 28
     },
     {
       "slug": "the-comedy-piece-in-the-oganta-collection",
       "story": "in-outraged-stone",
       "title": "The comedy piece in the Oganta Collection",
-      "sequence": 12,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "X1751*",
+          "text": "The face in the stone changes as its voice protests. Margaret turns it into the comic exhibit she wanted. The final display appears to shrill silently."
+        }
+      ],
       "code": "D231",
       "motif": "A person turns to stone",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X1751*",
+          "motif": "Absurd disregard for the nature of petrified objects",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1,
+            28,
+            29
+          ]
+        }
+      ],
       "sceneNumber": 29
     },
     {
@@ -25337,9 +25435,25 @@
       "story": "oh-those-trepidatious-eyes",
       "title": "The old penalty for a failed dinner",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "Q410",
+          "text": "Under the earlier Epicures, a restaurateur who disappointed the judges paid with his head. Sweetbasil explains why his dynasty abandoned that penalty and keeps its successor secret."
+        }
+      ],
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "Q410",
+          "motif": "Capital punishment",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            2
+          ]
+        }
+      ],
       "sceneNumber": 2
     },
     {
@@ -25397,16 +25511,48 @@
       "story": "oh-those-trepidatious-eyes",
       "title": "The dragons join the kitchen staff",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "X1208",
+          "text": "The dragons learn the kitchen equipment and prepare their own meat for the guests. Each dragon remains alive to cook the tail sections it has shed."
+        }
+      ],
       "code": "B292",
       "motif": "An animal works in a person’s service",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X1208",
+          "motif": "Animals present themselves already cooked for eating",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
+    },
+    {
+      "slug": "winchilsea-drives-out-the-kitchen-staff",
+      "story": "oh-those-trepidatious-eyes",
+      "title": "Winchilsea drives out the kitchen staff",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "W183*",
+          "text": "When Herman admits he cannot frighten the dragons again, Winchilsea orders him out. His shouting drives away everyone who might have helped when he falls against the saw."
+        }
+      ],
+      "code": "W183*",
+      "motif": "Anger",
+      "degree": "Broad heading",
+      "sceneNumber": 11
     },
     {
       "slug": "oh-those-trepidatious-eyes-08",
       "story": "oh-those-trepidatious-eyes",
       "title": "The dragons applaud",
-      "sequence": 8,
+      "sequence": 9,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Close parallel",
@@ -25416,7 +25562,7 @@
       "slug": "oh-those-trepidatious-eyes-09",
       "story": "oh-those-trepidatious-eyes",
       "title": "The cook falls into the saw",
-      "sequence": 9,
+      "sequence": 10,
       "code": "X1005(db)",
       "motif": "An exploding sourdough barrel costs a cook an arm and a leg",
       "degree": "Analogue",
@@ -25426,7 +25572,13 @@
       "slug": "oh-those-trepidatious-eyes-10",
       "story": "oh-those-trepidatious-eyes",
       "title": "The dragons try their own remedy",
-      "sequence": 10,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J2412",
+          "text": "The dragons know how to regrow their own tails in the nutrient vat. When the saw takes Winchilsea’s leg, they give him the same treatment. He drowns."
+        }
+      ],
       "code": "J2401",
       "motif": "Fatal imitation",
       "degree": "Analogue",
@@ -25435,6 +25587,14 @@
           "code": "N320",
           "motif": "A person is killed unwittingly",
           "degree": "Close parallel"
+        },
+        {
+          "code": "J2412",
+          "motif": "Foolish imitation of healing",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            14
+          ]
         }
       ],
       "sceneNumber": 14
@@ -25443,10 +25603,26 @@
       "slug": "oh-those-trepidatious-eyes-11",
       "story": "oh-those-trepidatious-eyes",
       "title": "Three portions for the three guests",
-      "sequence": 11,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "W37",
+          "text": "Even after Winchilsea drowns, the dragons remember that the guests are waiting and the meal is unfinished. They take over his work and use the severed leg to meet the deadline."
+        }
+      ],
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "W37",
+          "motif": "Conscientiousness",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
@@ -30228,9 +30404,25 @@
       "story": "saturday-you-die",
       "title": "Howard warns Henry to keep the boys’ secrets",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "C920",
+          "text": "Howard says that telling the boys’ secrets will leave Henry dead in a ditch or buried beneath the cave. Henry promises to keep quiet, so the punishment remains a threat."
+        }
+      ],
       "code": "C420",
       "motif": "A prohibition against telling a secret",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "C920",
+          "motif": "Death for breaking a taboo",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1
+          ]
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -30238,8 +30430,40 @@
       "story": "saturday-you-die",
       "title": "Clifford threatens Henry with death on Saturday",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "X907.1",
+          "text": "Clifford calls Howard a braggart, then backs up his story that the boys kill newcomers on Saturdays. He gives Howard a spectator’s part and claims the killing for himself and Stanely."
+        }
+      ],
       "code": "M341.1",
       "motif": "Prophecy: death at certain time",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X907.1",
+          "motif": "A second liar corroborates the first liar’s tale",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
+      "sceneNumber": 4
+    },
+    {
+      "slug": "saturday-you-die-who-speaks-first",
+      "story": "saturday-you-die",
+      "title": "Clifford speaks first on the hill",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "J2511",
+          "text": "Henry waits beside Clifford and counts himself the winner when Clifford speaks first. The contest has no spoken terms or stake."
+        }
+      ],
+      "code": "J2511",
+      "motif": "The silence wager",
       "degree": "Analogue",
       "sceneNumber": 4
     },
@@ -30247,7 +30471,7 @@
       "slug": "saturday-you-die-03",
       "story": "saturday-you-die",
       "title": "Stanely puts a pirate harbor beneath the cave",
-      "sequence": 3,
+      "sequence": 4,
       "code": "F721",
       "motif": "A subterranean world",
       "degree": "Analogue",
@@ -30257,7 +30481,7 @@
       "slug": "saturday-you-die-04",
       "story": "saturday-you-die",
       "title": "Henry recalls a country behind a door in a tree",
-      "sequence": 4,
+      "sequence": 5,
       "code": "F110",
       "motif": "A journey to an earthly otherworld",
       "degree": "Analogue",
@@ -30267,19 +30491,79 @@
       "slug": "saturday-you-die-05",
       "story": "saturday-you-die",
       "title": "Stanely withholds the pirate king’s name",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X916(m)",
+          "text": "Stanely singles out the pirate king by one red eye and one black eye. Henry learns that detail even as Stanely withholds the king’s name."
+        }
+      ],
       "code": "C430",
       "motif": "A taboo on names",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X916(m)",
+          "motif": "Remarkable eyes",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
       "slug": "saturday-you-die-06",
       "story": "saturday-you-die",
       "title": "Stanely claims his captive grinds scrap into gold",
-      "sequence": 6,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D475",
+          "text": "Stanely names the old bolts, horseshoes and other scraps fed into the grinder and says that gold coins come out. Henry has only his word for the change."
+        },
+        {
+          "code": "R0",
+          "text": "Stanely claims to keep an enslaved man in a hidden attic room and to have him grind gold at night. Henry’s questions never bring the captive into view."
+        }
+      ],
       "code": "D1450",
       "motif": "A magic object supplies treasure",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D475",
+          "motif": "An object turns into treasure or treasure into an object",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
+        },
+        {
+          "code": "R0",
+          "motif": "Captivity",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
+      "sceneNumber": 9
+    },
+    {
+      "slug": "saturday-you-die-pirate-goods-below-the-cave",
+      "story": "saturday-you-die",
+      "title": "Stanely explains where the pirate goods go",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "N512",
+          "text": "Asked why the pirate goods are never seen, Stanely says the boys hide part of their haul in the lower cave. He leaves the exact contents of that cache unspecified."
+        }
+      ],
+      "code": "N512",
+      "motif": "Treasure in an underground chamber",
       "degree": "Close parallel",
       "sceneNumber": 9
     },
@@ -30287,7 +30571,7 @@
       "slug": "saturday-you-die-07",
       "story": "saturday-you-die",
       "title": "Stanely casts the boys’ eyes as pirate lookouts",
-      "sequence": 7,
+      "sequence": 9,
       "code": "E780",
       "motif": "A bodily organ lives independently of the body",
       "degree": "Close parallel",
@@ -30297,7 +30581,7 @@
       "slug": "saturday-you-die-08",
       "story": "saturday-you-die",
       "title": "The boys’ tale implicates the sausage shop",
-      "sequence": 8,
+      "sequence": 10,
       "code": "G60",
       "motif": "Human flesh eaten unwittingly",
       "degree": "Close parallel",
@@ -30307,7 +30591,7 @@
       "slug": "saturday-you-die-09",
       "story": "saturday-you-die",
       "title": "Henry tries words on the missing cave door",
-      "sequence": 9,
+      "sequence": 11,
       "code": "D1273",
       "motif": "A spoken formula works as a charm",
       "degree": "Analogue",
@@ -30317,7 +30601,13 @@
       "slug": "saturday-you-die-10",
       "story": "saturday-you-die",
       "title": "Henry imagines his eyes traveling apart",
-      "sequence": 10,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "X938",
+          "text": "Henry imagines seeing ships before anyone else and looking into the rooms inside clouds. The feats of sight belong to his private fantasy."
+        }
+      ],
       "code": "E780",
       "motif": "A bodily organ lives independently of the body",
       "degree": "Close parallel",
@@ -30326,19 +30616,59 @@
           "code": "D1825.2",
           "motif": "The power to see distant objects",
           "degree": "Analogue"
+        },
+        {
+          "code": "X938",
+          "motif": "A person of remarkable sight",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
         }
       ],
       "sceneNumber": 13
     },
     {
+      "slug": "saturday-you-die-henry-gives-up-his-clothes",
+      "story": "saturday-you-die",
+      "title": "Henry tells his mother she may give his clothes away",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "J2300",
+          "text": "Certain he will be a pirate lookout by tomorrow, Henry tells his mother she can give his clothes away. She cannot make sense of the instruction."
+        }
+      ],
+      "code": "J2300",
+      "motif": "Gullible fools",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
       "slug": "saturday-you-die-11",
       "story": "saturday-you-die",
       "title": "Baxter’s arrival costs Henry his imagined voyage",
-      "sequence": 11,
+      "sequence": 14,
       "code": "N130",
       "motif": "A change of luck or fate",
       "degree": "Broad heading",
       "sceneNumber": 15
+    },
+    {
+      "slug": "saturday-you-die-baxter-is-blamed",
+      "story": "saturday-you-die",
+      "title": "Baxter’s mother blames him for Henry’s tears",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "K2100",
+          "text": "Baxter’s mother insists he must have made Henry cry. She has missed Henry’s discovery that the newcomer has displaced him."
+        }
+      ],
+      "code": "K2100",
+      "motif": "False accusations",
+      "degree": "Broad heading",
+      "sceneNumber": 16
     },
     {
       "slug": "the-saving-grace-01",
@@ -30595,20 +30925,71 @@
       "sceneNumber": 2
     },
     {
+      "slug": "the-collector-buys-bentleys-receiver-as-a-roaster",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The collector calls Bentley’s receiver a chestnut roaster",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D830",
+          "text": "The collector tells the owner that Bentley’s receiver is a chestnut roaster and takes it home for eighteen dollars. It can play back private thoughts as well as the dramas it has received."
+        }
+      ],
+      "code": "D830",
+      "motif": "A magic object is acquired by trickery",
+      "degree": "Analogue",
+      "sceneNumber": 2
+    },
+    {
+      "slug": "the-collector-is-held-to-his-chestnut-roaster-story",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "The collector is held to his chestnut-roaster story",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "K1600",
+          "text": "When the seller inherits a stand of chestnut trees, he wants back the receiver the collector called a roaster. The collector’s check bounced, so keeping the set now depends on finding the balance he owes."
+        }
+      ],
+      "code": "K1600",
+      "motif": "The deceiver falls into his own trap",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        2,
+        23
+      ]
+    },
+    {
       "slug": "selenium-ghosts-of-the-eighteen-seventies-02",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Patience escapes the pursuers closing in on her",
-      "sequence": 2,
+      "sequence": 4,
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Close parallel",
       "sceneNumber": 3
     },
     {
+      "slug": "fairgoers-bet-on-five-days-of-bicycle-racing",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Fairgoers bet on five days of bicycle racing",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "N0",
+          "text": "At the county fair, spectators bet on each afternoon’s bicycle race. A larger pool goes to those who pick the rider with the fastest total time over five days. One syndicate favors the machine with rear-wheel drive."
+        }
+      ],
+      "code": "N0",
+      "motif": "Wagers and gambling",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
       "slug": "selenium-ghosts-of-the-eighteen-seventies-03",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Clarinda rides under a mask and bets under another name",
-      "sequence": 3,
+      "sequence": 6,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -30622,10 +31003,42 @@
       "sceneNumber": 6
     },
     {
+      "slug": "three-gods-pronounce-curses-in-bentleys-island-play",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Three gods pronounce curses in Bentley’s island play",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "M410",
+          "text": "In the surviving Captain Cook libretto, the Shark God, the Volcano God and the God of the Walking Dead pronounce their curses at the same time. The collector gives neither their targets nor their effects."
+        }
+      ],
+      "code": "M410",
+      "motif": "Curses are pronounced",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
+      "slug": "bentley-promises-clarinda-her-choice-of-islands",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Bentley promises Clarinda her choice of islands",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "M201",
+          "text": "Bentley swears he will buy Clarinda her choice of Pacific islands once his finances improve. She asks how an unwritten promise can be kept on record."
+        }
+      ],
+      "code": "M201",
+      "motif": "The making of bargains and promises",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
       "slug": "selenium-ghosts-of-the-eighteen-seventies-04",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Clarinda leads an army as a colonel’s double",
-      "sequence": 4,
+      "sequence": 9,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
@@ -30635,7 +31048,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-05",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "The receiver discloses thoughts the cast never spoke",
-      "sequence": 5,
+      "sequence": 10,
       "code": "D1310",
       "motif": "An object gives supernatural information",
       "degree": "Analogue",
@@ -30645,7 +31058,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-06",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Roxana pursues her father’s killers on the express",
-      "sequence": 6,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "Q210",
@@ -30671,7 +31084,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-07",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Conchita lures soldiers into fatal meetings",
-      "sequence": 7,
+      "sequence": 12,
       "code": "K810",
       "motif": "A victim is tricked into another’s power and killed",
       "degree": "Close parallel",
@@ -30681,7 +31094,7 @@
       "slug": "the-baron-has-gretchen-flogged",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "The baron has Gretchen flogged",
-      "sequence": 8,
+      "sequence": 13,
       "assignmentGlosses": [
         {
           "code": "Q450",
@@ -30697,7 +31110,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-08",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Bentley foresees being stabbed",
-      "sequence": 9,
+      "sequence": 14,
       "code": "D1812.4",
       "motif": "The future is revealed by presentiment",
       "degree": "Close parallel",
@@ -30707,7 +31120,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-09",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "A coach diverts three travelers to Castle Beden",
-      "sequence": 10,
+      "sequence": 15,
       "code": "E535.1(d)",
       "motif": "A phantom coach carries someone away",
       "degree": "Analogue",
@@ -30717,17 +31130,49 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-10",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "The vampire counts draw real blood from Clarinda",
-      "sequence": 11,
+      "sequence": 16,
       "code": "E251.3.3",
       "motif": "A vampire sucks blood",
       "degree": "Close parallel",
       "sceneNumber": 15
     },
     {
+      "slug": "bentley-promises-clarinda-half-his-estate",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Bentley promises Clarinda half his estate",
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "M250",
+          "text": "Clarinda fears Bentley may be killed and asks him to provide for her. He promises her half his estate and calls the walls to witness when she asks him to put the promise in writing."
+        }
+      ],
+      "code": "M250",
+      "motif": "Promises connected with death",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
+      "slug": "clarinda-works-for-four-dollars-after-giving-away-her-millions",
+      "story": "selenium-ghosts-of-the-eighteen-seventies",
+      "title": "Clarinda works for four dollars after giving away her millions",
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Clarinda tells Hubert that she gave most of Bentley’s money to Apollo while she loved him, then paid him the rest for a favor. Now hungry, she endures a second role so that her day’s acting fee will come to four dollars."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 17
+    },
+    {
       "slug": "selenium-ghosts-of-the-eighteen-seventies-11",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "The dying Bentley bows at the opera",
-      "sequence": 12,
+      "sequence": 19,
       "code": "E422",
       "motif": "The living corpse",
       "degree": "Analogue",
@@ -30737,7 +31182,7 @@
       "slug": "clarinda-claims-the-last-dollar-in-probate",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Clarinda claims the last dollar in probate",
-      "sequence": 13,
+      "sequence": 20,
       "assignmentGlosses": [
         {
           "code": "P510",
@@ -30756,7 +31201,13 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-12",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "Clarinda makes the dead Bentley repeat his promises",
-      "sequence": 14,
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "E380",
+          "text": "At the probate hearing, Clarinda calls on Bentley to speak clearly and materialize. His voice grows distinct and a figure takes shape from the room’s recording circuits."
+        }
+      ],
       "code": "E337",
       "motif": "A ghost re-enacts a scene from its lifetime",
       "degree": "Analogue",
@@ -30765,6 +31216,14 @@
           "code": "D1310",
           "motif": "An object gives supernatural information",
           "degree": "Analogue"
+        },
+        {
+          "code": "E380",
+          "motif": "A ghost is summoned",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            21
+          ]
         }
       ],
       "sceneNumber": 21
@@ -30773,7 +31232,7 @@
       "slug": "selenium-ghosts-of-the-eighteen-seventies-13",
       "story": "selenium-ghosts-of-the-eighteen-seventies",
       "title": "The projected hay wagon startles the claimants",
-      "sequence": 15,
+      "sequence": 22,
       "code": "J1790",
       "motif": "An insubstantial image is mistaken for a real thing",
       "degree": "Close parallel",
@@ -35792,9 +36251,49 @@
       "story": "the-wagons",
       "title": "Prairie dogs buy their safety with gold",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "A2200",
+          "text": "Jimmy says prairie dogs have cheek pouches so they can carry gold from their town’s common hoard and pay the predators that come down their burrows."
+        },
+        {
+          "code": "B200",
+          "text": "Jimmy’s prairie dogs keep a common treasury and pay set prices for safety. An owl takes one nugget, a rattlesnake two."
+        },
+        {
+          "code": "Z40",
+          "text": "When Jim asks where the gold goes, Jimmy follows it from prairie dogs to their predators. Each recipient can pass it on to buy safety from another animal, until hunters take the gold."
+        }
+      ],
       "code": "X1225*",
       "motif": "Tall tales about prairie dogs",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "A2200",
+          "motif": "Origin of an animal characteristic",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        },
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        },
+        {
+          "code": "Z40",
+          "motif": "Chains with interdependent members",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -35816,6 +36315,10 @@
         {
           "code": "U60",
           "text": "Mrs. Munyos tells Jimmy that people once depended on the bears for milling, blankets, and baskets. Now the people are wealthy and the bears live poor in the hills."
+        },
+        {
+          "code": "L400",
+          "text": "Mrs. Munyos guesses that the bears grew proud when they owned mills and cities. Their poverty in the hills is the end of the rise and fall she imagines for them."
         }
       ],
       "code": "A2230",
@@ -35830,6 +36333,14 @@
             6,
             7
           ]
+        },
+        {
+          "code": "L400",
+          "motif": "Pride brought low",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
       "sceneNumber": 7
@@ -35839,9 +36350,25 @@
       "story": "the-wagons",
       "title": "Jimmy claims his father stuffs two mattresses",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X905",
+          "text": "When Mrs. Munyos boasts about her husband’s hair, Jimmy says his father has even more. He claims his father can fill two mattress covers from his chest every night."
+        }
+      ],
       "code": "X916(ee)",
       "motif": "Men’s cut beards supply a mattress factory",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X905",
+          "motif": "Lying contests",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
@@ -35869,16 +36396,60 @@
       "story": "the-wagons",
       "title": "Jimmy distinguishes coyotes by their voices",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "X1710",
+          "text": "Jimmy counts twenty-two coyotes from voices across the cliffs. Jim holds the number at one until another call leads him to allow two."
+        },
+        {
+          "code": "Z21",
+          "text": "Jimmy hears three coyotes, adds four, then six, then at least nine more. Each new set of voices brings another tally and another answer from his father."
+        }
+      ],
       "code": "X936",
       "motif": "A person claims remarkable hearing",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "X1710",
+          "motif": "Tall tales about numbers",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            13
+          ]
+        },
+        {
+          "code": "Z21",
+          "motif": "Chains based on numbers",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
+    },
+    {
+      "slug": "jimmy-takes-one-wagon-for-a-procession",
+      "story": "the-wagons",
+      "title": "Jimmy takes one wagon for a procession",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "X1710",
+          "text": "Jimmy wakes his father to hear what he thinks are a dozen wagons with a hundred behind them. Jim assigns the noises to a single wagon, and Jimmy sees it pass with its lantern and colt."
+        }
+      ],
+      "code": "X1710",
+      "motif": "Tall tales about numbers",
+      "degree": "Broad heading",
+      "sceneNumber": 14
     },
     {
       "slug": "jimmy-counts-the-bull-bats",
       "story": "the-wagons",
       "title": "Jimmy counts the bull-bats",
-      "sequence": 8,
+      "sequence": 9,
       "code": "X1710",
       "motif": "Tall tales about numbers",
       "degree": "Broad heading",
