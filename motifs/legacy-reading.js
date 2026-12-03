@@ -7,7 +7,8 @@
     anchor = '';
   }
   const target = document.getElementById(anchor);
-  const link = target?.closest('a') || target?.querySelector('a') || document.getElementById('directory');
+  const codeLink = target?.matches('summary.code-heading') && target.parentElement.querySelector('a.code-permalink');
+  const link = codeLink || target?.closest('a') || target?.querySelector('a') || document.getElementById('directory');
   const destination = new URL(link.href);
   if (destination.pathname.endsWith('/readings.html')) {
     const id = destination.hash.slice(1);

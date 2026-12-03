@@ -291,7 +291,7 @@ def static_family(catalog, letter, name):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>{escape(name)} · Arrive at Easterwine</title>
-<link rel="stylesheet" href="reader.css?v=6"><script defer src="legacy-reading.js"></script>
+<link rel="stylesheet" href="reader.css?v=7"><script defer src="legacy-reading.js?v=2"></script>
 </head><body><main class="bound"><header class="detailhead">
 <h1>{escape(name)}</h1><p class="detailmeta">{summary}</p>
 <nav class="motif-returns" aria-label="Index navigation">
@@ -306,10 +306,11 @@ def static_family(catalog, letter, name):
         by_story = groups[code]
         readings = counted(sum(len(pairs) for pairs in by_story.values()), 'reading')
         work_count = counted(len(by_story), 'work')
-        page.append('<section class="family-readings"><header class="code-heading">'
-                    f'<h2><a id="motif-{code_html}" href="./#motif/{quote(code, safe="")}">'
-                    f'<span class="code">{code_html}</span> {escape(labels[code])}</a></h2>'
-                    f'<p class="metadata">{readings} · {work_count}</p></header><div class="compareGroups">')
+        page.append(f'<details class="family-readings"><summary class="code-heading" id="motif-{code_html}">'
+                    f'<h2><span class="code">{code_html}</span> <span class="code-name">{escape(labels[code])}</span></h2></summary>'
+                    f'<p class="reading-meta"><span class="metadata">{readings} · {work_count}</span> '
+                    f'<a class="code-permalink" href="./#motif/{quote(code, safe="")}">Open code page</a></p>'
+                    '<div class="compareGroups">')
         for sid, pairs in by_story.items():
             story_fragment = quote(sid, safe='')
             anchor = '' if sid in anchored_stories else f' id="story-{escape(sid)}"'
@@ -334,7 +335,7 @@ def static_family(catalog, letter, name):
                     page.append('<div class="actions">'+' '.join(links)+'</div>')
                 page.append('</div>')
             page.append('</article>')
-        page.append('</div></section>')
+        page.append('</div></details>')
     page.append('</main></body></html>')
     return '\n'.join(page) + '\n'
 
