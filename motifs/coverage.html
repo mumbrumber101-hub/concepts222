@@ -18,7 +18,7 @@
 <a href="#main" class="skip">Skip to coverage</a>
 <header><div class="bar"><a class="brand" href="https://www.arriveateasterwine.com/">Arrive at Easterwine</a><nav aria-label="Index navigation"><a href="./">Folklore motif index</a></nav></div></header>
 <main id="main">
-<div class="intro"><h1>Short Story Coverage</h1><p>Find a story’s reading record, follow its scenes in order, and see which comparisons were accepted, considered, or set aside.</p></div>
+<div class="intro"><h1>Short Story Coverage</h1></div>
 <p id="load" class="small" role="status">Loading the coverage record…</p>
 <noscript><p><a href="coverage.json">Read the review data</a> or <a href="catalog.json">read the published entries</a>.</p></noscript>
 <div id="content" hidden>
@@ -274,13 +274,13 @@ function render(data,catalog) {
   }
   function applyFilter(updateUrl=false) {
     const query = folded(filter.value);
-    let shown = 0;
+    let hasMatch = false;
     for (const record of records.values()) {
       const visible = (!state.value || state.value === record.state) && (!query || record.title.includes(query));
       if (record.element.hidden === visible) record.element.hidden = !visible;
-      if (visible) shown++;
+      if (visible) hasMatch = true;
     }
-    el("matches").textContent = shown ? shown+" of "+plural(records.size,"title")+" shown." : "No titles match these filters.";
+    el("matches").textContent = hasMatch ? "" : "No titles match these filters.";
     el("clear-filter").hidden = !filter.value && !state.value;
     if (updateUrl) {
       const url = new URL(location.href);

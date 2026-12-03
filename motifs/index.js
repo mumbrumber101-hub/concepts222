@@ -135,15 +135,13 @@ function motifCounts(m) {
   return plural(m.items.size,"reading")+' · '+plural(m.stories.size,"work");
 }
 function directoryIntro(isTitle) {
-  if(!isTitle)return '<header class="listinghead"><p class="kicker">R. A. Lafferty · Short fiction</p><h1>Index of motifs</h1>'+
-    '<p class="lead">Follow a Baughman code across stories and compare the scenes filed under it.</p></header>';
+  if(!isTitle)return '<header class="listinghead"><p class="kicker">R. A. Lafferty · Short fiction</p><h1>Index of motifs</h1></header>';
   const m=byCode.get(featureCode);
   const feature=m&&featurePair.every(id=>m.items.has(id))?'<div class="exhibit"><a class="feature feature-link" data-feature-comparison href="?compare='+
     featurePair.join(",")+'"><span class="kicker">A motif across stories</span><h2>'+
     escape(m.name)+'</h2><div class="featurefoot"><span>Compare 2 stories</span><span aria-hidden="true">→</span></div></a>'+
     '<a class="feature-listing" href="'+route("motif",m.code)+'">View motif '+escape(m.code)+'</a></div>':"";
-  return '<header class="hero"><div><p class="kicker">R. A. Lafferty · Short fiction</p><h1>The <i>Motif</i> Index</h1>'+
-    '<p class="lead">A catalogue of scenes in Lafferty’s fiction and their parallels in Ernest W. Baughman’s folktale index.</p></div>'+feature+'</header>';
+  return '<header class="hero"><div><p class="kicker">R. A. Lafferty · Short fiction</p><h1>The <i>Motif</i> Index</h1></div>'+feature+'</header>';
 }
 function positionTitleFeature(feature) {
   if (!feature) return;
