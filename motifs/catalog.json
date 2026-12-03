@@ -4698,10 +4698,26 @@
       "sceneNumber": 15
     },
     {
+      "slug": "aloys-begs-for-his-meal-before-the-prize-ceremony",
+      "story": "aloys",
+      "title": "Aloys begs for his meal before the prize ceremony",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "In the city where he is to collect his mathematics prize, Aloys is afraid to enter the restaurants. He finds a poor neighborhood whose people seem prosperous to him and begs until he can pay for a meal."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 3
+    },
+    {
       "slug": "willy-invents-the-graf-doktor",
       "story": "aloys",
       "title": "Willy invents the Graf-Doktor",
-      "sequence": 1,
+      "sequence": 2,
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Broad heading",
@@ -4711,7 +4727,7 @@
       "slug": "the-snake-oil-speech-wins-the-prize",
       "story": "aloys",
       "title": "A snake-oil speech wins a scholar’s prize",
-      "sequence": 2,
+      "sequence": 3,
       "assignmentGlosses": [
         {
           "code": "Q0",
@@ -5872,9 +5888,22 @@
       "story": "assault-on-fat-mountain",
       "title": "A Boston speaker makes Appalachia’s plenty a reason to invade",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "The Boston speaker tells his hungry listeners that Appalachian hogs eat better than they do. He lists the foods their neighbors enjoy and reveals that part of the aid Appalachia sent has gone toward an invasion."
+        }
+      ],
       "code": "W181",
       "motif": "Jealousy",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -6710,10 +6739,29 @@
       "sceneNumber": 4
     },
     {
+      "slug": "matthew-sells-his-pennies-for-scrap",
+      "story": "bright-coins-in-never-ending-stream",
+      "title": "Matthew sells his pennies for scrap",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Once pennies cease to be legal tender, Matthew has to sell his inexhaustible supply for scrap copper. He gives up his room for a storm sewer and spends most of his waking hours drawing enough pennies from his purse to pay for two meals."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        5,
+        6
+      ]
+    },
+    {
       "slug": "the-robin-answers-matthew",
       "story": "bright-coins-in-never-ending-stream",
       "title": "The robin answers Matthew",
-      "sequence": 3,
+      "sequence": 4,
       "assignmentGlosses": [
         {
           "code": "B530",
@@ -7144,11 +7192,22 @@
         {
           "code": "Q410",
           "text": "The chronicler calls the twenty-four English paupers executed at Tyburn unrepentant. They were hanged, drawn and quartered. The three paupers left in England were so frightened that they accepted reclassification that same day."
+        },
+        {
+          "code": "U60",
+          "text": "After twenty-four English paupers are executed, the last three agree to be reclassified and receive estates. John Bochtan keeps his title of last pauper by refusing to own the things he uses."
         }
       ],
       "code": "Q410",
       "motif": "Capital punishment",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -7182,10 +7241,26 @@
       "sceneNumber": 6
     },
     {
+      "slug": "the-state-prevents-twenty-one-people-from-becoming-paupers",
+      "story": "calamities-of-the-last-pauper",
+      "title": "The state prevents twenty-one people from becoming paupers",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Twenty-one people promise to give up their property when Bochtan dies. The state declares them dead as of two hours before they published their covenant and puts their property under supervision. It can then continue to claim that Bochtan is the last pauper."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 7
+    },
+    {
       "slug": "the-wind-strips-the-brass-goose",
       "story": "calamities-of-the-last-pauper",
       "title": "The wind strips the brass goose",
-      "sequence": 5,
+      "sequence": 6,
       "code": "X1611.1.7*(cb)",
       "motif": "Wind plucks all the feathers from black chickens",
       "degree": "Close parallel",
@@ -7362,6 +7437,12 @@
       "story": "the-casey-machine",
       "title": "Prescott foresees the loss of the Casey Condition",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Prescott argues that charging for the Casey Machine gives the rich better access to it than the poor. He obtains federal funding, including payments in perpetuity to his own group."
+        }
+      ],
       "code": "D1812.4",
       "motif": "The future is revealed by presentiment",
       "degree": "Close parallel",
@@ -7370,6 +7451,11 @@
           "code": "D1812.5",
           "motif": "The future is learned through omens",
           "degree": "Analogue"
+        },
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
         }
       ],
       "sceneNumber": 9
@@ -7861,6 +7947,12 @@
       "story": "club-mentiros",
       "title": "The bottle and money reach Gudge’s windowsill",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Gudge tells the club how he lost his twelfth fortune. A roll of bills lands on his windowsill. He obtains a chip, goes back to the game and wins his thirteenth fortune."
+        }
+      ],
       "code": "N400",
       "motif": "A lucky accident",
       "degree": "Broad heading",
@@ -7869,6 +7961,15 @@
           "code": "N0",
           "motif": "Wagers and gambling",
           "degree": "Broad heading"
+        },
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12,
+            13
+          ]
         }
       ],
       "sceneNumber": 13
@@ -10271,9 +10372,26 @@
       "story": "ewe-lamb",
       "title": "Beth calls Ori her lamb",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Johns finds Nathan’s parable of the rich man who takes a poor man’s only lamb. Beth tells him how she reads it. Peggy could have her pick of men. Beth had only Ori."
+        }
+      ],
       "code": "W181",
       "motif": "Jealousy",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14,
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
@@ -10582,10 +10700,26 @@
       "sceneNumber": 2
     },
     {
+      "slug": "peter-talks-about-the-stars-with-the-poor",
+      "story": "flaming-arrow",
+      "title": "Peter talks about the stars with the poor",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "At the fair, the rich talk about their acquisitions. Peter spends the evening on the hillside with the poor. Sleeping in the open gives them a knowledge of the night sky that those who sleep under roofs lack."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 4
+    },
+    {
       "slug": "draois-crow-takes-his-place",
       "story": "flaming-arrow",
       "title": "Draoi’s crow takes his place",
-      "sequence": 3,
+      "sequence": 4,
       "code": "G225.7(d)",
       "motif": "A bird serves as a witch’s familiar",
       "degree": "Analogue",
@@ -10602,17 +10736,30 @@
       "slug": "asarlai-cannot-spend-his-gold",
       "story": "flaming-arrow",
       "title": "Asarlaí offers a coin in payment",
-      "sequence": 4,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Asarlaí carries his weight in gold and cannot spend a coin. Each coin warns the shopkeeper that it was stolen from Hudspeth and threatens anyone who accepts it."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "asarlai-sends-the-kite",
       "story": "flaming-arrow",
       "title": "Asarlaí sends his kite to the island",
-      "sequence": 5,
+      "sequence": 6,
       "code": "G225.7(d)",
       "motif": "A bird serves as a witch’s familiar",
       "degree": "Close parallel",
@@ -10629,7 +10776,7 @@
       "slug": "peter-and-the-mouse-make-their-covenant",
       "story": "flaming-arrow",
       "title": "The mouse assents to the covenant",
-      "sequence": 6,
+      "sequence": 7,
       "code": "G225.7",
       "motif": "Other animals as a witch’s familiar",
       "degree": "Analogue",
@@ -10639,7 +10786,7 @@
       "slug": "the-skull-from-the-future-names-the-glider",
       "story": "flaming-arrow",
       "title": "The skull from the future names the glider",
-      "sequence": 7,
+      "sequence": 8,
       "code": "E545.20",
       "motif": "Part of a ghost speaks",
       "degree": "Analogue",
@@ -10649,7 +10796,7 @@
       "slug": "jasher-foretells-the-mouses-thunder",
       "story": "flaming-arrow",
       "title": "Jasher foretells the mouse’s thunder",
-      "sequence": 8,
+      "sequence": 9,
       "code": "M300",
       "motif": "Prophecies",
       "degree": "Broad heading",
@@ -10659,7 +10806,7 @@
       "slug": "peter-reads-the-coppertone-eagle",
       "story": "flaming-arrow",
       "title": "Peter reads the eagle’s entrails",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D1812.5",
       "motif": "The future is learned through omens",
       "degree": "Close parallel",
@@ -10676,7 +10823,7 @@
       "slug": "the-dead-eagle-encourages-peter",
       "story": "flaming-arrow",
       "title": "The dead eagle encourages Peter",
-      "sequence": 10,
+      "sequence": 11,
       "code": "E545",
       "motif": "The dead speak",
       "degree": "Analogue",
@@ -10693,7 +10840,7 @@
       "slug": "peter-lands-on-the-floating-island",
       "story": "flaming-arrow",
       "title": "Peter lands on the Floating Island",
-      "sequence": 11,
+      "sequence": 12,
       "code": "F50",
       "motif": "Access to the upper world",
       "degree": "Analogue",
@@ -10703,7 +10850,7 @@
       "slug": "the-islands-bronze-thunder",
       "story": "flaming-arrow",
       "title": "The island’s bronze thunder",
-      "sequence": 12,
+      "sequence": 13,
       "code": "K1970",
       "motif": "Sham miracles",
       "degree": "Close parallel",
@@ -10713,7 +10860,7 @@
       "slug": "the-relief-crew-hangs-peter-on-the-floating-island",
       "story": "flaming-arrow",
       "title": "The relief crew hangs Peter on the Floating Island",
-      "sequence": 13,
+      "sequence": 14,
       "assignmentGlosses": [
         {
           "code": "Q410",
@@ -10732,7 +10879,7 @@
       "slug": "peter-sees-with-his-death-eyes",
       "story": "flaming-arrow",
       "title": "Peter recognizes his own death",
-      "sequence": 14,
+      "sequence": 15,
       "code": "E545.3",
       "motif": "The dead announce their own death",
       "degree": "Close parallel",
@@ -10742,7 +10889,7 @@
       "slug": "peters-wound-reaches-the-mouse",
       "story": "flaming-arrow",
       "title": "Peter’s wound reaches the mouse",
-      "sequence": 15,
+      "sequence": 16,
       "code": "E760",
       "motif": "Corresponding changes in a person and a linked animal or object",
       "degree": "Close parallel",
@@ -10752,7 +10899,7 @@
       "slug": "shortlegss-rifle-hits-the-glider",
       "story": "flaming-arrow",
       "title": "Shortlegs’s rifle hits the glider",
-      "sequence": 16,
+      "sequence": 17,
       "code": "X1121",
       "motif": "Tall tale of a marksman’s remarkable gun",
       "degree": "Analogue",
@@ -10762,7 +10909,7 @@
       "slug": "the-islands-voice-condemns-peter",
       "story": "flaming-arrow",
       "title": "A voice condemns Peter from the island",
-      "sequence": 17,
+      "sequence": 18,
       "assignmentGlosses": [
         {
           "code": "P500",
@@ -10795,23 +10942,34 @@
       "slug": "draoi-bargains-for-a-single-year-of-riches",
       "story": "flaming-arrow",
       "title": "Draoi bargains for a single year of riches",
-      "sequence": 18,
+      "sequence": 19,
       "assignmentGlosses": [
         {
           "code": "M201",
           "text": "Draoi gives the terms and describes their fulfillment. He leaves the other party unnamed."
+        },
+        {
+          "code": "U60",
+          "text": "Draoi tells Peter the terms of his bargain. For one year he owned the world and everyone in it. He agreed to spend the rest of his life poor."
         }
       ],
       "code": "M201",
       "motif": "The making of bargains and promises",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 6
     },
     {
       "slug": "the-familiar-mouse-studies-in-the-empty-library",
       "story": "flaming-arrow",
       "title": "The familiar mouse studies in the empty library",
-      "sequence": 19,
+      "sequence": 20,
       "assignmentGlosses": [
         {
           "code": "B200",
@@ -11963,10 +12121,26 @@
       "sceneNumber": 19
     },
     {
+      "slug": "the-locator-names-his-price-for-an-hours-silence",
+      "story": "get-off-the-world",
+      "title": "The locator names his price for an hour’s delay",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "U66",
+          "text": "The locator tells Battleby that his pursuers have already been in touch. For half of Battleby’s nine thousand dollars he will do nothing for an hour and still collect his fee from the other side. Battleby declines."
+        }
+      ],
+      "code": "U66",
+      "motif": "Every man has his price",
+      "degree": "Analogue",
+      "sceneNumber": 1
+    },
+    {
       "slug": "get-off-the-world-01",
       "story": "get-off-the-world",
       "title": "A substitute body is buried in Battleby’s place",
-      "sequence": 1,
+      "sequence": 2,
       "code": "K520",
       "motif": "Death escaped through disguise, shamming or substitution",
       "degree": "Close parallel",
@@ -11983,7 +12157,7 @@
       "slug": "get-off-the-world-02",
       "story": "get-off-the-world",
       "title": "Erpresser finds Battleby’s likeness on his mirror",
-      "sequence": 2,
+      "sequence": 3,
       "code": "E281.3(e)",
       "motif": "A ghost frightens someone by appearing over their shoulder in a mirror",
       "degree": "Analogue",
@@ -11993,7 +12167,7 @@
       "slug": "get-off-the-world-03",
       "story": "get-off-the-world",
       "title": "Masterman takes a dead man’s fingers to compare",
-      "sequence": 3,
+      "sequence": 4,
       "code": "N384.0.1.1",
       "motif": "The cadaver arm",
       "degree": "Analogue",
@@ -12003,7 +12177,7 @@
       "slug": "get-off-the-world-04",
       "story": "get-off-the-world",
       "title": "The gang gets paid for a killing it never committed",
-      "sequence": 4,
+      "sequence": 5,
       "code": "K1950",
       "motif": "Sham prowess",
       "degree": "Broad heading",
@@ -12013,7 +12187,7 @@
       "slug": "get-off-the-world-05",
       "story": "get-off-the-world",
       "title": "Battleby’s phone call traces back to the cemetery",
-      "sequence": 5,
+      "sequence": 6,
       "code": "K2310",
       "motif": "Deception by equivocation",
       "degree": "Close parallel",
@@ -12023,7 +12197,7 @@
       "slug": "get-off-the-world-06",
       "story": "get-off-the-world",
       "title": "Masterman answers a ringing phone inside the coffin",
-      "sequence": 6,
+      "sequence": 7,
       "code": "K1887",
       "motif": "Illusory sounds",
       "degree": "Close parallel",
@@ -12033,7 +12207,7 @@
       "slug": "get-off-the-world-07",
       "story": "get-off-the-world",
       "title": "Crawley dies before anyone answers the buried phone",
-      "sequence": 7,
+      "sequence": 8,
       "code": "N384",
       "motif": "Death from fright",
       "degree": "Analogue",
@@ -12043,7 +12217,7 @@
       "slug": "get-off-the-world-08",
       "story": "get-off-the-world",
       "title": "Willy’s crew robs three strongboxes during the graveyard search",
-      "sequence": 8,
+      "sequence": 9,
       "code": "K341",
       "motif": "Goods are stolen while the owner’s attention is elsewhere",
       "degree": "Close parallel",
@@ -12060,7 +12234,7 @@
       "slug": "get-off-the-world-09",
       "story": "get-off-the-world",
       "title": "Battleby survives and recovers half his savings",
-      "sequence": 9,
+      "sequence": 10,
       "code": "L160",
       "motif": "Success of the unpromising hero",
       "degree": "Broad heading",
@@ -12381,10 +12555,26 @@
       "sceneNumber": 7
     },
     {
+      "slug": "szild-spends-his-fortune-down-to-one-coin",
+      "story": "golden-trabant",
+      "title": "Szild spends his fortune down to one coin",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Szild’s partners keep their fortunes. Szild takes pleasure in spending his down to a single coin and sets out to prospect again."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "the-hooded-supplier-in-paddys-shop",
       "story": "golden-trabant",
       "title": "The hooded supplier in Paddy’s shop",
-      "sequence": 5,
+      "sequence": 6,
       "code": "E337",
       "motif": "A ghost re-enacts a scene from its lifetime",
       "degree": "Analogue",
@@ -12394,7 +12584,7 @@
       "slug": "szilds-next-trip-to-venenatus",
       "story": "golden-trabant",
       "title": "Szild’s next trip to Venenatus",
-      "sequence": 6,
+      "sequence": 7,
       "code": "E372",
       "motif": "The dead return to seek hidden treasure",
       "degree": "Analogue",
@@ -12404,7 +12594,7 @@
       "slug": "szilds-hand-at-the-counter",
       "story": "golden-trabant",
       "title": "Szild’s hand at the counter",
-      "sequence": 7,
+      "sequence": 8,
       "code": "E422",
       "motif": "The living corpse",
       "degree": "Close parallel",
@@ -17327,10 +17517,26 @@
       "sceneNumber": 8
     },
     {
+      "slug": "the-roadside-chapels-share-money-and-food",
+      "story": "interurban-queen",
+      "title": "Travelers give and take money at the roadside chapels",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "The roadside chapels have a box into which travelers with money can drop a contribution. A traveler who needs money can take it from the bottom. The chapels also keep food for the hungry."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 11
+    },
+    {
       "slug": "the-conductor-stops-the-interurban",
       "story": "interurban-queen",
       "title": "The conductor stops the interurban",
-      "sequence": 5,
+      "sequence": 6,
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
@@ -17340,7 +17546,7 @@
       "slug": "angela-asks-for-a-trial",
       "story": "interurban-queen",
       "title": "Angela asks for a trial",
-      "sequence": 6,
+      "sequence": 7,
       "code": "Q210",
       "motif": "Crimes are punished",
       "degree": "Broad heading",
@@ -17350,7 +17556,7 @@
       "slug": "mad-man-gudge-goes-over-the-wall",
       "story": "interurban-queen",
       "title": "Mad Man Gudge goes over the wall",
-      "sequence": 7,
+      "sequence": 8,
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
@@ -17360,7 +17566,7 @@
       "slug": "the-robbery-of-the-cheesemakers",
       "story": "interurban-queen",
       "title": "The robbery of the cheesemakers",
-      "sequence": 8,
+      "sequence": 9,
       "code": "K300",
       "motif": "Thefts and cheats",
       "degree": "Broad heading",
@@ -17370,7 +17576,7 @@
       "slug": "the-drivers-last-curse",
       "story": "interurban-queen",
       "title": "The driver’s last curse",
-      "sequence": 9,
+      "sequence": 10,
       "code": "M411.3",
       "motif": "A dying man’s curse",
       "degree": "Close parallel",
@@ -17380,7 +17586,7 @@
       "slug": "the-driver-and-his-wreck",
       "story": "interurban-queen",
       "title": "The driver and his wreck",
-      "sequence": 10,
+      "sequence": 11,
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Analogue",
@@ -17390,7 +17596,7 @@
       "slug": "charles-revalues-his-loss",
       "story": "interurban-queen",
       "title": "Charles revalues his loss",
-      "sequence": 11,
+      "sequence": 12,
       "code": "J215",
       "motif": "A present evil is preferred to a change for the worse",
       "degree": "Analogue",
@@ -29074,10 +29280,26 @@
       "sceneNumber": 7
     },
     {
+      "slug": "the-poor-collect-the-money-swept-from-the-exchange",
+      "story": "six-leagues-from-lop",
+      "title": "The poor collect the money swept from the exchange",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Machines sweep the money that traders drop into a heap outside the exchange. The captain says the poor will spend it within six hours. They can return when the floor is cleared again in seven."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
       "slug": "six-leagues-from-lop-04",
       "story": "six-leagues-from-lop",
       "title": "The shoes lead the narrator to the port",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D1314",
       "motif": "A magic object indicates the place sought",
       "degree": "Close parallel",
@@ -29094,7 +29316,7 @@
       "slug": "six-leagues-from-lop-05",
       "story": "six-leagues-from-lop",
       "title": "The narrator builds a fortune from a broken knife",
-      "sequence": 5,
+      "sequence": 6,
       "code": "U60",
       "motif": "Wealth and poverty",
       "degree": "Broad heading",
@@ -29104,7 +29326,7 @@
       "slug": "the-rental-man-hires-out-his-only-clock",
       "story": "six-leagues-from-lop",
       "title": "The rental man hires out his only clock",
-      "sequence": 6,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "X250",
@@ -29566,9 +29788,26 @@
       "story": "slow-tuesday-night",
       "title": "Ildefonsa gives Basil a dollar after his gift of two million",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Basil loses nine billion in five minutes. He asks Ildefonsa, to whom he gave two million earlier that night, for two dollars. She gives him one."
+        }
+      ],
       "code": "W154",
       "motif": "Ingratitude",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10,
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
@@ -30554,16 +30793,49 @@
       "story": "square-and-above-board",
       "title": "Cris foresees that he will not marry Bridie",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "U66.1",
+          "text": "Bridie leaves Midas when she learns that Cris has a million dollars. On the wedding morning she tells Cris that Midas has won a castle and about five million dollars. She marries Midas and uses the honeymoon tickets Cris bought."
+        }
+      ],
       "code": "D1812.3.3",
       "motif": "The future is revealed in a dream",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "U66.1",
+          "motif": "Every woman has her price",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2,
+            7
+          ]
+        }
+      ],
       "sceneNumber": 3
+    },
+    {
+      "slug": "bridie-asks-colin-to-leave-her-the-castle",
+      "story": "square-and-above-board",
+      "title": "Bridie asks Colin to leave her the castle",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "A year ago Colin was the poor relation in his uncle’s castle. When Bridie learns that he now owns the castle and two million Irish pounds, and that he is dying, she draws up a will and asks him to sign it. Colin evades the request."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumber": 4
     },
     {
       "slug": "square-and-above-board-02",
       "story": "square-and-above-board",
       "title": "Colin says a sea monster strips the fallen bodies",
-      "sequence": 2,
+      "sequence": 3,
       "code": "G308",
       "motif": "Sea monster",
       "degree": "Close parallel",
@@ -30573,7 +30845,7 @@
       "slug": "square-and-above-board-03",
       "story": "square-and-above-board",
       "title": "Colin loses his castle to Midas on purpose",
-      "sequence": 3,
+      "sequence": 4,
       "code": "K264",
       "motif": "A deceptive wager",
       "degree": "Close parallel",
@@ -30590,7 +30862,7 @@
       "slug": "square-and-above-board-04",
       "story": "square-and-above-board",
       "title": "Colin passes his illness to Midas with the castle",
-      "sequence": 4,
+      "sequence": 5,
       "code": "G271.13.3*",
       "motif": "An illness passes from its victim to another person",
       "degree": "Close parallel",
@@ -30600,7 +30872,7 @@
       "slug": "square-and-above-board-05",
       "story": "square-and-above-board",
       "title": "Sharon recounts how castle masters disposed of murdered guests",
-      "sequence": 5,
+      "sequence": 6,
       "code": "K910",
       "motif": "Murder by strategy",
       "degree": "Analogue",
@@ -30610,7 +30882,7 @@
       "slug": "square-and-above-board-06",
       "story": "square-and-above-board",
       "title": "Cris puts rooster blood on the door and checkerboard",
-      "sequence": 6,
+      "sequence": 7,
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Close parallel",
@@ -30620,7 +30892,7 @@
       "slug": "square-and-above-board-07",
       "story": "square-and-above-board",
       "title": "Bridie introduces Cris to three castle ghosts",
-      "sequence": 7,
+      "sequence": 8,
       "code": "E338.1",
       "motif": "A harmless ghost haunts a house or castle",
       "degree": "Close parallel",
@@ -30630,7 +30902,7 @@
       "slug": "square-and-above-board-08",
       "story": "square-and-above-board",
       "title": "Cris substitutes rooster blood for his own",
-      "sequence": 8,
+      "sequence": 9,
       "code": "K1875",
       "motif": "Deception by sham blood",
       "degree": "Close parallel",
@@ -30647,7 +30919,7 @@
       "slug": "square-and-above-board-09",
       "story": "square-and-above-board",
       "title": "Midas loses the castle while trying to unload his illness",
-      "sequence": 9,
+      "sequence": 10,
       "code": "K264",
       "motif": "A deceptive wager",
       "degree": "Close parallel",
@@ -30664,7 +30936,7 @@
       "slug": "sharon-invites-the-ghosts-to-stay",
       "story": "square-and-above-board",
       "title": "Sharon invites the ghosts to stay",
-      "sequence": 10,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "H1430",
@@ -31512,9 +31784,22 @@
       "story": "this-grand-carcass-yet",
       "title": "Gahn makes Tell the wealthiest man",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Gahn and Tell do business with the Asteroid Midas, the richest of creatures, and leave him with scarcely a tail feather. By the end of the day Tell has taken his place as the wealthiest."
+        }
+      ],
       "code": "D1450",
       "motif": "A magic object supplies treasure",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading"
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -32215,9 +32500,22 @@
       "story": "tongues-of-the-matagorda",
       "title": "Dorantes pays the dragon in Florentine gold",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "U66",
+          "text": "Dorantes says the dragon guarding the treasure had a reputation for being incorruptible. He pays it a hundred Florentine ducats, the only currency it trusts, and the dragon declares him the owner."
+        }
+      ],
       "code": "B11.6.2",
       "motif": "A dragon guards treasure",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "U66",
+          "motif": "Every man has his price",
+          "degree": "Analogue"
+        }
+      ],
       "sceneNumber": 11
     },
     {
@@ -33194,9 +33492,26 @@
       "story": "the-wagons",
       "title": "Mrs Munyos accounts for the bears’ lost arts",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "Mrs. Munyos tells Jimmy that people once depended on the bears for milling, blankets, and baskets. Now the people are wealthy and the bears live poor in the hills."
+        }
+      ],
       "code": "A2230",
       "motif": "Animal characteristics explained as punishment",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "U60",
+          "motif": "Wealth and poverty",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            6,
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -33320,10 +33635,29 @@
       "sceneNumber": 15
     },
     {
+      "slug": "margaret-breaks-her-engagement-when-the-fortune-is-gone",
+      "story": "the-weirdest-world",
+      "title": "Margaret calls off the wedding when the fortune is gone",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "U66.1",
+          "text": "Margaret chooses May for the wedding while her intended is rich. After he loses his fortune, she calls it off. He offers to earn the money again, but she tells him his days as an attraction are over."
+        }
+      ],
+      "code": "U66.1",
+      "motif": "Every woman has her price",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        17,
+        19
+      ]
+    },
+    {
       "slug": "the-weirdest-world-the-court-strips-the-visitor-of-his-fortune",
       "story": "the-weirdest-world",
       "title": "The court strips the visitor of his fortune",
-      "sequence": 8,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "P510",
@@ -33346,7 +33680,7 @@
       "slug": "the-weirdest-world-his-friends-leave-when-his-money-is-gone",
       "story": "the-weirdest-world",
       "title": "His friends leave when his money is gone",
-      "sequence": 9,
+      "sequence": 10,
       "code": "H1558.7.2",
       "motif": "Friends desert a man who reports losing his money",
       "degree": "Analogue",
@@ -33356,7 +33690,7 @@
       "slug": "the-weirdest-world-eustace-and-pete-turn-their-gifts-against-their-friend",
       "story": "the-weirdest-world",
       "title": "Eustace and Pete turn their gifts against their friend",
-      "sequence": 10,
+      "sequence": 11,
       "code": "W154",
       "motif": "Ingratitude",
       "degree": "Close parallel",

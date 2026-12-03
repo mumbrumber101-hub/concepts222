@@ -65,6 +65,7 @@
   "alexandria-compared-with-hell": 9,
   "allyn-names-ocras": 2,
   "allyn-warns-garamask-on-the-mountain": 7,
+  "aloys-begs-for-his-meal-before-the-prize-ceremony": 3,
   "amata-describes-the-shape-of-a-soul": 6,
   "amelia-draws-rain-into-the-birdbath": 3,
   "an-eight-year-old-makes-new-glasses-for-miss-munch": 3,
@@ -117,7 +118,15 @@
   "bea-stages-the-witches-bonfire": 4,
   "benny-brings-back-the-tunes": 14,
   "berthold-sees-the-window-people": 8,
-  "beth-calls-ori-her-lamb": 15,
+  "beth-calls-ori-her-lamb": {
+    "primary": 15,
+    "parallels": {
+      "U60": [
+        14,
+        15
+      ]
+    }
+  },
   "beth-takes-peggys-place-at-the-window": 17,
   "betty-feeds-her-sandwich-to-the-computer": 2,
   "big-saddles-fire": 1,
@@ -149,6 +158,7 @@
   "brian-goes-over-the-cliff": 10,
   "briar-rose-remains-fifteen-in-her-sleep": 1,
   "bridget-weighs-nothing-at-the-fair": 9,
+  "bridie-asks-colin-to-leave-her-the-castle": 4,
   "bright-eyes-explains-his-bent-back": 14,
   "brisco-tries-to-buy-tickets-from-peggys-corpse": 1,
   "brisco-volunteers-for-the-detector": 3,
@@ -619,7 +629,15 @@
   "ifrit-08": 22,
   "ifrit-09": 20,
   "ifrit-10": 21,
-  "ildy-gives-basil-one-dollar-after-his-million-dollar-gift": 11,
+  "ildy-gives-basil-one-dollar-after-his-million-dollar-gift": {
+    "primary": 11,
+    "parallels": {
+      "U60": [
+        10,
+        11
+      ]
+    }
+  },
   "ill-see-it-done-and-then-ill-die-01": 2,
   "ill-see-it-done-and-then-ill-die-02": 3,
   "ill-see-it-done-and-then-ill-die-03": 12,
@@ -958,6 +976,10 @@
   "maleficent-morning-taxi": 13,
   "maleficent-morning-usual-kiss": 11,
   "mammoth-and-buildings-under-glass": 6,
+  "margaret-breaks-her-engagement-when-the-fortune-is-gone": [
+    17,
+    19
+  ],
   "margaret-throws-three-boarders-overboard": 4,
   "margarets-dead-daughter-grows-up": 10,
   "margarets-golem-explains-who-made-him": 8,
@@ -994,6 +1016,10 @@
   "marys-grimace-reaches-the-counter": 6,
   "mathilde-at-the-window": 8,
   "matthew-quoin-recalls-his-bargain": 2,
+  "matthew-sells-his-pennies-for-scrap": [
+    5,
+    6
+  ],
   "maurice-calls-joe-from-the-broom-closet": 10,
   "maurice-says-he-does-not-understand": 9,
   "maybe-jones-and-the-city-01": 3,
@@ -1089,7 +1115,15 @@
   "mr-hamadryad-15": 26,
   "mr-hamadryad-16": 27,
   "mrs-justex-opens-her-window": 3,
-  "mrs-munyos-accounts-for-the-bears-decline": 7,
+  "mrs-munyos-accounts-for-the-bears-decline": {
+    "primary": 7,
+    "parallels": {
+      "U60": [
+        6,
+        7
+      ]
+    }
+  },
   "mrs-munyos-describes-the-bears-trades": 6,
   "mud-violet-barn-performance": 15,
   "mud-violet-barnabys-answers": 21,
@@ -1369,6 +1403,7 @@
   "peter-reaches-grolls-planet": 4,
   "peter-reads-the-coppertone-eagle": 15,
   "peter-sees-with-his-death-eyes": 19,
+  "peter-talks-about-the-stars-with-the-poor": 4,
   "peters-father-drains-the-tenants-psychic-reserves": 4,
   "peters-noose-shaped-birthmark": 2,
   "peters-wound-reaches-the-mouse": 20,
@@ -1807,7 +1842,15 @@
   "splinters-08": 14,
   "splinters-09": 15,
   "splinters-10": 16,
-  "square-and-above-board-01": 3,
+  "square-and-above-board-01": {
+    "primary": 3,
+    "parallels": {
+      "U66.1": [
+        2,
+        7
+      ]
+    }
+  },
   "square-and-above-board-02": 5,
   "square-and-above-board-03": 6,
   "square-and-above-board-04": 8,
@@ -1839,6 +1882,7 @@
   "swimmers-find-the-african-swamp": 3,
   "sydney-flies-in-his-dream": 1,
   "szild-guides-the-first-expedition": 5,
+  "szild-spends-his-fortune-down-to-one-coin": 13,
   "szilds-hand-at-the-counter": 17,
   "szilds-next-trip-to-venenatus": 16,
   "task-force-fifty-eight-and-one-half-a-disliked-boy-hauls-the-four-ashore": 18,
@@ -1915,7 +1959,15 @@
   "the-blind-mans-guide-dog": 7,
   "the-blood-of-martyrs-grass-returns": 38,
   "the-boston-speaker-sets-appalachias-table-before-his-listeners": 3,
-  "the-bottle-and-money-reach-gudges-windowsill": 13,
+  "the-bottle-and-money-reach-gudges-windowsill": {
+    "primary": 13,
+    "parallels": {
+      "U60": [
+        12,
+        13
+      ]
+    }
+  },
   "the-boy-king-makes-clay-birds-fly": 34,
   "the-boy-pulls-at-the-roots-of-the-world": 11,
   "the-boys-keep-watch-in-the-tool-room": 12,
@@ -2142,6 +2194,7 @@
   "the-listener-remembers-the-windlass": 27,
   "the-little-girl-dreams-the-winning-horses": 9,
   "the-living-can-vouch-for-it": 3,
+  "the-locator-names-his-price-for-an-hours-silence": 1,
   "the-magic-clock-can-be-right-within-days": 13,
   "the-magpie-brings-a-stolen-lighter": 6,
   "the-man-underneath-01": 2,
@@ -2336,6 +2389,7 @@
   "the-polite-people-of-pudibundia-second-glance": 15,
   "the-polite-people-of-pudibundia-visitors-likeness": 9,
   "the-pomegranate-in-the-garden": 11,
+  "the-poor-collect-the-money-swept-from-the-exchange": 8,
   "the-president-s-pilot-lands-on-the-drowned-city": 22,
   "the-press-calls-valery-a-liar": 5,
   "the-price-of-hodls-gift": 7,
@@ -2365,6 +2419,7 @@
   "the-rental-man-hires-out-his-only-clock": 2,
   "the-reward-for-the-missing-dog": 18,
   "the-riverboat-on-fourteenth-street": 4,
+  "the-roadside-chapels-share-money-and-food": 11,
   "the-robbery-of-the-cheesemakers": 16,
   "the-robin-answers-matthew": 8,
   "the-rocks-promise-fairbridge-a-partner": 3,
@@ -2475,6 +2530,7 @@
   "the-spaltmans-walk-through-an-apartment-wall": 11,
   "the-speaking-stone-of-the-singling": 28,
   "the-spy-wins-his-release-with-a-baseball-pun": 7,
+  "the-state-prevents-twenty-one-people-from-becoming-paupers": 7,
   "the-stenographer-sends-her-customers-outside": 2,
   "the-stenographers-other-tongue": 8,
   "the-stone-in-decatur-street": 13,
