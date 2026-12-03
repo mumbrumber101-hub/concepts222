@@ -6,7 +6,7 @@ The [public reader](https://mumbrumber101-hub.github.io/concepts222/motifs/) ope
 
 Review these rules before adding a reading, revising an entry or changing the reader.
 
-- **Navigation.** Open on Motif codes, followed by Story titles and Reading records. Use the family name on each motif filter. Selecting a motif family shows all its code headings immediately. Selecting a title initial shows all its titles.
+- **Navigation.** Open on Motif codes, followed by Story titles and Reading records. Use the family name on each motif filter. Selecting a motif family, or searching by its letter or full name in Motif codes, shows all its code headings immediately. Selecting a title initial shows all its titles.
 - **Motif lists.** Show only the code and motif name on each closed row, as in “K60 Absurd contest won by deception.” Start with every row closed. A click or tap anywhere on the row opens the readings directly beneath it. A second click closes it. Each motif opens independently. Use the same rows in the full directory, family lists and motif search results.
 - **Expanded motifs.** Show the reading and work counts inside the open entry. Group the readings by work, alphabetize works by filing title and keep incidents within each work in narrative order. Include a link to the individual code page. Returning from a reading restores the headings the reader had opened.
 - **Code pages.** Every individual code, including Q0, opens its own readings and provides a link to the complete family. Count each occurrence once under each assigned code. Count a work once in the family total, however many codes it illustrates.
@@ -14,7 +14,7 @@ Review these rules before adding a reading, revising an entry or changing the re
 - **Reading entries.** Give the incident a short, concrete heading in sentence case. Keep the grade with its assignment and identify related motifs. Use the established terms “Close parallel,” “Analogue” and “Broad heading.” Where an edited note exists, name who acts, what happens and which detail supports the comparison. Attribute a claim or a disputed event to the speaker. Write in plain English and omit stock introductions and em dashes.
 - **Sources.** Preserve occurrence links, verified scene links, source and edition information, and partial-reading notices. Keep page locators and editorial working notes in the private record.
 
-Before publication, compare the edited family and a second family against the catalogue. Check that all code headings appear folded, that each heading opens by tap and keyboard, and that its readings match the primary and related assignments. Follow the links to a code, story and reading. Check the result at phone and desktop widths. Add future families and audited readings through the same templates.
+Before publication, compare the edited family and a second family against the catalogue. Check that all code headings appear folded, that each heading opens by tap and keyboard, and that its readings match the primary and related assignments. For an audited family, check each reading’s explanation and follow its links to the specific scenes that support that code. Include related assignments in this check. Follow the links to a code, story and reading. Check the result at phone and desktop widths. Add future families and audited readings through the same templates.
 
 ## Title and occurrence records
 

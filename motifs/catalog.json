@@ -3988,6 +3988,12 @@
       "story": "about-a-secret-crocodile",
       "title": "The Crocodile takes away three powers",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "ABNC stages an accident to punish the three people who ridiculed it. Mike loses the hand he gestured with, Mary can no longer pull her famous face, and Clivendon loses the vocal cords that gave him his snort."
+        }
+      ],
       "code": "F235.4.1(a)",
       "motif": "A fairy puts out the eye with which a midwife can see him",
       "degree": "Analogue",
@@ -3995,7 +4001,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
         }
       ],
       "sceneNumber": 9
@@ -4083,7 +4092,10 @@
         {
           "code": "Q210",
           "motif": "Crimes are punished",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6
+          ]
         }
       ],
       "sceneNumber": 6
@@ -4326,7 +4338,10 @@
         {
           "code": "Q500",
           "motif": "Tedious punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10
+          ]
         },
         {
           "code": "P510",
@@ -4896,6 +4911,12 @@
       "story": "among-the-hairy-earthmen",
       "title": "The Children play Saints in hair shirts and ashes",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "Q520",
+          "text": "The Children put on hair shirts and ashes to do penance for misusing borrowed bodies and sending human soldiers to war. They make repentance their last game before leaving Earth."
+        }
+      ],
       "code": "Q520",
       "motif": "Penances",
       "degree": "Broad heading",
@@ -5184,7 +5205,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12
+          ]
         }
       ],
       "sceneNumber": 12
@@ -5204,6 +5228,12 @@
       "story": "and-mad-undancing-bears",
       "title": "The king of the bears answers Medved",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "Medved directs an arena where prisoners who disobey can be thrown to the bears. When he claims to be king of the bears and orders them to dance, they kill him in his own pit."
+        }
+      ],
       "code": "B241",
       "motif": "King of beasts",
       "degree": "Close parallel",
@@ -5211,7 +5241,10 @@
         {
           "code": "Q582",
           "motif": "A fitting death as punishment",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -6221,6 +6254,16 @@
       "story": "been-a-long-long-time",
       "title": "Boshel must wait for chance to write Shakespeare",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "Michael blames Boshel for introducing chance into the world and puts his release in the hands of chance. Boshel must wait until six monkeys typing at random reproduce a particular edition of Shakespeare letter for letter."
+        },
+        {
+          "code": "Q500",
+          "text": "Boshel must stay with six typing monkeys until they produce an exact copy of Shakespeare. Michael spares the monkeys boredom and fatigue but gives Boshel no such promise."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Close parallel",
@@ -6228,7 +6271,10 @@
         {
           "code": "Q500",
           "motif": "Tedious punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2
+          ]
         }
       ],
       "sceneNumber": 2
@@ -8953,7 +8999,11 @@
         {
           "code": "Q450",
           "motif": "Cruel punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12,
+            13
+          ]
         }
       ],
       "sceneNumbers": [
@@ -9056,7 +9106,10 @@
         {
           "code": "Q0",
           "motif": "Rewards and punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8
@@ -9295,7 +9348,10 @@
         {
           "code": "Q0",
           "motif": "Rewards and punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5
+          ]
         },
         {
           "code": "L160",
@@ -11450,7 +11506,10 @@
         {
           "code": "Q521",
           "motif": "Tedious penances",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
         },
         {
           "code": "X1082",
@@ -12466,7 +12525,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8
@@ -13855,7 +13917,10 @@
         {
           "code": "Q450",
           "motif": "Cruel punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            11
+          ]
         }
       ],
       "sceneNumber": 11
@@ -14001,7 +14066,10 @@
         {
           "code": "Q200",
           "motif": "Deeds punished",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12
+          ]
         }
       ],
       "sceneNumber": 12
@@ -14416,6 +14484,12 @@
       "story": "haruspex",
       "title": "Edel demands the Hazh-Bazh",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "The Hazh-Bazh offers Edel the life of any of his nephews in reparation for Cecelia. Edel demands the life of the man who ordered her taken, and the Hazh-Bazh submits to his own death."
+        }
+      ],
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Broad heading",
@@ -16123,6 +16197,10 @@
         {
           "code": "Q221",
           "text": "One of the pyramid lords says they rang their golden bells to summon God and demand a pact. Twice God told them to be quiet. When they rang louder, he turned them to stone."
+        },
+        {
+          "code": "Q551.3.4",
+          "text": "One of the Pyramid Lords says God turned them to stone when they rang their bells still louder after two warnings. Occasionally one lord can move and carry word of what happened."
         }
       ],
       "code": "Q551.3.4",
@@ -16137,7 +16215,10 @@
         {
           "code": "Q221",
           "motif": "A personal offense against a god is punished",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            36
+          ]
         }
       ],
       "sceneNumber": 36
@@ -17666,6 +17747,12 @@
       "story": "interglossia-to-the-devil-is-dead",
       "title": "Mary Schaeffer likens Stein to the Wandering Jew",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "Q502.1",
+          "text": "Stein reports that Mary Schaeffer likens him to the Wandering Jew. She finds the resemblance clearest in the way he writes."
+        }
+      ],
       "code": "Q502.1",
       "motif": "The Wandering Jew",
       "degree": "Analogue",
@@ -17746,10 +17833,19 @@
       "story": "interurban-queen",
       "title": "Angela asks for a trial",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "Q210",
+          "text": "Angela objects when Peter reports that a man was killed for building cars. During the later hunt for a driver, she asks why the courts cannot try him, while Charles thinks even life in prison would be too lenient."
+        }
+      ],
       "code": "Q210",
       "motif": "Crimes are punished",
       "degree": "Broad heading",
-      "sceneNumber": 14
+      "sceneNumbers": [
+        10,
+        14
+      ]
     },
     {
       "slug": "mad-man-gudge-goes-over-the-wall",
@@ -17786,6 +17882,12 @@
       "story": "interurban-queen",
       "title": "The driver and his wreck",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "The hunters shoot the driver, and he dies in the car he has defended to the end. As it overturns and explodes, he hopes some of its parts can run again in another car."
+        }
+      ],
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Analogue",
@@ -17829,7 +17931,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
       "sceneNumber": 7
@@ -17903,6 +18008,10 @@
         {
           "code": "Q410",
           "text": "The Rectitude Militia declares Anna’s newly invented noose illegal and executes her with it. The officers say they will use it only once."
+        },
+        {
+          "code": "Q582",
+          "text": "The Rectitude Militia outlaws the noose Anna invented and makes her its only victim. Anna welcomes the chance to be executed by her own device."
         }
       ],
       "code": "Q582",
@@ -17912,7 +18021,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            18
+          ]
         }
       ],
       "sceneNumber": 18
@@ -18002,7 +18114,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
         }
       ],
       "sceneNumber": 14
@@ -18048,7 +18163,10 @@
         {
           "code": "Q450",
           "motif": "Cruel punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            17
+          ]
         }
       ],
       "sceneNumber": 17
@@ -18614,6 +18732,12 @@
       "story": "john-salt",
       "title": "The healing that undoes the healer",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "Q552",
+          "text": "Halas had bound Mary’s healthy hand so he could pretend to heal it. When he finds the hand truly withered, he takes it as a judgment on himself and tells the crowd how he rigged the healing."
+        }
+      ],
       "code": "K1600",
       "motif": "The deceiver falls into his own trap",
       "degree": "Close parallel",
@@ -18621,7 +18745,10 @@
         {
           "code": "Q552",
           "motif": "A prodigy as punishment",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            18
+          ]
         }
       ],
       "sceneNumber": 17
@@ -19609,7 +19736,10 @@
         {
           "code": "Q200",
           "motif": "Deeds punished",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5
+          ]
         }
       ],
       "sceneNumber": 5
@@ -19632,7 +19762,10 @@
         {
           "code": "Q200",
           "motif": "Deeds punished",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6
+          ]
         }
       ],
       "sceneNumber": 6
@@ -19773,6 +19906,12 @@
       "story": "long-teeth",
       "title": "Two deaths in the old house",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "Nicholas dies in the fire, and Carla breaks her neck falling down the stairs. Clinton thinks that if either of them committed murder, the murderer has been punished."
+        }
+      ],
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Analogue",
@@ -21272,6 +21411,12 @@
       "story": "the-man-who-made-models",
       "title": "Rayona taunts the trapper",
       "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "As Wrackwolf shrinks Jon, he accuses him of having done the same to the Harps. Rayona’s miniature figure taunts Jon, who still denies the charge."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Analogue",
@@ -21440,6 +21585,12 @@
       "story": "the-man-who-never-was",
       "title": "The town erases Lado",
       "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "The townspeople know that Jessie, whom Lado made disappear, never lived. They hang Lado, hide his body and destroy the records that could prove he ever lived."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Analogue",
@@ -21691,6 +21842,12 @@
       "story": "the-man-who-walked-through-cracks",
       "title": "The wardens’ nights in glass",
       "sequence": 22,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "The seven wardens tried to bottle the travelers. Now they teach by day, and every night they must shrink to fit inside the glass Hemisphere and stay there until morning."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Close parallel",
@@ -21889,6 +22046,12 @@
       "story": "the-man-with-the-speckled-eyes",
       "title": "Haycock recalls the first four demonstrations",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "Haycock says he eventually convinced all four brokers who laughed at his invention. Shartel has traced a visit from Haycock to each man shortly before he disappeared."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Analogue",
@@ -21899,6 +22062,12 @@
       "story": "the-man-with-the-speckled-eyes",
       "title": "The demonstration aimed at Umholtz",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "When Umholtz laughs at the machine, Haycock turns it on him. Hours later the broker has to cling to an elm to keep from falling skyward, and he admits Haycock was right."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Close parallel",
@@ -22633,6 +22802,12 @@
       "story": "mr-hamadryad",
       "title": "The broken covenants before Adam",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "Q220",
+          "text": "Hamadryad says his people and the cats broke their covenants with God before Adam lived. He says that as punishment the two peoples must take turns serving one another."
+        }
+      ],
       "code": "Q220",
       "motif": "Impiety is punished",
       "degree": "Broad heading",
@@ -23660,6 +23835,10 @@
         {
           "code": "P200",
           "text": "Gale and her brothers agree on a family response to John’s practical jokes and require her to warn him first. After his burial, Gale tells him the Geiers have now played this family joke six times in 180 years."
+        },
+        {
+          "code": "Q580",
+          "text": "John once asked the Geiers to play their family joke on him. From inside his coffin he admits they have outdone him, and Gale refuses to let him out because it would spoil the joke."
         }
       ],
       "code": "Q580",
@@ -23679,6 +23858,12 @@
       "story": "of-laughter-and-the-love-of-friends",
       "title": "John dies laughing",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "Buried alive by the people he used to play jokes on, John tells Gale that this is the finest joke of his life. She hears him laughing as he dies."
+        }
+      ],
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Close parallel",
@@ -26560,6 +26745,10 @@
         {
           "code": "Q500",
           "text": "A Camiroi tells the visitors that his ancestors met their first test by thinking it over and over. Their descendants are condemned to continue that deliberation forever."
+        },
+        {
+          "code": "Q580",
+          "text": "A Camiroi tells Chosky that when the first Camiroi faced their trial, they stopped to think. Their descendants have had to go on thinking it over ever since."
         }
       ],
       "code": "F251.11",
@@ -26569,7 +26758,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
         },
         {
           "code": "H1550",
@@ -26583,7 +26775,10 @@
         {
           "code": "Q500",
           "motif": "Tedious punishments",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9
+          ]
         }
       ],
       "sceneNumber": 9
@@ -26868,6 +27063,10 @@
         {
           "code": "Q560",
           "text": "Groups of the damned may choose torments for their fellows provided they suffer them too. The narrator says anyone may leave such a group. Most stay for the pleasure of seeing what the others suffer."
+        },
+        {
+          "code": "Q580",
+          "text": "In Hell, anyone who chooses a torment for his neighbors must undergo it himself. The damned can leave the group, but many stay to see the others suffer."
         }
       ],
       "code": "Q580",
@@ -26877,7 +27076,10 @@
         {
           "code": "Q560",
           "motif": "Punishments in hell",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12
+          ]
         }
       ],
       "sceneNumber": 12
@@ -26978,6 +27180,12 @@
       "story": "promontory-goats",
       "title": "Margaret takes a forgotten soul’s place in Purgatory",
       "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "Q520",
+          "text": "Margaret Stone recalls that as a child she sometimes spent an hour in Purgatory in place of a forgotten soul. For that hour she bore the soul’s suffering herself."
+        }
+      ],
       "code": "F0",
       "motif": "Journey to other world",
       "degree": "Close parallel",
@@ -26985,7 +27193,10 @@
         {
           "code": "Q520",
           "motif": "Penances",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            20
+          ]
         }
       ],
       "sceneNumber": 20
@@ -27025,6 +27236,12 @@
       "story": "promontory-goats",
       "title": "Bagby identifies Purgatory’s goat keeper as Casey",
       "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "Q520",
+          "text": "Bagby says that when people pray for relief, goats carry their burdens to the souls in Purgatory. He sees Casey tending the exhausted goats, though he allows that the keeper may be Casey’s effigy."
+        }
+      ],
       "code": "Q520",
       "motif": "Penances",
       "degree": "Analogue",
@@ -27522,7 +27739,10 @@
         {
           "code": "Q0",
           "motif": "Rewards and punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
         }
       ],
       "sceneNumber": 3
@@ -27749,7 +27969,10 @@
         {
           "code": "Q551.6",
           "motif": "Magic sickness as punishment",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            3
+          ]
         }
       ],
       "sceneNumber": 3
@@ -27786,7 +28009,10 @@
         {
           "code": "Q210",
           "motif": "Crimes are punished",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
       "sceneNumber": 7
@@ -27814,7 +28040,10 @@
         {
           "code": "Q551.6",
           "motif": "Magic sickness as punishment",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
         }
       ],
       "sceneNumber": 10
@@ -28366,6 +28595,12 @@
       "story": "the-rod-and-the-ring",
       "title": "The eleven kill Bagley for preventing unanimity",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q582",
+          "text": "The eleven blame Bagley for keeping them from tearing the Earth apart. They tear him apart in its place."
+        }
+      ],
       "code": "Q582",
       "motif": "A fitting death as punishment",
       "degree": "Analogue",
@@ -28957,7 +29192,10 @@
         {
           "code": "Q210",
           "motif": "Crimes are punished",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            11
+          ]
         }
       ],
       "sceneNumber": 11
@@ -30072,6 +30310,12 @@
       "story": "slippery",
       "title": "Gamaliel turns Austro’s blackmail against him",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "Austro has made his victims lose their footing. When Gamaliel turns the threat against him, Austro takes a hard fall and agrees to his terms."
+        }
+      ],
       "code": "K1600",
       "motif": "The deceiver falls into his own trap",
       "degree": "Close parallel",
@@ -30084,7 +30328,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13
+          ]
         }
       ],
       "sceneNumber": 12
@@ -30104,6 +30351,12 @@
       "story": "slippery",
       "title": "Austro’s stock pitch ends in two more tumbles",
       "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "Q580",
+          "text": "Austro is trying to sell shares in his company when he twice lands on his face. He suffers the very falls his invention caused, though neither tumble can be traced to anyone with certainty."
+        }
+      ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Close parallel",
@@ -30556,10 +30809,19 @@
       "story": "snuffles",
       "title": "Snuffles takes offense at the joke",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "Q221",
+          "text": "Snuffles tells Brian he made Bellota and waited for the visitors to take back their joke about his world. When they fail to do so, he kills Brian and Georgina."
+        }
+      ],
       "code": "Q221",
       "motif": "A personal offense against a god is punished",
       "degree": "Close parallel",
-      "sceneNumber": 12
+      "sceneNumbers": [
+        12,
+        16
+      ]
     },
     {
       "slug": "why-the-grass-cuts-georgina",
@@ -30642,7 +30904,10 @@
         {
           "code": "Q500",
           "motif": "Tedious punishments",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
       "sceneNumber": 7
@@ -31008,6 +31273,10 @@
         {
           "code": "Q410",
           "text": "The judge upholds the scientists’ death sentences for the four hundred deaths and thousands of cases of insanity their experiment caused. He orders the men taken away."
+        },
+        {
+          "code": "Q210",
+          "text": "The professors tell the judge that their experiment worked. He holds them responsible for four hundred deaths and orders both men taken away under sentence of death."
         }
       ],
       "code": "Q210",
@@ -31022,7 +31291,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
         }
       ],
       "sceneNumber": 14
@@ -31419,7 +31691,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            18
+          ]
         }
       ],
       "sceneNumber": 18
@@ -31802,7 +32077,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -32439,7 +32717,11 @@
         {
           "code": "Q200",
           "motif": "Deeds punished",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            4
+          ]
         }
       ],
       "sceneNumbers": [
@@ -32790,7 +33072,10 @@
         {
           "code": "Q580",
           "motif": "The punishment fits the offense",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            1
+          ]
         }
       ],
       "sceneNumber": 1
@@ -33859,7 +34144,10 @@
         {
           "code": "Q410",
           "motif": "Capital punishment",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8

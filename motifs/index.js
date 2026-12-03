@@ -13,6 +13,10 @@ const families = {
 function familyLabel(letter) {
   return letter === "K" ? "Deception" : families[letter];
 }
+const familyQueries=new Map();
+for(const [letter,name] of Object.entries(families)){
+  for(const label of [letter,name,familyLabel(letter)])familyQueries.set(normalize(label),letter);
+}
 const featureCode = "E422.1.11.3";
 const featurePair = ["old-halloweens-on-the-guna-slopes-06", "the-rooky-dukes-writing-hand"];
 const phoneDirectory = window.matchMedia("(max-width:700px)");
@@ -184,13 +188,14 @@ function directory(state,restoredCodes=[]){
   },true);
   const feature=main.querySelector(".exhibit");
   const letterToggle=main.querySelector(".letter-toggle");
+  let activeLetter=state.letter;
   function updateToggleLabel(){
     if(isTitle){
       letterToggle.textContent="Browse A–Z"+(state.letter==="All"?"":" · "+state.letter);
       return;
     }
-    const showFamily=state.letter!=="All" && letterToggle.getAttribute("aria-expanded")==="false";
-    letterToggle.textContent=showFamily?familyLabel(state.letter):"Browse motif families";
+    const showFamily=activeLetter!=="All" && letterToggle.getAttribute("aria-expanded")==="false";
+    letterToggle.textContent=showFamily?familyLabel(activeLetter):"Browse motif families";
   }
   function expandLetters(open){
     letterToggle.setAttribute("aria-expanded",String(open));
@@ -212,17 +217,20 @@ function directory(state,restoredCodes=[]){
   input.oninput=()=>{state.q=input.value;state.limit=directorySize;if(state.q)state.letter="All";updateAddress();draw();};
   main.querySelector("form").onsubmit=e=>{e.preventDefault();if(target)navigate(target);else{const first=cards.querySelector("summary, a");if(first)first.focus();}};
   function draw(expandedCodes=[]) {
+    const query=normalize(state.q);
+    const matchedFamily=!isTitle&&!titleIndex.has(query) && familyQueries.get(normalize(state.q.replace(/&/g," and ")));
+    activeLetter=matchedFamily||state.letter;
+    const q=matchedFamily?"":query,words=q.split(" ").filter(Boolean);
     updateToggleLabel();
     if(!isTitle){
-      const all=state.letter==="All";
-      const heading=all?"Index of motifs":familyLabel(state.letter);
-      const entries=all?motifs:motifs.filter(m=>m.code[0]===state.letter);
+      const all=activeLetter==="All";
+      const heading=all?"Index of motifs":familyLabel(activeLetter);
+      const entries=all?motifs:motifs.filter(m=>m.code[0]===activeLetter);
       main.querySelector("h1").textContent=heading;
       document.title=heading+" · Arrive at Easterwine";
       main.querySelector(".numbers").textContent=all ? plural(entries.length,"code") : familySummary(entries);
     }
-    for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(state.letter===b.dataset.letter));
-    const q=normalize(state.q),words=q.split(" ").filter(Boolean);
+    for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(activeLetter===b.dataset.letter));
     const exactWorks=titleIndex.get(q);
     const spelling=state.q.trim().toLowerCase();
     const titleHits=exactWorks?[...exactWorks.values()].map(({story,forms})=>({
@@ -230,7 +238,8 @@ function directory(state,restoredCodes=[]){
     })):[];
     const motifHit=state.q.trim()?codeIndex.get(normalizedCode(state.q)):null;
     const hitCount=titleHits.length+(motifHit?1:0);
-    target=hitCount!==1?null:motifHit?route("motif",motifHit.code):formRoute(titleHits[0].story,titleHits[0].form);
+    target=matchedFamily?format({kind:"motifs",letter:matchedFamily}):
+      hitCount!==1?null:motifHit?route("motif",motifHit.code):formRoute(titleHits[0].story,titleHits[0].form);
     const matches=txt=>words.every(w=>txt.includes(w));
     const matchedForms=new Map();
     const titleMatches=stories.filter(s=>{
@@ -239,10 +248,10 @@ function directory(state,restoredCodes=[]){
       if(form)matchedForms.set(s.id,form);
       return Boolean(form);
     });
-    const motifMatches=motifs.filter(m=>(state.letter==="All"||m.code[0]===state.letter) &&
+    const motifMatches=motifs.filter(m=>(activeLetter==="All"||m.code[0]===activeLetter) &&
       (matches(normalize([m.code,m.name,families[m.code[0]]].join(" ")))||q&&normalizedCode(m.code).startsWith(normalizedCode(state.q))) && motifHit?.code!==m.code);
     const group=isTitle?titleMatches:motifMatches;
-    const slice=state.letter==="All"?group.slice(0,state.limit):group;
+    const slice=activeLetter==="All"?group.slice(0,state.limit):group;
     const fragments=[];
     if(hitCount){
       const heading=hitCount>1?"Choose an exact match":motifHit?"Exact code match":"Exact title match";
@@ -300,7 +309,7 @@ function directory(state,restoredCodes=[]){
     const results=document.getElementById("results");
     results.classList.toggle("sr",!isTitle&&!q);
     results.textContent=q?(hitCount>1?hitCount+" exact matches for “"+state.q+"”.":hitCount?"Exact match for “"+state.q+"”.":group.length||extra?"Search results for “"+state.q+"”.":"No matching titles, motifs or occurrences.") :
-      state.letter!=="All"?(isTitle?state.letter:familyLabel(state.letter))+' · '+plural(group.length,isTitle?"title":"code"):"";
+      activeLetter!=="All"?(isTitle?activeLetter:familyLabel(activeLetter))+' · '+plural(group.length,isTitle?"title":"code"):"";
     for(const id of ["more","moreOccurrences"]){const button=document.getElementById(id);if(button)button.onclick=()=>{
       const prior=state.limit;state.limit+=directorySize;updateAddress();draw(openMotifs(cards));
       const selector=id==="moreOccurrences"?".extra-results li a[href^='#occurrence/']":isTitle?".shelf .tile":".motif-list summary";

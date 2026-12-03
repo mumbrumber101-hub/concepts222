@@ -25,6 +25,9 @@
       "L160": [
         4,
         5
+      ],
+      "Q0": [
+        5
       ]
     }
   },
@@ -39,7 +42,14 @@
   "a-special-condition-in-summit-city-guardsmen-lose-contact": 11,
   "a-special-condition-in-summit-city-officers-nose": 6,
   "a-special-condition-in-summit-city-scaffold-command": 5,
-  "a-special-condition-in-summit-city-scientists-sentenced": 14,
+  "a-special-condition-in-summit-city-scientists-sentenced": {
+    "primary": 14,
+    "parallels": {
+      "Q410": [
+        14
+      ]
+    }
+  },
   "a-special-condition-in-summit-city-telepathy-inhibited": 10,
   "a-special-condition-in-summit-city-two-languages": 1,
   "a-special-condition-in-summit-city-unreadable-paper": 4,
@@ -99,7 +109,10 @@
   "analgismos-meters-gahns-power-intake": 15,
   "analysts-read-the-great-north-wall": 11,
   "andy-amphi-jumps-for-fly-balls": 3,
-  "angela-asks-for-a-trial": 14,
+  "angela-asks-for-a-trial": [
+    10,
+    14
+  ],
   "angela-counts-herself-among-the-results": 8,
   "angela-foretells-the-sound-of-the-flyers-feathers": 6,
   "another-couple-offers-rooms-at-the-avalon": 14,
@@ -176,7 +189,14 @@
   "bontas-answer-to-philip": 16,
   "bontas-rogha": 25,
   "boshel-chooses-neither-host": 1,
-  "boshel-must-wait-for-chance-to-write-shakespeare": 2,
+  "boshel-must-wait-for-chance-to-write-shakespeare": {
+    "primary": 2,
+    "parallels": {
+      "Q500": [
+        2
+      ]
+    }
+  },
   "both-olivers-answer-helen": 5,
   "bowser-and-the-lamb": 19,
   "brannagan-makes-the-divers-forget": 11,
@@ -218,7 +238,14 @@
   "charles-revalues-his-loss": 21,
   "chavo-makes-the-stones-dance": 6,
   "chicago-beneath-the-blue-island-swamp": 5,
-  "children-are-offered-to-moloch": 12,
+  "children-are-offered-to-moloch": {
+    "primary": 12,
+    "parallels": {
+      "Q410": [
+        12
+      ]
+    }
+  },
   "children-name-the-buried-families": 7,
   "chombo-carries-his-donkey": 2,
   "chombo-overwhelms-iceman-mellish": 4,
@@ -270,7 +297,14 @@
   "cris-builds-a-reputation-for-goldbeater": 3,
   "cris-steps-between-the-cousins-and-gets-a-beating": 13,
   "cromwell-describes-his-centuries-in-purgatory": 11,
-  "curtis-beats-the-milk-bottle-game": 8,
+  "curtis-beats-the-milk-bottle-game": {
+    "primary": 8,
+    "parallels": {
+      "Q0": [
+        8
+      ]
+    }
+  },
   "darwins-promised-noontime-stars": 8,
   "daumiers-estimate-of-hens-eggs": 4,
   "day-torch-corrects-cottonwood-creek": 8,
@@ -363,7 +397,14 @@
   "fish-salute-the-argos-passengers": 24,
   "fish-tailed-women-on-the-galaxy-maps": 1,
   "five-seconds-at-moonwick": 2,
-  "flaherty-challenges-the-noise-ordinance": 7,
+  "flaherty-challenges-the-noise-ordinance": {
+    "primary": 7,
+    "parallels": {
+      "Q210": [
+        7
+      ]
+    }
+  },
   "flammus-foresees-two-deaths": 3,
   "fleece-suspends-duffey-over-the-abyss": 1,
   "flight-in-the-first-age": 15,
@@ -494,7 +535,14 @@
   "handful-of-fire-02": 4,
   "handful-of-fire-03": 8,
   "handful-of-fire-04": 10,
-  "handful-of-fire-05": 12,
+  "handful-of-fire-05": {
+    "primary": 12,
+    "parallels": {
+      "Q200": [
+        12
+      ]
+    }
+  },
   "hardhandle-demonstrates-the-pitch": 6,
   "harry-sees-a-boyhood-self-with-his-head-half-severed": 12,
   "harrys-blow-to-the-mouse-hurts-drakos": 14,
@@ -722,14 +770,28 @@
   "interglossia-to-the-devil-is-dead-stein-watches-a-dinner-he-cannot-reach": 9,
   "interglossia-to-the-devil-is-dead-stein-weighs-the-stories-of-finnegans-deaths": 5,
   "inventions-bright-and-new-01": 6,
-  "inventions-bright-and-new-02": 7,
+  "inventions-bright-and-new-02": {
+    "primary": 7,
+    "parallels": {
+      "Q410": [
+        7
+      ]
+    }
+  },
   "inventions-bright-and-new-03": 9,
   "inventions-bright-and-new-04": 12,
   "inventions-bright-and-new-05": 13,
   "inventions-bright-and-new-06": 14,
   "inventions-bright-and-new-07": 15,
   "inventions-bright-and-new-08": 17,
-  "inventions-bright-and-new-09": 18,
+  "inventions-bright-and-new-09": {
+    "primary": 18,
+    "parallels": {
+      "Q410": [
+        18
+      ]
+    }
+  },
   "inventions-bright-and-new-10": 19,
   "ishmael-guides-children-to-the-barrens": 32,
   "ishmael-impersonates-peelers-son": 33,
@@ -789,7 +851,14 @@
   "john-salt-06": 12,
   "john-salt-07": 15,
   "john-salt-08": 16,
-  "john-salt-09": 17,
+  "john-salt-09": {
+    "primary": 17,
+    "parallels": {
+      "Q552": [
+        18
+      ]
+    }
+  },
   "john-salt-10": 19,
   "john-thatcher-lays-his-hands-on-judy": 10,
   "johnny-crookedhouse-01": 2,
@@ -897,8 +966,22 @@
   "little-harry-takes-pidgeon-to-the-road": 3,
   "live-it-again-01": 2,
   "live-it-again-02": 4,
-  "live-it-again-03": 5,
-  "live-it-again-04": 6,
+  "live-it-again-03": {
+    "primary": 5,
+    "parallels": {
+      "Q200": [
+        5
+      ]
+    }
+  },
+  "live-it-again-04": {
+    "primary": 6,
+    "parallels": {
+      "Q200": [
+        6
+      ]
+    }
+  },
   "live-it-again-05": 7,
   "live-it-again-06": 8,
   "live-it-again-07": 9,
@@ -1075,7 +1158,14 @@
   "maybe-jones-and-the-city-09": 17,
   "maybe-jones-and-the-city-10": 6,
   "maybe-jones-and-the-city-11": 19,
-  "mazuma-changes-places-with-the-jailer": 6,
+  "mazuma-changes-places-with-the-jailer": {
+    "primary": 6,
+    "parallels": {
+      "Q210": [
+        6
+      ]
+    }
+  },
   "mazuma-offers-to-share-his-secret": 4,
   "mcgonigals-worm-cecilias-retort": 7,
   "mcgonigals-worm-conception-stops": 1,
@@ -1539,7 +1629,14 @@
   "promontory-goats-04": 8,
   "promontory-goats-05": 10,
   "promontory-goats-06": 11,
-  "promontory-goats-07": 12,
+  "promontory-goats-07": {
+    "primary": 12,
+    "parallels": {
+      "Q560": [
+        12
+      ]
+    }
+  },
   "promontory-goats-08": 14,
   "promontory-goats-09": 14,
   "promontory-goats-10": 15,
@@ -1547,7 +1644,14 @@
   "promontory-goats-12": 17,
   "promontory-goats-13": 18,
   "promontory-goats-14": 19,
-  "promontory-goats-15": 20,
+  "promontory-goats-15": {
+    "primary": 20,
+    "parallels": {
+      "Q520": [
+        20
+      ]
+    }
+  },
   "promontory-goats-16": 21,
   "promontory-goats-17": 22,
   "promontory-goats-18": 26,
@@ -1603,7 +1707,14 @@
   "rain-mountain-initiation-warning": 3,
   "rain-mountain-panther-call": 8,
   "rain-mountain-seventh-anniversary": 11,
-  "rainbird-01": 3,
+  "rainbird-01": {
+    "primary": 3,
+    "parallels": {
+      "Q0": [
+        3
+      ]
+    }
+  },
   "rainbird-02": 5,
   "rainbird-03": 6,
   "rainbird-04": 7,
@@ -1625,9 +1736,23 @@
   "ramsworth-warns-against-counting-the-people": 4,
   "rang-dang-kaloof-01": 1,
   "rang-dang-kaloof-02": 2,
-  "rang-dang-kaloof-03": 3,
+  "rang-dang-kaloof-03": {
+    "primary": 3,
+    "parallels": {
+      "Q551.6": [
+        3
+      ]
+    }
+  },
   "rang-dang-kaloof-04": 4,
-  "rang-dang-kaloof-05": 10,
+  "rang-dang-kaloof-05": {
+    "primary": 10,
+    "parallels": {
+      "Q551.6": [
+        10
+      ]
+    }
+  },
   "rang-dang-kaloof-06": 12,
   "rattigan-commits-artless-on-the-old-jewel-theft-counts": 17,
   "rebuilding-the-city-three-times": 9,
@@ -1689,7 +1814,14 @@
   "rowena-recalls-the-witches-pig-grease": 8,
   "roxie-can-be-glimpsed-from-the-side": 6,
   "roxie-speaks-to-otto-without-making-a-sound": 10,
-  "roxie-strips-moxie-of-her-pajamas": 15,
+  "roxie-strips-moxie-of-her-pajamas": {
+    "primary": 15,
+    "parallels": {
+      "Q580": [
+        15
+      ]
+    }
+  },
   "roy-and-austro-take-the-body-while-the-examiners-look-away": 15,
   "roy-cannot-teach-austro-to-forget": 2,
   "royal-licorice-01": 2,
@@ -1758,7 +1890,14 @@
   "selenium-ghosts-of-the-eighteen-seventies-03": 6,
   "selenium-ghosts-of-the-eighteen-seventies-04": 9,
   "selenium-ghosts-of-the-eighteen-seventies-05": 9,
-  "selenium-ghosts-of-the-eighteen-seventies-06": 11,
+  "selenium-ghosts-of-the-eighteen-seventies-06": {
+    "primary": 11,
+    "parallels": {
+      "Q210": [
+        11
+      ]
+    }
+  },
   "selenium-ghosts-of-the-eighteen-seventies-07": 12,
   "selenium-ghosts-of-the-eighteen-seventies-08": 14,
   "selenium-ghosts-of-the-eighteen-seventies-09": 15,
@@ -1823,7 +1962,14 @@
   "slippery-05": 7,
   "slippery-06": 8,
   "slippery-07": 11,
-  "slippery-08": 12,
+  "slippery-08": {
+    "primary": 12,
+    "parallels": {
+      "Q580": [
+        13
+      ]
+    }
+  },
   "slippery-09": 13,
   "slippery-10": 14,
   "smirnov-erases-his-own-memory": 6,
@@ -1858,7 +2004,10 @@
   "snake-in-his-bosom-07": 11,
   "snow-buries-the-cities-in-hours": 5,
   "snow-follows-the-polar-bears-iceberg": 4,
-  "snuffles-demands-praise": 12,
+  "snuffles-demands-praise": [
+    12,
+    16
+  ],
   "snuffles-is-first-to-the-guns": 15,
   "snuffles-learns-the-camp-chores": 3,
   "snuffles-speaks-from-a-distance": 8,
@@ -1866,7 +2015,14 @@
   "sodom-and-gomorrah-texas-01": 3,
   "sodom-and-gomorrah-texas-02": 5,
   "sodom-and-gomorrah-texas-03": 6,
-  "sodom-and-gomorrah-texas-04": 7,
+  "sodom-and-gomorrah-texas-04": {
+    "primary": 7,
+    "parallels": {
+      "Q500": [
+        7
+      ]
+    }
+  },
   "sodom-and-gomorrah-texas-05": 9,
   "sodom-and-gomorrah-texas-06": 11,
   "sodom-and-gomorrah-texas-07": 12,
@@ -1929,7 +2085,14 @@
   "st-poleanders-eve-06": 11,
   "st-poleanders-eve-07": 14,
   "st-poleanders-eve-08": 17,
-  "st-poleanders-eve-09": 18,
+  "st-poleanders-eve-09": {
+    "primary": 18,
+    "parallels": {
+      "Q580": [
+        18
+      ]
+    }
+  },
   "steinleser-reads-the-future-rock": 15,
   "steinleser-tries-to-decipher-an-osage-orange": 13,
   "stones-in-the-valley-grieve-for-rome": 23,
@@ -2036,7 +2199,14 @@
   "the-brambles-of-briar-castle-merge-with-clouds": 10,
   "the-breakfast-club-forgets-its-visitors": 12,
   "the-brigands-visit-to-the-orphanage": 4,
-  "the-buckets-keep-coming": 10,
+  "the-buckets-keep-coming": {
+    "primary": 10,
+    "parallels": {
+      "Q500": [
+        10
+      ]
+    }
+  },
   "the-bulls-arrange-a-battle": 7,
   "the-burning-scarecrows-carry-the-fire": 8,
   "the-cabdrivers-ghost": 2,
@@ -2067,20 +2237,42 @@
     23,
     28
   ],
-  "the-condemned-girl-answers-the-instigator": 14,
+  "the-condemned-girl-answers-the-instigator": {
+    "primary": 14,
+    "parallels": {
+      "Q410": [
+        14
+      ]
+    }
+  },
   "the-conductor-stops-the-interurban": 12,
   "the-congress-leaders-deaf-ear": 26,
   "the-contestant-grows-a-champions-muscles": 4,
   "the-country-boy-forbids-digging-at-the-grave": 10,
-  "the-coup-court-sentences-peter-to-a-pillar": [
-    12,
-    13
-  ],
+  "the-coup-court-sentences-peter-to-a-pillar": {
+    "primary": [
+      12,
+      13
+    ],
+    "parallels": {
+      "Q450": [
+        12,
+        13
+      ]
+    }
+  },
   "the-coupons-in-the-morning-paper": 16,
   "the-crabs-draw-up-the-contracts": 11,
   "the-crew-extinguishes-veras-third-eye": 19,
   "the-crew-write-before-their-memories-disappear": 23,
-  "the-crocodile-takes-away-three-powers": 9,
+  "the-crocodile-takes-away-three-powers": {
+    "primary": 9,
+    "parallels": {
+      "Q580": [
+        9
+      ]
+    }
+  },
   "the-crossing-to-dingle": 19,
   "the-crystal-insects-fall": 2,
   "the-dactyls-and-the-first-numbers": 14,
@@ -2125,6 +2317,12 @@
     "parallels": {
       "H1550": [
         8,
+        9
+      ],
+      "Q580": [
+        9
+      ],
+      "Q500": [
         9
       ]
     }
@@ -2187,7 +2385,14 @@
   "the-hand-with-one-hundred-fingers-01": 2,
   "the-hand-with-one-hundred-fingers-02": 6,
   "the-hand-with-one-hundred-fingers-03": 8,
-  "the-hand-with-one-hundred-fingers-04": 11,
+  "the-hand-with-one-hundred-fingers-04": {
+    "primary": 11,
+    "parallels": {
+      "Q450": [
+        11
+      ]
+    }
+  },
   "the-hand-with-one-hundred-fingers-05": 12,
   "the-hand-with-one-hundred-fingers-06": 16,
   "the-hand-with-one-hundred-fingers-07": 17,
@@ -2210,7 +2415,14 @@
   "the-husbands-and-their-bodily-boxes": 25,
   "the-ibarras-haul-souls-up-at-the-volcano": 7,
   "the-imperator-insists-on-horsehide": 11,
-  "the-inspector-warns-janine-about-a-flower-worker": 17,
+  "the-inspector-warns-janine-about-a-flower-worker": {
+    "primary": 17,
+    "parallels": {
+      "Q450": [
+        17
+      ]
+    }
+  },
   "the-instigators-proof-of-demons": 8,
   "the-instruments-play-on": 22,
   "the-interior-comes-to-the-convention": 3,
@@ -2236,7 +2448,14 @@
   "the-joketeller-makes-his-listener-the-united-statser-punchline": 2,
   "the-journey-that-restores-a-memory": 10,
   "the-judges-fear-a-lawsuit": 2,
-  "the-king-of-the-bears-refuses-medved": 15,
+  "the-king-of-the-bears-refuses-medved": {
+    "primary": 15,
+    "parallels": {
+      "Q582": [
+        15
+      ]
+    }
+  },
   "the-kiowa-stone-sets-the-morning": 11,
   "the-knot-at-the-edge-of-the-turnover": 3,
   "the-last-astronomer-01": 1,
@@ -2478,7 +2697,14 @@
   "the-proverb-machine-talks-back": 12,
   "the-psychologist-warns-against-parting-boy-and-shell": 3,
   "the-psychologists-crystal-record": 12,
-  "the-pyramid-lords-are-turned-to-stone": 36,
+  "the-pyramid-lords-are-turned-to-stone": {
+    "primary": 36,
+    "parallels": {
+      "Q221": [
+        36
+      ]
+    }
+  },
   "the-quacksalvers-truck-clinics": 3,
   "the-radio-operator-lifts-the-ball-from-the-pitchers-hand": 2,
   "the-rain-dancers-call-down-a-shower": 9,
@@ -2619,7 +2845,14 @@
   "the-string-boxes-join-the-animals": 12,
   "the-stripped-ships-in-the-cave": 17,
   "the-supposed-judge-accuses-the-dead-man": 11,
-  "the-surname-of-the-false-witness": 8,
+  "the-surname-of-the-false-witness": {
+    "primary": 8,
+    "parallels": {
+      "Q410": [
+        8
+      ]
+    }
+  },
   "the-switch-at-the-counter": 12,
   "the-taker-in-wreckville": 17,
   "the-third-eye-begins-to-open": 13,
@@ -2737,10 +2970,17 @@
   "the-witches-are-zoes-own-wraiths": 8,
   "the-wolf-brothers-punish-the-two-who-denied-them": 23,
   "the-womans-confidence-gets-an-audience": 5,
-  "the-workers-at-the-orichalcum-deposits": [
-    8,
-    15
-  ],
+  "the-workers-at-the-orichalcum-deposits": {
+    "primary": [
+      8,
+      15
+    ],
+    "parallels": {
+      "Q521": [
+        15
+      ]
+    }
+  },
   "the-world-as-will-and-wallpaper-candy-at-work": 19,
   "the-world-as-will-and-wallpaper-carnival-meat": 13,
   "the-world-as-will-and-wallpaper-floating-city": 3,
@@ -2770,10 +3010,18 @@
   "thousand-dollar-melon-07": 14,
   "three-artists-write-in-several-places": 5,
   "three-death-dates-on-the-berryhill-stones": 2,
-  "three-for-a-quarrel-01": [
-    3,
-    4
-  ],
+  "three-for-a-quarrel-01": {
+    "primary": [
+      3,
+      4
+    ],
+    "parallels": {
+      "Q200": [
+        3,
+        4
+      ]
+    }
+  },
   "three-for-a-quarrel-02": 4,
   "three-for-a-quarrel-03": 5,
   "three-for-a-quarrel-04": 6,
@@ -2818,7 +3066,14 @@
   "tongues-of-the-matagorda-melas-reads-the-gulls-as-good-luck": 20,
   "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits": 15,
   "tongues-of-the-matagorda-the-armadillos-salute-the-men-who-helped-them": 21,
-  "tongues-of-the-matagorda-the-captors-cut-tongues-for-speaking-spanish": 1,
+  "tongues-of-the-matagorda-the-captors-cut-tongues-for-speaking-spanish": {
+    "primary": 1,
+    "parallels": {
+      "Q580": [
+        1
+      ]
+    }
+  },
   "tongues-of-the-matagorda-the-young-people-run-as-deer": 14,
   "too-small-for-the-threshold": 5,
   "trotz-knows-who-is-home-sick": [
@@ -2875,7 +3130,14 @@
   "veronica-and-the-clems-practise-thinking-in-pairs": 14,
   "vestige-01": 2,
   "vestige-02": 4,
-  "vestige-03": 8,
+  "vestige-03": {
+    "primary": 8,
+    "parallels": {
+      "Q410": [
+        8
+      ]
+    }
+  },
   "vincent-becomes-the-museum-ghost": 11,
   "vincent-becomes-the-statue": 14,
   "vincent-blows-out-the-matches": 8,
