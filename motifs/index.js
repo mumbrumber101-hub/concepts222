@@ -204,7 +204,7 @@ function directory(state){
       const entries=all?motifs:motifs.filter(m=>m.code[0]===state.letter);
       main.querySelector("h1").textContent=heading;
       document.title=heading+" · Arrive at Easterwine";
-      main.querySelector(".numbers").textContent=plural(entries.length,"code");
+      main.querySelector(".numbers").textContent=all ? plural(entries.length,"code") : familySummary(entries);
     }
     for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(state.letter===b.dataset.letter));
     const q=normalize(state.q),words=q.split(" ").filter(Boolean);
@@ -250,7 +250,11 @@ function directory(state){
         const ch=initial(v);
         if(state.letter===ch||state.letter==="All"&&slice.some(item=>initial(item)===ch))fragments.push('<p class="relatedtitle">Working title <a href="'+route("story",v.id)+'">'+alternateTitle(s,v)+' → '+titleHTML(s)+'</a></p>');
       }
-    } else if(slice.length)fragments.push('<div class="motifcards">'+slice.map(motifCard).join("")+'</div>');
+    } else if(slice.length){
+      if(state.letter!=="All" && !q)fragments.push('<button type="button" class="inlinebutton" id="jumpReadings">Jump to readings</button>');
+      fragments.push('<div class="motifcards">'+slice.map(motifCard).join("")+'</div>');
+      if(state.letter!=="All" && !q)fragments.push(familySections(slice));
+    }
     if(slice.length<group.length)fragments.push('<button class="showmore '+(isTitle?'load':'')+'" id="more">Show '+
       Math.min(directorySize,group.length-slice.length)+' more '+(isTitle?"titles":"motifs")+'</button>');
     let extra=0;
@@ -272,6 +276,8 @@ function directory(state){
     }
     if(!hitCount&&!group.length&&!extra)fragments.push('<p class="empty">No matching entries. <button type="button" id="resetSearch">Clear search</button></p>');
     cards.innerHTML=fragments.join("");
+    const jump=cards.querySelector("#jumpReadings");
+    if(jump)jump.onclick=()=>cards.querySelector(".family-readings h2 a").focus();
     positionTitleFeature(feature);
     const results=document.getElementById("results");
     results.classList.toggle("sr",!isTitle&&!q);
@@ -361,26 +367,39 @@ function storyView(s,slug) {
   }
   display();
 }
+function familySummary(codes) {
+  const works = new Set(codes.flatMap(m => [...m.stories]));
+  const readings = codes.reduce((count, m) => count + m.items.size, 0);
+  return [plural(codes.length,"code"), plural(readings,"reading"), plural(works.size,"work")].join(" · ");
+}
+function motifStoryRows(m) {
+  const cards = stories.filter(s => m.stories.has(s.id)).map(s => {
+    const pairs = byStory.get(s.id).filter(o => m.items.has(o.slug)).map(o => m.items.get(o.slug));
+    const rows = pairs.map(({o,r}) =>
+      '<div class="compareinc" data-code="'+escape(r.code)+'"><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><span class="degree">'+
+      escape(r.degree)+(o.code!==r.code?' · Related motif':'')+'</span>'+glossHTML(o,r)+relatedSceneLinks(o,r)+
+      '<div class="actions">'+window.MotifTools.controls(o.slug)+'</div></div>').join("");
+    return '<article class="compare"><div class="metadata">'+(publicationYearLabel(s)||"Short fiction")+checkLabel(s)+'</div>'+
+      '<h3><a href="'+route("story",s.id)+'">'+titleHTML(s)+'</a></h3>'+rows+'</article>';
+  });
+  return '<div class="compareGroups">'+cards.join("")+'</div>';
+}
+function familySections(codes) {
+  return codes.map(m => '<section class="family-readings"><h2 class="secttitle"><a href="'+route("motif",m.code)+'">'+
+    '<span class="code">'+escape(m.code)+'</span> · '+escape(m.name)+'</a></h2>'+motifStoryRows(m)+'</section>').join("");
+}
 function motifView(m){
-  const found=stories.filter(s=>m.stories.has(s.id));
-  let limit=realNumber(history.state?.expanded,10);
-  main.innerHTML='<header class="detailhead">'+backLink("motifs")+'<p class="kicker">Baughman motif · '+escape(familyLabel(m.code[0])||"")+
-    '</p><h1>'+escape(m.name)+'</h1><p class="detailmeta"><span class="code">'+escape(m.code)+'</span><span class="thin">/</span>'+
-    plural(found.length,"story","stories")+'<span class="thin">/</span>'+plural(m.items.size,"occurrence")+
-    '</p></header><section class="directory"><h2 class="secttitle">Across the stories</h2><div id="matches"></div></section>';
-  const container=document.getElementById("matches");
-  function display(){
-    const cards=found.slice(0,limit).map(s=>{
-      const pairs=byStory.get(s.id).flatMap(o=>m.items.has(o.slug)?[m.items.get(o.slug)]:[]);
-      return '<article class="compare"><div class="metadata">'+(publicationYearLabel(s)||"Short fiction")+checkLabel(s)+'</div><h3><a href="'+route("story",s.id)+'">'+titleHTML(s)+'</a></h3>'+
-        pairs.map(({o,r})=>'<div class="compareinc"><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><span class="degree">'+
-          escape(r.degree)+(o.code!==r.code?' · Related motif':'')+'</span>'+glossHTML(o,r)+relatedSceneLinks(o,r)+'<div class="actions">'+window.MotifTools.controls(o.slug)+'</div></div>').join("")+'</article>';
-    });
-    container.innerHTML='<div class="compareGroups">'+cards.join("")+'</div>'+(limit<found.length?'<button id="moreStories" class="showmore">Show more stories</button>':"");
-    const more=document.getElementById("moreStories");
-    if(more)more.onclick=()=>{const old=limit;limit+=10;history.replaceState({...history.state,expanded:limit},"");display();container.querySelectorAll(".compare h3 a")[old]?.focus();};
-  }
-  display();
+  const letter=m.code[0], family=familyLabel(letter);
+  const familyHeading=m.code===letter+"0" && normalize(m.name)===normalize(family);
+  const codes=familyHeading?motifs.filter(entry => entry.code[0]===letter):[];
+  const metadata=familyHeading?familySummary(codes):'<span class="code">'+escape(m.code)+'</span><span class="thin">/</span>'+
+    plural(m.stories.size,"story","stories")+'<span class="thin">/</span>'+plural(m.items.size,"occurrence");
+  main.innerHTML='<header class="detailhead">'+backLink("motifs")+'<p class="kicker">Baughman motif · '+escape(family)+
+    '</p><h1>'+escape(m.name)+'</h1><p class="detailmeta">'+metadata+'</p></header>'+
+    '<section class="directory"><h2 class="secttitle">'+(familyHeading?'Filed under '+escape(m.code):'Across the stories')+
+    '</h2><div id="matches">'+motifStoryRows(m)+'</div></section>'+
+    (familyHeading && codes.length>1?'<section class="family-readings"><h2>Other '+escape(letter)+' codes</h2>'+
+      familySections(codes.filter(entry => entry!==m))+'</section>':"");
 }
 function storePosition(focus=document.activeElement) {
   const selector=focus?.id?"#"+CSS.escape(focus.id):focus?.matches("a[href]")?'a[href="'+CSS.escape(focus.getAttribute("href"))+'"]':null;

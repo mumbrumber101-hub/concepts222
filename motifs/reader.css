@@ -649,6 +649,14 @@ h1,h2,h3,a,p {
   margin-top:22px;
 }
 
+.family-readings {
+  margin-top:2.5rem;
+}
+.family-readings .secttitle a {
+  color:inherit;
+  text-underline-offset:3px;
+}
+
 .compareGroups {
   display:grid;
   grid-template-columns:1fr 1fr;
