@@ -12721,9 +12721,25 @@
       "story": "ginny-wrapped-in-the-sun",
       "title": "Agar volunteers to take Ginny’s place",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "Agar says she will wait on Doolen’s Mountain where the searchers expect to find Ginny. She hopes they will kill her in her sister’s place and abandon the hunt. The story ends before the searchers reach either sister."
+        }
+      ],
       "code": "K527",
       "motif": "Escape by substituting another person for the intended victim",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "S260",
+          "motif": "Sacrifices",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -19813,7 +19829,7 @@
       "assignmentGlosses": [
         {
           "code": "S260",
-          "text": "After Caspar dies, Roland declares that his cousin has paid the family’s debt. Roland gives up the family name that marked them as scapegoats and announces another that means flame."
+          "text": "After Caspar dies, Roland declares an unnamed debt paid and says that the obstacle to certain men’s powers has been removed. He changes the family name from Lampiste, meaning scapegoat, to Langa, meaning flame."
         }
       ],
       "code": "S260",

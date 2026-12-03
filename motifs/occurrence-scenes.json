@@ -64,7 +64,14 @@
   "a-wildcat-ends-the-debate": 8,
   "absalom-stein-has-been-king-of-tyre": 2,
   "adrian-on-the-mountain-and-at-the-symposium": 18,
-  "agar-offers-to-take-ginnys-place": 8,
+  "agar-offers-to-take-ginnys-place": {
+    "primary": 8,
+    "parallels": {
+      "S260": [
+        8
+      ]
+    }
+  },
   "agata-heckles-conrad-at-his-trial": 13,
   "agata-joins-the-laughing-ghosts": 12,
   "agnes-tastes-verys-flesh": 9,
