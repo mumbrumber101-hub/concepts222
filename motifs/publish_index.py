@@ -234,7 +234,7 @@ def static_readings(catalog):
                     edition += ' '+format_publication(w['note'],matcher)
                 lines.append(edition)
             parts.append(f'<li id="entry-{o["slug"]}"><strong>{escape(o["title"])}</strong><br>'+'<br>'.join(lines)+'</li>')
-        parts.append('</ol><p><a href="./">Title directory</a></p></section>')
+        parts.append('</ol><p><a href="./#titles">Title directory</a></p></section>')
         sections.append('\n'.join(parts))
     page = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Story readings | Folklore Motif Index</title><style>body{max-width:46rem;margin:2rem auto;padding:0 1.2rem;font:1.1rem/1.5 Georgia,serif;color:#243129;background:#fcfaf4}h2{font-weight:normal}section{border-top:1px solid #b3b8aa;margin:2rem 0}a{color:#284a3f}li{margin:.55rem 0}</style></head><body><header><a href="./">The Motif Index</a></header><main><h1>Story readings</h1>'''
     return '<ul class="static-directory">\n'+'\n'.join(directory)+'\n</ul>', page+'\n'.join(sections)+'</main></body></html>\n'

@@ -53,7 +53,7 @@ function readRoute(){
   const hash=location.hash.slice(1);
   const sep=hash.indexOf("?"), path=sep<0?hash:hash.slice(0,sep), params=new URLSearchParams(sep<0?"":hash.slice(sep+1));
   const [kind,encoded]=path.split("/");
-  if(!kind||kind==="titles"||kind==="motifs")return {kind:kind||"titles",q:params.get("q")||"",letter:params.get("letter")||"All",limit:realNumber(Number(params.get("show")),directorySize)};
+  if(!kind||kind==="titles"||kind==="motifs")return {kind:kind||"motifs",q:params.get("q")||"",letter:params.get("letter")||"All",limit:realNumber(Number(params.get("show")),directorySize)};
   try{return {kind,id:decodeURIComponent(encoded||"")}}catch{return {kind:"missing"}}
 }
 function indexData(data) {
@@ -378,7 +378,7 @@ function storePosition(focus=document.activeElement) {
 }
 function navigate(hash,returnKind) {
   const from=readRoute(),position=storePosition(),directories={...history.state?.directories};
-  if(["titles","motifs"].includes(from.kind))directories[from.kind]={hash:location.hash||"#titles",lettersOpen:Boolean(history.state?.lettersOpen),...position};
+  if(["titles","motifs"].includes(from.kind))directories[from.kind]={hash:location.hash||route(from.kind),lettersOpen:Boolean(history.state?.lettersOpen),...position};
   const back=returnKind?directories[returnKind]:null;
   if(hash===location.hash){renderPage({restore:back});return;}
   history.pushState({directories,...(back?{position:back,lettersOpen:back.lettersOpen}:{})},"",hash);
@@ -394,7 +394,7 @@ function renderPage({restore,initialPage=false}={}) {
   else if(story)storyView(story,null);
   else if(o)storyView(byId.get(o.story),o.slug);
   else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)));
-  else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#titles">Browse story titles</a> or <a class="textlink" href="#motifs">browse motif codes</a>.</p></section>';
+  else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#motifs">Browse motif codes</a> or <a class="textlink" href="#titles">browse story titles</a>.</p></section>';
   societyFeature?.contextualLink(main, r);
   rewardsFeature?.contextualLink(main, r);
   const heading=main.querySelector("h1");heading.tabIndex=-1;
@@ -410,7 +410,7 @@ function renderPage({restore,initialPage=false}={}) {
       const scene=document.getElementById("o-"+o.slug);
       scene.querySelector("h3").focus({preventScroll:true});scene.scrollIntoView({block:"start"});
     }else{
-      if(!initialPage||r.kind!=="titles")heading.focus({preventScroll:true});
+      if(!initialPage||r.kind!=="motifs")heading.focus({preventScroll:true});
       window.scrollTo(0,0);
     }
   });
