@@ -10169,10 +10169,45 @@
       "sceneNumber": 7
     },
     {
+      "slug": "the-argo-reaches-the-mid-pacific-in-one-morning",
+      "story": "episodes-of-the-argo",
+      "title": "The Argo reaches the mid-Pacific in one morning",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1521.2",
+          "text": "Duffey and Brannagan sail from Biloxi before daylight and stop for breakfast at sea. That same morning their ship draws alongside the expedition in the mid-Pacific."
+        }
+      ],
+      "code": "D1521.2",
+      "motif": "A ship travels with miraculous speed",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        8,
+        10
+      ]
+    },
+    {
+      "slug": "the-baptists-hair-keeps-growing",
+      "story": "episodes-of-the-argo",
+      "title": "The Baptist’s hair keeps growing",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "F555.3",
+          "text": "The narrator says the hair and beard on the Baptist’s severed head have each grown to more than a hundred feet."
+        }
+      ],
+      "code": "F555.3",
+      "motif": "Very long hair",
+      "degree": "Close parallel",
+      "sceneNumber": 9
+    },
+    {
       "slug": "saint-secaires-sword-puts-the-crew-to-sleep",
       "story": "episodes-of-the-argo",
       "title": "An inch of Saint Sécaire’s sword",
-      "sequence": 7,
+      "sequence": 9,
       "code": "D1960",
       "motif": "Magic sleep",
       "degree": "Close parallel",
@@ -10186,10 +10221,26 @@
       "sceneNumber": 10
     },
     {
+      "slug": "the-sheathed-sword-buries-itself-again",
+      "story": "episodes-of-the-argo",
+      "title": "The sheathed sword buries itself again",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D1602",
+          "text": "Duffey drops the sealed weapon overboard. After it sinks, the sword and scabbard bore through the seabed to their former hiding place."
+        }
+      ],
+      "code": "D1602",
+      "motif": "A magic object returns by itself",
+      "degree": "Close parallel",
+      "sceneNumber": 10
+    },
+    {
       "slug": "brannagan-makes-the-divers-forget",
       "story": "episodes-of-the-argo",
       "title": "The divers forget the sword",
-      "sequence": 8,
+      "sequence": 11,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -10199,27 +10250,59 @@
       "slug": "two-headed-eagle-identifies-casey",
       "story": "episodes-of-the-argo",
       "title": "Casey’s two-headed eagle",
-      "sequence": 9,
+      "sequence": 12,
       "code": "B15.1.2",
       "motif": "An animal has several heads",
       "degree": "Close parallel",
       "sceneNumber": 12
     },
     {
+      "slug": "the-argo-ferries-judas-to-hell",
+      "story": "episodes-of-the-argo",
+      "title": "The Argo ferries Judas to Hell",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "F90",
+          "text": "One night each year the Argo takes Judas across a narrow water to Hell. The narrator confirms the passage and leaves its implications for Judas’s fate to the disputants."
+        }
+      ],
+      "code": "F90",
+      "motif": "Access to the lower world",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "rolfes-logic-comes-in-his-sleep",
       "story": "episodes-of-the-argo",
       "title": "Rolfe’s recurring dream",
-      "sequence": 10,
+      "sequence": 14,
       "code": "D1810.8",
       "motif": "Magic knowledge from a dream",
       "degree": "Close parallel",
       "sceneNumber": 14
     },
     {
+      "slug": "the-masters-leave-before-rolfes-shot",
+      "story": "episodes-of-the-argo",
+      "title": "The masters leave before Rolfe’s shot",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "D2120",
+          "text": "Rolfe fires the gun the masters have handed him. A fraction of an instant earlier, all three have left that place and time."
+        }
+      ],
+      "code": "D2120",
+      "motif": "Magical transportation",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
       "slug": "duffey-speaks-and-the-stutter-ceases",
       "story": "episodes-of-the-argo",
       "title": "The unwanted cure",
-      "sequence": 11,
+      "sequence": 16,
       "code": "D2161",
       "motif": "Magic healing power",
       "degree": "Close parallel",
@@ -10233,12 +10316,64 @@
       "sceneNumber": 16
     },
     {
+      "slug": "the-prince-predicts-an-occupied-coffin",
+      "story": "episodes-of-the-argo",
+      "title": "The Prince foretells that a coffin will be filled",
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "M341",
+          "text": "At a séance the Prince tells Casey that one of the Argo’s coffins will soon contain its allotted bones. After the killing, the companions lay Duffey’s bones in a shipboard casket."
+        }
+      ],
+      "code": "M341",
+      "motif": "Death prophesied",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
       "slug": "laughing-princes-desert-and-spring",
       "story": "episodes-of-the-argo",
       "title": "The Laughing Prince’s spring",
-      "sequence": 12,
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "D1242.1",
+          "text": "The Prince calls his spring poisonous to the other two lineages. Once Duffey drinks, he sees what is unreal with disabling clarity. The three killers then strip him of his flesh."
+        }
+      ],
       "code": "D2031",
       "motif": "Magic illusion",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1242.1",
+          "motif": "Magic water",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            19
+          ]
+        }
+      ],
+      "sceneNumber": 19
+    },
+    {
+      "slug": "duffey-drinks-against-the-coming-thirst",
+      "story": "episodes-of-the-argo",
+      "title": "Duffey drinks against the coming thirst",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "D1812.4.3*",
+          "text": "A foreboding of thirst makes Duffey drink eleven glasses of water in town. Minutes later the returning desert makes his thirst unbearable."
+        }
+      ],
+      "code": "D1812.4.3*",
+      "motif": "Knowledge of impending danger from presentiment",
       "degree": "Close parallel",
       "sceneNumber": 19
     },
@@ -10246,7 +10381,7 @@
       "slug": "duffeys-bones-resume-the-helm",
       "story": "episodes-of-the-argo",
       "title": "Duffey’s bones take the helm",
-      "sequence": 13,
+      "sequence": 20,
       "code": "E422.1.11.4",
       "motif": "A revenant appears as a skeleton",
       "degree": "Close parallel",
@@ -10263,7 +10398,7 @@
       "slug": "duffey-speaks-to-his-own-likeness",
       "story": "episodes-of-the-argo",
       "title": "The angel with Duffey’s face",
-      "sequence": 14,
+      "sequence": 21,
       "code": "E723.1",
       "motif": "A person sees his own wraith",
       "degree": "Analogue",
@@ -10273,17 +10408,33 @@
       "slug": "the-argo-returns-between-adventures",
       "story": "episodes-of-the-argo",
       "title": "The Argo’s voyages between working days",
-      "sequence": 15,
+      "sequence": 22,
       "code": "D1520",
       "motif": "A magic object affords miraculous transportation",
       "degree": "Broad heading",
       "sceneNumber": 22
     },
     {
+      "slug": "duffeys-ashes-smoke-when-his-flesh-returns",
+      "story": "episodes-of-the-argo",
+      "title": "Duffey’s ashes smoke when his flesh returns",
+      "sequence": 23,
+      "assignmentGlosses": [
+        {
+          "code": "E760",
+          "text": "Whenever Duffey regains his living flesh in an earlier time, the ashes of that same flesh give off more smoke and heat in their canister."
+        }
+      ],
+      "code": "E760",
+      "motif": "Corresponding changes in a person and a linked animal or object",
+      "degree": "Analogue",
+      "sceneNumber": 22
+    },
+    {
       "slug": "fish-salute-the-argos-passengers",
       "story": "episodes-of-the-argo",
       "title": "Shell horns salute the passengers",
-      "sequence": 16,
+      "sequence": 24,
       "assignmentGlosses": [
         {
           "code": "B200",
@@ -10303,12 +10454,48 @@
       "sceneNumber": 24
     },
     {
+      "slug": "three-men-are-appointed-to-die-for-the-cardinals",
+      "story": "episodes-of-the-argo",
+      "title": "Three men are appointed to die for the cardinals",
+      "sequence": 25,
+      "assignmentGlosses": [
+        {
+          "code": "K527",
+          "text": "Three men were assigned to die in place of three church princes. Their survival is initially called a failure. The skin inquiry and Finnegan’s account leave open which intended victim may have escaped."
+        }
+      ],
+      "code": "K527",
+      "motif": "Escape by substituting another person for the intended victim",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        24,
+        25,
+        27
+      ]
+    },
+    {
       "slug": "marks-on-the-cardinals-skin",
       "story": "episodes-of-the-argo",
       "title": "The marks on the cardinal’s skin",
-      "sequence": 17,
+      "sequence": 26,
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Close parallel",
+      "sceneNumber": 25
+    },
+    {
+      "slug": "the-hidden-monsignor-boards-the-argo",
+      "story": "episodes-of-the-argo",
+      "title": "The hidden monsignor boards the Argo",
+      "sequence": 27,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.4",
+          "text": "X returns secretly over the stern and hides. Only the fleshless Duffey sees him, and the narrator says no one can hide from Duffey in that condition."
+        }
+      ],
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
       "degree": "Close parallel",
       "sceneNumber": 25
     },
@@ -10316,17 +10503,33 @@
       "slug": "gunboat-smith-guards-the-argo",
       "story": "episodes-of-the-argo",
       "title": "Gunboat guards the Argo",
-      "sequence": 18,
+      "sequence": 28,
+      "assignmentGlosses": [
+        {
+          "code": "B521",
+          "text": "When the encircling phenomena first turn familiar things strange, Gunboat alerts the masters. They feel the disturbance before they know whom the approaching ships honor."
+        }
+      ],
       "code": "B576",
       "motif": "Animal as guard",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B521",
+          "motif": "Animals warn people of danger",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            30
+          ]
+        }
+      ],
       "sceneNumber": 29
     },
     {
       "slug": "argos-fractured-mirrors-change-the-view",
       "story": "episodes-of-the-argo",
       "title": "The Argo’s shattered mirrors",
-      "sequence": 19,
+      "sequence": 29,
       "code": "D2031",
       "motif": "Magic illusion",
       "degree": "Broad heading",
@@ -10336,17 +10539,36 @@
       "slug": "finnegans-warning-at-megiddo",
       "story": "episodes-of-the-argo",
       "title": "Finnegan’s warning at Megiddo",
-      "sequence": 20,
+      "sequence": 30,
       "code": "M340",
       "motif": "Unfavorable prophecies",
       "degree": "Close parallel",
       "sceneNumber": 27
     },
     {
+      "slug": "the-compass-points-to-a-passenger",
+      "story": "episodes-of-the-argo",
+      "title": "The compass points to a passenger",
+      "sequence": 31,
+      "assignmentGlosses": [
+        {
+          "code": "D1314",
+          "text": "The compass needle bends toward something below decks, where the figure appears. Once he lands, the world’s compasses point to Megiddo."
+        }
+      ],
+      "code": "D1314",
+      "motif": "A magic object indicates the place sought",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        31,
+        32
+      ]
+    },
+    {
       "slug": "gunboat-smith-argues-with-the-masters",
       "story": "episodes-of-the-argo",
       "title": "Gunboat speaks his mind",
-      "sequence": 21,
+      "sequence": 32,
       "assignmentGlosses": [
         {
           "code": "B211.1.7",
@@ -10369,17 +10591,33 @@
       "slug": "the-boy-king-makes-clay-birds-fly",
       "story": "episodes-of-the-argo",
       "title": "The boy king’s clay birds",
-      "sequence": 22,
+      "sequence": 33,
+      "assignmentGlosses": [
+        {
+          "code": "D440",
+          "text": "As boy king in Salem, Duffey molds birds of clay and tosses them into the air. They take flight."
+        }
+      ],
       "code": "D1717",
       "motif": "Magic power of children",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D440",
+          "motif": "An object changes into an animal",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            34
+          ]
+        }
+      ],
       "sceneNumber": 34
     },
     {
       "slug": "the-golden-fleece-wakes-the-sun-early",
       "story": "episodes-of-the-argo",
       "title": "The Golden Fleece wakes the sun early",
-      "sequence": 23,
+      "sequence": 34,
       "assignmentGlosses": [
         {
           "code": "D2137",
@@ -10395,7 +10633,7 @@
       "slug": "duffeys-voyages-take-scarcely-a-day-ashore",
       "story": "episodes-of-the-argo",
       "title": "Duffey’s voyages take scarcely a day ashore",
-      "sequence": 24,
+      "sequence": 35,
       "assignmentGlosses": [
         {
           "code": "F377",
@@ -20314,9 +20552,39 @@
       "story": "love-affair-with-ten-thousand-springs",
       "title": "Crescentia at the spring",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F531.2",
+          "text": "Ranwick distinguishes the pegeids from ordinary-sized nymphs by their great stature. When Crescentia kneels to let him inspect her mouth, her head is level with his. He later calls her the mad giantess."
+        },
+        {
+          "code": "F420.6.1",
+          "text": "Crescentia says the wet kisses she gives everyone nearly kept Cliveden from marrying her. The water spirit and her husband live together at the lodge."
+        }
+      ],
       "code": "F420.1.2",
       "motif": "A water spirit appears as a woman",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F531.2",
+          "motif": "The size of a giant",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            20,
+            23
+          ]
+        },
+        {
+          "code": "F420.6.1",
+          "motif": "Marriage or a love affair between a mortal and a water spirit",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            1
+          ]
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -20374,9 +20642,25 @@
       "story": "love-affair-with-ten-thousand-springs",
       "title": "Making chaos habitable",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "F802",
+          "text": "Cliveden says towers of rock grow underground. A few rise through the surface, but most collapse below it. He says horizontal braces slow their fall."
+        }
+      ],
       "code": "A1410",
       "motif": "Acquisition of a habitable world",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F802",
+          "motif": "Growing rocks",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            14
+          ]
+        }
+      ],
       "sceneNumber": 14
     },
     {
@@ -20445,7 +20729,7 @@
       "assignmentGlosses": [
         {
           "code": "S264",
-          "text": "Crescentia means to give the children to a spring. The town prevents this attempt. Cliveden connects earlier drownings with her belief about what the water wanted."
+          "text": "Crescentia sets out to get children to give the spring. She comes back alone and says the townspeople kept too close a watch."
         },
         {
           "code": "S260",
@@ -20482,9 +20766,37 @@
       "story": "love-affair-with-ten-thousand-springs",
       "title": "The children Crescentia drowned",
       "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "Cliveden says Crescentia has drowned children and believes the springs want them. He gives this account after she returns empty-handed from her latest search."
+        },
+        {
+          "code": "S264",
+          "text": "Cliveden connects the earlier drownings with Crescentia’s belief that the springs want children. The intended recipients in his account are springs, where Baughman specifies rivers or seas."
+        }
+      ],
       "code": "F420.5.2.1.5",
       "motif": "A water spirit drags children into a river",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "S260",
+          "motif": "Sacrifices",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            28
+          ]
+        },
+        {
+          "code": "S264",
+          "motif": "Sacrifices to rivers and seas",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            28
+          ]
+        }
+      ],
       "sceneNumber": 28
     },
     {
@@ -20492,9 +20804,25 @@
       "story": "love-affair-with-ten-thousand-springs",
       "title": "Cliveden’s admission",
       "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "F420.5.2",
+          "text": "Cliveden says Crescentia has drowned men, overpowering them as easily as children. He admits letting this happen. He gives jealousy as his own motive and leaves hers unstated."
+        }
+      ],
       "code": "W181",
       "motif": "Jealousy",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F420.5.2",
+          "motif": "Malevolent water spirits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            29
+          ]
+        }
+      ],
       "sceneNumber": 29
     },
     {
@@ -26622,9 +26950,49 @@
       "story": "phoenic",
       "title": "The drowned passenger buys another crossing",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "E337(a)",
+          "text": "The passenger repeatedly buys a berth before the storm takes him. The lead-up to his drowning recurs on each crossing Counts recounts."
+        },
+        {
+          "code": "E545",
+          "text": "When Counts questions the passenger whom the crew already know to be dead, the man explains that he keeps sailing in the hope of escaping another drowning."
+        },
+        {
+          "code": "E575(a)",
+          "text": "The crew call it bad luck to carry the dead passenger. Each time Counts takes him aboard, a sudden storm follows. Counts disputes the sailors’ belief about bad luck."
+        }
+      ],
       "code": "E337",
       "motif": "A ghost re-enacts a scene from its lifetime",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E337(a)",
+          "motif": "Re-enactment of activities just before violent death",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        },
+        {
+          "code": "E545",
+          "motif": "The dead speak",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        },
+        {
+          "code": "E575(a)",
+          "motif": "Ghost appears before a great storm",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
@@ -27388,6 +27756,10 @@
         {
           "code": "Q560",
           "text": "In Casey’s song the Devil burns in the pit for evils he chose, including killing innocents and poisoning springs. The singer asks God to let him suffer there in the Devil’s place."
+        },
+        {
+          "code": "S260",
+          "text": "Casey asks God to put him in the Devil’s place in the pit. He later calls it a greater sacrifice to take the place of someone who could leave his torment and refuses. Nobody is shown accepting the offer."
         }
       ],
       "code": "M210",
@@ -27406,6 +27778,15 @@
           "sceneNumbers": [
             3
           ]
+        },
+        {
+          "code": "S260",
+          "motif": "Sacrifices",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            12
+          ]
         }
       ],
       "sceneNumbers": [
@@ -27414,20 +27795,52 @@
       ]
     },
     {
+      "slug": "christ-walks-on-water-above-the-troll",
+      "story": "promontory-goats",
+      "title": "Christ walks on water above the troll",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D2125.1",
+          "text": "In the poem addressed to Francis Thompson, Christ walks on water and overlooks the troll beneath the bridge. The following sermon identifies the overlooked figure as the Devil."
+        }
+      ],
+      "code": "D2125.1",
+      "motif": "Magic power to walk on water",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
       "slug": "promontory-goats-02",
       "story": "promontory-goats",
       "title": "Casey summons a witch as a child",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1273",
+          "text": "Five-year-old Casey recites a summons he learned from a story. Tshowax comes to stand beside him and still visits him years later."
+        }
+      ],
       "code": "G200",
       "motif": "A witch",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
       "slug": "promontory-goats-03",
       "story": "promontory-goats",
       "title": "Casey’s journal advertises consecrated hosts",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D1031.1.1",
       "motif": "Consecrated bread as a magic object",
       "degree": "Analogue",
@@ -27437,7 +27850,7 @@
       "slug": "promontory-goats-04",
       "story": "promontory-goats",
       "title": "Casey offers his soul to learn everyone’s secrets",
-      "sequence": 4,
+      "sequence": 5,
       "code": "M211",
       "motif": "A person sells a soul to the Devil",
       "degree": "Analogue",
@@ -27447,7 +27860,7 @@
       "slug": "promontory-goats-05",
       "story": "promontory-goats",
       "title": "Casey claims his group made goats before sheep",
-      "sequence": 5,
+      "sequence": 6,
       "code": "A1700",
       "motif": "Creation of animals",
       "degree": "Broad heading",
@@ -27457,7 +27870,7 @@
       "slug": "promontory-goats-06",
       "story": "promontory-goats",
       "title": "Hilton reads instructions written on Casey",
-      "sequence": 6,
+      "sequence": 7,
       "code": "D1825.4",
       "motif": "Magic power to see concealed things",
       "degree": "Analogue",
@@ -27467,7 +27880,7 @@
       "slug": "promontory-goats-07",
       "story": "promontory-goats",
       "title": "The damned choose to share their neighbors’ torments",
-      "sequence": 7,
+      "sequence": 8,
       "assignmentGlosses": [
         {
           "code": "Q560",
@@ -27497,7 +27910,7 @@
       "slug": "promontory-goats-08",
       "story": "promontory-goats",
       "title": "Peleus kills two relatives by accident",
-      "sequence": 8,
+      "sequence": 9,
       "code": "N320",
       "motif": "A person is killed unwittingly",
       "degree": "Close parallel",
@@ -27507,7 +27920,7 @@
       "slug": "promontory-goats-09",
       "story": "promontory-goats",
       "title": "Gorshok makes new eyes after weeping his away",
-      "sequence": 9,
+      "sequence": 10,
       "code": "F540",
       "motif": "Remarkable physical organs",
       "degree": "Analogue",
@@ -27524,7 +27937,7 @@
       "slug": "promontory-goats-10",
       "story": "promontory-goats",
       "title": "Gorshok makes hosts for persecuted lice",
-      "sequence": 10,
+      "sequence": 11,
       "code": "D1710",
       "motif": "Possession of magic powers",
       "degree": "Broad heading",
@@ -27534,7 +27947,7 @@
       "slug": "promontory-goats-11",
       "story": "promontory-goats",
       "title": "Prince Casimir refuses the succession by a vow",
-      "sequence": 11,
+      "sequence": 12,
       "assignmentGlosses": [
         {
           "code": "T300",
@@ -27564,7 +27977,13 @@
       "slug": "promontory-goats-12",
       "story": "promontory-goats",
       "title": "Duffey stops short of disclosing the future",
-      "sequence": 12,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "C900",
+          "text": "Duffey says he has seen the creature that eats the tongues of those who disclose forbidden knowledge. He stops speaking and prays to keep his tongue."
+        }
+      ],
       "code": "C420",
       "motif": "A prohibition against telling a secret",
       "degree": "Close parallel",
@@ -27573,6 +27992,14 @@
           "code": "F0",
           "motif": "Journey to other world",
           "degree": "Broad heading"
+        },
+        {
+          "code": "C900",
+          "motif": "Punishment for breaking a taboo",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            17
+          ]
         }
       ],
       "sceneNumber": 17
@@ -27581,7 +28008,7 @@
       "slug": "promontory-goats-13",
       "story": "promontory-goats",
       "title": "Stein and Casey swap two inner goblins",
-      "sequence": 13,
+      "sequence": 14,
       "code": "F490",
       "motif": "Other spirits and demons",
       "degree": "Broad heading",
@@ -27591,7 +28018,7 @@
       "slug": "promontory-goats-14",
       "story": "promontory-goats",
       "title": "Casey says spirits read signals from his brain",
-      "sequence": 14,
+      "sequence": 15,
       "code": "E728",
       "motif": "An evil spirit possesses a person",
       "degree": "Analogue",
@@ -27601,11 +28028,15 @@
       "slug": "promontory-goats-15",
       "story": "promontory-goats",
       "title": "Margaret takes a forgotten soul’s place in Purgatory",
-      "sequence": 15,
+      "sequence": 16,
       "assignmentGlosses": [
         {
           "code": "Q520",
           "text": "Margaret Stone recalls that as a child she sometimes spent an hour in Purgatory in place of a forgotten soul. For that hour she bore the soul’s suffering herself."
+        },
+        {
+          "code": "D1717",
+          "text": "Margaret remembers taking a soul’s place in Purgatory as a child. As an adult she has lost the means of entering. She describes a religious service open only to children."
         }
       ],
       "code": "F0",
@@ -27619,6 +28050,14 @@
           "sceneNumbers": [
             20
           ]
+        },
+        {
+          "code": "D1717",
+          "motif": "Magic power of children",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            20
+          ]
         }
       ],
       "sceneNumber": 20
@@ -27627,7 +28066,7 @@
       "slug": "promontory-goats-16",
       "story": "promontory-goats",
       "title": "Schultz sees a classroom uncover a changed universe",
-      "sequence": 16,
+      "sequence": 17,
       "code": "D1820",
       "motif": "Magic sight",
       "degree": "Analogue",
@@ -27637,43 +28076,105 @@
       "slug": "promontory-goats-17",
       "story": "promontory-goats",
       "title": "Casey rouses a theater by reading seven names",
-      "sequence": 17,
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "N0",
+          "text": "Casey takes the stage on a bet and wins it by exciting the audience with seven names read from a telephone directory. Schultz cannot say what the terms were."
+        }
+      ],
       "code": "D1710",
       "motif": "Possession of magic powers",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "N0",
+          "motif": "Wagers and gambling",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            22
+          ]
+        }
+      ],
       "sceneNumber": 22
+    },
+    {
+      "slug": "the-dead-cid-leads-his-army-on-horseback",
+      "story": "promontory-goats",
+      "title": "The dead Cid leads his army on horseback",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "E581.2",
+          "text": "The dead Cid is tied upright in his saddle and leads his army to victory. Casey remembers a corpse kept on horseback. Baughman’s examples are ghost riders."
+        }
+      ],
+      "code": "E581.2",
+      "motif": "Dead person rides horse",
+      "degree": "Analogue",
+      "sceneNumber": 25
     },
     {
       "slug": "promontory-goats-18",
       "story": "promontory-goats",
       "title": "A snake in Justinian’s skull answers questions",
-      "sequence": 18,
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "B150",
+          "text": "The snake answers the chieftains through the eye sockets of Justinian’s skull. They take the right socket for yes and the left for no, and accept its judgments."
+        }
+      ],
       "code": "D1311",
       "motif": "An object is used for divination",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B150",
+          "motif": "Oracular animals",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            26
+          ]
+        }
+      ],
       "sceneNumber": 26
     },
     {
       "slug": "promontory-goats-19",
       "story": "promontory-goats",
       "title": "Bagby identifies Purgatory’s goat keeper as Casey",
-      "sequence": 19,
+      "sequence": 21,
       "assignmentGlosses": [
         {
           "code": "Q520",
           "text": "Bagby says that when people pray for relief, goats carry their burdens to the souls in Purgatory. He sees Casey tending the exhausted goats, though he allows that the keeper may be Casey’s effigy."
+        },
+        {
+          "code": "B292",
+          "text": "People pray to be rid of their burdens and mention the souls in Purgatory. Caravans of goats carry those burdens to the named souls, and Casey tends the exhausted animals."
         }
       ],
       "code": "Q520",
       "motif": "Penances",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "B292",
+          "motif": "An animal works in a person’s service",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            27
+          ]
+        }
+      ],
       "sceneNumber": 27
     },
     {
       "slug": "casey-borrows-the-collectors-issues-to-burn-them",
       "story": "promontory-goats",
       "title": "Casey borrows the collector’s issues to burn them",
-      "sequence": 20,
+      "sequence": 22,
       "assignmentGlosses": [
         {
           "code": "K300",
@@ -27689,7 +28190,7 @@
       "slug": "the-commentators-report-the-theft-of-caseys-body",
       "story": "promontory-goats",
       "title": "The commentators report the theft of Casey’s body",
-      "sequence": 21,
+      "sequence": 23,
       "assignmentGlosses": [
         {
           "code": "K300",
@@ -30842,20 +31343,52 @@
       "sceneNumber": 14
     },
     {
+      "slug": "basil-falsifies-the-market-indicator",
+      "story": "slow-tuesday-night",
+      "title": "Basil has false readings put into the market indicator",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "W157",
+          "text": "Basil buys the Trend Indication Complex and has false readings put into it. He brings down industrial empires and profits by recombining what is left of them."
+        }
+      ],
+      "code": "W157",
+      "motif": "Dishonesty",
+      "degree": "Broad heading",
+      "sceneNumber": 4
+    },
+    {
       "slug": "mousers-machine-composes-a-work-of-philosophy",
       "story": "slow-tuesday-night",
       "title": "Mouser sets the controls for a work of philosophy",
-      "sequence": 1,
+      "sequence": 2,
       "code": "D1601",
       "motif": "Object labors automatically",
       "degree": "Analogue",
       "sceneNumber": 5
     },
     {
+      "slug": "ladions-success-finds-a-publisher-for-mouser",
+      "story": "slow-tuesday-night",
+      "title": "Ladion’s success finds a publisher for Mouser",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "N410",
+          "text": "Mouser’s manuscript comes back ten times. When Ladion’s book becomes a hit, a publisher recognizes Mouser’s as an answer to it. The manuscript sells in under a minute and makes him rich."
+        }
+      ],
+      "code": "N410",
+      "motif": "Lucky business venture",
+      "degree": "Broad heading",
+      "sceneNumber": 6
+    },
+    {
       "slug": "rebuilding-the-city-three-times",
       "story": "slow-tuesday-night",
       "title": "The city is rebuilt three times in one shift",
-      "sequence": 2,
+      "sequence": 4,
       "code": "X988*(b)",
       "motif": "Paul Bunyan builds a derrick in one day",
       "degree": "Analogue",
@@ -30869,10 +31402,26 @@
       "sceneNumber": 9
     },
     {
+      "slug": "basils-club-companions-turn-against-him",
+      "story": "slow-tuesday-night",
+      "title": "Basil’s friends call for his expulsion",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "H1558.7.2",
+          "text": "When a messenger confirms that Basil has lost nine billion, the companions who were enjoying his company call for him to be thrown out. Overcall demands the president’s staff back and expects Basil to reclaim it the following night."
+        }
+      ],
+      "code": "H1558.7.2",
+      "motif": "Friends desert a man who reports losing his money",
+      "degree": "Analogue",
+      "sceneNumber": 10
+    },
+    {
       "slug": "ildy-gives-basil-one-dollar-after-his-million-dollar-gift",
       "story": "slow-tuesday-night",
       "title": "Ildefonsa gives Basil a dollar after his gift of two million",
-      "sequence": 3,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "U60",

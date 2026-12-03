@@ -160,6 +160,8 @@
   "barnabys-watches-stop-on-bad-time": 3,
   "barra-proposes-aura-glasses-for-the-people-who-stay": 13,
   "bascomb-orders-breakfast-at-cahills": 1,
+  "basil-falsifies-the-market-indicator": 4,
+  "basils-club-companions-turn-against-him": 10,
   "bea-stages-the-witches-bonfire": 4,
   "benny-brings-back-the-tunes": 14,
   "berthold-sees-the-window-people": 8,
@@ -257,6 +259,7 @@
   "chombo-carries-his-donkey": 2,
   "chombo-overwhelms-iceman-mellish": 4,
   "chombo-says-he-can-run-down-a-deer": 2,
+  "christ-walks-on-water-above-the-troll": 4,
   "claire-reads-the-dolphins-behavior": 9,
   "clarence-answers-the-fireplug-question": 3,
   "clarence-floods-the-street-with-his-sisters-secret": 2,
@@ -343,8 +346,10 @@
   "draois-crow-takes-his-place": 5,
   "dreams-on-the-household-windows": 7,
   "dudes-second-flash-of-the-portraits": 18,
+  "duffey-drinks-against-the-coming-thirst": 19,
   "duffey-speaks-and-the-stutter-ceases": 16,
   "duffey-speaks-to-his-own-likeness": 21,
+  "duffeys-ashes-smoke-when-his-flesh-returns": 22,
   "duffeys-bones-resume-the-helm": 20,
   "duffeys-dinner-invitation": 28,
   "duffeys-red-peach-rod": 11,
@@ -519,7 +524,14 @@
   "griselda-enters-the-workshop-country": 13,
   "gulo-enters-the-bird-master": 8,
   "gunboat-smith-argues-with-the-masters": 33,
-  "gunboat-smith-guards-the-argo": 29,
+  "gunboat-smith-guards-the-argo": {
+    "primary": 29,
+    "parallels": {
+      "B521": [
+        30
+      ]
+    }
+  },
   "gus-and-mus-move-the-pecan": [
     2,
     4
@@ -944,6 +956,7 @@
   "kit-foxs-newspaper-answers-him": 5,
   "koster-stops-the-rumor-in-people-s-mouths": 16,
   "kradzesh-takes-the-credit-for-the-crisley-communicator": 1,
+  "ladions-success-finds-a-publisher-for-mouser": 6,
   "lagrume-the-drifting-tree-saves-finnegan": 7,
   "lake-yahola-drains-through-its-bed": 1,
   "lamberts-recording-of-the-spokelspuk": 2,
@@ -975,7 +988,14 @@
   "last-laugh-09": 14,
   "last-laugh-10": 17,
   "last-laugh-11": 18,
-  "laughing-princes-desert-and-spring": 19,
+  "laughing-princes-desert-and-spring": {
+    "primary": 19,
+    "parallels": {
+      "D1242.1": [
+        19
+      ]
+    }
+  },
   "laughter-on-quacksalver-row": 29,
   "lavare-01": 2,
   "lavare-02": 3,
@@ -1047,13 +1067,32 @@
   "loretta-reports-what-house-mice-do": 6,
   "loretta-sheds-sawdust-when-she-winks": 10,
   "loretta-sheen-joins-in-from-her-sawdust-body": 10,
-  "love-affair-with-ten-thousand-springs-01": 1,
+  "love-affair-with-ten-thousand-springs-01": {
+    "primary": 1,
+    "parallels": {
+      "F531.2": [
+        1,
+        20,
+        23
+      ],
+      "F420.6.1": [
+        1
+      ]
+    }
+  },
   "love-affair-with-ten-thousand-springs-02": 3,
   "love-affair-with-ten-thousand-springs-03": 6,
   "love-affair-with-ten-thousand-springs-04": 8,
   "love-affair-with-ten-thousand-springs-05": 10,
   "love-affair-with-ten-thousand-springs-06": 11,
-  "love-affair-with-ten-thousand-springs-07": 14,
+  "love-affair-with-ten-thousand-springs-07": {
+    "primary": 14,
+    "parallels": {
+      "F802": [
+        14
+      ]
+    }
+  },
   "love-affair-with-ten-thousand-springs-08": 16,
   "love-affair-with-ten-thousand-springs-09": 19,
   "love-affair-with-ten-thousand-springs-10": 21,
@@ -1067,8 +1106,25 @@
     }
   },
   "love-affair-with-ten-thousand-springs-13": 26,
-  "love-affair-with-ten-thousand-springs-14": 28,
-  "love-affair-with-ten-thousand-springs-15": 29,
+  "love-affair-with-ten-thousand-springs-14": {
+    "primary": 28,
+    "parallels": {
+      "S260": [
+        28
+      ],
+      "S264": [
+        28
+      ]
+    }
+  },
+  "love-affair-with-ten-thousand-springs-15": {
+    "primary": 29,
+    "parallels": {
+      "F420.5.2": [
+        29
+      ]
+    }
+  },
   "love-affair-with-ten-thousand-springs-16": 30,
   "lundquists-two-images-leave-the-bar": 1,
   "mad-man-01": 1,
@@ -1654,7 +1710,20 @@
   "phelan-looks-back-at-his-body": 9,
   "phoenic-01": 2,
   "phoenic-02": 4,
-  "phoenic-03": 5,
+  "phoenic-03": {
+    "primary": 5,
+    "parallels": {
+      "E337(a)": [
+        5
+      ],
+      "E545": [
+        5
+      ],
+      "E575(a)": [
+        5
+      ]
+    }
+  },
   "phoenic-04": 6,
   "phoenic-05": 8,
   "phoenic-06": 11,
@@ -1726,10 +1795,21 @@
     "parallels": {
       "Q560": [
         3
+      ],
+      "S260": [
+        3,
+        12
       ]
     }
   },
-  "promontory-goats-02": 5,
+  "promontory-goats-02": {
+    "primary": 5,
+    "parallels": {
+      "D1273": [
+        5
+      ]
+    }
+  },
   "promontory-goats-03": 6,
   "promontory-goats-04": 8,
   "promontory-goats-05": 10,
@@ -1753,7 +1833,14 @@
       ]
     }
   },
-  "promontory-goats-12": 17,
+  "promontory-goats-12": {
+    "primary": 17,
+    "parallels": {
+      "C900": [
+        17
+      ]
+    }
+  },
   "promontory-goats-13": 18,
   "promontory-goats-14": 19,
   "promontory-goats-15": {
@@ -1761,13 +1848,37 @@
     "parallels": {
       "Q520": [
         20
+      ],
+      "D1717": [
+        20
       ]
     }
   },
   "promontory-goats-16": 21,
-  "promontory-goats-17": 22,
-  "promontory-goats-18": 26,
-  "promontory-goats-19": 27,
+  "promontory-goats-17": {
+    "primary": 22,
+    "parallels": {
+      "N0": [
+        22
+      ]
+    }
+  },
+  "promontory-goats-18": {
+    "primary": 26,
+    "parallels": {
+      "B150": [
+        26
+      ]
+    }
+  },
+  "promontory-goats-19": {
+    "primary": 27,
+    "parallels": {
+      "B292": [
+        27
+      ]
+    }
+  },
   "prophets-date-the-end-to-all-fools-day": 3,
   "ptolemy-agrees-to-write-the-almagest": 6,
   "puddle-on-the-floor-01": 3,
@@ -2311,6 +2422,11 @@
     }
   },
   "the-archer-s-barbs-fly-away-as-birds": 24,
+  "the-argo-ferries-judas-to-hell": 13,
+  "the-argo-reaches-the-mid-pacific-in-one-morning": [
+    8,
+    10
+  ],
   "the-argo-returns-between-adventures": 22,
   "the-argo-sails-against-both-winds": 25,
   "the-ashes-at-the-opera-door": 30,
@@ -2319,6 +2435,7 @@
   "the-babcocks-refuse-to-give-up-their-children": 4,
   "the-baby-makes-book-on-a-slate": 9,
   "the-back-rooms-of-duffeys-establishment": 9,
+  "the-baptists-hair-keeps-growing": 9,
   "the-baron-has-gretchen-flogged": 13,
   "the-barroom-scholars-return-journeys": 5,
   "the-bead-spitter-accounts-for-the-beads": 8,
@@ -2353,7 +2470,14 @@
       ]
     }
   },
-  "the-boy-king-makes-clay-birds-fly": 34,
+  "the-boy-king-makes-clay-birds-fly": {
+    "primary": 34,
+    "parallels": {
+      "D440": [
+        34
+      ]
+    }
+  },
   "the-boy-pulls-at-the-roots-of-the-world": 11,
   "the-boys-keep-watch-in-the-tool-room": 12,
   "the-brambles-of-briar-castle-merge-with-clouds": 10,
@@ -2400,6 +2524,10 @@
     23,
     28
   ],
+  "the-compass-points-to-a-passenger": [
+    31,
+    32
+  ],
   "the-condemned-girl-answers-the-instigator": {
     "primary": 14,
     "parallels": {
@@ -2439,6 +2567,7 @@
   "the-crossing-to-dingle": 19,
   "the-crystal-insects-fall": 2,
   "the-dactyls-and-the-first-numbers": 14,
+  "the-dead-cid-leads-his-army-on-horseback": 25,
   "the-dead-eagle-encourages-peter": 16,
   "the-dead-mans-rope": 15,
   "the-deflated-building": 22,
@@ -2576,6 +2705,7 @@
   "the-hands-outwit-the-tracking-dogs": 11,
   "the-hangman-at-the-painted-door": 11,
   "the-heads-of-the-scar-tissue-clan": 2,
+  "the-hidden-monsignor-boards-the-argo": 25,
   "the-hill-beneath-the-houses": 10,
   "the-hills-answer-manbreaker": 7,
   "the-historians-crystal-balls": 14,
@@ -2781,6 +2911,7 @@
   "the-margarets-take-the-besok-nut": 11,
   "the-marks-on-the-corral-posts": 26,
   "the-martyr-bell-warns-the-island": 24,
+  "the-masters-leave-before-rolfes-shot": 14,
   "the-meals-at-joans-court": 17,
   "the-medlars-in-the-mirage": 11,
   "the-meeting-gives-its-members-complete-knowledge": 4,
@@ -2880,6 +3011,11 @@
   "the-president-s-pilot-lands-on-the-drowned-city": 22,
   "the-press-calls-valery-a-liar": 5,
   "the-price-of-hodls-gift": 7,
+  "the-prince-predicts-an-occupied-coffin": [
+    18,
+    19,
+    20
+  ],
   "the-projectors-punish-baluster-for-refusing-their-services": [
     5,
     7
@@ -2984,6 +3120,7 @@
   "the-shape-were-in-11": 13,
   "the-shape-were-in-12": 15,
   "the-shape-were-in-13": 17,
+  "the-sheathed-sword-buries-itself-again": 10,
   "the-shining-paint": 20,
   "the-sibyl-consults-her-python": 11,
   "the-six-captains-dismiss-their-cooks": 1,
@@ -3232,6 +3369,11 @@
   "three-for-a-quarrel-05": 8,
   "three-for-a-quarrel-06": 10,
   "three-for-a-quarrel-07": 13,
+  "three-men-are-appointed-to-die-for-the-cardinals": [
+    24,
+    25,
+    27
+  ],
   "three-men-in-the-morning-01": 8,
   "three-men-in-the-morning-02": 7,
   "three-men-in-the-morning-03": 9,
