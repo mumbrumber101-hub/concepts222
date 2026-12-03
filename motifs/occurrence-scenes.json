@@ -33,6 +33,7 @@
   "a-post-across-the-gully": 4,
   "a-prince-for-bonta": 9,
   "a-prince-in-the-role-of-his-double": 31,
+  "a-promoter-sells-the-little-people-a-world": 13,
   "a-prospective-tenant-sees-the-orange-ghost-hands": 14,
   "a-reporter-tests-the-bodybuilding-winner": {
     "primary": 5,
@@ -77,6 +78,7 @@
   "a-voice-tells-the-sleepers-which-world-is-real": 9,
   "a-week-for-the-giant-is-millions-of-years-on-earth": 17,
   "a-wildcat-ends-the-debate": 8,
+  "a-woman-calls-the-police-to-save-manuel-and-mula": 5,
   "absalom-stein-has-been-king-of-tyre": 2,
   "adrian-on-the-mountain-and-at-the-symposium": 18,
   "agar-offers-to-take-ginnys-place": {
@@ -474,6 +476,15 @@
   "epikt-and-the-bird-master-fish-the-cloud-pond": 5,
   "epikt-changes-bodies-and-keeps-the-injury": 8,
   "epikt-collects-austros-royalties": 7,
+  "epikt-directs-his-own-assembly": 4,
+  "epikt-gets-stuck-on-the-last-rhyme": [
+    3,
+    4
+  ],
+  "epikt-traces-the-gaps-in-the-reference-books": [
+    2,
+    8
+  ],
   "epiktistes-compares-reports-of-apparitions-at-death": 10,
   "eppel-answers-its-inventor": 2,
   "eratosthenes-makes-fourteen-people": 6,
@@ -797,7 +808,12 @@
   "hexe-kills-conrad-in-the-courtroom": 16,
   "hexe-knows-the-name-of-the-quarry": 6,
   "hexe-works-agata-into-a-fury": 12,
+  "high-plains-annexes-a-million-names": [
+    8,
+    14
+  ],
   "hilary-cuts-judys-hair": 4,
+  "hiram-identifies-the-great-horn-spoon": 14,
   "hiram-is-strangled-at-the-voltaire-festival": [
     15,
     16
@@ -886,6 +902,7 @@
   "how-they-gave-it-back-03": 4,
   "how-they-gave-it-back-04": 12,
   "how-they-gave-it-back-05": 10,
+  "hsu-recalls-the-forecast-of-the-wells-failure": 3,
   "hugo-names-the-settlers-who-passed-his-test": [
     2,
     21
@@ -1000,6 +1017,10 @@
     }
   },
   "inventions-bright-and-new-10": 19,
+  "irene-loses-her-style-even-in-death": [
+    9,
+    18
+  ],
   "ishmael-guides-children-to-the-barrens": 32,
   "ishmael-impersonates-peelers-son": 33,
   "ishmael-passes-for-a-dog": 30,
@@ -1419,6 +1440,15 @@
   "maleficent-morning-taxi": 13,
   "maleficent-morning-usual-kiss": 11,
   "mammoth-and-buildings-under-glass": 6,
+  "manuel-escapes-with-the-little-peoples-tax-list": [
+    7,
+    11
+  ],
+  "manuel-remembers-mulas-goat-grandfather": 2,
+  "manuel-takes-the-census-instructions-literally": [
+    1,
+    4
+  ],
   "margaret-breaks-her-engagement-when-the-fortune-is-gone": {
     "primary": [
       17,
@@ -1752,8 +1782,22 @@
   "oh-whatta-you-do-when-the-well-runs-dry-02": 4,
   "oh-whatta-you-do-when-the-well-runs-dry-03": 7,
   "oh-whatta-you-do-when-the-well-runs-dry-04": 8,
-  "oh-whatta-you-do-when-the-well-runs-dry-05": 15,
-  "oh-whatta-you-do-when-the-well-runs-dry-06": 16,
+  "oh-whatta-you-do-when-the-well-runs-dry-05": {
+    "primary": 15,
+    "parallels": {
+      "F721": [
+        15
+      ]
+    }
+  },
+  "oh-whatta-you-do-when-the-well-runs-dry-06": {
+    "primary": 16,
+    "parallels": {
+      "R100": [
+        16
+      ]
+    }
+  },
   "oh-whatta-you-do-when-the-well-runs-dry-07": 17,
   "oh-whatta-you-do-when-the-well-runs-dry-08": 19,
   "old-family-tables": 14,
@@ -2038,8 +2082,25 @@
   "pig-in-a-pokey-02": 4,
   "pig-in-a-pokey-03": 7,
   "pig-in-a-pokey-04": 8,
-  "pig-in-a-pokey-05": 9,
-  "pig-in-a-pokey-06": 10,
+  "pig-in-a-pokey-05": {
+    "primary": 9,
+    "parallels": {
+      "J1140": [
+        9
+      ]
+    }
+  },
+  "pig-in-a-pokey-06": {
+    "primary": 10,
+    "parallels": {
+      "X1215.11(a)": [
+        10
+      ],
+      "R100": [
+        10
+      ]
+    }
+  },
   "pig-in-a-pokey-07": 11,
   "pig-in-a-pokey-08": {
     "primary": 12,
@@ -2595,6 +2656,7 @@
       ]
     }
   },
+  "shiplap-grows-left-handed-grass": 3,
   "shortlegss-rifle-hits-the-glider": 21,
   "silbersporen-begins-heart-surgery-with-a-paring-knife": [
     8,
@@ -2639,7 +2701,11 @@
   },
   "slippery-09": 13,
   "slippery-10": 14,
-  "smirnov-erases-his-own-memory": 6,
+  "smirnov-erases-his-own-memory": [
+    2,
+    6,
+    8
+  ],
   "smirnov-has-less-and-less-to-say": 10,
   "smirnov-mistakes-albert-for-a-ring": 8,
   "smoe-and-the-implicit-clay-ancestral-buffalo": 8,
@@ -2691,7 +2757,14 @@
     }
   },
   "sodom-and-gomorrah-texas-05": 9,
-  "sodom-and-gomorrah-texas-06": 11,
+  "sodom-and-gomorrah-texas-06": {
+    "primary": 11,
+    "parallels": {
+      "F103*": [
+        11
+      ]
+    }
+  },
   "sodom-and-gomorrah-texas-07": 12,
   "sodom-and-gomorrah-texas-08": 14,
   "something-rich-and-strange-01": 1,
@@ -2733,13 +2806,50 @@
       ]
     }
   },
-  "square-and-above-board-02": 5,
+  "square-and-above-board-02": {
+    "primary": 5,
+    "parallels": {
+      "B292": [
+        5,
+        9,
+        16
+      ],
+      "B211": [
+        16
+      ]
+    }
+  },
   "square-and-above-board-03": 6,
-  "square-and-above-board-04": 8,
+  "square-and-above-board-04": {
+    "primary": 8,
+    "parallels": {
+      "K840": [
+        6,
+        8
+      ]
+    }
+  },
   "square-and-above-board-05": 9,
-  "square-and-above-board-06": 11,
+  "square-and-above-board-06": {
+    "primary": 11,
+    "parallels": {
+      "J21": [
+        8,
+        9,
+        10,
+        12
+      ]
+    }
+  },
   "square-and-above-board-07": 11,
-  "square-and-above-board-08": 12,
+  "square-and-above-board-08": {
+    "primary": 12,
+    "parallels": {
+      "K520": [
+        12
+      ]
+    }
+  },
   "square-and-above-board-09": 13,
   "squid-brains-on-the-prophets-menu": 9,
   "squid-write-on-submerged-walls": 9,

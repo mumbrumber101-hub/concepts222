@@ -26447,10 +26447,26 @@
       "sceneNumber": 2
     },
     {
+      "slug": "hsu-recalls-the-forecast-of-the-wells-failure",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Hsu recalls the forecast of the well’s failure",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "M340",
+          "text": "After the world loses its wit, Hsu says several people in his circle predicted the failure of the well. Even those who foresaw it felt sure it could never happen."
+        }
+      ],
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading",
+      "sceneNumber": 3
+    },
+    {
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-02",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "Carlos proposes treating a dry well",
-      "sequence": 2,
+      "sequence": 3,
       "code": "J2470",
       "motif": "Metaphors taken literally",
       "degree": "Analogue",
@@ -26460,7 +26476,7 @@
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-03",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "Losing the way home",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Analogue",
@@ -26470,27 +26486,84 @@
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-04",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "Rationing the ideas",
-      "sequence": 4,
+      "sequence": 5,
       "code": "J2259*",
       "motif": "Absurd lack of logic",
       "degree": "Analogue",
       "sceneNumber": 8
     },
     {
+      "slug": "irene-loses-her-style-even-in-death",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Irene loses her style even in death",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "L400",
+          "text": "Irene objects to drawing ideas from a well that animals share. When the new supply reaches her, the world’s high stylist declares she would sooner die than think such thoughts. An awkward accident deprives her of even a stylish death."
+        }
+      ],
+      "code": "L400",
+      "motif": "Pride brought low",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        9,
+        18
+      ]
+    },
+    {
+      "slug": "hiram-identifies-the-great-horn-spoon",
+      "story": "oh-whatta-you-do-when-the-well-runs-dry",
+      "title": "Hiram identifies the Great Horn Spoon",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D800",
+          "text": "Hiram tells the seven what the crooked handle of the Great Horn Spoon can do. It lets the dipper draw from the far side of any barrier in the well. He describes its reach. The Forteans restore the supply by opening the partitions."
+        }
+      ],
+      "code": "D800",
+      "motif": "Magic object",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-05",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "The cavern above the Earth",
-      "sequence": 5,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "F721",
+          "text": "Hiram locates caves and oceans inside the sky. For the Forteans these waters lie underground, although an observer on Earth would place them twenty-seven miles overhead."
+        }
+      ],
       "code": "A660",
       "motif": "Nature of the upper world",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F721",
+          "motif": "A subterranean world",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-06",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "The depleted compartment refills",
-      "sequence": 6,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "When people begin to starve, Hiram ends the Forteans’ game of making them wait. Within minutes the well fills, people can work again, and most of the suffering ends. Hiram asks for nothing in return."
+        }
+      ],
       "code": "D2151",
       "motif": "Magical control of water",
       "degree": "Analogue",
@@ -26504,6 +26577,14 @@
           "code": "D1300",
           "motif": "A magic object gives extraordinary wisdom",
           "degree": "Analogue"
+        },
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            16
+          ]
         }
       ],
       "sceneNumber": 16
@@ -26512,7 +26593,7 @@
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-07",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "The stronger draught",
-      "sequence": 7,
+      "sequence": 10,
       "code": "D1350",
       "motif": "A magic object changes a person’s disposition",
       "degree": "Close parallel",
@@ -26522,7 +26603,7 @@
       "slug": "oh-whatta-you-do-when-the-well-runs-dry-08",
       "story": "oh-whatta-you-do-when-the-well-runs-dry",
       "title": "An earlier era’s common inheritance",
-      "sequence": 8,
+      "sequence": 11,
       "code": "A1300",
       "motif": "The ordering of human life",
       "degree": "Broad heading",
@@ -28675,9 +28756,25 @@
       "story": "pig-in-a-pokey",
       "title": "Netter reconstructs the captain’s last hours",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J1140",
+          "text": "Trapped on the dome, Netter can account for the terror on the captain’s face and the burst heart Porcellus reported. He remembers how badly Kalbfleish bore confinement and infers that the captain ran himself to death. The investigators’ findings about the death are never given."
+        }
+      ],
       "code": "N384",
       "motif": "Death from fright",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "J1140",
+          "motif": "Cleverness in discovering the truth",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
@@ -28685,9 +28782,37 @@
       "story": "pig-in-a-pokey",
       "title": "A visitor divides himself to escape the dome",
       "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X1215.11(a)",
+          "text": "In Porcellus’s story, the two halves of a Larrik walk in opposite directions and defeat the moving dome. Baughman records a hound split by a blade whose halves chase different hares. The Larrik divides himself deliberately and afterward rejoins."
+        },
+        {
+          "code": "R100",
+          "text": "Only one half of the Larrik gets clear of the dome. It fetches a line and pulls the stranded half to safety. Rescuer and captive can act independently until they are reunited in one body."
+        }
+      ],
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X1215.11(a)",
+          "motif": "A split dog pursues two rabbits, one with each half",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
+        },
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
+        }
+      ],
       "sceneNumber": 10
     },
     {
@@ -33973,10 +34098,45 @@
       "sceneNumber": 15
     },
     {
+      "slug": "manuel-takes-the-census-instructions-literally",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Manuel takes the census instructions literally",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J2460",
+          "text": "The census officials tell Manuel that size makes no difference. After filling out the forms for his neighbors and himself, he loads his mule with paper and sets off to count the little people."
+        }
+      ],
+      "code": "J2460",
+      "motif": "Literal obedience",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        4
+      ]
+    },
+    {
+      "slug": "manuel-remembers-mulas-goat-grandfather",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Manuel remembers Mula’s goat grandfather",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "X1242(d)",
+          "text": "Marshal insists that Mula’s grandfather must have been a donkey. Manuel raised the whole line. He remembers a two-foot animal with a beard and horns and wonders how anyone could call it a donkey."
+        }
+      ],
+      "code": "X1242(d)",
+      "motif": "A remarkable mule",
+      "degree": "Broad heading",
+      "sceneNumber": 2
+    },
+    {
       "slug": "sodom-and-gomorrah-texas-01",
       "story": "sodom-and-gomorrah-texas",
       "title": "Manuel remembers to count himself",
-      "sequence": 1,
+      "sequence": 3,
       "code": "J2031",
       "motif": "Counting incorrectly by forgetting to count oneself",
       "degree": "Close parallel",
@@ -33986,7 +34146,7 @@
       "slug": "sodom-and-gomorrah-texas-02",
       "story": "sodom-and-gomorrah-texas",
       "title": "Three days later Manuel returns shrunken and old",
-      "sequence": 2,
+      "sequence": 4,
       "assignmentGlosses": [
         {
           "code": "H50",
@@ -34006,10 +34166,26 @@
       "sceneNumber": 5
     },
     {
+      "slug": "a-woman-calls-the-police-to-save-manuel-and-mula",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "A woman calls the police to save Manuel and Mula",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Children throw rocks at the two travelers as they enter High Plains. A woman calls the police, who take them to the station before the children can kill them. The exhausted mule dies there."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
       "slug": "sodom-and-gomorrah-texas-03",
       "story": "sodom-and-gomorrah-texas",
       "title": "A spade opens the way into Nuevo Danae",
-      "sequence": 3,
+      "sequence": 6,
       "code": "F92",
       "motif": "A pit or hole gives access to the lower world",
       "degree": "Analogue",
@@ -34019,7 +34195,7 @@
       "slug": "sodom-and-gomorrah-texas-04",
       "story": "sodom-and-gomorrah-texas",
       "title": "The little people keep Manuel and Mula working",
-      "sequence": 4,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "Q500",
@@ -34042,10 +34218,48 @@
       "sceneNumber": 7
     },
     {
+      "slug": "manuel-escapes-with-the-little-peoples-tax-list",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "Manuel escapes with the little people’s tax list",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "F350",
+          "text": "When the spell wears off, Manuel and Mula escape with the little people’s list of names. Its owner follows it to High Plains and tells Marshal what the census taker brought him. It is their tax roll."
+        }
+      ],
+      "code": "F350",
+      "motif": "Theft from fairies",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        7,
+        11
+      ]
+    },
+    {
+      "slug": "high-plains-annexes-a-million-names",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "High Plains annexes a million names",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X599.1*",
+          "text": "The mayor wants ten thousand residents. When a roll of a million names appears, the citizens’ group annexes the settlement and Marshal certifies the count. Houston protests. High Plains eventually sets the record for losing population."
+        }
+      ],
+      "code": "X599.1*",
+      "motif": "Jokes on politicians",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        8,
+        14
+      ]
+    },
+    {
       "slug": "sodom-and-gomorrah-texas-05",
       "story": "sodom-and-gomorrah-texas",
       "title": "Manuel reckons his three-day absence as thirty-five years",
-      "sequence": 5,
+      "sequence": 10,
       "code": "F377",
       "motif": "Supernatural lapse of time in fairyland",
       "degree": "Analogue",
@@ -34055,27 +34269,59 @@
       "slug": "sodom-and-gomorrah-texas-06",
       "story": "sodom-and-gomorrah-texas",
       "title": "A four-inch official appears at Marshal’s bedside",
-      "sequence": 6,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "F103*",
+          "text": "After Manuel’s burial, an official from the underground town wakes Marshal at home and demands its missing tax roll. He learns the document has gone on to Washington."
+        }
+      ],
       "code": "F239.4.3",
       "motif": "Fairies are tiny",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F103*",
+          "motif": "Inhabitants of the lower world visit people on the surface",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
       "slug": "sodom-and-gomorrah-texas-07",
       "story": "sodom-and-gomorrah-texas",
       "title": "The visitor leaves Marshal unable to move",
-      "sequence": 7,
+      "sequence": 12,
       "code": "D2072",
       "motif": "Magic paralysis",
       "degree": "Close parallel",
       "sceneNumber": 12
     },
     {
+      "slug": "a-promoter-sells-the-little-people-a-world",
+      "story": "sodom-and-gomorrah-texas",
+      "title": "A promoter sells the little people a world",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "K100",
+          "text": "The little official says his people bought the world after a promoter assured them the larger inhabitants were too stupid to cause trouble. He admits that his people needed a world and allowed themselves to be taken in."
+        }
+      ],
+      "code": "K100",
+      "motif": "A deceptive bargain",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
       "slug": "sodom-and-gomorrah-texas-08",
       "story": "sodom-and-gomorrah-texas",
       "title": "A second ruin joins Sodom on the proposed parkland",
-      "sequence": 8,
+      "sequence": 14,
       "code": "A980",
       "motif": "The origin of a particular place",
       "degree": "Broad heading",
@@ -34596,9 +34842,39 @@
       "story": "square-and-above-board",
       "title": "Colin says a sea monster strips the fallen bodies",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "The castle lists its sea monster as a retainer. It strips flesh from corpses after the floor drops them. When Sharon announces that the supply will end, the monster considers another castle appointment."
+        },
+        {
+          "code": "B211",
+          "text": "Sharon reports the sea monster’s answer when she tells it to expect no more bodies. It tells her how seldom it needs feeding and considers another post in Kerry."
+        }
+      ],
       "code": "G308",
       "motif": "Sea monster",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B292",
+          "motif": "An animal works in a person’s service",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            9,
+            16
+          ]
+        },
+        {
+          "code": "B211",
+          "motif": "Animal uses human speech",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
@@ -34623,9 +34899,26 @@
       "story": "square-and-above-board",
       "title": "Colin passes his illness to Midas with the castle",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "K840",
+          "text": "Colin deliberately loses the castle after making Midas his blood brother. Midas takes Colin’s place as bearer of the fatal disease. Colin recovers, and Midas is still alive when the story ends."
+        }
+      ],
       "code": "G271.13.3*",
       "motif": "An illness passes from its victim to another person",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K840",
+          "motif": "Deception into fatal substitution",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -34643,9 +34936,28 @@
       "story": "square-and-above-board",
       "title": "Cris puts rooster blood on the door and checkerboard",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "J21",
+          "text": "Sharon warns Cris how the blood rite works and prescribes chicken blood. When he uses it in the ceremony, the narrator confirms that he has escaped the disease as Sharon advised."
+        }
+      ],
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J21",
+          "motif": "Advice borne out by experience",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            8,
+            9,
+            10,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
@@ -34663,6 +34975,12 @@
       "story": "square-and-above-board",
       "title": "Cris substitutes rooster blood for his own",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "K520",
+          "text": "Cris escapes a fatal illness by substituting a dead rooster’s blood for his own. Midas becomes blood brother to the bird, and the disease stays with him."
+        }
+      ],
       "code": "K1875",
       "motif": "Deception by sham blood",
       "degree": "Close parallel",
@@ -34671,6 +34989,14 @@
           "code": "J1510",
           "motif": "The cheater is cheated",
           "degree": "Close parallel"
+        },
+        {
+          "code": "K520",
+          "motif": "Death escaped through disguise, shamming or substitution",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            12
+          ]
         }
       ],
       "sceneNumber": 12
@@ -38050,30 +38376,126 @@
       "sceneNumber": 16
     },
     {
-      "slug": "chicago-beneath-the-blue-island-swamp",
+      "slug": "valery-breaks-her-promise-to-smirnov",
       "story": "whats-the-name-of-that-town",
-      "title": "A swamp occupies the site of Chicago",
+      "title": "Valery breaks her promise to Smirnov",
       "sequence": 1,
-      "code": "F944.1(e)",
-      "motif": "A city disappears into a marsh after a dance",
-      "degree": "Analogue",
-      "sceneNumber": 5
+      "assignmentGlosses": [
+        {
+          "code": "C420",
+          "text": "The promise forbids disclosure of a particular secret. Smirnov sets no penalty for telling it."
+        }
+      ],
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Broad heading",
+      "sceneNumber": 1
     },
     {
       "slug": "smirnov-erases-his-own-memory",
       "story": "whats-the-name-of-that-town",
       "title": "Smirnov forgets that he arranged the forgetting",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D2000",
+          "text": "Smirnov sets Epikt to recover something he feels he has been made to forget. Epikt traces the loss to the broadcast hypnosis Smirnov directed and underwent himself. Once the machine explains what happened to Chicago, both forget the explanation."
+        }
+      ],
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Analogue",
-      "sceneNumber": 6
+      "sceneNumbers": [
+        2,
+        6,
+        8
+      ]
+    },
+    {
+      "slug": "epikt-traces-the-gaps-in-the-reference-books",
+      "story": "whats-the-name-of-that-town",
+      "title": "Epikt follows the gaps in the reference books",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "A padded Hungarian dictionary entry is one of Epikt’s first clues. He compares it with gaps in French reference books, jazz and everyday speech until he can name the city someone tried to erase."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        2,
+        8
+      ]
+    },
+    {
+      "slug": "shiplap-grows-left-handed-grass",
+      "story": "whats-the-name-of-that-town",
+      "title": "Shiplap grows left-handed grass",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "F815",
+          "text": "Shiplap grows what he calls left-handed grass. Its organic constituents are arranged the opposite way from those of ordinary grass. He predicts that cattle pastured on it would lose weight."
+        }
+      ],
+      "code": "F815",
+      "motif": "Extraordinary plants",
+      "degree": "Broad heading",
+      "sceneNumber": 3
+    },
+    {
+      "slug": "epikt-gets-stuck-on-the-last-rhyme",
+      "story": "whats-the-name-of-that-town",
+      "title": "Epikt gets stuck on the last rhyme",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "X800",
+          "text": "A flavoring in Tosher’s Gin gets Epikt tipsy. He giggles when one of his own utterances is read aloud. In his farewell verse he comes up one rhyme short, for all the words in his memory."
+        }
+      ],
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "slug": "epikt-directs-his-own-assembly",
+      "story": "whats-the-name-of-that-town",
+      "title": "Epikt directs his own assembly",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "When Smirnov claims the credit for making him, Epikt reminds him of three thousand other workers. By Epikt’s account, the machine itself directed them through the final stages of its assembly."
+        }
+      ],
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Broad heading",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "chicago-beneath-the-blue-island-swamp",
+      "story": "whats-the-name-of-that-town",
+      "title": "A swamp occupies the site of Chicago",
+      "sequence": 7,
+      "code": "F944.1(e)",
+      "motif": "A city disappears into a marsh after a dance",
+      "degree": "Analogue",
+      "sceneNumber": 5
     },
     {
       "slug": "shiplap-asks-the-name-of-the-town",
       "story": "whats-the-name-of-that-town",
       "title": "Shiplap asks the question in the title",
-      "sequence": 3,
+      "sequence": 8,
       "assignmentGlosses": [
         {
           "code": "Z13.5*",
@@ -38100,26 +38522,10 @@
       "sceneNumber": 7
     },
     {
-      "slug": "valery-breaks-her-promise-to-smirnov",
-      "story": "whats-the-name-of-that-town",
-      "title": "Valery breaks her promise to Smirnov",
-      "sequence": 4,
-      "assignmentGlosses": [
-        {
-          "code": "C420",
-          "text": "The promise forbids disclosure of a particular secret. Smirnov sets no penalty for telling it."
-        }
-      ],
-      "code": "C420",
-      "motif": "A prohibition against telling a secret",
-      "degree": "Broad heading",
-      "sceneNumber": 1
-    },
-    {
       "slug": "the-distorter-smiles-at-smirnov",
       "story": "whats-the-name-of-that-town",
       "title": "The Distorter smiles at Smirnov",
-      "sequence": 5,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "F990",
