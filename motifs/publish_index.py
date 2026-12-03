@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import sys
 from tempfile import TemporaryDirectory
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import export_catalog as ex
 
@@ -207,6 +207,13 @@ def formatted_title(s):
     return '“'+title+'”'
 
 
+def assignment_notes(occurrence):
+    notes = {g['code']: g['text'] for g in occurrence.get('assignmentGlosses', [])}
+    if occurrence.get('publicGloss'):
+        notes.setdefault(occurrence['code'], occurrence['publicGloss'])
+    return notes
+
+
 def static_readings(catalog):
     by_story = defaultdict(list)
     for row in catalog['occurrences']:
@@ -237,9 +244,7 @@ def static_readings(catalog):
             links.append(f'<a href="{escape(s["commentary"],quote=True)}">Story commentary</a>')
         parts.append('<p>'+' · '.join(links)+'</p><ol>')
         for o in by_story[sid]:
-            notes = {g['code']:g['text'] for g in o.get('assignmentGlosses', [])}
-            if o.get('publicGloss'):
-                notes.setdefault(o['code'],o['publicGloss'])
+            notes = assignment_notes(o)
             lines = []
             for ref in (o,*o.get('parallels',[])):
                 line = f'{escape(ref["code"])} · {escape(ref["motif"])} ({escape(ref["degree"])})'
@@ -261,6 +266,77 @@ def static_readings(catalog):
         sections.append('\n'.join(parts))
     page = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Story readings | Folklore Motif Index</title><style>body{max-width:46rem;margin:2rem auto;padding:0 1.2rem;font:1.1rem/1.5 Georgia,serif;color:#243129;background:#fcfaf4}h2{font-weight:normal}section{border-top:1px solid #b3b8aa;margin:2rem 0}a{color:#284a3f}li{margin:.55rem 0}</style></head><body><header><a href="./">The Motif Index</a></header><main><h1>Story readings</h1>'''
     return '<ul class="static-directory">\n'+'\n'.join(directory)+'\n</ul>', page+'\n'.join(sections)+'</main></body></html>\n'
+
+
+def static_family(catalog, letter, name):
+    """Update the two historical family URLs, including bookmarks into their readings."""
+    stories = {s['id']: s for s in catalog['stories']}
+    groups = defaultdict(lambda: defaultdict(list))
+    labels = {}
+    for occurrence in catalog['occurrences']:
+        for ref in (occurrence, *occurrence.get('parallels', [])):
+            code = ref['code']
+            if code.startswith(letter):
+                labels.setdefault(code, ref['motif'])
+                groups[code][occurrence['story']].append((occurrence, ref))
+
+    def counted(count, noun):
+        return f'{count:,} {noun}' + ('' if count == 1 else 's')
+
+    works = {sid for by_story in groups.values() for sid in by_story}
+    reading_count = sum(len(pairs) for by_story in groups.values() for pairs in by_story.values())
+    summary = ' · '.join([counted(len(groups), 'code'), counted(reading_count, 'reading'), counted(len(works), 'work')])
+    page = [f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>{escape(name)} · Arrive at Easterwine</title>
+<link rel="stylesheet" href="reader.css?v=6"><script defer src="legacy-reading.js"></script>
+</head><body><main class="bound"><header class="detailhead">
+<h1>{escape(name)}</h1><p class="detailmeta">{summary}</p>
+<nav class="motif-returns" aria-label="Index navigation">
+<a class="textlink" id="directory" href="./#motifs?letter={quote(letter, safe='')}">Motif directory</a>
+<a class="textlink" id="stories" href="./#titles">Story titles</a>
+<a class="textlink" href="readings.html">All story readings</a>
+</nav></header>''']
+    anchored_stories = set()
+    # Split digits so Q500 precedes Q502.1, and both precede Q520.
+    for code in sorted(groups, key=lambda c: [int(n) if n.isdigit() else n for n in re.split(r'(\d+)', c)]):
+        code_html = escape(code)
+        by_story = groups[code]
+        readings = counted(sum(len(pairs) for pairs in by_story.values()), 'reading')
+        work_count = counted(len(by_story), 'work')
+        page.append('<section class="family-readings"><header class="code-heading">'
+                    f'<h2><a id="motif-{code_html}" href="./#motif/{quote(code, safe="")}">'
+                    f'<span class="code">{code_html}</span> {escape(labels[code])}</a></h2>'
+                    f'<p class="metadata">{readings} · {work_count}</p></header><div class="compareGroups">')
+        for sid, pairs in by_story.items():
+            story_fragment = quote(sid, safe='')
+            anchor = '' if sid in anchored_stories else f' id="story-{escape(sid)}"'
+            anchored_stories.add(sid)
+            story = stories[sid]
+            page.append(f'<article class="compare"><h3><a{anchor} href="readings.html#{story_fragment}">'
+                        f'{formatted_title(story)}</a></h3>')
+            if story['review'].get('scopeNote'):
+                page.append('<p class="metadata">Partial reading. '+escape(story['review']['scopeNote'])+'</p>')
+            for occurrence, ref in pairs:
+                slug = occurrence['slug']
+                grade = escape(ref['degree']) + (' · Related motif' if ref is not occurrence else '')
+                page.append(f'<div class="compareinc"><a id="reading-{escape(slug)}-{code_html}" '
+                            f'href="readings.html#entry-{quote(slug, safe="")}">'
+                            f'{escape(occurrence["title"])}</a><span class="degree">{grade}</span>')
+                note = assignment_notes(occurrence).get(code)
+                if note:
+                    page.append(f'<p class="gloss">{escape(note)}</p>')
+                numbers = ref.get('sceneNumbers', []) or ([ref['sceneNumber']] if 'sceneNumber' in ref else [])
+                if numbers:
+                    links = [f'<a href="coverage.html#scene-{story_fragment}-{n}">Reading scene {n}</a>' for n in numbers]
+                    page.append('<div class="actions">'+' '.join(links)+'</div>')
+                page.append('</div>')
+            page.append('</article>')
+        page.append('</div></section>')
+    page.append('</main></body></html>')
+    return '\n'.join(page) + '\n'
 
 
 def build(titles_path, occurrences_path, register_path, output):
@@ -298,6 +374,8 @@ def build(titles_path, occurrences_path, register_path, output):
     compact_coverage = json.dumps(coverage, ensure_ascii=False, separators=(',', ':')) + '\n'
     payloads = {'catalog.json':encode(catalog),'coverage.json':compact_coverage,
                 'title-variants.json':encode(variants),'readings.html':text,
+                'rewards.html':static_family(catalog, 'Q', 'Rewards and punishments'),
+                'society.html':static_family(catalog, 'P', 'Society'),
                 'index.html':before+BEGIN+'\n'+directory+'\n'+END+after}
     output.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory(dir=output) as stage:

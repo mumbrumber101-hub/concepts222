@@ -2,6 +2,19 @@
 
 The [public reader](https://mumbrumber101-hub.github.io/concepts222/motifs/) opens from Reference → Motif Index on Arrive at Easterwine. Its title directory and motif directory lead to the same readings. The [coverage register](https://mumbrumber101-hub.github.io/concepts222/motifs/coverage.html) records every examined scene, including scenes that produced no new occurrence.
 
+## House style
+
+Review these rules before adding a reading, revising an entry or changing the reader.
+
+- **Navigation.** Open on Motif codes, followed by Story titles and Reading records. Use the family name on each motif filter. Selecting a motif family or a title initial displays the full selection immediately.
+- **Family pages.** Give each Baughman code one linked heading, in code order, followed by its readings. Group the readings by work, alphabetize works by filing title and keep incidents within each work in narrative order. A reader can jump straight to a code on a long page.
+- **Code pages.** Every individual code, including Q0, opens its own readings and provides a link to the complete family. Count each occurrence once under each assigned code. Count a work once in the family total, however many codes it illustrates.
+- **Type and links.** Use the shared reader stylesheet. Set titles and headings in the index serif, codes in monospace, and counts, grades and controls in the index sans serif. Use the standard green for links. Put short-story titles in quotation marks and separately published books in italics. Retain the verified publication wording.
+- **Reading entries.** Give the incident a short, concrete heading in sentence case. Keep the grade with its assignment and identify related motifs. Use the established terms “Close parallel,” “Analogue” and “Broad heading.” Where an edited note exists, name who acts, what happens and which detail supports the comparison. Attribute a claim or a disputed event to the speaker. Write in plain English and omit stock introductions and em dashes.
+- **Sources.** Preserve occurrence links, verified scene links, source and edition information, and partial-reading notices. Keep page locators and editorial working notes in the private record.
+
+Before publication, compare the edited family and a second family against the catalogue. Check one heading per code, every primary and related assignment under its own code, and the links from family to code, story and reading. Check the result at phone and desktop widths. Add future families and audited readings through the same templates.
+
 ## Title and occurrence records
 
 Edit a title once in the Wix CMS collection `LaffertyMotifTitles`. The Wix item ID is the stable story ID. Set the work type, verified publication information, public edition and commentary links, and reading status on this item. Use the publication field for a documented printing and indicate a translation, later edition, or backdated imprint where relevant. Leave an unknown date blank. Keep a working title and its stable ID in the canonical record’s aliases array. Enter each verified alternative publication or translated title once in publicationVariants, with title, type (publication or translation), a public source URL, and an optional citation. Those names lead to the same work. Retain a shared name on each work for which it is attested. Use optional titleParts for italic spans embedded within a title. A partial reading requires scopeNote. The count on each title tile comes from its reviewed occurrences.
@@ -26,7 +39,7 @@ python3 publish_index.py --titles /path/to/wix-titles.json \
   --register /path/to/editorial-register.json
 ```
 
-The builder writes catalog.json, coverage.json, title-variants.json, the directory in index.html, and the JavaScript-free readings.html. Use --output for staging. A title-only staging build needs the current catalog.json and coverage.json in the staging directory.
+The builder writes catalog.json, coverage.json, title-variants.json, the directory in index.html, and the JavaScript-free readings.html. It also refreshes the existing rewards.html and society.html bookmarks from the same catalogue. Use --output for staging. A title-only staging build needs the current catalog.json and coverage.json in the staging directory.
 
 ## Editorial judgments and links
 
