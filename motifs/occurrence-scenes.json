@@ -564,7 +564,16 @@
   "hodls-grip-on-the-iron-probe": 9,
   "hollister-hyde-cannot-be-heard": 5,
   "homer-finds-himself-already-home": 2,
-  "homer-takes-the-corner-home-again": 8,
+  "homer-takes-the-corner-home-again": {
+    "primary": 8,
+    "parallels": {
+      "Z17": [
+        1,
+        2,
+        8
+      ]
+    }
+  },
   "homers-dog-recognizes-him-by-scent": 1,
   "hooligs-01": 5,
   "hooligs-02": 7,
@@ -1095,6 +1104,7 @@
   "mcskee-and-sour-john-floor-their-pursuers-on-the-beach": 9,
   "mcskee-answers-when-john-returns-for-the-buried-bill": 11,
   "mcskee-goes-from-the-meal-to-the-bottles": 4,
+  "mcskee-tells-sour-john-how-he-drowned": 6,
   "mcskees-breakfast": 1,
   "mcskees-last-meal-outlasts-the-hour-for-hanging": 3,
   "michael-teaches-the-monkeys-to-talk": 3,
@@ -1471,6 +1481,7 @@
       ]
     }
   },
+  "piggott-compares-making-an-appointment-to-building-with-quicksilver": 1,
   "pine-castle-01": 1,
   "pine-castle-02": 7,
   "pine-castle-03": 10,
@@ -2436,6 +2447,7 @@
   "the-penguins-repairs": 9,
   "the-people-at-the-end-of-outward-still-live": 16,
   "the-people-in-the-covered-valleys-wake": 8,
+  "the-permit-clerk-circles-william": 2,
   "the-phelan-snakes-play-the-pipes": 1,
   "the-phone-rings-as-vivian-comes-home": 4,
   "the-pilgrim-flogs-the-children": 12,
@@ -2682,7 +2694,15 @@
   "the-vanquished-05": 10,
   "the-vanquished-06": 11,
   "the-visitor-arrives-without-a-vehicle": 9,
-  "the-visitor-exchanges-oliver-for-shell": 12,
+  "the-visitor-exchanges-oliver-for-shell": {
+    "primary": 12,
+    "parallels": {
+      "S240": [
+        9,
+        12
+      ]
+    }
+  },
   "the-visitor-in-miniature": 20,
   "the-visitors-bring-back-the-missing-highland": 9,
   "the-visitors-carry-off-los-angeles": 11,
@@ -2902,7 +2922,16 @@
   "whittle-come-back-08": 13,
   "whittle-come-back-09": 15,
   "whizzers-door-shuts-on-elroy": 1,
-  "who-is-the-oldest-grandmother": 8,
+  "who-is-the-oldest-grandmother": {
+    "primary": 8,
+    "parallels": {
+      "Z18": [
+        8,
+        9,
+        10
+      ]
+    }
+  },
   "whole-lifetimes-in-one-night": 8,
   "why-bellotas-birds-have-hair": 12,
   "why-the-grass-cuts-georgina": 13,

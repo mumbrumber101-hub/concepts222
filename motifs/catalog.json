@@ -7159,9 +7159,26 @@
       "story": "by-the-sea-shore",
       "title": "The visitor takes Oliver and leaves Shell",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "S240",
+          "text": "Mr. Murex asks what the visitor wants in exchange for Shell, the living cone his son grew up with. The visitor waits until their business is finished, then puts Oliver, now grown, into a sack. Mr. Murex protests that Oliver is his son."
+        }
+      ],
       "code": "F321.1",
       "motif": "A fairy takes a child and leaves a substitute",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "S240",
+          "motif": "Children unwittingly promised (sold)",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 12
     },
     {
@@ -15020,9 +15037,27 @@
       "story": "the-hole-on-the-corner",
       "title": "Homer goes round the corner to come home again",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "Z17",
+          "text": "When a second Homer comes home, the narrator starts the opening sentence over and gives the familiar dog, house, wife and children by their initials. After the fight, one Homer goes back to the corner to make his entrance again. This time even the phrase about the golden cliché has shrunk to two letters."
+        }
+      ],
       "code": "F110",
       "motif": "A journey to an earthly otherworld",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "Z17",
+          "motif": "A tale begins over and repeats",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1,
+            2,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -23310,9 +23345,27 @@
       "story": "nine-hundred-grandmothers",
       "title": "Each generation is smaller than the last",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "Each time Ceran reaches older grandmothers he asks whether anyone is older still. Far below the house he puts the same question first to a grandmother in his palm and then to one on his fingertip. The second tells him he is nearing the end."
+        }
+      ],
       "code": "X1739.4*",
       "motif": "A person shrinks",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "Z18",
+          "motif": "Formalistic conversations",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -24783,10 +24836,26 @@
       "sceneNumber": 4
     },
     {
+      "slug": "mcskee-tells-sour-john-how-he-drowned",
+      "story": "one-at-a-time",
+      "title": "McSkee tells Sour John how he drowned",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "Z13.2",
+          "text": "McSkee tells Sour John that a ship’s crew once put him in irons and threw him overboard. He hints that he knew a trick. When John asks what he did, McSkee says he drowned. His body floated up when the salt water finally ate through the shackles."
+        }
+      ],
+      "code": "Z13.2",
+      "motif": "The teller is killed in his own story",
+      "degree": "Close parallel",
+      "sceneNumber": 6
+    },
+    {
       "slug": "mcskee-and-sour-john-floor-their-pursuers-on-the-beach",
       "story": "one-at-a-time",
       "title": "McSkee and Sour John floor their pursuers on the beach",
-      "sequence": 4,
+      "sequence": 5,
       "code": "X972(a)",
       "motif": "Man knocks everybody down",
       "degree": "Analogue",
@@ -24803,7 +24872,7 @@
       "slug": "mcskee-answers-when-john-returns-for-the-buried-bill",
       "story": "one-at-a-time",
       "title": "McSkee answers when John comes back for the buried money",
-      "sequence": 5,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "E1",
@@ -26444,10 +26513,26 @@
       "sceneNumber": 15
     },
     {
+      "slug": "piggott-compares-making-an-appointment-to-building-with-quicksilver",
+      "story": "polity-and-custom-of-the-camiroi",
+      "title": "Piggott records the quicksilver proverb",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "Z62",
+          "text": "Piggott records a saying that making an appointment with the Camiroi is like building with quicksilver. His delegation has a firm invitation, but nobody meets it at the Sky-Port. The three hosts form a committee after the visitors ask where it is."
+        }
+      ],
+      "code": "Z62",
+      "motif": "Proverbial simile",
+      "degree": "Broad heading",
+      "sceneNumber": 1
+    },
+    {
       "slug": "three-new-citizens-make-a-law-on-camiroi",
       "story": "polity-and-custom-of-the-camiroi",
       "title": "Three new citizens make a law on Camiroi",
-      "sequence": 1,
+      "sequence": 2,
       "assignmentGlosses": [
         {
           "code": "P500",
@@ -26466,7 +26551,7 @@
       "slug": "the-first-camiroi-hesitate",
       "story": "polity-and-custom-of-the-camiroi",
       "title": "The first Camiroi hesitate",
-      "sequence": 2,
+      "sequence": 3,
       "assignmentGlosses": [
         {
           "code": "H1550",
@@ -26507,7 +26592,7 @@
       "slug": "the-proverb-machine-talks-back",
       "story": "polity-and-custom-of-the-camiroi",
       "title": "The proverb machine talks back",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Analogue",
@@ -34670,10 +34755,26 @@
       "sceneNumber": 1
     },
     {
+      "slug": "the-permit-clerk-circles-william",
+      "story": "the-world-as-will-and-wallpaper",
+      "title": "The permit clerk circles William",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "Z62",
+          "text": "Startled by a customer, the permit clerk circles William like a one-eyed gander circling a rattlesnake. Both men recognize the comparison without saying it aloud. The narrator counts it among the City’s fifty-four common metaphors."
+        }
+      ],
+      "code": "Z62",
+      "motif": "Proverbial simile",
+      "degree": "Broad heading",
+      "sceneNumber": 2
+    },
+    {
       "slug": "the-world-as-will-and-wallpaper-floating-city",
       "story": "the-world-as-will-and-wallpaper",
       "title": "The World City floats on a single ocean",
-      "sequence": 2,
+      "sequence": 3,
       "code": "F700",
       "motif": "Extraordinary places",
       "degree": "Broad heading",
@@ -34683,7 +34784,7 @@
       "slug": "the-world-as-will-and-wallpaper-marriage-supper",
       "story": "the-world-as-will-and-wallpaper",
       "title": "William and Kandy eat a wedding supper of human flesh",
-      "sequence": 3,
+      "sequence": 4,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Close parallel",
@@ -34693,7 +34794,7 @@
       "slug": "the-world-as-will-and-wallpaper-ocean-leviathan",
       "story": "the-world-as-will-and-wallpaper",
       "title": "Leviathan rolls beneath the streets",
-      "sequence": 4,
+      "sequence": 5,
       "code": "B61",
       "motif": "The leviathan, a giant fish",
       "degree": "Analogue",
@@ -34703,7 +34804,7 @@
       "slug": "the-world-as-will-and-wallpaper-carnival-meat",
       "story": "the-world-as-will-and-wallpaper",
       "title": "The Chopper House supplies the carnival burgers",
-      "sequence": 5,
+      "sequence": 6,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Close parallel",
@@ -34713,7 +34814,7 @@
       "slug": "the-world-as-will-and-wallpaper-forbidden-look",
       "story": "the-world-as-will-and-wallpaper",
       "title": "Fairhair warns William against looking back",
-      "sequence": 6,
+      "sequence": 7,
       "code": "C310",
       "motif": "A taboo on looking at a certain person or thing",
       "degree": "Broad heading",
@@ -34723,7 +34824,7 @@
       "slug": "the-world-as-will-and-wallpaper-stencil",
       "story": "the-world-as-will-and-wallpaper",
       "title": "William starts the same journey one stencil farther west",
-      "sequence": 7,
+      "sequence": 8,
       "code": "Z17",
       "motif": "A tale begins over and repeats",
       "degree": "Analogue",
@@ -34733,7 +34834,7 @@
       "slug": "the-world-as-will-and-wallpaper-wallpaper-answer",
       "story": "the-world-as-will-and-wallpaper",
       "title": "The second Monitor gives William the wallpaper answer",
-      "sequence": 8,
+      "sequence": 9,
       "code": "H600",
       "motif": "Symbolic interpretations",
       "degree": "Analogue",
@@ -34743,7 +34844,7 @@
       "slug": "the-world-as-will-and-wallpaper-candy-at-work",
       "story": "the-world-as-will-and-wallpaper",
       "title": "Candy delivers William to the Chopper House",
-      "sequence": 9,
+      "sequence": 10,
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Analogue",
