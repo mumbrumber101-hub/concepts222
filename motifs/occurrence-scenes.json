@@ -2225,7 +2225,10 @@
       ]
     }
   },
-  "st-poleanders-eve-06": 11,
+  "st-poleanders-eve-06": [
+    11,
+    16
+  ],
   "st-poleanders-eve-07": 14,
   "st-poleanders-eve-08": 17,
   "st-poleanders-eve-09": {
@@ -2238,6 +2241,7 @@
   },
   "steinleser-reads-the-future-rock": 15,
   "steinleser-tries-to-decipher-an-osage-orange": 13,
+  "stonefoot-names-the-price-of-the-colosseums-sound": 11,
   "stones-in-the-valley-grieve-for-rome": 23,
   "straitroad-brings-a-drug-charge-against-the-histories": 11,
   "susie-cracks-the-willow-dancers-glasses": 10,

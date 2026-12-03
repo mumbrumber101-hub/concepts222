@@ -5222,10 +5222,26 @@
       "sceneNumber": 9
     },
     {
+      "slug": "stonefoot-names-the-price-of-the-colosseums-sound",
+      "story": "and-mad-undancing-bears",
+      "title": "Stonefoot names the price of the Colosseum’s sound",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "Stonefoot says the Colosseum’s sound must be paid for in blood. He proposes sending the pilgrims to the beasts and imagines how their screams will sound in the hall. He does not name the parties to the pact."
+        }
+      ],
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue",
+      "sceneNumber": 11
+    },
+    {
       "slug": "children-are-offered-to-moloch",
       "story": "and-mad-undancing-bears",
       "title": "Children are offered to Moloch",
-      "sequence": 6,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "Q410",
@@ -5233,7 +5249,7 @@
         },
         {
           "code": "S260",
-          "text": "People suspected of siding with the pilgrims must prove their loyalty by throwing children into Moloch’s furnace. Some are asked to give up their own children. Anyone who refuses is sent into the arena with the animals."
+          "text": "At the concert, suspects must prove their sanity by casting children into Moloch’s furnace. The rite calls for nine living fetuses, nine one-year-olds and nine three-year-olds. Suspects often refuse, especially when the children are their own, and are condemned to the arena."
         }
       ],
       "code": "S260",
@@ -5255,7 +5271,7 @@
       "slug": "the-bears-stand-between-the-pilgrims-and-the-cats",
       "story": "and-mad-undancing-bears",
       "title": "The bears stand between the pilgrims and the cats",
-      "sequence": 7,
+      "sequence": 8,
       "code": "B520",
       "motif": "Animals save a person’s life",
       "degree": "Close parallel",
@@ -5265,7 +5281,7 @@
       "slug": "the-king-of-the-bears-refuses-medved",
       "story": "and-mad-undancing-bears",
       "title": "The king of the bears answers Medved",
-      "sequence": 8,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "Q582",
@@ -16232,7 +16248,7 @@
       "assignmentGlosses": [
         {
           "code": "S260",
-          "text": "At the gathering the assembly offers children to Moloch. A voice from the furnace gives the name of Little Hugh of Lincoln."
+          "text": "At the opening of the Conclave, goats are sacrificed to the Left Lectionary League. Nine men and nine women offer their lives to the Euthanasian Demonstration Agency. A dozen young victims are cast into Moloch’s furnace, where one identifies himself as Little Hugh of Lincoln."
         }
       ],
       "code": "S260",
@@ -32129,13 +32145,16 @@
       "assignmentGlosses": [
         {
           "code": "S260",
-          "text": "The performers offer children to Moloch, and Chiara screams. After the show her mother says she killed her daughter. The family still speaks of playing their parts."
+          "text": "In the Rushlight play, the performers feed children to Moloch. Afterward Helen Drakos says this was her favorite part. Judy Benedetti says she killed her daughter Chiara, who protested that it was only a play."
         }
       ],
       "code": "S260",
       "motif": "Sacrifices",
       "degree": "Broad heading",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        11,
+        16
+      ]
     },
     {
       "slug": "st-poleanders-eve-07",
