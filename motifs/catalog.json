@@ -10214,10 +10214,30 @@
       "sceneNumber": 16
     },
     {
+      "slug": "cook-mistakes-peters-voice-for-johns",
+      "story": "end-of-the-line",
+      "title": "Cook mistakes Peter’s voice for John’s",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J1782",
+          "text": "Cook recognizes John Gillan’s name and thinks he knows the caller’s voice from the ball field. He concludes that John called after his death. Peter Fay, who talked like John, explains that he thought Cook was asking for the dead boy’s name."
+        }
+      ],
+      "code": "J1782",
+      "motif": "Things mistaken for ghosts",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
       "slug": "end-of-the-line-01",
       "story": "end-of-the-line",
       "title": "Flagman recalls a chicken dropping dead on command",
-      "sequence": 1,
+      "sequence": 2,
       "code": "G265.4.1.5*",
       "motif": "A witch causes the death of chickens",
       "degree": "Close parallel",
@@ -10227,7 +10247,7 @@
       "slug": "end-of-the-line-02",
       "story": "end-of-the-line",
       "title": "Flagman blames a neighbor for his missing teeth",
-      "sequence": 2,
+      "sequence": 3,
       "code": "G263.4.1",
       "motif": "A witch causes toothache",
       "degree": "Analogue",
@@ -10237,7 +10257,13 @@
       "slug": "end-of-the-line-03",
       "story": "end-of-the-line",
       "title": "Flagman says spells turn flour into worms",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D440",
+          "text": "Flagman tells Shakelton that neighbors cast spells on one another’s flour and turn it into worms. The provision itself becomes a swarm of living creatures in the bartender’s account."
+        }
+      ],
       "code": "G265.8.1.1*",
       "motif": "A witch bewitches food in the house",
       "degree": "Broad heading",
@@ -10246,34 +10272,91 @@
           "code": "G265.8.1.1*(c)",
           "motif": "A witch makes cheese wormy",
           "degree": "Analogue"
+        },
+        {
+          "code": "D440",
+          "motif": "An object changes into an animal",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8
     },
     {
+      "slug": "flagman-tells-shakelton-where-his-search-will-fail",
+      "story": "end-of-the-line",
+      "title": "Flagman tells Shakelton where his search will fail",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "M340",
+          "text": "Asked about local fortune tellers, Flagman offers to tell Shakelton’s fortune himself. He predicts that the captain will search the block in vain. Shakelton returns with a list of suspects, and Kirn sends for John’s school friends."
+        }
+      ],
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        9,
+        10
+      ]
+    },
+    {
       "slug": "end-of-the-line-04",
       "story": "end-of-the-line",
       "title": "John must steal a guarded chicken to join the club",
-      "sequence": 4,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "H1151",
+          "text": "The boys specify whose chicken John must steal for his initiation. He has to take it from a man who keeps armed watch over his birds. John brings the chicken to the car barn for the next part of the rite."
+        }
+      ],
       "code": "H1400",
       "motif": "A test of fear",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "H1151",
+          "motif": "Theft as a task",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
       "slug": "end-of-the-line-05",
       "story": "end-of-the-line",
       "title": "A rat springs the trap that fatally injures John",
-      "sequence": 5,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "Z510*",
           "text": "In Baughman’s fraternity tales a candidate dies during initiation. Billy says a rat sprang the trap that fatally injured John during the final test for admission to the boys’ club."
+        },
+        {
+          "code": "H1400",
+          "text": "Billy says the club’s last test was meant to prove John’s nerve. The other boys had gone through it at their own initiation. A rat springs the trap while John is taking his turn."
         }
       ],
       "code": "Z510*",
       "motif": "The fatal fraternity initiation",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "H1400",
+          "motif": "A test of fear",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
+        }
+      ],
       "sceneNumber": 14
     },
     {
@@ -30352,9 +30435,25 @@
       "story": "rang-dang-kaloof",
       "title": "Flaherty glimpses the little people only while dozing",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F239.4.3",
+          "text": "Flaherty’s visitors are smaller than squirrels. He calls them gnomes for convenience, though the narrator says that even gnomes would be larger."
+        }
+      ],
       "code": "F235.2",
       "motif": "Fairies are visible only at certain times",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F239.4.3",
+          "motif": "Fairies are tiny",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1
+          ]
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -30376,6 +30475,10 @@
         {
           "code": "Q551.6",
           "text": "When Flaherty insults the little visitor and refuses him an old slipper, the creature lassoes a blood vessel inside his chest. It keeps giving him heart pains even after he lets it take the slipper."
+        },
+        {
+          "code": "D2066",
+          "text": "The little visitor spins a loop and throws it into Flaherty’s chest. It catches a vein and stays there. The visitor can hurt him again simply by pulling the line."
         }
       ],
       "code": "F361",
@@ -30394,6 +30497,14 @@
           "sceneNumbers": [
             3
           ]
+        },
+        {
+          "code": "D2066",
+          "motif": "Elfshot",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3
+          ]
         }
       ],
       "sceneNumber": 3
@@ -30409,10 +30520,26 @@
       "sceneNumber": 4
     },
     {
+      "slug": "flaherty-takes-his-doctors-advice-literally",
+      "story": "rang-dang-kaloof",
+      "title": "Flaherty takes his doctor’s advice literally",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J1440",
+          "text": "When the doctor advises him to cut his cigars in half, Flaherty says the two halves would be harder to light. The doctor advises moderation in bad jokes, too."
+        }
+      ],
+      "code": "J1440",
+      "motif": "Miscellaneous repartee",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
       "slug": "flaherty-challenges-the-noise-ordinance",
       "story": "rang-dang-kaloof",
       "title": "Flaherty challenges the noise ordinance",
-      "sequence": 5,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "P510",
@@ -30439,10 +30566,62 @@
       "sceneNumber": 7
     },
     {
+      "slug": "the-little-visitor-demands-a-street-performance",
+      "story": "rang-dang-kaloof",
+      "title": "The little visitor demands a street performance",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D2063.1",
+          "text": "The visitor hears that Flaherty has soundproofed the house. It demands a louder performance outside, and the pain makes him shout at the top of his voice in the street."
+        }
+      ],
+      "code": "D2063.1",
+      "motif": "Tormenting by magic",
+      "degree": "Broad heading",
+      "sceneNumber": 7
+    },
+    {
+      "slug": "silbersporen-begins-heart-surgery-with-a-paring-knife",
+      "story": "rang-dang-kaloof",
+      "title": "Silbersporen begins heart surgery with a paring knife",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "X372",
+          "text": "The region’s finest heart doctor offers Flaherty an operation with his apple knife and the scissors he uses on his own hair. He starts the incision with a shaking hand. Flaherty bolts."
+        }
+      ],
+      "code": "X372",
+      "motif": "Jokes on doctors",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "slug": "silbersporen-describes-a-mole-inside-the-body",
+      "story": "rang-dang-kaloof",
+      "title": "Silbersporen describes a mole inside the body",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "B784",
+          "text": "Silbersporen says a tiny mole sometimes finds its way into a person and gnaws a vein in the heart. It is another case he describes while explaining Flaherty’s trouble."
+        }
+      ],
+      "code": "B784",
+      "motif": "An animal lives in a person’s stomach",
+      "degree": "Analogue",
+      "sceneNumber": 9
+    },
+    {
       "slug": "rang-dang-kaloof-05",
       "story": "rang-dang-kaloof",
       "title": "Silbersporen opens his windows and sings for breath",
-      "sequence": 6,
+      "sequence": 10,
       "assignmentGlosses": [
         {
           "code": "Q551.6",
@@ -30473,11 +30652,27 @@
       "slug": "rang-dang-kaloof-06",
       "story": "rang-dang-kaloof",
       "title": "A collision brings the tormentor back",
-      "sequence": 7,
+      "sequence": 11,
       "code": "F235.2",
       "motif": "Fairies are visible only at certain times",
       "degree": "Analogue",
       "sceneNumber": 12
+    },
+    {
+      "slug": "flaherty-finds-others-who-see-the-little-people",
+      "story": "rang-dang-kaloof",
+      "title": "Flaherty finds others who see the little people",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "F235.2",
+          "text": "Where the uniformed men take him, Flaherty finds other people who can see the little beings between waking and sleep. His pangs continue, but he feels less alone."
+        }
+      ],
+      "code": "F235.2",
+      "motif": "Fairies are visible only at certain times",
+      "degree": "Analogue",
+      "sceneNumber": 13
     },
     {
       "slug": "red-headed-future-01",
@@ -31046,10 +31241,30 @@
       "sceneNumber": 13
     },
     {
+      "slug": "peegosh-overtakes-flambeaus-duesenberg",
+      "story": "royal-licorice",
+      "title": "Peegosh overtakes Flambeau’s Duesenberg",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "D2122",
+          "text": "An old medicine wagon crosses the distance to Black Red’s paddock almost as soon as the owner sees it. Later Peegosh overtakes Flambeau’s speeding Duesenberg at an amble, his hooves just off the road. At the customers’ meeting the clatter seems to come from another plane."
+        }
+      ],
+      "code": "D2122",
+      "motif": "A journey at magical speed",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        1,
+        5,
+        15
+      ]
+    },
+    {
       "slug": "royal-licorice-01",
       "story": "royal-licorice",
       "title": "Black Red gallops back into colthood",
-      "sequence": 1,
+      "sequence": 2,
       "code": "D1338.1",
       "motif": "A magic drink restores youth",
       "degree": "Close parallel",
@@ -31059,7 +31274,7 @@
       "slug": "royal-licorice-02",
       "story": "royal-licorice",
       "title": "Slocum remembers the giants who hit his pitches",
-      "sequence": 2,
+      "sequence": 3,
       "code": "F531.2",
       "motif": "The size of a giant",
       "degree": "Analogue",
@@ -31069,7 +31284,7 @@
       "slug": "royal-licorice-03",
       "story": "royal-licorice",
       "title": "Slocum tests his restored arm on fence posts",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D1338.1",
       "motif": "A magic drink restores youth",
       "degree": "Close parallel",
@@ -31079,7 +31294,7 @@
       "slug": "royal-licorice-04",
       "story": "royal-licorice",
       "title": "Flambeau buys youth for herself and her car",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D1338.1",
       "motif": "A magic drink restores youth",
       "degree": "Close parallel",
@@ -31093,10 +31308,56 @@
       "sceneNumber": 6
     },
     {
+      "slug": "johnson-cuts-the-sumacs-appropriations",
+      "story": "royal-licorice",
+      "title": "Johnson cuts the sumacs’ appropriations",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "J1860",
+          "text": "When his fishing line catches in sumac, the former president takes the bushes for congressmen obstructing him and cuts their appropriations. The narrator says this sometimes makes the bushes give up the line. This time the peddler has to untangle it."
+        }
+      ],
+      "code": "J1860",
+      "motif": "An animal or object is absurdly punished",
+      "degree": "Analogue",
+      "sceneNumber": 8
+    },
+    {
+      "slug": "johnson-asks-if-the-donkey-is-registered",
+      "story": "royal-licorice",
+      "title": "Johnson asks if the donkey is registered",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "J1750",
+          "text": "The former president asks whether the peddler’s donkey is registered to vote. Told that the animal is a horse, he explains that he trusts a donkey’s vote and doubts a horse’s."
+        },
+        {
+          "code": "B200",
+          "text": "The peddler says that Peegosh is registered to vote and keeps his ballot secret. Johnson has an opinion about how donkeys vote and doubts the loyalty of horses. Peegosh never actually goes to the polls."
+        }
+      ],
+      "code": "J1750",
+      "motif": "One animal is mistaken for another",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B200",
+          "motif": "Animals with human traits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
+      "sceneNumber": 8
+    },
+    {
       "slug": "royal-licorice-05",
       "story": "royal-licorice",
       "title": "Johnson drinks until his campaign voice returns",
-      "sequence": 5,
+      "sequence": 8,
       "code": "D1338.1",
       "motif": "A magic drink restores youth",
       "degree": "Close parallel",
@@ -31106,7 +31367,7 @@
       "slug": "royal-licorice-06",
       "story": "royal-licorice",
       "title": "Black Red races as his own son",
-      "sequence": 6,
+      "sequence": 9,
       "code": "K1860",
       "motif": "Deception by feigned death",
       "degree": "Analogue",
@@ -31123,7 +31384,7 @@
       "slug": "royal-licorice-07",
       "story": "royal-licorice",
       "title": "Slocum tries out as his own grandson",
-      "sequence": 7,
+      "sequence": 10,
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Close parallel",
@@ -31133,27 +31394,62 @@
       "slug": "royal-licorice-08",
       "story": "royal-licorice",
       "title": "Six baseballs clear the stands and return",
-      "sequence": 8,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "D1602",
+          "text": "Cy throws six baseballs over the stands. After the coach complains about the expense, all six fly back into Cy’s glove. Cy says that the turn he puts on the ball once let him draw a batter’s swing and retrieve the pitch himself."
+        }
+      ],
       "code": "X943(db)",
       "motif": "A man throws a baseball a quarter of a mile",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1602",
+          "motif": "A magic object returns by itself",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            12
+          ]
+        }
+      ],
       "sceneNumber": 12
     },
     {
       "slug": "royal-licorice-09",
       "story": "royal-licorice",
       "title": "Johnson campaigns as his own great-nephew",
-      "sequence": 9,
+      "sequence": 12,
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Close parallel",
       "sceneNumber": 14
     },
     {
+      "slug": "johnson-reads-his-own-request-back-to-the-peddler",
+      "story": "royal-licorice",
+      "title": "Johnson reads his own request back to the peddler",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "X599.1*",
+          "text": "Johnson asks the peddler for a large jug at his ex-president’s discount. His speechwriter warns him against speaking off the cuff, writes down the request he has just made, and hands it back for the candidate to read aloud word for word."
+        }
+      ],
+      "code": "X599.1*",
+      "motif": "Jokes on politicians",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        15,
+        16
+      ]
+    },
+    {
       "slug": "royal-licorice-10",
       "story": "royal-licorice",
       "title": "Red Licorice interrupts the customers in human speech",
-      "sequence": 10,
+      "sequence": 14,
       "code": "B211.1.3",
       "motif": "A speaking horse",
       "degree": "Close parallel",
@@ -31170,17 +31466,35 @@
       "slug": "royal-licorice-11",
       "story": "royal-licorice",
       "title": "Dusie thanks the peddler for the last jug",
-      "sequence": 11,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "D1338",
+          "text": "Dusie develops a cough and stops on the road. When the peddler gives it the last jug of the youth restorer along with a pellet, the motor starts up and purrs. Flambeau can drive home while her own second youth runs out."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1338",
+          "motif": "A magic object restores youth",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15,
+            16,
+            18
+          ]
+        }
+      ],
       "sceneNumber": 18
     },
     {
       "slug": "royal-licorice-12",
       "story": "royal-licorice",
       "title": "The shield turns back stones and bullets",
-      "sequence": 12,
+      "sequence": 16,
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Analogue",
@@ -31190,7 +31504,7 @@
       "slug": "royal-licorice-13",
       "story": "royal-licorice",
       "title": "The medicine wagon and Peegosh answer the angry colt",
-      "sequence": 13,
+      "sequence": 17,
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
@@ -31207,7 +31521,7 @@
       "slug": "royal-licorice-14",
       "story": "royal-licorice",
       "title": "The peddler’s feet hover with wagon and horse",
-      "sequence": 14,
+      "sequence": 18,
       "code": "D2135.0.1",
       "motif": "Levitation",
       "degree": "Analogue",
@@ -34739,9 +35053,25 @@
       "story": "task-force-fifty-eight-and-one-half",
       "title": "The turtle sends the cuscus looking elsewhere",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "K500",
+          "text": "The turtle sends the cuscus up a hill, into a tree and across the island. Its eggs lie safe in the sand while the hungry visitor searches elsewhere. The turtle tells the lies on behalf of the threatened young."
+        }
+      ],
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K500",
+          "motif": "Escape from death or danger by deception",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -34779,16 +35109,49 @@
       "story": "task-force-fifty-eight-and-one-half",
       "title": "The drinkers know everything for a moment",
       "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1242",
+          "text": "Ahmad credits the coconut wine with sharpening the visitors’ senses and says that the right amount lets a drinker know everything. The narrator confirms that the knowledge was real. Stuff’s later plan to bottle the wine ends with the return crossing."
+        }
+      ],
       "code": "D1300",
       "motif": "A magic object gives extraordinary wisdom",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1242",
+          "motif": "A magic fluid",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 12
+    },
+    {
+      "slug": "stuff-plans-to-signal-from-the-boat",
+      "story": "task-force-fifty-eight-and-one-half",
+      "title": "Stuff plans to signal from the boat",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "X800",
+          "text": "When his companions throw away the oars and start fighting, Stuff counts himself lucky to be sober enough to fire a distress flare. He rehearses the rescue aloud. Only after a pause does he admit that he cannot move."
+        }
+      ],
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading",
+      "sceneNumber": 16
     },
     {
       "slug": "task-force-fifty-eight-and-one-half-the-four-wake-in-a-purgatorial-swamp",
       "story": "task-force-fifty-eight-and-one-half",
       "title": "The four wake in a purgatorial swamp",
-      "sequence": 8,
+      "sequence": 9,
       "code": "F0",
       "motif": "Journey to other world",
       "degree": "Broad heading",
@@ -34798,7 +35161,7 @@
       "slug": "task-force-fifty-eight-and-one-half-a-disliked-boy-hauls-the-four-ashore",
       "story": "task-force-fifty-eight-and-one-half",
       "title": "A disliked boy hauls the four ashore",
-      "sequence": 9,
+      "sequence": 10,
       "code": "R100",
       "motif": "Rescues",
       "degree": "Broad heading",
@@ -38149,16 +38512,65 @@
       "story": "world-abounding",
       "title": "The rocks sing a promise to Judy",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D1812",
+          "text": "Before the expedition has children, Judy hears the rocks predict that she will find Fairbridge a partner within a month. Her own daughter grows up and marries him."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1812",
+          "motif": "Magic power of prophecy",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            3,
+            9
+          ]
+        }
+      ],
+      "sceneNumber": 3
+    },
+    {
+      "slug": "rushmore-recognizes-the-song-of-the-recovering-patients",
+      "story": "world-abounding",
+      "title": "Rushmore recognizes the song of the recovering patients",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1500.1",
+          "text": "Rushmore recognizes a rhythm in the birdsong. Patients treated with Gorgos on Earth begin to sing in the same rhythm as they start to recover."
+        }
+      ],
+      "code": "D1500.1",
+      "motif": "A magic object heals disease",
+      "degree": "Analogue",
+      "sceneNumber": 3
+    },
+    {
+      "slug": "the-visitors-eat-the-lizards-detachable-tails",
+      "story": "world-abounding",
+      "title": "The visitors eat the lizards’ detachable tails",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X1266*(b)",
+          "text": "The visitors eat the lizards’ detachable tails and let the animals run off. The lizards can grow replacements. Baughman’s roadrunner keeps its own supply of lizards for this purpose."
+        }
+      ],
+      "code": "X1266*(b)",
+      "motif": "A roadrunner keeps lizards growing tails for it",
+      "degree": "Analogue",
       "sceneNumber": 3
     },
     {
       "slug": "judy-points-out-the-buried-people",
       "story": "world-abounding",
       "title": "Judy tells the excavators where to dig",
-      "sequence": 3,
+      "sequence": 5,
       "code": "D1810",
       "motif": "Magic knowledge",
       "degree": "Broad heading",
@@ -38168,9 +38580,41 @@
       "slug": "hilary-cuts-judys-hair",
       "story": "world-abounding",
       "title": "Hilary tries to keep pace with Judy’s hair",
-      "sequence": 4,
+      "sequence": 6,
       "code": "F555.3",
       "motif": "Very long hair",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "fairbridge-finds-judy-through-the-reeds",
+      "story": "world-abounding",
+      "title": "Fairbridge finds Judy through the reeds",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "F647",
+          "text": "Judy and Hilary lie hidden behind reeds that grew after they arrived. Fairbridge follows his sense of Judy’s presence straight to them."
+        }
+      ],
+      "code": "F647",
+      "motif": "Extraordinary sensitivity of the senses",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "lisetta-knows-what-fairbridge-has-dug-up",
+      "story": "world-abounding",
+      "title": "Lisetta knows what Fairbridge has dug up",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D1813",
+          "text": "Lisetta comes out of the orchards already knowing Fairbridge has reached the buried people. Blase reports what she told him before Fairbridge has told the couple about his find."
+        }
+      ],
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
       "degree": "Close parallel",
       "sceneNumber": 4
     },
@@ -38178,7 +38622,7 @@
       "slug": "least-lass-learns-to-talk-before-birth",
       "story": "world-abounding",
       "title": "Least Lass explains how she learned to talk",
-      "sequence": 5,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "T550.2",
@@ -38191,10 +38635,29 @@
       "sceneNumber": 6
     },
     {
+      "slug": "least-lass-grows-as-tall-as-her-mother",
+      "story": "world-abounding",
+      "title": "Least Lass grows as tall as her mother",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "X912(c)",
+          "text": "At nine days old Least Lass and the other children look nine or ten years old. By the time she pursues Fairbridge, Least Lass is as large as her mother."
+        }
+      ],
+      "code": "X912(c)",
+      "motif": "Rapid growth of the hero",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        6,
+        9
+      ]
+    },
+    {
       "slug": "children-name-the-buried-families",
       "story": "world-abounding",
       "title": "The children identify the families under the terraces",
-      "sequence": 6,
+      "sequence": 11,
       "code": "E545",
       "motif": "The dead speak",
       "degree": "Analogue",
@@ -38204,7 +38667,7 @@
       "slug": "least-lass-cries-into-a-crystal-cup",
       "story": "world-abounding",
       "title": "Least Lass fills a blue crystal cup with tears",
-      "sequence": 7,
+      "sequence": 12,
       "code": "F1051.1",
       "motif": "A penitent fills a barrel with tears",
       "degree": "Analogue",
@@ -38214,7 +38677,7 @@
       "slug": "chara-foretells-the-last-birth",
       "story": "world-abounding",
       "title": "Newborn Chara counts an entire generation",
-      "sequence": 8,
+      "sequence": 13,
       "code": "D1812",
       "motif": "Magic power of prophecy",
       "degree": "Analogue",
@@ -38224,7 +38687,7 @@
       "slug": "heros-plays-what-his-father-thinks",
       "story": "world-abounding",
       "title": "Heros plays the tune his father thinks",
-      "sequence": 9,
+      "sequence": 14,
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Close parallel",
@@ -38234,17 +38697,49 @@
       "slug": "the-string-boxes-join-the-animals",
       "story": "world-abounding",
       "title": "Stringed boxes accompany the whistling coneys",
-      "sequence": 10,
+      "sequence": 15,
       "code": "D1601.18",
       "motif": "Self-playing musical instruments",
       "degree": "Analogue",
       "sceneNumber": 12
     },
     {
+      "slug": "the-volcano-and-the-sculptors-make-a-mural",
+      "story": "world-abounding",
+      "title": "The volcano and the sculptors make a mural",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "The volcano begins the murals by shaping figures and scenes in new flows. In the morning the sculptors take over while the surface is soft and finish the details it cannot manage."
+        }
+      ],
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "sceneNumber": 12
+    },
+    {
+      "slug": "bears-perform-in-the-volcano-plays",
+      "story": "world-abounding",
+      "title": "Bears perform in the volcano plays",
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "The performers take up a drama hundreds of acts into its run. Earlier peoples and Aphthonian bears played parts in the same cycles before the present company was born."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 12
+    },
+    {
       "slug": "fairbridge-gives-the-volcano-the-signal",
       "story": "world-abounding",
       "title": "Fairbridge tells the volcano it is time",
-      "sequence": 11,
+      "sequence": 18,
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Close parallel",
@@ -38254,17 +38749,33 @@
       "slug": "ash-buries-the-terrace-banquet",
       "story": "world-abounding",
       "title": "Ash covers the people at their final banquet",
-      "sequence": 12,
+      "sequence": 19,
       "code": "F948.5",
       "motif": "A city is buried under sand",
       "degree": "Analogue",
       "sceneNumber": 14
     },
     {
+      "slug": "rushmore-and-blase-drag-fairbridge-to-safety",
+      "story": "world-abounding",
+      "title": "Rushmore and Blase drag Fairbridge to safety",
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Fairbridge stays at his wife’s feet as the terrace starts to burn. Rushmore and Blase drag him down to the hovercraft. Both rescuers suffer burns and Fairbridge is badly hurt."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
       "slug": "fairbridges-mind-remains-with-his-wife",
       "story": "world-abounding",
       "title": "Fairbridge’s mind stays at his wife’s feet",
-      "sequence": 13,
+      "sequence": 21,
       "code": "E721",
       "motif": "Soul journeys from the body",
       "degree": "Analogue",

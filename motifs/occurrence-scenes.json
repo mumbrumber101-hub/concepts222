@@ -199,6 +199,7 @@
   "basil-falsifies-the-market-indicator": 4,
   "basils-club-companions-turn-against-him": 10,
   "bea-stages-the-witches-bonfire": 4,
+  "bears-perform-in-the-volcano-plays": 12,
   "benny-brings-back-the-tunes": 14,
   "bentley-promises-clarinda-half-his-estate": 16,
   "bentley-promises-clarinda-her-choice-of-islands": 8,
@@ -349,6 +350,11 @@
     }
   },
   "conversation-with-the-living-world": 17,
+  "cook-mistakes-peters-voice-for-johns": [
+    1,
+    2,
+    11
+  ],
   "corbey-describes-a-werewolfs-ankles-and-tail": 9,
   "corn-times-the-journey-of-a-thought": 1,
   "crag-takes-out-his-own-dead-body": 19,
@@ -429,9 +435,30 @@
   "emperor-charles-rewards-dorantes-for-saving-spain": 10,
   "end-of-the-line-01": 6,
   "end-of-the-line-02": 7,
-  "end-of-the-line-03": 8,
-  "end-of-the-line-04": 13,
-  "end-of-the-line-05": 14,
+  "end-of-the-line-03": {
+    "primary": 8,
+    "parallels": {
+      "D440": [
+        8
+      ]
+    }
+  },
+  "end-of-the-line-04": {
+    "primary": 13,
+    "parallels": {
+      "H1151": [
+        13
+      ]
+    }
+  },
+  "end-of-the-line-05": {
+    "primary": 14,
+    "parallels": {
+      "H1400": [
+        14
+      ]
+    }
+  },
   "energines-lonely-hearts-letter-gets-the-first-answer": 5,
   "english-plays-the-drums-to-pieces": 4,
   "english-shakes-down-his-cell-walls": 5,
@@ -457,6 +484,7 @@
   "ex-supplies-two-rocks-to-witness-his-motor": 6,
   "eye-hears-the-world-ending": 7,
   "faces-in-the-earth-night-cloud": 9,
+  "fairbridge-finds-judy-through-the-reeds": 4,
   "fairbridge-forgets-his-nightly-visits": 1,
   "fairbridge-gives-the-volcano-the-signal": 14,
   "fairbridges-mind-remains-with-his-wife": 15,
@@ -479,6 +507,10 @@
   "fish-salute-the-argos-passengers": 24,
   "fish-tailed-women-on-the-galaxy-maps": 1,
   "five-seconds-at-moonwick": 2,
+  "flagman-tells-shakelton-where-his-search-will-fail": [
+    9,
+    10
+  ],
   "flaherty-challenges-the-noise-ordinance": {
     "primary": 7,
     "parallels": {
@@ -487,6 +519,8 @@
       ]
     }
   },
+  "flaherty-finds-others-who-see-the-little-people": 13,
+  "flaherty-takes-his-doctors-advice-literally": 5,
   "flammus-foresees-two-deaths": 3,
   "fleece-suspends-duffey-over-the-abyss": 1,
   "flight-in-the-first-age": 15,
@@ -1076,6 +1110,19 @@
   ],
   "johns-reads-the-other-book-of-kings": 14,
   "johns-traces-a-coffee-cup": 11,
+  "johnson-asks-if-the-donkey-is-registered": {
+    "primary": 8,
+    "parallels": {
+      "B200": [
+        8
+      ]
+    }
+  },
+  "johnson-cuts-the-sumacs-appropriations": 8,
+  "johnson-reads-his-own-request-back-to-the-peddler": [
+    15,
+    16
+  ],
   "jouhandeau-makes-revolutionaries-for-rock-head": 9,
   "judy-knows-she-will-miss-the-gathering": 8,
   "judy-points-out-the-buried-people": 4,
@@ -1168,6 +1215,10 @@
   "lavare-08": 14,
   "le-cannonnier-accidentally-shoots-two-boys": 10,
   "least-lass-cries-into-a-crystal-cup": 9,
+  "least-lass-grows-as-tall-as-her-mother": [
+    6,
+    9
+  ],
   "least-lass-learns-to-talk-before-birth": 6,
   "lemuel-asks-for-his-red-sweater": 17,
   "leo-buys-the-garnets": 7,
@@ -1178,6 +1229,7 @@
   "levi-and-gregory-outpace-a-horse-on-foot": 13,
   "lightning-balls-devour-the-glowing-mice": 15,
   "lightning-over-the-model": 4,
+  "lisetta-knows-what-fairbridge-has-dug-up": 4,
   "little-harry-takes-pidgeon-to-the-road": 3,
   "live-it-again-01": 2,
   "live-it-again-02": 4,
@@ -1938,6 +1990,11 @@
   },
   "payment-for-the-missing-trucks": 7,
   "pebbles-on-sorels-window-ledge": 8,
+  "peegosh-overtakes-flambeaus-duesenberg": [
+    1,
+    5,
+    15
+  ],
   "penandrew-takes-prester-johns-gift": 5,
   "penta-nine-reads-the-sellers-mind": 8,
   "people-turn-to-stone-in-the-forgotten-millennium": 6,
@@ -2218,12 +2275,22 @@
   "rainy-day-in-halicarnassus-06": 9,
   "rainy-day-in-halicarnassus-07": 11,
   "ramsworth-warns-against-counting-the-people": 4,
-  "rang-dang-kaloof-01": 1,
+  "rang-dang-kaloof-01": {
+    "primary": 1,
+    "parallels": {
+      "F239.4.3": [
+        1
+      ]
+    }
+  },
   "rang-dang-kaloof-02": 2,
   "rang-dang-kaloof-03": {
     "primary": 3,
     "parallels": {
       "Q551.6": [
+        3
+      ],
+      "D2066": [
         3
       ]
     }
@@ -2329,10 +2396,26 @@
   "royal-licorice-05": 9,
   "royal-licorice-06": 10,
   "royal-licorice-07": 11,
-  "royal-licorice-08": 12,
+  "royal-licorice-08": {
+    "primary": 12,
+    "parallels": {
+      "D1602": [
+        12
+      ]
+    }
+  },
   "royal-licorice-09": 14,
   "royal-licorice-10": 17,
-  "royal-licorice-11": 18,
+  "royal-licorice-11": {
+    "primary": 18,
+    "parallels": {
+      "D1338": [
+        15,
+        16,
+        18
+      ]
+    }
+  },
   "royal-licorice-12": 19,
   "royal-licorice-13": 20,
   "royal-licorice-14": 21,
@@ -2345,6 +2428,8 @@
   "rudisijl-explains-the-animals-music": 12,
   "rudisijls-last-minutes": 19,
   "ruil-dates-the-old-prophecy-to-this-very-day": 1,
+  "rushmore-and-blase-drag-fairbridge-to-safety": 14,
+  "rushmore-recognizes-the-song-of-the-recovering-patients": 3,
   "rusty-returns-his-employers-belongings": 16,
   "sachen-pours-liquor-down-his-baitfish": {
     "primary": 10,
@@ -2511,6 +2596,12 @@
     }
   },
   "shortlegss-rifle-hits-the-glider": 21,
+  "silbersporen-begins-heart-surgery-with-a-paring-knife": [
+    8,
+    9,
+    11
+  ],
+  "silbersporen-describes-a-mole-inside-the-body": 9,
   "simon-lifts-the-passage-coin-from-paper": 3,
   "simons-grin-speaks-on-its-own": 4,
   "simpson-promises-to-keep-the-cubicle-secret": 2,
@@ -2685,6 +2776,7 @@
   "stonefoot-names-the-price-of-the-colosseums-sound": 11,
   "stones-in-the-valley-grieve-for-rome": 23,
   "straitroad-brings-a-drug-charge-against-the-histories": 11,
+  "stuff-plans-to-signal-from-the-boat": 16,
   "summer-turns-to-winter-in-minutes-on-hecube": 18,
   "susie-cracks-the-willow-dancers-glasses": 10,
   "susie-names-the-pebble-angel": 11,
@@ -2699,11 +2791,26 @@
   "task-force-fifty-eight-and-one-half-elias-stakes-his-soul-on-surviving-the-war": 9,
   "task-force-fifty-eight-and-one-half-shoe-horn-gives-the-company-its-death-day": 6,
   "task-force-fifty-eight-and-one-half-stuff-would-take-twenty-years-of-power": 8,
-  "task-force-fifty-eight-and-one-half-the-drinkers-know-everything-for-a-moment": 12,
+  "task-force-fifty-eight-and-one-half-the-drinkers-know-everything-for-a-moment": {
+    "primary": 12,
+    "parallels": {
+      "D1242": [
+        10,
+        12
+      ]
+    }
+  },
   "task-force-fifty-eight-and-one-half-the-four-smell-the-life-around-the-hill": 10,
   "task-force-fifty-eight-and-one-half-the-four-wake-in-a-purgatorial-swamp": 17,
   "task-force-fifty-eight-and-one-half-the-soldiers-can-find-the-same-fishing-spot": 4,
-  "task-force-fifty-eight-and-one-half-the-turtle-sends-the-cuscus-looking-elsewhere": 7,
+  "task-force-fifty-eight-and-one-half-the-turtle-sends-the-cuscus-looking-elsewhere": {
+    "primary": 7,
+    "parallels": {
+      "K500": [
+        7
+      ]
+    }
+  },
   "tea-tells-thorn-he-is-absent": [
     11,
     13
@@ -3187,6 +3294,7 @@
   "the-leviathan-accuses-rousse": 16,
   "the-listener-remembers-the-windlass": 27,
   "the-little-girl-dreams-the-winning-horses": 9,
+  "the-little-visitor-demands-a-street-performance": 7,
   "the-living-can-vouch-for-it": 3,
   "the-locator-names-his-price-for-an-hours-silence": 1,
   "the-lords-repeat-the-seedmans-thoughts": 15,
@@ -3520,7 +3628,15 @@
   "the-roadside-chapels-share-money-and-food": 11,
   "the-robbery-of-the-cheesemakers": 16,
   "the-robin-answers-matthew": 8,
-  "the-rocks-promise-fairbridge-a-partner": 3,
+  "the-rocks-promise-fairbridge-a-partner": {
+    "primary": 3,
+    "parallels": {
+      "D1812": [
+        3,
+        9
+      ]
+    }
+  },
   "the-rod-and-the-ring-01": 1,
   "the-rod-and-the-ring-02": 2,
   "the-rod-and-the-ring-03": {
@@ -3765,9 +3881,11 @@
   "the-visitor-in-miniature": 20,
   "the-visitors-bring-back-the-missing-highland": 9,
   "the-visitors-carry-off-los-angeles": 11,
+  "the-visitors-eat-the-lizards-detachable-tails": 3,
   "the-visitors-explain-why-they-left-the-little-sky": 6,
   "the-voice-that-rouses-chalky": 24,
   "the-voices-in-the-broken-effigies": 6,
+  "the-volcano-and-the-sculptors-make-a-mural": 12,
   "the-volcano-breaks-the-glass": 8,
   "the-walking-plants-in-the-museum": 22,
   "the-wardens-treat-the-groups-remaining-palms": [
