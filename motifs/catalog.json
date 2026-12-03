@@ -4563,20 +4563,52 @@
       "sceneNumber": 2
     },
     {
+      "slug": "electronic-cores-attract-or-repel-the-bat",
+      "story": "the-all-star-series",
+      "title": "An electronic core draws the ball toward the bat",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D1420",
+          "text": "Before the league fixed the materials of the baseball, an electronic core could make bat and ball draw together. Baughman gives the pulling power to a magic object. The players use electromagnetism and can also make the two repel."
+        }
+      ],
+      "code": "D1420",
+      "motif": "A magic object draws a person or thing to it",
+      "degree": "Analogue",
+      "sceneNumber": 2
+    },
+    {
       "slug": "andy-amphi-jumps-for-fly-balls",
       "story": "the-all-star-series",
       "title": "Andy Amphi springs after a high fly",
-      "sequence": 2,
+      "sequence": 3,
       "code": "X1342.2(d)",
       "motif": "A bullfrog leaps a hundred yards into the air and catches a chickenhawk",
       "degree": "Analogue",
       "sceneNumber": 3
     },
     {
+      "slug": "gobbo-is-chosen-to-break-the-playing-barrier",
+      "story": "the-all-star-series",
+      "title": "Gobbo is the first giant toad chosen to play",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "Gobbo is the first giant toad chosen to cross baseball’s playing barrier. The announcer remembers prejudice against the newcomers and says it faded once players such as Gimpy Grenouille and Andy Amphi became stars."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 3
+    },
+    {
       "slug": "gobbo-swallows-the-ball",
       "story": "the-all-star-series",
       "title": "Gobbo swallows the baseball and holds up play",
-      "sequence": 3,
+      "sequence": 5,
       "code": "X1342.3",
       "motif": "A frog eats a plowshare",
       "degree": "Analogue",
@@ -4593,17 +4625,33 @@
       "slug": "moxie-materializes-a-ball-for-the-tag",
       "story": "the-all-star-series",
       "title": "Moxie conjures a spare ball at second base",
-      "sequence": 4,
+      "sequence": 6,
       "code": "K10",
       "motif": "An athletic contest won by deception",
       "degree": "Analogue",
       "sceneNumber": 5
     },
     {
+      "slug": "moxie-buries-the-diamond-in-baseballs",
+      "story": "the-all-star-series",
+      "title": "Moxie buries the diamond in baseballs",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "G295*",
+          "text": "When the umpires confiscate his spare balls, Moxie makes baseballs rise from the ground and fall like hail. They vanish when the owners try to collect them. The announcers call the second baseman a materializer."
+        }
+      ],
+      "code": "G295*",
+      "motif": "A witch or wizard performs impossible deeds",
+      "degree": "Analogue",
+      "sceneNumber": 6
+    },
+    {
       "slug": "sammy-spans-the-distance-between-bases",
       "story": "the-all-star-series",
       "title": "Sammy can reach two bases at once",
-      "sequence": 5,
+      "sequence": 8,
       "code": "X1321.1.1",
       "motif": "A remarkably long snake",
       "degree": "Close parallel",
@@ -4620,17 +4668,33 @@
       "slug": "sammy-tells-stories-on-the-banquet-circuit",
       "story": "the-all-star-series",
       "title": "Sammy coils beside banquet tables to tell stories",
-      "sequence": 6,
+      "sequence": 9,
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
       "sceneNumber": 8
     },
     {
+      "slug": "octopus-ballplayers-hold-out-for-money",
+      "story": "the-all-star-series",
+      "title": "Octopus ballplayers hold out for higher pay",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "Octopuses qualify for league play under the eight-leg rule. Their clubs pay large bonuses and salaries, and the players hold out for money. The announcer recognizes a professional ballplayer’s bargaining habits in the octopuses."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
       "slug": "the-imperator-insists-on-horsehide",
       "story": "the-all-star-series",
       "title": "The Imperator keeps baseball tied to the last horse",
-      "sequence": 7,
+      "sequence": 11,
       "code": "J1161.1",
       "motif": "Three depositors can reclaim their money when all three ask for it",
       "degree": "Analogue",
@@ -7008,20 +7072,78 @@
       "sceneNumber": 5
     },
     {
+      "slug": "the-customers-lose-patience-with-matthew",
+      "story": "bright-coins-in-never-ending-stream",
+      "title": "The customers lose patience with Matthew",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "W196",
+          "text": "Customers waiting behind Matthew grow furious as he counts. Even paying for a lunch-counter meal takes him five or six minutes."
+        }
+      ],
+      "code": "W196",
+      "motif": "Lack of patience",
+      "degree": "Close parallel",
+      "sceneNumber": 1
+    },
+    {
       "slug": "matthew-quoin-recalls-his-bargain",
       "story": "bright-coins-in-never-ending-stream",
       "title": "Matthew Quoin recalls his bargain",
-      "sequence": 1,
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "M250",
+          "text": "Matthew says the bargain lets him live as long as he wishes. Facing hunger and old age, he explains what it would take for him to die. He would first have to give up."
+        },
+        {
+          "code": "J2080",
+          "text": "Matthew won every point over the purse’s construction and its guarantee. He sees the joke when each dime takes seconds to retrieve. The narrow opening matters more with every drop in denomination."
+        },
+        {
+          "code": "K551",
+          "text": "Matthew says that he can die only after he gives up drawing coins. Hungry enough to ask a robin for food, he still refuses to give up. He names no executioner or appointed hour."
+        }
+      ],
       "code": "M211.11*(c)",
       "motif": "A man sells his soul and gets a hatful of gold from the chimney whenever he needs it",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "M250",
+          "motif": "Promises connected with death",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2,
+            7
+          ]
+        },
+        {
+          "code": "J2080",
+          "motif": "Foolish bargains",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5
+          ]
+        },
+        {
+          "code": "K551",
+          "motif": "Respite from death granted until a particular act is performed",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 2
     },
     {
       "slug": "one-more-coin-in-matthews-pocketbook",
       "story": "bright-coins-in-never-ending-stream",
       "title": "One more coin in Matthew’s pocketbook",
-      "sequence": 2,
+      "sequence": 3,
       "code": "D1652.5",
       "motif": "Inexhaustible vessel",
       "degree": "Close parallel",
@@ -7031,7 +7153,7 @@
       "slug": "matthew-sells-his-pennies-for-scrap",
       "story": "bright-coins-in-never-ending-stream",
       "title": "Matthew sells his pennies for scrap",
-      "sequence": 3,
+      "sequence": 4,
       "assignmentGlosses": [
         {
           "code": "U60",
@@ -7047,10 +7169,29 @@
       ]
     },
     {
+      "slug": "matthew-refuses-to-concede-the-bargain",
+      "story": "bright-coins-in-never-ending-stream",
+      "title": "Matthew refuses to concede the bargain",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "W167",
+          "text": "His partner boasted of never losing a bargain. Matthew would sooner work all day for a meal and ask a robin for half a worm than admit the other man got the better of him."
+        }
+      ],
+      "code": "W167",
+      "motif": "Stubbornness",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        7,
+        8
+      ]
+    },
+    {
       "slug": "the-robin-answers-matthew",
       "story": "bright-coins-in-never-ending-stream",
       "title": "The robin answers Matthew",
-      "sequence": 4,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "B530",
@@ -12200,10 +12341,32 @@
       "sceneNumber": 23
     },
     {
+      "slug": "the-mountains-are-made-anew-each-morning",
+      "story": "frog-on-the-mountain",
+      "title": "The mountains are made anew each morning",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "A960",
+          "text": "The opening legend says the mountains are made anew every morning. Garamask arranges to wake among them so that he can see them at first light."
+        }
+      ],
+      "code": "A960",
+      "motif": "Creation of mountains",
+      "degree": "Broad heading",
+      "sceneNumber": 1
+    },
+    {
       "slug": "allyn-names-ocras",
       "story": "frog-on-the-mountain",
       "title": "Allyn names his murderer",
-      "sequence": 1,
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "E234.0.1",
+          "text": "Allyn asks Garamask to avenge him and renews the request on the mountain. Garamask still intends to arrest the killer when the story ends."
+        }
+      ],
       "code": "E231.1",
       "motif": "A ghost names its murderer",
       "degree": "Close parallel",
@@ -12212,15 +12375,62 @@
           "code": "D1810.8.2.3",
           "motif": "Murder disclosed in a dream",
           "degree": "Close parallel"
+        },
+        {
+          "code": "E234.0.1",
+          "motif": "Ghost returns to demand vengeance",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            2,
+            7
+          ]
         }
       ],
       "sceneNumber": 2
     },
     {
+      "slug": "garamask-recognizes-the-panther-of-legend",
+      "story": "frog-on-the-mountain",
+      "title": "Garamask recognizes the panther of legend",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B10",
+          "text": "Garamask recognizes the panther of World legend in the spoor of Sinek. When the animal stands and fights, he sees the spirit that sets it apart from other sineks."
+        }
+      ],
+      "code": "B10",
+      "motif": "Mythical beasts",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "slug": "the-boulder-intended-for-garamask-fells-sinek",
+      "story": "frog-on-the-mountain",
+      "title": "The boulder intended for Garamask fells Sinek",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "N620",
+          "text": "Chavo aims a boulder at Garamask to send him over the edge. It strikes Sinek as the panther closes on the hunter, and the quarry falls instead."
+        }
+      ],
+      "code": "N620",
+      "motif": "Accidental success in hunting or fishing",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        4,
+        5
+      ]
+    },
+    {
       "slug": "part-of-sinek-passes-into-garamask",
       "story": "frog-on-the-mountain",
       "title": "Sinek’s spirit passes into the hunter",
-      "sequence": 2,
+      "sequence": 5,
       "code": "E720",
       "motif": "A soul leaves or enters a body",
       "degree": "Broad heading",
@@ -12230,7 +12440,7 @@
       "slug": "chavo-makes-the-stones-dance",
       "story": "frog-on-the-mountain",
       "title": "The stones dance to Chavo’s playing",
-      "sequence": 3,
+      "sequence": 6,
       "code": "D1641.2.6*",
       "motif": "Stones dance",
       "degree": "Close parallel",
@@ -12247,43 +12457,157 @@
       "slug": "allyn-warns-garamask-on-the-mountain",
       "story": "frog-on-the-mountain",
       "title": "Allyn warns Garamask on the mountain",
-      "sequence": 4,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1810.8.3.2",
+          "text": "Allyn advises Garamask in a dream to weaken the bridge after crossing. Garamask recognizes the climbing line as the bridge. It gives way under the three companions coming to help Chavo."
+        }
+      ],
       "code": "E363.3",
       "motif": "A ghost warns the living",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1810.8.3.2",
+          "motif": "A dream warns of danger and allows it to be averted",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            11,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 7
+    },
+    {
+      "slug": "chavo-saves-the-hunter-from-the-king-bear",
+      "story": "frog-on-the-mountain",
+      "title": "Chavo saves the hunter from the king bear",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "When Riksino has Garamask in its jaws, Chavo kills the bear and frees him. Chavo later explains that he wants the hunter’s body for his own people."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
+      "slug": "chavo-defends-the-holy-instrument-of-the-oganta",
+      "story": "frog-on-the-mountain",
+      "title": "Chavo defends the holy instrument of the Oganta",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "V130",
+          "text": "Chavo keeps playing the hittur while Garamask blames guitars for the decline of whole countries. To the Oganta it is their holy instrument, which Chavo says they will give up if they ever become Rogha."
+        }
+      ],
+      "code": "V130",
+      "motif": "Sacred objects used in worship",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
+      "slug": "chavo-places-the-birds-nests-on-successive-moons",
+      "story": "frog-on-the-mountain",
+      "title": "Chavo places the birds’ nests on successive moons",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "B750",
+          "text": "Chavo says the champion Shasos nests on the third moon. He assigns the other birds to successively nearer moons and says only small birds nest on the planet. Garamask hears this on the climb."
+        }
+      ],
+      "code": "B750",
+      "motif": "Fanciful habits of animals",
+      "degree": "Broad heading",
+      "sceneNumber": 10
+    },
+    {
+      "slug": "chavo-climbs-the-overhang-in-full-armor",
+      "story": "frog-on-the-mountain",
+      "title": "Chavo climbs the overhang in full armor",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "X968*",
+          "text": "Garamask watches Chavo climb the overhang in full armor. Four times the cliff hides him from view before he lowers the line. Baughman lists the remarkable climber among tall tales."
+        }
+      ],
+      "code": "X968*",
+      "motif": "A remarkable climber",
+      "degree": "Analogue",
+      "sceneNumber": 10
     },
     {
       "slug": "four-rogha-from-one",
       "story": "frog-on-the-mountain",
       "title": "Four Rogha from one",
-      "sequence": 5,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "Chavo says that after two years as a Rogha, Treorai will be killed so that four others can mature by eating his back-brains. He presents the loss of one adult as the price of restoring their people. Treorai is still alive when the story ends."
+        }
+      ],
       "code": "G10",
       "motif": "Cannibalism",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "S260",
+          "motif": "Sacrifices",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
       "slug": "garamask-must-hunt-the-one-true-bearer-of-each-name",
       "story": "frog-on-the-mountain",
       "title": "Garamask must hunt the one true bearer of each name",
-      "sequence": 6,
+      "sequence": 13,
       "assignmentGlosses": [
         {
           "code": "H1300",
           "text": "The mistaken bear makes the condition of the hunt plain. Another animal of the same kind cannot stand in for the individual sought."
+        },
+        {
+          "code": "H1150",
+          "text": "Treorai describes killing all four prey as the test. The fourth encounter pits hunter and guide against each other, and its outcome is left open."
         }
       ],
       "code": "H1300",
       "motif": "A quest for something unique",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "H1150",
+          "motif": "Tasks of stealing, capturing, or slaying",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3,
+            11,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
       "slug": "garamask-knows-the-king-bear-by-his-smell",
       "story": "frog-on-the-mountain",
       "title": "Garamask knows the king bear by his smell",
-      "sequence": 7,
+      "sequence": 14,
       "assignmentGlosses": [
         {
           "code": "B730",
@@ -12294,6 +12618,41 @@
       "motif": "Fanciful color or smell of animals",
       "degree": "Broad heading",
       "sceneNumber": 8
+    },
+    {
+      "slug": "the-weakened-rope-gives-way-under-chavos-companions",
+      "story": "frog-on-the-mountain",
+      "title": "The weakened rope gives way under Chavo’s companions",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "K924",
+          "text": "Allyn calls the climbing line a bridge. After Garamask crosses, he weakens it, and Chavo’s three companions fall when it gives way. In Baughman the crossing is a drawbridge and the pursuer is a giant."
+        }
+      ],
+      "code": "K924",
+      "motif": "A partly cut drawbridge gives way under a giant",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        11,
+        12
+      ]
+    },
+    {
+      "slug": "ocras-changes-after-eating-allyns-back-brains",
+      "story": "frog-on-the-mountain",
+      "title": "Ocras changes after eating Allyn’s back-brains",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "D1030",
+          "text": "Chavo says Ocras ate Allyn’s back-brains and became the Rogha whom Garamask met at Mountain-Foot. This killing revealed that certain human hunters can supply the stimulus for a change the Oganta formerly made unaided."
+        }
+      ],
+      "code": "D1030",
+      "motif": "Magic food",
+      "degree": "Analogue",
+      "sceneNumber": 11
     },
     {
       "slug": "the-fire-drakes-bite",
@@ -13185,9 +13544,25 @@
       "story": "girl-of-the-month",
       "title": "Moluney misses Ginger’s invitation while discussing courtesans",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "J2210",
+          "text": "Moluney asks Ginger if she is a hetaera. When she says she does not know what one is, he concludes that she must have led a sheltered life."
+        }
+      ],
       "code": "J1745",
       "motif": "Absurd ignorance of sex",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J2210",
+          "motif": "A faulty assumption leads to an absurd conclusion",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
@@ -13892,9 +14267,25 @@
       "story": "great-tom-fool",
       "title": "Shakespeare takes the stand",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "K1887",
+          "text": "Thunder and a groan like the hinges of time announce Shakespeare. The three machines watch to see what effect their devices have on the audience."
+        }
+      ],
       "code": "E380",
       "motif": "A ghost is summoned",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1887",
+          "motif": "Illusory sounds",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
@@ -13946,40 +14337,104 @@
       ]
     },
     {
+      "slug": "cromwell-lends-to-kings",
+      "story": "great-tom-fool",
+      "title": "Cromwell lends to kings",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Cromwell recalls going from a Putney beerhouse keeper’s son and a wandering soldier to a lender to kings and Earl of Essex. He credits his intelligence and his command of administration."
+        }
+      ],
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Analogue",
+      "sceneNumber": 10
+    },
+    {
       "slug": "the-name-in-mores-glass-globe",
       "story": "great-tom-fool",
       "title": "The name in More’s glass globe",
-      "sequence": 6,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1323.4",
+          "text": "More says he asked the spirits in a glass globe who would speak with his voice a century later. He heard the name Shakespeare in reply."
+        }
+      ],
       "code": "D1821.3.7.3",
       "motif": "Crystal gazing",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1323.4",
+          "motif": "A sphere gives clairvoyant sight",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
       "slug": "wolsey-translates-the-sales-prompt",
       "story": "great-tom-fool",
       "title": "Wolsey translates the sales prompt",
-      "sequence": 7,
+      "sequence": 8,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
       "sceneNumber": 16
     },
     {
+      "slug": "the-ipswich-butchers-son-becomes-a-cardinal",
+      "story": "great-tom-fool",
+      "title": "The Ipswich butcher’s son becomes a cardinal",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "L160",
+          "text": "Wolsey traces his rise from an Ipswich hog butcher’s household to the offices of archbishop, cardinal and Lord Chancellor. He twice reached for the papacy and fell short."
+        }
+      ],
+      "code": "L160",
+      "motif": "Success of the unpromising hero",
+      "degree": "Analogue",
+      "sceneNumber": 16
+    },
+    {
       "slug": "dudes-second-flash-of-the-portraits",
       "story": "great-tom-fool",
       "title": "Dude’s second flash of the portraits",
-      "sequence": 8,
+      "sequence": 10,
       "code": "J2460",
       "motif": "Literal obedience",
       "degree": "Analogue",
       "sceneNumber": 18
     },
     {
+      "slug": "dude-flashes-the-original-portraits",
+      "story": "great-tom-fool",
+      "title": "Dude flashes the original portraits",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "K1870",
+          "text": "Shepherd catches Dude projecting each old portrait as its witness appears. Spectators who think they have recognized the men from paintings have just been shown the paintings themselves."
+        }
+      ],
+      "code": "K1870",
+      "motif": "Illusions",
+      "degree": "Close parallel",
+      "sceneNumber": 18
+    },
+    {
       "slug": "the-bids-for-the-greater-coffer",
       "story": "great-tom-fool",
       "title": "The bids for the greater coffer",
-      "sequence": 9,
+      "sequence": 12,
       "code": "K100",
       "motif": "A deceptive bargain",
       "degree": "Analogue",
@@ -13989,16 +14444,30 @@
       "slug": "cromwell-describes-his-centuries-in-purgatory",
       "story": "great-tom-fool",
       "title": "Cromwell describes his centuries in Purgatory",
-      "sequence": 10,
+      "sequence": 13,
       "assignmentGlosses": [
         {
           "code": "Q520",
           "text": "The suffering is Cromwell’s own account of the penance that followed his death."
+        },
+        {
+          "code": "Q521",
+          "text": "Cromwell calls his stay in Purgatory temporary and counts its duration in centuries. He finds the waiting tedious and the flames particularly trying for a man of his size."
         }
       ],
       "code": "Q520",
       "motif": "Penances",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "Q521",
+          "motif": "Tedious penances",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {

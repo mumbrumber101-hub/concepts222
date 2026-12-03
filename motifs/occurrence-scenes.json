@@ -109,8 +109,25 @@
   "alexandria-compared-with-hell": 9,
   "alfred-knows-when-the-egg-in-arabia-is-ready-to-hatch": 16,
   "alfred-trades-stones-that-preserve-a-panorama": 10,
-  "allyn-names-ocras": 2,
-  "allyn-warns-garamask-on-the-mountain": 7,
+  "allyn-names-ocras": {
+    "primary": 2,
+    "parallels": {
+      "E234.0.1": [
+        2,
+        7
+      ]
+    }
+  },
+  "allyn-warns-garamask-on-the-mountain": {
+    "primary": 7,
+    "parallels": {
+      "D1810.8.3.2": [
+        7,
+        11,
+        12
+      ]
+    }
+  },
   "aloys-begs-for-his-meal-before-the-prize-ceremony": 3,
   "amata-describes-the-shape-of-a-soul": 6,
   "amelia-draws-rain-into-the-birdbath": 3,
@@ -253,7 +270,11 @@
   "chancel-travels-in-the-shape-of-a-bear": 15,
   "chara-foretells-the-last-birth": 10,
   "charles-revalues-his-loss": 21,
+  "chavo-climbs-the-overhang-in-full-armor": 10,
+  "chavo-defends-the-holy-instrument-of-the-oganta": 9,
   "chavo-makes-the-stones-dance": 6,
+  "chavo-places-the-birds-nests-on-successive-moons": 10,
+  "chavo-saves-the-hunter-from-the-king-bear": 8,
   "chicago-beneath-the-blue-island-swamp": 5,
   "children-are-offered-to-moloch": {
     "primary": 12,
@@ -316,7 +337,15 @@
   "cris-builds-a-reputation-for-goldbeater": 3,
   "cris-steps-between-the-cousins-and-gets-a-beating": 13,
   "crocker-is-shot-for-his-vote": 18,
-  "cromwell-describes-his-centuries-in-purgatory": 11,
+  "cromwell-describes-his-centuries-in-purgatory": {
+    "primary": 11,
+    "parallels": {
+      "Q521": [
+        11
+      ]
+    }
+  },
+  "cromwell-lends-to-kings": 10,
   "curtis-beats-the-milk-bottle-game": {
     "primary": 8,
     "parallels": {
@@ -355,6 +384,7 @@
   "draoi-bargains-for-a-single-year-of-riches": 6,
   "draois-crow-takes-his-place": 5,
   "dreams-on-the-household-windows": 7,
+  "dude-flashes-the-original-portraits": 18,
   "dudes-second-flash-of-the-portraits": 18,
   "duffey-drinks-against-the-coming-thirst": 19,
   "duffey-speaks-and-the-stutter-ceases": 16,
@@ -372,6 +402,7 @@
   "edith-recognizes-judys-wrists-and-ankles": 5,
   "eimer-predicts-the-finding-of-frozen-cattle": 7,
   "eimer-prepares-a-refuge-on-the-equator": 4,
+  "electronic-cores-attract-or-repel-the-bat": 2,
   "elmer-offers-fulgence-half-a-minute": 12,
   "elroy-eats-from-his-own-dog-bowl": 13,
   "emma-collins-breaks-character": 43,
@@ -434,7 +465,14 @@
   "floating-justice-promises-the-weakest-a-treasure": 2,
   "florin-converses-with-his-newspaper": 1,
   "forgotten-parades-fill-the-gap-between-house-and-garages": 11,
-  "four-rogha-from-one": 11,
+  "four-rogha-from-one": {
+    "primary": 11,
+    "parallels": {
+      "S260": [
+        11
+      ]
+    }
+  },
   "four-words-in-thirty-pages": 7,
   "frank-sees-the-bunker-escape": 12,
   "franks-substitute-in-the-mansion": 11,
@@ -452,7 +490,20 @@
     15
   ],
   "garamask-knows-the-king-bear-by-his-smell": 8,
-  "garamask-must-hunt-the-one-true-bearer-of-each-name": 8,
+  "garamask-must-hunt-the-one-true-bearer-of-each-name": {
+    "primary": 8,
+    "parallels": {
+      "H1150": [
+        3,
+        11,
+        12
+      ]
+    }
+  },
+  "garamask-recognizes-the-panther-of-legend": [
+    4,
+    5
+  ],
   "george-dunsworth-phones-in-as-god": 6,
   "george-foresees-his-own-death": 9,
   "george-leaves-the-shackles": 23,
@@ -482,9 +533,17 @@
   "girl-of-the-month-01": 4,
   "girl-of-the-month-02": 4,
   "girl-of-the-month-03": 6,
-  "girl-of-the-month-04": 8,
+  "girl-of-the-month-04": {
+    "primary": 8,
+    "parallels": {
+      "J2210": [
+        8
+      ]
+    }
+  },
   "girl-of-the-month-05": 9,
   "glass-witches-fly-in-hobbles-workshop": 5,
+  "gobbo-is-chosen-to-break-the-playing-barrier": 3,
   "gobbo-swallows-the-ball": 4,
   "gold-and-banknotes-for-eva": 7,
   "goldbeater-answers-cris-about-who-made-him": 8,
@@ -1326,7 +1385,26 @@
   "mary-virginias-greeting-shakes-the-chandeliers": 6,
   "marys-grimace-reaches-the-counter": 6,
   "mathilde-at-the-window": 8,
-  "matthew-quoin-recalls-his-bargain": 2,
+  "matthew-quoin-recalls-his-bargain": {
+    "primary": 2,
+    "parallels": {
+      "M250": [
+        2,
+        7
+      ],
+      "J2080": [
+        5
+      ],
+      "K551": [
+        7,
+        8
+      ]
+    }
+  },
+  "matthew-refuses-to-concede-the-bargain": [
+    7,
+    8
+  ],
   "matthew-sells-his-pennies-for-scrap": [
     5,
     6
@@ -1415,6 +1493,7 @@
   "moscow-asks-washington-to-stop-the-snow": 14,
   "mose-walks-out-of-his-captors-hands": 10,
   "mousers-machine-composes-a-work-of-philosophy": 5,
+  "moxie-buries-the-diamond-in-baseballs": 6,
   "moxie-materializes-a-ball-for-the-tag": 5,
   "moysha-consults-the-talking-bird": 8,
   "mr-hamadryad-01": 1,
@@ -1507,6 +1586,8 @@
   "nor-limestone-islands-11": 21,
   "nor-limestone-islands-12": 22,
   "oak-in-the-argos-wheel": 5,
+  "ocras-changes-after-eating-allyns-back-brains": 11,
+  "octopus-ballplayers-hold-out-for-money": 9,
   "of-laughter-and-the-love-of-friends-01": 2,
   "of-laughter-and-the-love-of-friends-02": 5,
   "of-laughter-and-the-love-of-friends-03": 6,
@@ -2346,7 +2427,14 @@
   "shackleton-calls-the-animals-by-name": 5,
   "shackleton-scolds-his-dead-wife": 15,
   "shadow-moses-speaks-first": 13,
-  "shakespeare-takes-the-stand": 5,
+  "shakespeare-takes-the-stand": {
+    "primary": 5,
+    "parallels": {
+      "K1887": [
+        5
+      ]
+    }
+  },
   "shakespeares-account-of-toms-doubles": 7,
   "shakespeares-lesser-coffer": 6,
   "sharecropper-promises-to-bury-tell": 18,
@@ -2669,6 +2757,10 @@
       ]
     }
   },
+  "the-boulder-intended-for-garamask-fells-sinek": [
+    4,
+    5
+  ],
   "the-boy-king-makes-clay-birds-fly": {
     "primary": 34,
     "parallels": {
@@ -2779,6 +2871,7 @@
   },
   "the-crossing-to-dingle": 19,
   "the-crystal-insects-fall": 2,
+  "the-customers-lose-patience-with-matthew": 1,
   "the-dactyls-and-the-first-numbers": 14,
   "the-dead-cid-leads-his-army-on-horseback": 25,
   "the-dead-eagle-encourages-peter": 16,
@@ -2961,6 +3054,7 @@
   ],
   "the-interpreter-proposes-jet-tails": 8,
   "the-investigators-blame-the-answering-clock": 11,
+  "the-ipswich-butchers-son-becomes-a-cardinal": 16,
   "the-iron-boy-at-supper": 5,
   "the-islanders-await-finns-return": 6,
   "the-islands-bronze-thunder": 18,
@@ -3186,6 +3280,7 @@
   "the-most-forgettable-story-in-the-world-05": 10,
   "the-mother-ship-below-the-horizon": 19,
   "the-mountain-casts-itself-into-the-sea": 14,
+  "the-mountains-are-made-anew-each-morning": 1,
   "the-mourners-play-for-george": 29,
   "the-mouse-laughs-at-salt": 18,
   "the-moving-pape-jaune-cards": 7,
@@ -3194,7 +3289,14 @@
     11,
     13
   ],
-  "the-name-in-mores-glass-globe": 13,
+  "the-name-in-mores-glass-globe": {
+    "primary": 13,
+    "parallels": {
+      "D1323.4": [
+        13
+      ]
+    }
+  },
   "the-name-johnston-must-keep-secret": 16,
   "the-name-on-szilds-papers": 4,
   "the-narrator-recounts-the-broken-mirror": 10,
@@ -3574,6 +3676,10 @@
     5,
     10,
     11
+  ],
+  "the-weakened-rope-gives-way-under-chavos-companions": [
+    11,
+    12
   ],
   "the-weirdest-world-billy-moves-his-exhibit-into-the-snake-house": 8,
   "the-weirdest-world-eustace-and-pete-turn-their-gifts-against-their-friend": {
