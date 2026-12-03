@@ -17,6 +17,10 @@
   "a-dolphin-dictates-an-algebra": 7,
   "a-fish-and-a-horse-in-the-same-carving": 2,
   "a-glacier-on-the-reel-and-a-draft-in-the-barn": 10,
+  "a-hero-tears-off-one-of-grendels-finger-joints": [
+    2,
+    8
+  ],
   "a-little-man-like-justin-kicks-the-judge": 19,
   "a-luminous-ghost-dog-walks-in-the-local-legend": {
     "primary": 23,
@@ -49,6 +53,7 @@
   },
   "a-second-helping-for-margaret": 3,
   "a-skandia-woman-gives-truman-fertility-charms": 7,
+  "a-snail-bees-and-birds-guide-the-eight-friends": 12,
   "a-snake-seizes-hugos-hand": 4,
   "a-special-condition-in-summit-city-chief-punches-commissioner": 8,
   "a-special-condition-in-summit-city-communication-restored": 13,
@@ -145,6 +150,7 @@
     }
   },
   "aloys-begs-for-his-meal-before-the-prize-ceremony": 3,
+  "aloysius-remembers-conning-the-restaurant-keeper": 18,
   "amata-describes-the-shape-of-a-soul": 6,
   "amelia-draws-rain-into-the-birdbath": 3,
   "an-eight-year-old-makes-new-glasses-for-miss-munch": 3,
@@ -221,6 +227,14 @@
   "bigheart-on-horseback": 4,
   "bighearts-forecast-for-the-motorcar": 5,
   "birds-freeze-above-the-argo": 2,
+  "bishop-helps-take-the-storm-dead-out-to-sea": 12,
+  "bishop-learns-from-watching-the-three-men": 13,
+  "bishop-saves-three-lives-during-the-storm": 11,
+  "bishop-urges-rosa-to-leave-galveston": [
+    8,
+    9,
+    12
+  ],
   "black-lightning-in-the-study": [
     13,
     15,
@@ -265,6 +279,7 @@
   "camiroi-schoolchildren-who-resist-discipline-are-hanged": 6,
   "carnadine-questions-mccarty-about-judges": 12,
   "carnadines-needle": 13,
+  "carol-leads-the-guests-to-the-sewer-party": 5,
   "casads-arrow-hangs-after-the-shaft-has-fallen": 2,
   "casey-borrows-the-collectors-issues-to-burn-them": 1,
   "casey-gives-prescott-a-ghostly-body-of-his-own": 12,
@@ -397,6 +412,7 @@
   "dig-a-crooked-hole-08": 16,
   "diogenes-calls-in-another-diogenes": 5,
   "disembodied-minds-enter-the-housings": 4,
+  "doctor-drakos-gets-austro-breathing-again": 25,
   "domitilla-stills-the-machines": [
     4,
     13
@@ -419,7 +435,11 @@
   "duffey-speaks-to-his-own-likeness": 21,
   "duffeys-ashes-smoke-when-his-flesh-returns": 22,
   "duffeys-bones-resume-the-helm": 20,
-  "duffeys-dinner-invitation": 28,
+  "duffeys-dinner-invitation": [
+    28,
+    33,
+    36
+  ],
   "duffeys-red-peach-rod": 11,
   "duffeys-voyages-take-scarcely-a-day-ashore": 35,
   "each-person-thinks-the-jonah-fish-swallowed-him-alone": 5,
@@ -659,6 +679,8 @@
   "gregory-and-his-horse-are-cast-asleep": 11,
   "gregory-asks-when-the-birds-entrails-were-read": 7,
   "gregory-laughs-away-azazels-visions": 4,
+  "grendel-calls-boys-down-to-the-sewer": 2,
+  "grendel-seizes-rogers-boat": 8,
   "gretchen-finds-the-hamster": 13,
   "grimoire-kills-the-man-certified-dead": 6,
   "grimoire-names-the-flaw-in-his-perfect-murder": 10,
@@ -802,8 +824,18 @@
       ]
     }
   },
-  "hermione-gets-the-last-word": 4,
-  "hermiones-eyes-show-two-colors": 3,
+  "hermione-gets-the-last-word": [
+    4,
+    11
+  ],
+  "hermiones-eyes-show-two-colors": {
+    "primary": 3,
+    "parallels": {
+      "F1068": [
+        3
+      ]
+    }
+  },
   "heros-plays-what-his-father-thinks": 12,
   "hexe-kills-conrad-in-the-courtroom": 16,
   "hexe-knows-the-name-of-the-quarry": 6,
@@ -1097,6 +1129,10 @@
   "joe-snows-prophecy": 13,
   "joe-spade-races-the-computer": 3,
   "joe-spades-friendly-slap": 2,
+  "john-foretells-that-his-heirs-will-pass-on-the-blessing": [
+    14,
+    19
+  ],
   "john-salt-01": 4,
   "john-salt-02": 7,
   "john-salt-03": 8,
@@ -1179,6 +1215,11 @@
   "karl-acquires-the-donors-accomplishments": 10,
   "karl-picks-up-wisdom-through-experience": 17,
   "kate-klunks-couplers": 9,
+  "khalid-helps-the-researchers-change-the-broadcast": [
+    19,
+    20,
+    21
+  ],
   "king-and-elroy-agree-on-their-next-move": 3,
   "king-cardinal-is-as-big-as-a-turkey": 2,
   "king-races-the-closing-gate": 4,
@@ -1297,6 +1338,7 @@
   "lord-torpedo-lord-gyroscope-sweet-clover": 28,
   "lord-torpedo-lord-gyroscope-third-apple": 11,
   "lord-torpedo-lord-gyroscope-turnover": 19,
+  "lorenzo-employs-the-guardian-dragons-father": 11,
   "loretta-breathes-and-laughs": 4,
   "loretta-reports-what-house-mice-do": 6,
   "loretta-sheds-sawdust-when-she-winks": 10,
@@ -1576,6 +1618,11 @@
   "mcskee-tells-sour-john-how-he-drowned": 6,
   "mcskees-breakfast": 1,
   "mcskees-last-meal-outlasts-the-hour-for-hanging": 3,
+  "melas-remembers-food-for-the-five-men": [
+    13,
+    19,
+    20
+  ],
   "michael-teaches-the-monkeys-to-talk": 3,
   "midas-reaches-tells-door-before-the-summons": 7,
   "miller-fills-the-boat-from-his-fishing-line": 3,
@@ -1714,6 +1761,10 @@
   "of-laughter-and-the-love-of-friends-09": 17,
   "of-laughter-and-the-love-of-friends-10": 18,
   "offerings-before-the-last-conclave": 17,
+  "ogres-orange-gives-simpson-a-taste-for-murder": [
+    7,
+    8
+  ],
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-01": 2,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-02": 3,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-03": 4,
@@ -1832,7 +1883,14 @@
   "old-halloweens-on-the-guna-slopes-06": 6,
   "old-halloweens-on-the-guna-slopes-07": 7,
   "old-halloweens-on-the-guna-slopes-08": 8,
-  "old-halloweens-on-the-guna-slopes-09": 9,
+  "old-halloweens-on-the-guna-slopes-09": {
+    "primary": 9,
+    "parallels": {
+      "R100": [
+        9
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-10": 12,
   "old-halloweens-on-the-guna-slopes-11": 15,
   "old-halloweens-on-the-guna-slopes-12": 16,
@@ -1845,7 +1903,14 @@
       ]
     }
   },
-  "old-halloweens-on-the-guna-slopes-15": 21,
+  "old-halloweens-on-the-guna-slopes-15": {
+    "primary": 21,
+    "parallels": {
+      "B211.1.8": [
+        21
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-16": 22,
   "old-halloweens-on-the-guna-slopes-17": 23,
   "old-halloweens-on-the-guna-slopes-18": 25,
@@ -2041,6 +2106,7 @@
   ],
   "penandrew-takes-prester-johns-gift": 5,
   "penta-nine-reads-the-sellers-mind": 8,
+  "people-save-the-duck-that-sings": 6,
   "people-turn-to-stone-in-the-forgotten-millennium": 6,
   "peter-and-teresa-prosper-after-marriage": 11,
   "peter-and-the-mouse-make-their-covenant": 11,
@@ -2421,7 +2487,15 @@
   "rivers-of-damascus-03": 7,
   "rivers-of-damascus-04": 9,
   "rivers-of-damascus-05": 11,
-  "rivers-of-damascus-06": 12,
+  "rivers-of-damascus-06": {
+    "primary": 12,
+    "parallels": {
+      "E521.2": [
+        12,
+        13
+      ]
+    }
+  },
   "rivers-of-damascus-07": 13,
   "rivers-of-damascus-08": 16,
   "rivers-of-damascus-09": 18,
@@ -2504,6 +2578,7 @@
   "sachens-catch-tows-him-for-months": 11,
   "saint-secaires-sword-puts-the-crew-to-sleep": 10,
   "sally-sees-the-whale-eating-people": 3,
+  "sally-takes-the-young-painter-for-finnegans-ghost": 16,
   "salt-and-the-cataleptic-performer": 8,
   "salt-and-the-withered-hand": 7,
   "salt-collects-the-mountain-wager": 17,
@@ -2666,7 +2741,11 @@
   "silbersporen-describes-a-mole-inside-the-body": 9,
   "simon-lifts-the-passage-coin-from-paper": 3,
   "simons-grin-speaks-on-its-own": 4,
-  "simpson-promises-to-keep-the-cubicle-secret": 2,
+  "simpson-promises-to-keep-the-cubicle-secret": [
+    2,
+    5
+  ],
+  "simpson-tries-being-a-show-off-and-a-sneak": 4,
   "sister-mary-dactyl-shows-her-feet": 11,
   "six-leagues-from-lop-01": 4,
   "six-leagues-from-lop-02": 5,
@@ -2950,6 +3029,10 @@
         4,
         5,
         9
+      ],
+      "L400": [
+        4,
+        9
       ]
     }
   },
@@ -2990,8 +3073,21 @@
   ],
   "the-argo-returns-between-adventures": 22,
   "the-argo-sails-against-both-winds": 25,
-  "the-ashes-at-the-opera-door": 30,
-  "the-audience-grows-feathers": 11,
+  "the-ashes-at-the-opera-door": [
+    30,
+    31,
+    32
+  ],
+  "the-audience-grows-feathers": {
+    "primary": 11,
+    "parallels": {
+      "D1242": [
+        8,
+        11,
+        12
+      ]
+    }
+  },
   "the-audience-jeers-at-its-own-reflection": 7,
   "the-babcocks-refuse-to-give-up-their-children": 4,
   "the-baby-makes-book-on-a-slate": 9,
@@ -3113,6 +3209,7 @@
     2,
     23
   ],
+  "the-college-strips-dragon-of-his-office": 16,
   "the-comedy-piece-in-the-oganta-collection": {
     "primary": 29,
     "parallels": {
@@ -3175,7 +3272,15 @@
   "the-dead-cid-leads-his-army-on-horseback": 25,
   "the-dead-eagle-encourages-peter": 16,
   "the-dead-mans-rope": 15,
-  "the-deflated-building": 22,
+  "the-deflated-building": {
+    "primary": 22,
+    "parallels": {
+      "A980": [
+        15,
+        22
+      ]
+    }
+  },
   "the-delegates-are-named-secondary-ape": 11,
   "the-demiurges-are-too-tall-to-notice": 2,
   "the-demiurges-warn-what-breaking-the-paupers-truce-will-bring": 3,
@@ -3303,6 +3408,7 @@
     12
   ],
   "the-guardian-bird-steals-the-otoole-diamond": 22,
+  "the-guards-save-the-feathered-children": 6,
   "the-hand-with-one-hundred-fingers-01": 2,
   "the-hand-with-one-hundred-fingers-02": 6,
   "the-hand-with-one-hundred-fingers-03": 8,
@@ -3694,6 +3800,10 @@
     19,
     20
   ],
+  "the-probe-finds-khalid-in-the-rafters": [
+    5,
+    6
+  ],
   "the-projectors-punish-baluster-for-refusing-their-services": [
     5,
     7
@@ -3804,15 +3914,43 @@
   "the-seven-dead-dixies-jump-up-and-run-away": 9,
   "the-seven-erase-part-of-the-encounter": 8,
   "the-seven-read-the-technicians-intentions": 2,
-  "the-seven-watch-games-inside-the-spys-brain": 6,
+  "the-seven-watch-games-inside-the-spys-brain": {
+    "primary": 6,
+    "parallels": {
+      "D1825.4": [
+        6
+      ]
+    }
+  },
   "the-severed-hands-open-the-windows": 8,
   "the-sewer-walls-give-back-the-song-weeks-later": 6,
   "the-shadow-man-returns-to-the-wall": 20,
   "the-shape-modules": 5,
   "the-shape-were-in-01": 1,
-  "the-shape-were-in-02": 2,
-  "the-shape-were-in-03": 4,
-  "the-shape-were-in-04": 5,
+  "the-shape-were-in-02": {
+    "primary": 2,
+    "parallels": {
+      "B765.15": [
+        2
+      ]
+    }
+  },
+  "the-shape-were-in-03": {
+    "primary": 4,
+    "parallels": {
+      "A2210": [
+        4
+      ]
+    }
+  },
+  "the-shape-were-in-04": {
+    "primary": 5,
+    "parallels": {
+      "B15": [
+        5
+      ]
+    }
+  },
   "the-shape-were-in-05": 6,
   "the-shape-were-in-06": 7,
   "the-shape-were-in-07": 9,
@@ -3821,7 +3959,15 @@
   "the-shape-were-in-10": 11,
   "the-shape-were-in-11": 13,
   "the-shape-were-in-12": 15,
-  "the-shape-were-in-13": 17,
+  "the-shape-were-in-13": {
+    "primary": 17,
+    "parallels": {
+      "J50": [
+        16,
+        17
+      ]
+    }
+  },
   "the-sheathed-sword-buries-itself-again": 10,
   "the-shining-paint": 20,
   "the-shoals-break-the-bounty-hunters-cordon": 39,
@@ -3882,7 +4028,14 @@
   "the-state-prevents-twenty-one-people-from-becoming-paupers": 7,
   "the-stenographer-sends-her-customers-outside": 2,
   "the-stenographers-other-tongue": 8,
-  "the-stone-in-decatur-street": 13,
+  "the-stone-in-decatur-street": {
+    "primary": 13,
+    "parallels": {
+      "D1654.1": [
+        13
+      ]
+    }
+  },
   "the-stone-reporter-leaves-the-pyramids": [
     35,
     36
@@ -3912,11 +4065,23 @@
   "the-three-nephews-wear-penandrew-out": 6,
   "the-three-travelers-pose-as-archaeologists": 35,
   "the-thunder-axes-on-the-rooftops": 22,
-  "the-thunder-colt-in-its-egg": 35,
+  "the-thunder-colt-in-its-egg": {
+    "primary": 35,
+    "parallels": {
+      "B10": [
+        35,
+        36
+      ]
+    }
+  },
   "the-thunder-note-on-the-mountain": 18,
   "the-token-party": 10,
   "the-town-blames-the-berrymans": 3,
   "the-town-under-the-quicksand": 8,
+  "the-townspeople-force-harker-into-the-scorners-seat": [
+    4,
+    18
+  ],
   "the-traders-pack-sunlight-into-coffers": 6,
   "the-trades-dispute-peters-right-to-fit-wings": 1,
   "the-transcendent-tigers-bad-rhymes": {
@@ -4151,10 +4316,24 @@
     25,
     27
   ],
-  "three-men-in-the-morning-01": 8,
+  "three-men-in-the-morning-01": [
+    6,
+    8
+  ],
   "three-men-in-the-morning-02": 7,
-  "three-men-in-the-morning-03": 9,
-  "three-men-in-the-morning-04": 12,
+  "three-men-in-the-morning-03": [
+    9,
+    10,
+    13
+  ],
+  "three-men-in-the-morning-04": {
+    "primary": 12,
+    "parallels": {
+      "J1140": [
+        12
+      ]
+    }
+  },
   "three-men-in-the-morning-05": 14,
   "three-men-recommend-the-interurban": [
     3,
@@ -4178,13 +4357,28 @@
   "toffs-test-of-the-rhymes": 4,
   "tom-culpa-answers-gregorys-unspoken-thought": 14,
   "tongues-of-the-matagorda-a-drink-makes-esteban-a-boy-again": 5,
-  "tongues-of-the-matagorda-dorantes-pays-the-dragon-in-florentine-gold": 11,
+  "tongues-of-the-matagorda-dorantes-pays-the-dragon-in-florentine-gold": {
+    "primary": 11,
+    "parallels": {
+      "N512": [
+        11
+      ]
+    }
+  },
   "tongues-of-the-matagorda-eight-jinn-promise-gifts-to-the-young-prince": 2,
   "tongues-of-the-matagorda-esteban-misses-ninety-nine-days-in-florence": 12,
   "tongues-of-the-matagorda-esteban-trades-bodies-with-his-opponent": 4,
   "tongues-of-the-matagorda-five-men-turn-the-cloud-toward-the-bay": 18,
   "tongues-of-the-matagorda-glaukos-marries-the-devils-sister": 8,
-  "tongues-of-the-matagorda-jube-rolls-a-number-glaukos-cannot-match": 7,
+  "tongues-of-the-matagorda-jube-rolls-a-number-glaukos-cannot-match": {
+    "primary": 7,
+    "parallels": {
+      "N81": [
+        7,
+        8
+      ]
+    }
+  },
   "tongues-of-the-matagorda-melas-changes-between-wolf-and-mountain-lion": 13,
   "tongues-of-the-matagorda-melas-reads-the-gulls-as-good-luck": 20,
   "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits": 15,
@@ -4338,6 +4532,7 @@
   "willy-jones-takes-margaret-from-the-dutch-ship": 3,
   "willys-tablet-names-adams-brothers": 1,
   "winchilsea-drives-out-the-kitchen-staff": 11,
+  "wolff-looks-for-the-second-river": 8,
   "wolsey-translates-the-sales-prompt": 16,
   "x-answers-hackenschmidt": {
     "primary": 19,

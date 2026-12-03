@@ -3889,10 +3889,19 @@
       "story": "the-99th-cubicle",
       "title": "Simpson promises to keep the cubicle secret",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "C420",
+          "text": "Jane makes Simpson promise to keep the hidden booth secret. Later Harold gives him the key and binds him to secrecy as well."
+        }
+      ],
       "code": "C420",
       "motif": "A prohibition against telling a secret",
       "degree": "Broad heading",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        5
+      ]
     },
     {
       "slug": "the-partners-forget-their-own-hiding-places",
@@ -3908,10 +3917,26 @@
       ]
     },
     {
+      "slug": "simpson-tries-being-a-show-off-and-a-sneak",
+      "story": "the-99th-cubicle",
+      "title": "Simpson tries being a show-off and a sneak",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "Simpson tries the gray booth to shake a dull mood. In Gaudy Green he enjoys showing off, and in Lurking Lavender he takes pleasure in being sneaky. Each booth produces the frame of mind it advertises."
+        }
+      ],
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
       "slug": "an-hour-of-everlasting-love",
       "story": "the-99th-cubicle",
       "title": "An hour of everlasting love",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D1355",
       "motif": "An object that produces love",
       "degree": "Close parallel",
@@ -3921,17 +3946,36 @@
       "slug": "the-free-booth-collects-the-bill",
       "story": "the-99th-cubicle",
       "title": "The free booth collects the bill",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D1350",
       "motif": "A magic object changes a person’s disposition",
       "degree": "Close parallel",
       "sceneNumber": 6
     },
     {
+      "slug": "ogres-orange-gives-simpson-a-taste-for-murder",
+      "story": "the-99th-cubicle",
+      "title": "Ogre’s Orange gives Simpson a taste for murder",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "The meek landlord goes from Sadistic Saffron to Ogre’s Orange, attacks four apparent victims and delights in the killings. When Jane tells him the victims can be repaired, he wants a booth that will let him kill real people."
+        }
+      ],
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        7,
+        8
+      ]
+    },
+    {
       "slug": "the-four-victims-can-be-repaired",
       "story": "the-99th-cubicle",
       "title": "The four victims can be repaired",
-      "sequence": 5,
+      "sequence": 7,
       "code": "X1788.1*(d)",
       "motif": "A cat attacks painted duck decoys as though they were real ducks",
       "degree": "Analogue",
@@ -4752,9 +4796,25 @@
       "story": "along-the-san-pennatus-fault",
       "title": "Hermione has one red eye and one green eye",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "F1068",
+          "text": "Irene says Hermione dreams that one eye is red and the other green. Everyone who sees the dreaming snake sees those colors too. Jordan examines the eyes and finds no lenses."
+        }
+      ],
       "code": "B15.4",
       "motif": "Animals with unusual eyes",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "F1068",
+          "motif": "A realistic dream",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -4762,16 +4822,41 @@
       "story": "along-the-san-pennatus-fault",
       "title": "Hermione gets the last word",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B211",
+          "text": "Hermione answers Jordan’s question with a joke and repeats a phrase to Irene. When the changed reporters and guards throw the hall into confusion, the anaconda tells the crowd who the joke is on."
+        }
+      ],
       "code": "B211",
       "motif": "Animal uses human speech",
       "degree": "Close parallel",
-      "sceneNumber": 4
+      "sceneNumbers": [
+        4,
+        11
+      ]
+    },
+    {
+      "slug": "people-save-the-duck-that-sings",
+      "story": "along-the-san-pennatus-fault",
+      "title": "People save the duck that sings",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "When a duck sings like a meadowlark, the other ducks attack it. People intervene and save the singer."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 6
     },
     {
       "slug": "twelve-children-wake-with-duck-feet",
       "story": "along-the-san-pennatus-fault",
       "title": "Twelve children wake with duck feet",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D447",
       "motif": "Parts of an animal or human body are transformed",
       "degree": "Broad heading",
@@ -4785,10 +4870,26 @@
       "sceneNumber": 7
     },
     {
+      "slug": "the-guards-save-the-feathered-children",
+      "story": "along-the-san-pennatus-fault",
+      "title": "The guards save the feathered children",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Titus leads townspeople up to the college to kill the twelve children who have grown feathers and duck feet. Security guards fight off the crowd and save the children."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 6
+    },
+    {
       "slug": "twelve-is-nearly-fewer-than-ten",
       "story": "along-the-san-pennatus-fault",
       "title": "Salto counts twelve as nearly fewer than ten",
-      "sequence": 5,
+      "sequence": 7,
       "code": "J2213.5",
       "motif": "Twenty better than ten",
       "degree": "Analogue",
@@ -4798,17 +4899,35 @@
       "slug": "the-audience-grows-feathers",
       "story": "along-the-san-pennatus-fault",
       "title": "The audience grows feathers",
-      "sequence": 6,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D1242",
+          "text": "Anatole puts his duck elixir into the water supply and uses two jugs to reach the conference first. Reporters and guards sprout feathers. Rory, who never drinks water, escapes the change, and the town recovers after rain flushes the reservoir."
+        }
+      ],
       "code": "D2031",
       "motif": "Magic illusion",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1242",
+          "motif": "A magic fluid",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8,
+            11,
+            12
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
       "slug": "titus-shoots-the-tips-off-noses",
       "story": "along-the-san-pennatus-fault",
       "title": "Titus shoots the tips off noses",
-      "sequence": 7,
+      "sequence": 9,
       "code": "X981*(ac)",
       "motif": "A marksman shoots the bill off a woodpecker",
       "degree": "Analogue",
@@ -7425,20 +7544,52 @@
       "sceneNumber": 3
     },
     {
+      "slug": "disembodied-minds-enter-the-housings",
+      "story": "buckets-full-of-brains",
+      "title": "Disembodied minds enter the housings",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "E720",
+          "text": "A formerly disembodied intelligence takes up residence in a physical form. The speakers describe their forms as housings."
+        }
+      ],
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Analogue",
+      "sceneNumber": 4
+    },
+    {
       "slug": "the-seven-watch-games-inside-the-spys-brain",
       "story": "buckets-full-of-brains",
       "title": "The Seven watch games inside the spy’s brain",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.4",
+          "text": "The Seven watch particles move inside a speck of the technician’s brain while he stands before them. They tell him where the playing field is after he asks where so many contests could take place."
+        }
+      ],
       "code": "X938",
       "motif": "A person of remarkable sight",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1825.4",
+          "motif": "Magic power to see concealed things",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            6
+          ]
+        }
+      ],
       "sceneNumber": 6
     },
     {
       "slug": "the-spy-wins-his-release-with-a-baseball-pun",
       "story": "buckets-full-of-brains",
       "title": "The spy wins his release with a baseball pun",
-      "sequence": 4,
+      "sequence": 5,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Close parallel",
@@ -7455,7 +7606,7 @@
       "slug": "the-seven-erase-part-of-the-encounter",
       "story": "buckets-full-of-brains",
       "title": "The Seven erase part of the encounter",
-      "sequence": 5,
+      "sequence": 6,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -7465,11 +7616,15 @@
       "slug": "testing-the-swiss-movements-corks-the-bottle",
       "story": "buckets-full-of-brains",
       "title": "Testing the Swiss movements corks the bottle",
-      "sequence": 6,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "K717",
           "text": "The Seven say that games and humor drew them into the empty mechanisms. The technician recognizes them as traps made by a builder of birdhouses and cages. The minds expect to leave whenever they wish, until powering the mechanisms seals them inside."
+        },
+        {
+          "code": "L400",
+          "text": "The Seven boast that they can leave their housings whenever they please. They repeat the boast after the man they held helpless has connected and tested the modules. By then they are trapped."
         }
       ],
       "code": "E464",
@@ -7485,25 +7640,18 @@
             5,
             9
           ]
+        },
+        {
+          "code": "L400",
+          "motif": "Pride brought low",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4,
+            9
+          ]
         }
       ],
       "sceneNumber": 9
-    },
-    {
-      "slug": "disembodied-minds-enter-the-housings",
-      "story": "buckets-full-of-brains",
-      "title": "Disembodied minds enter the housings",
-      "sequence": 7,
-      "assignmentGlosses": [
-        {
-          "code": "E720",
-          "text": "A formerly disembodied intelligence takes up residence in a physical form. The speakers describe their forms as housings."
-        }
-      ],
-      "code": "E720",
-      "motif": "A soul leaves or enters a body",
-      "degree": "Analogue",
-      "sceneNumber": 4
     },
     {
       "slug": "oliver-finds-the-cone-his-siblings-miss",
@@ -12936,24 +13084,24 @@
       "sceneNumber": 6
     },
     {
-      "slug": "the-green-marks-at-duffeys-eyes",
-      "story": "from-the-thunder-colts-mouth",
-      "title": "The green marks at Duffey’s eyes",
-      "sequence": 4,
-      "code": "H50",
-      "motif": "Recognition by bodily marks or physical attributes",
-      "degree": "Analogue",
-      "sceneNumber": 8
-    },
-    {
       "slug": "the-whiting-on-duffeys-beard",
       "story": "from-the-thunder-colts-mouth",
       "title": "The whiting on Duffey’s beard",
-      "sequence": 5,
+      "sequence": 4,
       "code": "D1890",
       "motif": "Magic aging",
       "degree": "Analogue",
       "sceneNumber": 6
+    },
+    {
+      "slug": "the-green-marks-at-duffeys-eyes",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "The green marks at Duffey’s eyes",
+      "sequence": 5,
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Analogue",
+      "sceneNumber": 8
     },
     {
       "slug": "the-back-rooms-of-duffeys-establishment",
@@ -12987,9 +13135,25 @@
       "story": "from-the-thunder-colts-mouth",
       "title": "The stone in Decatur Street",
       "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D1654.1",
+          "text": "The lecturer gives one street stone a will of its own. It keeps its place as workers replace the paving around it with shale, cobbles and brick, and even when asphalt covers it. No one tries to lift this particular stone."
+        }
+      ],
       "code": "D1612",
       "motif": "Tell-tale magic objects",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1654.1",
+          "motif": "A stone refuses to be moved",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
@@ -13013,10 +13177,26 @@
       "sceneNumber": 14
     },
     {
+      "slug": "sally-takes-the-young-painter-for-finnegans-ghost",
+      "story": "from-the-thunder-colts-mouth",
+      "title": "Sally takes the young painter for Finnegan’s ghost",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J1782",
+          "text": "Salvation Sally sees a young man by the fountain and says she took him for Finnegan’s ghost. Duffey recognizes the local painter whose orange pictures resemble Finnegan’s. He can see the likeness himself."
+        }
+      ],
+      "code": "J1782",
+      "motif": "Things mistaken for ghosts",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
       "slug": "the-dragon-margaret-feeds",
       "story": "from-the-thunder-colts-mouth",
       "title": "The dragon Margaret feeds",
-      "sequence": 11,
+      "sequence": 12,
       "code": "D100",
       "motif": "A human being turns into an animal",
       "degree": "Close parallel",
@@ -13026,7 +13206,7 @@
       "slug": "the-thunder-note-on-the-mountain",
       "story": "from-the-thunder-colts-mouth",
       "title": "The thunder note on the mountain",
-      "sequence": 12,
+      "sequence": 13,
       "code": "D1960.1",
       "motif": "An enchanted sleep lasts for years",
       "degree": "Close parallel",
@@ -13036,7 +13216,7 @@
       "slug": "the-thunder-axes-on-the-rooftops",
       "story": "from-the-thunder-colts-mouth",
       "title": "The thunder axes on the rooftops",
-      "sequence": 13,
+      "sequence": 14,
       "code": "D2050",
       "motif": "Destructive magic power",
       "degree": "Broad heading",
@@ -13046,37 +13226,74 @@
       "slug": "the-deflated-building",
       "story": "from-the-thunder-colts-mouth",
       "title": "The deflated building",
-      "sequence": 14,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "A980",
+          "text": "Bayougoula Park appears where buildings stood beside Duffey’s shop. When the raiders clear another building and reduce it to paper, Roundhead says a park will grow there within hours. He gives the same origin for every city park."
+        }
+      ],
       "code": "D470",
       "motif": "The material of an object changes",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "A980",
+          "motif": "The origin of a particular place",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15,
+            22
+          ]
+        }
+      ],
       "sceneNumber": 22
     },
     {
       "slug": "duffeys-dinner-invitation",
       "story": "from-the-thunder-colts-mouth",
       "title": "Duffey’s dinner invitation",
-      "sequence": 15,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "M341.1",
+          "text": "Duffey proposes dinner before the opera because some of the company will be dead afterward. He leaves the names open. Zabotski dies in the arena, followed by the young painter and Margaret."
+        }
+      ],
       "code": "M341.1",
       "motif": "Prophecy: death at certain time",
       "degree": "Analogue",
-      "sceneNumber": 28
+      "sceneNumbers": [
+        28,
+        33,
+        36
+      ]
     },
     {
       "slug": "the-ashes-at-the-opera-door",
       "story": "from-the-thunder-colts-mouth",
       "title": "The ashes at the opera door",
-      "sequence": 16,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "H220",
+          "text": "The marshals use ashes to tell who is human. They flare at Zabotski’s touch. The painter holds his hands in the fire. Margaret’s hands leave the ashes cold until she lifts them to her mouth."
+        }
+      ],
       "code": "H220",
       "motif": "Ordeals",
       "degree": "Close parallel",
-      "sceneNumber": 30
+      "sceneNumbers": [
+        30,
+        31,
+        32
+      ]
     },
     {
       "slug": "margarets-rope-of-fire",
       "story": "from-the-thunder-colts-mouth",
       "title": "Margaret’s rope of fire",
-      "sequence": 17,
+      "sequence": 18,
       "code": "D470",
       "motif": "The material of an object changes",
       "degree": "Close parallel",
@@ -13086,7 +13303,7 @@
       "slug": "zabotskis-last-bellow",
       "story": "from-the-thunder-colts-mouth",
       "title": "Zabotski’s last bellow",
-      "sequence": 18,
+      "sequence": 19,
       "code": "E547",
       "motif": "The dead wail",
       "degree": "Analogue",
@@ -13096,11 +13313,15 @@
       "slug": "the-thunder-colt-in-its-egg",
       "story": "from-the-thunder-colts-mouth",
       "title": "The Thunder Colt in its egg",
-      "sequence": 19,
+      "sequence": 20,
       "assignmentGlosses": [
         {
           "code": "S260",
           "text": "In the final game the performers push a living person through an opening in the Thunder Colt’s egg. The colt eats the victim before lightning splits the shell. Roundhead sees the awakening of his people in the performance."
+        },
+        {
+          "code": "B10",
+          "text": "The Thunder Colt feeds inside its egg. Lightning breaks the shell, and thunder gives the newborn colt strength. The animal that Roundhead calls his people’s totem kills the young painter and Margaret in the arena."
         }
       ],
       "code": "S260",
@@ -13110,7 +13331,11 @@
         {
           "code": "B10",
           "motif": "Mythical beasts",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            35,
+            36
+          ]
         }
       ],
       "sceneNumber": 35
@@ -26858,6 +27083,12 @@
       "story": "old-halloweens-on-the-guna-slopes",
       "title": "Mary shelters the drowned boy in the original",
       "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "In the magazine version, Mary says her companions can shelter one wronged person on Halloween. The boy drowns, but the ghosts take him with them while his attackers still have his body."
+        }
+      ],
       "supportingEdition": {
         "citation": "Fantastic, vol. 24, no. 5 (August 1975).",
         "note": "Mary’s account of rescuing the drowned boy appears in the magazine text."
@@ -26865,6 +27096,16 @@
       "code": "E720",
       "motif": "A soul leaves or enters a body",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
@@ -26953,6 +27194,12 @@
       "story": "old-halloweens-on-the-guna-slopes",
       "title": "The original’s three animals warn the household",
       "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "B211.1.8",
+          "text": "In the magazine ending, a black cat warns the guests in rhyme while Morgana showers them with sparks. It speaks between the white monkey and the goat."
+        }
+      ],
       "supportingEdition": {
         "citation": "Fantastic, vol. 24, no. 5 (August 1975).",
         "note": "The three animals deliver their warning in the magazine ending."
@@ -26965,6 +27212,14 @@
           "code": "M340",
           "motif": "Unfavorable prophecies",
           "degree": "Close parallel"
+        },
+        {
+          "code": "B211.1.8",
+          "motif": "Speaking cat",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            21
+          ]
         }
       ],
       "sceneNumber": 21
@@ -27028,6 +27283,26 @@
           "degree": "Close parallel"
         }
       ],
+      "sceneNumber": 25
+    },
+    {
+      "slug": "doctor-drakos-gets-austro-breathing-again",
+      "story": "old-halloweens-on-the-guna-slopes",
+      "title": "Doctor Drakos gets Austro breathing again",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "In the revised ending, Austro turns blue and stops breathing after McGee pours chili over him. Doctor Drakos makes him breathe again before the visitors announce the birthday surprise."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "Through Elegant Eyes (Corroboree Press, 1983).",
+        "note": "Drakos intervenes at the birthday surprise in the revised text, also printed in Ringing Changes (Ace Books, 1984)."
+      },
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
       "sceneNumber": 25
     },
     {
@@ -31145,20 +31420,55 @@
       "sceneNumber": 3
     },
     {
+      "slug": "the-probe-finds-khalid-in-the-rafters",
+      "story": "rivers-of-damascus",
+      "title": "The probe finds Khalid in the rafters",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1820",
+          "text": "Waterwitch believes the failed assault is all there is to see. At Benedetti’s request the team searches a later hour in the council chamber and sees Khalid in the rafters above the city’s rulers."
+        }
+      ],
+      "code": "D1820",
+      "motif": "Magic sight",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        5,
+        6
+      ]
+    },
+    {
       "slug": "rivers-of-damascus-03",
       "story": "rivers-of-damascus",
       "title": "The treasurer draws on bags that never empty",
-      "sequence": 3,
+      "sequence": 4,
       "code": "D1652.5",
       "motif": "Inexhaustible vessel",
       "degree": "Analogue",
       "sceneNumber": 7
     },
     {
+      "slug": "wolff-looks-for-the-second-river",
+      "story": "rivers-of-damascus",
+      "title": "Wolff looks for the second river",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "Wolff compares the two rivers named in Scripture with a landscape where he can find only one river and no bed for the other. The discrepancy leads him to propose that Pharpar flows through minds."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Analogue",
+      "sceneNumber": 8
+    },
+    {
       "slug": "rivers-of-damascus-04",
       "story": "rivers-of-damascus",
       "title": "Waterwitch listens for signals from water and stone",
-      "sequence": 4,
+      "sequence": 6,
       "code": "D1922",
       "motif": "Magic power of hearing",
       "degree": "Close parallel",
@@ -31175,7 +31485,7 @@
       "slug": "the-geologists-club-kicks-waterwitch-out",
       "story": "rivers-of-damascus",
       "title": "The Geologists Club kicks Waterwitch out",
-      "sequence": 5,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "Q200",
@@ -31191,7 +31501,7 @@
       "slug": "rivers-of-damascus-05",
       "story": "rivers-of-damascus",
       "title": "Abel makes fruit grow beside the alley",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D1717",
       "motif": "Magic power of children",
       "degree": "Broad heading",
@@ -31201,7 +31511,13 @@
       "slug": "rivers-of-damascus-06",
       "story": "rivers-of-damascus",
       "title": "Abel brings back the family from the burned house",
-      "sequence": 7,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "E521.2",
+          "text": "Abel brings back a dog that chases Mikey’s cat. After dispersing the whole group, Abel’s father recognizes the dog and remembers why people had to kill it."
+        }
+      ],
       "code": "E380",
       "motif": "A ghost is summoned",
       "degree": "Close parallel",
@@ -31210,6 +31526,15 @@
           "code": "E531",
           "motif": "Ghost-like buildings",
           "degree": "Close parallel"
+        },
+        {
+          "code": "E521.2",
+          "motif": "The ghost of a dog",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            12,
+            13
+          ]
         }
       ],
       "sceneNumber": 12
@@ -31218,7 +31543,7 @@
       "slug": "rivers-of-damascus-07",
       "story": "rivers-of-damascus",
       "title": "Abel’s father dismisses the ghost household",
-      "sequence": 8,
+      "sequence": 10,
       "code": "E443",
       "motif": "A ghost is exorcised and laid",
       "degree": "Analogue",
@@ -31228,27 +31553,63 @@
       "slug": "rivers-of-damascus-08",
       "story": "rivers-of-damascus",
       "title": "Khalid confronts the makers of his film",
-      "sequence": 9,
+      "sequence": 11,
       "code": "E380",
       "motif": "A ghost is summoned",
       "degree": "Close parallel",
       "sceneNumber": 16
     },
     {
+      "slug": "the-college-strips-dragon-of-his-office",
+      "story": "rivers-of-damascus",
+      "title": "The college strips Dragon of his office",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "Q200",
+          "text": "After the Damascus film discredits the researchers, Dragon says the college fired him. He describes officials cutting the buttons from his dean’s coat, breaking his plate and turning his picture to the wall."
+        }
+      ],
+      "code": "Q200",
+      "motif": "Deeds punished",
+      "degree": "Broad heading",
+      "sceneNumber": 16
+    },
+    {
       "slug": "rivers-of-damascus-09",
       "story": "rivers-of-damascus",
       "title": "Khalid extends his life beyond Roy’s coil",
-      "sequence": 10,
+      "sequence": 13,
       "code": "E765.3",
       "motif": "A person’s life is bound to an object",
       "degree": "Analogue",
       "sceneNumber": 18
     },
     {
+      "slug": "khalid-helps-the-researchers-change-the-broadcast",
+      "story": "rivers-of-damascus",
+      "title": "Khalid helps the researchers change the broadcast",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "E363.6",
+          "text": "The researchers ask Khalid for the help of a desert warrior. The re-created commander draws on his siege of Damascus and directs the group’s mental intervention in a broadcast. The audience sees the discredited research welcomed."
+        }
+      ],
+      "code": "E363.6",
+      "motif": "A ghost gives other aid to the living",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
       "slug": "rivers-of-damascus-10",
       "story": "rivers-of-damascus",
       "title": "The researchers change how viewers see the broadcast",
-      "sequence": 11,
+      "sequence": 15,
       "code": "D1350",
       "motif": "A magic object changes a person’s disposition",
       "degree": "Analogue",
@@ -32014,20 +32375,71 @@
       "sceneNumber": 11
     },
     {
+      "slug": "a-hero-tears-off-one-of-grendels-finger-joints",
+      "story": "scorners-seat",
+      "title": "A hero tears off one of Grendel’s finger joints",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "G510",
+          "text": "The narrator corrects the story of a hero who tore off Grendel’s arm. The hero took one joint of one finger. Centuries later that joint is still missing from the hand that seizes Roger’s boat."
+        }
+      ],
+      "code": "G510",
+      "motif": "An ogre is killed, maimed or captured",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        2,
+        8
+      ]
+    },
+    {
+      "slug": "grendel-calls-boys-down-to-the-sewer",
+      "story": "scorners-seat",
+      "title": "Grendel calls boys down to the sewer",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "F420.5.2.1",
+          "text": "One account of Grendel’s hunting tells how a boy can hear a call in his sleep, leave his bed and fall through a sewer opening into the monster’s jaws."
+        }
+      ],
+      "code": "F420.5.2.1",
+      "motif": "A water spirit lures a person into the water",
+      "degree": "Close parallel",
+      "sceneNumber": 2
+    },
+    {
       "slug": "scorners-seat-01",
       "story": "scorners-seat",
       "title": "Roger tells Circle the four heirs’ predicted fates",
-      "sequence": 1,
+      "sequence": 3,
       "code": "M300",
       "motif": "Prophecies",
       "degree": "Close parallel",
       "sceneNumber": 3
     },
     {
+      "slug": "carol-leads-the-guests-to-the-sewer-party",
+      "story": "scorners-seat",
+      "title": "Carol leads the guests to the sewer party",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D1812.4",
+          "text": "Carol senses that a party will take place and brings five others to the sewer. Charley explains how they came when they find Circle with the fish she has caught for their meal."
+        }
+      ],
+      "code": "D1812.4",
+      "motif": "The future is revealed by presentiment",
+      "degree": "Close parallel",
+      "sceneNumber": 5
+    },
+    {
       "slug": "scorners-seat-02",
       "story": "scorners-seat",
       "title": "The sewer ghosts welcome Twicechild",
-      "sequence": 2,
+      "sequence": 5,
       "code": "E421.3",
       "motif": "Luminous ghosts",
       "degree": "Close parallel",
@@ -32037,9 +32449,25 @@
       "slug": "scorners-seat-03",
       "story": "scorners-seat",
       "title": "The ghosts feed the fire that cooks the fish",
-      "sequence": 3,
+      "sequence": 6,
       "code": "E363.6",
       "motif": "A ghost gives other aid to the living",
+      "degree": "Close parallel",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "the-sewer-walls-give-back-the-song-weeks-later",
+      "story": "scorners-seat",
+      "title": "The sewer walls give back the song weeks later",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "X1764*(b)",
+          "text": "Baughman’s delayed echo has the same decisive feature. Pieces of a song can still be heard long after the singers leave."
+        }
+      ],
+      "code": "X1764*(b)",
+      "motif": "An echo sounds long after a sound is made",
       "degree": "Close parallel",
       "sceneNumber": 6
     },
@@ -32047,17 +32475,33 @@
       "slug": "scorners-seat-04",
       "story": "scorners-seat",
       "title": "The eight friends promise a fair contest",
-      "sequence": 4,
+      "sequence": 8,
       "code": "M201",
       "motif": "The making of bargains and promises",
       "degree": "Close parallel",
       "sceneNumber": 7
     },
     {
+      "slug": "grendel-seizes-rogers-boat",
+      "story": "scorners-seat",
+      "title": "Grendel seizes Roger’s boat",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "F420.5.2",
+          "text": "Grendel grips the sides of Roger’s boat and water spills in over them. Circle jumps into the sewer with her spear. The creature releases the boat and laughs underwater. The narrator counts a ghostly nature among its attributes."
+        }
+      ],
+      "code": "F420.5.2",
+      "motif": "Malevolent water spirits",
+      "degree": "Analogue",
+      "sceneNumber": 8
+    },
+    {
       "slug": "scorners-seat-05",
       "story": "scorners-seat",
       "title": "The town forbids anyone but its pilgrim to cross",
-      "sequence": 5,
+      "sequence": 10,
       "code": "C920",
       "motif": "Death for breaking a taboo",
       "degree": "Broad heading",
@@ -32067,17 +32511,33 @@
       "slug": "scorners-seat-06",
       "story": "scorners-seat",
       "title": "Charley supplies the Scorner with news from bees",
-      "sequence": 6,
+      "sequence": 11,
       "code": "B300",
       "motif": "Helpful animal",
       "degree": "Broad heading",
       "sceneNumber": 11
     },
     {
+      "slug": "a-snail-bees-and-birds-guide-the-eight-friends",
+      "story": "scorners-seat",
+      "title": "A snail, bees and birds guide the eight friends",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "B300",
+          "text": "The friends set out without knowing where John Legacy is staying. A snail, three bees and two birds join them and seem to agree on the direction. The eight recognize John’s house when they reach it."
+        }
+      ],
+      "code": "B300",
+      "motif": "Helpful animal",
+      "degree": "Close parallel",
+      "sceneNumber": 12
+    },
+    {
       "slug": "scorners-seat-07",
       "story": "scorners-seat",
       "title": "John tells his heirs how he chose them",
-      "sequence": 7,
+      "sequence": 13,
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Close parallel",
@@ -32087,7 +32547,7 @@
       "slug": "scorners-seat-08",
       "story": "scorners-seat",
       "title": "John gives his blessing to all four couples",
-      "sequence": 8,
+      "sequence": 14,
       "assignmentGlosses": [
         {
           "code": "T510",
@@ -32100,10 +32560,29 @@
       "sceneNumber": 14
     },
     {
+      "slug": "john-foretells-that-his-heirs-will-pass-on-the-blessing",
+      "story": "scorners-seat",
+      "title": "John foretells that his heirs will pass on the blessing",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "M300",
+          "text": "John predicts that some of his heirs will give birth blessings before the day is over. As Circle leaves town, she offers two blessings for herself and her unborn child. Two women accept them."
+        }
+      ],
+      "code": "M300",
+      "motif": "Prophecies",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        14,
+        19
+      ]
+    },
+    {
       "slug": "scorners-seat-09",
       "story": "scorners-seat",
       "title": "The Scorner’s dying cry renews the river",
-      "sequence": 9,
+      "sequence": 16,
       "assignmentGlosses": [
         {
           "code": "S260",
@@ -32119,7 +32598,7 @@
       "slug": "scorners-seat-10",
       "story": "scorners-seat",
       "title": "Grendel swallows Jaspers in the renewed water",
-      "sequence": 10,
+      "sequence": 17,
       "code": "F910",
       "motif": "Extraordinary swallowings",
       "degree": "Close parallel",
@@ -32129,7 +32608,7 @@
       "slug": "scorners-seat-11",
       "story": "scorners-seat",
       "title": "The townspeople divide the Scorner’s body",
-      "sequence": 11,
+      "sequence": 18,
       "assignmentGlosses": [
         {
           "code": "S260",
@@ -32142,30 +32621,33 @@
       "sceneNumber": 17
     },
     {
+      "slug": "the-townspeople-force-harker-into-the-scorners-seat",
+      "story": "scorners-seat",
+      "title": "The townspeople force Harker into the Scorner’s seat",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "S260",
+          "text": "The townspeople seize the terrified Harker and drag him to the seat. They commit him to a year of rule that will end in the dying cry their water needs. His predecessor’s death shows what the appointment costs."
+        }
+      ],
+      "code": "S260",
+      "motif": "Sacrifices",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        4,
+        18
+      ]
+    },
+    {
       "slug": "scorners-seat-12",
       "story": "scorners-seat",
       "title": "The lightning splits the stones and spares Circle",
-      "sequence": 12,
+      "sequence": 20,
       "code": "X1617*",
       "motif": "Remarkable lightning",
       "degree": "Analogue",
       "sceneNumber": 20
-    },
-    {
-      "slug": "the-sewer-walls-give-back-the-song-weeks-later",
-      "story": "scorners-seat",
-      "title": "The sewer walls give back the song weeks later",
-      "sequence": 13,
-      "assignmentGlosses": [
-        {
-          "code": "X1764*(b)",
-          "text": "Baughman’s delayed echo has the same decisive feature. Pieces of a song can still be heard long after the singers leave."
-        }
-      ],
-      "code": "X1764*(b)",
-      "motif": "An echo sounds long after a sound is made",
-      "degree": "Close parallel",
-      "sceneNumber": 6
     },
     {
       "slug": "selenium-ghosts-of-the-eighteen-seventies-01",
@@ -32784,9 +33266,25 @@
       "story": "the-shape-were-in",
       "title": "Epikt startles Glasser with a mechanical snake",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "B765.15",
+          "text": "Glasser hears a dirge whistled by a snake he has pinned. Its familiar eyes and the message on its belly give away Epikt’s mechanical imitation. Baughman’s snake stands up to whistle."
+        }
+      ],
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B765.15",
+          "motif": "Snake stands up and whistles",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2
+          ]
+        }
+      ],
       "sceneNumber": 2
     },
     {
@@ -32794,9 +33292,25 @@
       "story": "the-shape-were-in",
       "title": "Valery imagines a foal that frightens Pan",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "A2210",
+          "text": "At a mare’s bedding place Valery imagines an age when the other hoofed creatures had cloven feet. A solid-hoofed animal appears, single-horned at first and then hornless. Her recorder captures this imagined history of the horse."
+        }
+      ],
       "code": "B10",
       "motif": "Mythical beasts",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "A2210",
+          "motif": "An ancestral change explains an animal characteristic",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
       "sceneNumber": 4
     },
     {
@@ -32804,9 +33318,25 @@
       "story": "the-shape-were-in",
       "title": "Epikt knocks Valery down with a many-horned ram",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "B15",
+          "text": "The ram that knocks Valery down carries three pairs of horns. When she sees that they are brass, wood and plastic, she recognizes Epikt’s handiwork and objects that part of his ram looks like a goat."
+        }
+      ],
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "B15",
+          "motif": "Animals with unusual limbs or members",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
@@ -32915,6 +33445,12 @@
       "story": "the-shape-were-in",
       "title": "Epikt restores the view as the group reconsiders the holes",
       "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "Cogsworth takes the caul and estrogen as signs of life. When Epikt restores the view, Shiplap reads the gaps as places from which whole worlds have emerged. The company begins to consider that its own universe may still be waiting to be born."
+        }
+      ],
       "code": "D1331.1",
       "motif": "Object gives magic sight",
       "degree": "Analogue",
@@ -32923,9 +33459,34 @@
           "code": "H1300",
           "motif": "A quest for something unique",
           "degree": "Broad heading"
+        },
+        {
+          "code": "J50",
+          "motif": "Knowledge acquired from observation",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            16,
+            17
+          ]
         }
       ],
       "sceneNumber": 17
+    },
+    {
+      "slug": "aloysius-remembers-conning-the-restaurant-keeper",
+      "story": "the-shape-were-in",
+      "title": "Aloysius remembers conning the restaurant keeper",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "K2300",
+          "text": "Aloysius leads the party toward a restaurant, saying that he has conned the proprietor before and can do so again. The party sets off with Epikt carrying a plate and fork. The story ends on the way."
+        }
+      ],
+      "code": "K2300",
+      "motif": "Other deceptions",
+      "degree": "Broad heading",
+      "sceneNumber": 18
     },
     {
       "slug": "the-cabdrivers-ghost",
@@ -36404,10 +36965,19 @@
       "story": "three-men-in-the-morning",
       "title": "Rosa charges the men for her silence",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "K443",
+          "text": "Rosa tells Bishop she can send all three men to prison with what she has overheard. Two of them pay her, and she means to keep collecting. She disappears after the appointment with the third."
+        }
+      ],
       "code": "K443",
       "motif": "Money or other things acquired by blackmail",
       "degree": "Close parallel",
-      "sceneNumber": 8
+      "sceneNumbers": [
+        6,
+        8
+      ]
     },
     {
       "slug": "three-men-in-the-morning-02",
@@ -36420,30 +36990,124 @@
       "sceneNumber": 7
     },
     {
+      "slug": "bishop-urges-rosa-to-leave-galveston",
+      "story": "three-men-in-the-morning",
+      "title": "Bishop urges Rosa to leave Galveston",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "J21",
+          "text": "After two customers pay, Bishop urges Rosa to take the money and leave that afternoon. She insists on meeting the third customer that night. Her disappearance and the discovery of her murdered body bear out his warning."
+        }
+      ],
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        8,
+        9,
+        12
+      ]
+    },
+    {
       "slug": "three-men-in-the-morning-03",
       "story": "three-men-in-the-morning",
       "title": "Rosa gives Bishop three identifying signs",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "Rosa gives Bishop three signs of the man she means to meet. The man asked to dispose of a body confirms the nervous eyelid but dies before he names his client. The three suspects keep their collars and gloves on, leaving Bishop to watch for the flutter."
+        }
+      ],
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Analogue",
-      "sceneNumber": 9
+      "sceneNumbers": [
+        9,
+        10,
+        13
+      ]
+    },
+    {
+      "slug": "bishop-saves-three-lives-during-the-storm",
+      "story": "three-men-in-the-morning",
+      "title": "Bishop saves three lives during the storm",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Bishop jokes that, to hear the survivors tell it, each saved hundreds during the storm. He says he himself saved three people. He gives no names or account of how he reached them."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 11
+    },
+    {
+      "slug": "bishop-helps-take-the-storm-dead-out-to-sea",
+      "story": "three-men-in-the-morning",
+      "title": "Bishop helps take the storm dead out to sea",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "V61",
+          "text": "Burial on land is out of the question after the storm. Bishop helps load the dead onto barges for disposal in the Gulf. A second surge casts thousands back onto the beach."
+        }
+      ],
+      "code": "V61",
+      "motif": "Ways of disposing of the dead",
+      "degree": "Broad heading",
+      "sceneNumber": 12
     },
     {
       "slug": "three-men-in-the-morning-04",
       "story": "three-men-in-the-morning",
       "title": "The returning water brings Rosa within reach",
-      "sequence": 4,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "J1140",
+          "text": "When the storm dead wash back ashore, Bishop realizes that Rosa died two days earlier than the others. He finds her by that difference and establishes that she was murdered. He still has three suspects."
+        }
+      ],
       "code": "N400",
       "motif": "A lucky accident",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J1140",
+          "motif": "Cleverness in discovering the truth",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12
+          ]
+        }
+      ],
       "sceneNumber": 12
+    },
+    {
+      "slug": "bishop-learns-from-watching-the-three-men",
+      "story": "three-men-in-the-morning",
+      "title": "Bishop learns from watching the three men",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "Bishop watches three shrewd men for decades, hoping one will betray himself. He says that watching them taught him shrewdness in turn. He acquired an education and put away enough money to last him into old age."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
+      "sceneNumber": 13
     },
     {
       "slug": "three-men-in-the-morning-05",
       "story": "three-men-in-the-morning",
       "title": "Bishop expects the guilty man to survive",
-      "sequence": 5,
+      "sequence": 9,
       "code": "N100",
       "motif": "The nature of luck and fate",
       "degree": "Broad heading",
@@ -36725,9 +37389,26 @@
       "story": "tongues-of-the-matagorda",
       "title": "Jube rolls a number Glaukos cannot match",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "N81",
+          "text": "In Glaukos’s story, Jube rolls a number his opponent’s die cannot show. Jube claims the stakes and uses the debt to find a husband for his sister."
+        }
+      ],
       "code": "K264",
       "motif": "A deceptive wager",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "N81",
+          "motif": "Wagers won by trickery",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -36765,6 +37446,10 @@
         {
           "code": "U66",
           "text": "Dorantes says the dragon guarding the treasure had a reputation for being incorruptible. He pays it a hundred Florentine ducats, the only currency it trusts, and the dragon declares him the owner."
+        },
+        {
+          "code": "N512",
+          "text": "Dorantes says he descends through the cellars beneath the Alcázar and sees the treasure through a small opening in an iron room. He leaves it there after the dragon declares it his."
         }
       ],
       "code": "B11.6.2",
@@ -36775,15 +37460,39 @@
           "code": "U66",
           "motif": "Every man has his price",
           "degree": "Analogue"
+        },
+        {
+          "code": "N512",
+          "motif": "Treasure in an underground chamber",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            11
+          ]
         }
       ],
+      "sceneNumber": 11
+    },
+    {
+      "slug": "lorenzo-employs-the-guardian-dragons-father",
+      "story": "tongues-of-the-matagorda",
+      "title": "The guardian’s father serves Lorenzo",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "B292",
+          "text": "Dorantes says the guardian’s father was a dragon in Lorenzo’s service in Florence. He credits the father with teaching his son to trust Florentine currency alone."
+        }
+      ],
+      "code": "B292",
+      "motif": "An animal works in a person’s service",
+      "degree": "Broad heading",
       "sceneNumber": 11
     },
     {
       "slug": "tongues-of-the-matagorda-esteban-misses-ninety-nine-days-in-florence",
       "story": "tongues-of-the-matagorda",
       "title": "Esteban misses ninety-nine days in Florence",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D2011",
       "motif": "Years thought days",
       "degree": "Analogue",
@@ -36793,17 +37502,37 @@
       "slug": "tongues-of-the-matagorda-melas-changes-between-wolf-and-mountain-lion",
       "story": "tongues-of-the-matagorda",
       "title": "Melas changes between wolf and mountain lion",
-      "sequence": 10,
+      "sequence": 11,
       "code": "D113.1",
       "motif": "A man takes the form of a wolf",
       "degree": "Close parallel",
       "sceneNumber": 13
     },
     {
+      "slug": "melas-remembers-food-for-the-five-men",
+      "story": "tongues-of-the-matagorda",
+      "title": "Melas remembers food for the five men",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Melas remembers the deer he buried and shows his starving companions where to dig. They uncover and roast it together, and Melas credits his story with saving them all."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        13,
+        19,
+        20
+      ]
+    },
+    {
       "slug": "tongues-of-the-matagorda-the-young-people-run-as-deer",
       "story": "tongues-of-the-matagorda",
       "title": "The young people run as deer",
-      "sequence": 11,
+      "sequence": 13,
       "assignmentGlosses": [
         {
           "code": "T550",
@@ -36829,7 +37558,7 @@
       "slug": "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits",
       "story": "tongues-of-the-matagorda",
       "title": "Melas uncovers his children in the deer pits",
-      "sequence": 12,
+      "sequence": 14,
       "assignmentGlosses": [
         {
           "code": "N320",
@@ -36852,7 +37581,7 @@
       "slug": "tongues-of-the-matagorda-five-men-turn-the-cloud-toward-the-bay",
       "story": "tongues-of-the-matagorda",
       "title": "Five men turn the cloud toward the bay",
-      "sequence": 13,
+      "sequence": 15,
       "assignmentGlosses": [
         {
           "code": "D1766",
@@ -36875,7 +37604,7 @@
       "slug": "tongues-of-the-matagorda-melas-reads-the-gulls-as-good-luck",
       "story": "tongues-of-the-matagorda",
       "title": "Melas reads the gulls as good luck",
-      "sequence": 14,
+      "sequence": 16,
       "code": "B147",
       "motif": "Animals furnish omens",
       "degree": "Close parallel",
@@ -36885,7 +37614,7 @@
       "slug": "tongues-of-the-matagorda-the-armadillos-salute-the-men-who-helped-them",
       "story": "tongues-of-the-matagorda",
       "title": "The armadillos salute the men who helped them",
-      "sequence": 15,
+      "sequence": 17,
       "code": "B390",
       "motif": "Animals grateful for other kind acts",
       "degree": "Close parallel",
