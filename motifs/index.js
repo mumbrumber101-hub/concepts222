@@ -84,7 +84,9 @@ function indexData(data) {
       m.stories.add(o.story);
       codeIndex.set(normalizedCode(r.code),m);
     }
-    searchWords.set(o.slug,normalize(o.title+" "+elements(o).map(r=>[r.code,r.motif,r.degree,families[r.code[0]]].join(" ")).join(" ")));
+    const references = elements(o).map(r => [r.code, r.motif, r.degree, families[r.code[0]]].join(" "));
+    const glosses = (o.assignmentGlosses || []).map(g => g.text);
+    searchWords.set(o.slug, normalize([o.title, ...references, o.publicGloss, ...glosses].join(" ")));
   }
   for(const arr of byStory.values())arr.sort((a,b)=>a.sequence-b.sequence);
   stories=[...byId.values()].sort((a,b)=>(initial(a)==="#")-(initial(b)==="#")||collator.compare(sortTitle(a),sortTitle(b)));
@@ -93,7 +95,7 @@ function indexData(data) {
 function referenceLink(r) {
   return '<a href="'+route("motif",r.code)+'"><span class="code">'+escape(r.code)+'</span> &nbsp;'+escape(r.motif)+'</a>';
 }
-window.MotifReader={escape,titleHTML,publicationHTML,editionHTML,publicationYearLabel,refLink:referenceLink};
+window.MotifReader={escape,titleHTML,publicationHTML,editionHTML,publicationYearLabel,refLink:referenceLink, relatedSceneLinks};
 function linkToRecord(s) { return "coverage.html#review-"+encodeURIComponent(s.id); }
 function checkLabel(s){return s.review?.partial?' <span class="thin">·</span> <strong class="partial">Partial reading</strong>':"";}
 function formRoute(s,form) {
@@ -186,7 +188,7 @@ function directory(state){
     const hash=format(state);history.replaceState(history.state,"",hash);lastHash=hash;
   }
   function selectLetter(ch) {
-    state.letter=ch;state.limit=directorySize;state.q="";input.value="";updateAddress();draw();societyFeature?.contextualLink(main, state);rewardsFeature?.contextualLink(main, state);
+    state.letter=ch;state.limit=directorySize;state.q="";input.value="";updateAddress();draw();
   }
   for(const b of main.querySelectorAll("[data-letter]"))b.onclick=()=>{
     selectLetter(b.dataset.letter);
@@ -284,10 +286,19 @@ function directory(state){
   }
   draw();
 }
+function sceneLinks(story, numbers) {
+  return numbers.filter(n => Number.isSafeInteger(n) && n > 0).map(n =>
+    '<a href="coverage.html#scene-'+encodeURIComponent(story)+'-'+n+'">Reading scene '+n+'</a>'
+  ).join(" ");
+}
+function relatedSceneLinks(occurrence, ref) {
+  if (ref === occurrence || !ref.sceneNumbers?.length) return "";
+  return '<div class="actions">'+sceneLinks(occurrence.story, ref.sceneNumbers)+'</div>';
+}
 function controls(o) {
   const sceneNumbers=[...new Set([...(Array.isArray(o.sceneNumbers)?o.sceneNumbers:[]),o.sceneNumber])]
     .filter(n=>Number.isInteger(n)&&n>0).sort((a,b)=>a-b);
-  const reading=sceneNumbers.length ? sceneNumbers.map(n=>'<a href="coverage.html#scene-'+encodeURIComponent(o.story)+'-'+n+'">Reading scene '+n+'</a>').join(" ") :
+  const reading=sceneNumbers.length ? sceneLinks(o.story, sceneNumbers) :
     '<a href="'+linkToRecord(byId.get(o.story))+'">Reading record</a>';
   return '<div class="actions"><a href="'+route("occurrence",o.slug)+'">Permalink</a>'+reading+window.MotifTools.controls(o.slug)+'</div>';
 }
@@ -298,7 +309,7 @@ function glossHTML(occurrence,ref) {
 function listedRef(occurrence,ref,i,total) {
   const kind=total>1?'<span class="kind">'+(i?"Related motif":"Primary motif")+'</span>':"";
   return '<div class="ref">'+kind+referenceLink(ref)+'<span class="degree">'+escape(ref.degree)+'</span>'+
-    glossHTML(occurrence,ref)+'</div>';
+    glossHTML(occurrence,ref)+relatedSceneLinks(occurrence,ref)+'</div>';
 }
 function backLink(kind) {
   const previous=history.state?.directories?.[kind];
@@ -363,7 +374,7 @@ function motifView(m){
       const pairs=byStory.get(s.id).flatMap(o=>m.items.has(o.slug)?[m.items.get(o.slug)]:[]);
       return '<article class="compare"><div class="metadata">'+(publicationYearLabel(s)||"Short fiction")+checkLabel(s)+'</div><h3><a href="'+route("story",s.id)+'">'+titleHTML(s)+'</a></h3>'+
         pairs.map(({o,r})=>'<div class="compareinc"><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><span class="degree">'+
-          escape(r.degree)+(o.code!==r.code?' · Related motif':'')+'</span>'+glossHTML(o,r)+'<div class="actions">'+window.MotifTools.controls(o.slug)+'</div></div>').join("")+'</article>';
+          escape(r.degree)+(o.code!==r.code?' · Related motif':'')+'</span>'+glossHTML(o,r)+relatedSceneLinks(o,r)+'<div class="actions">'+window.MotifTools.controls(o.slug)+'</div></div>').join("")+'</article>';
     });
     container.innerHTML='<div class="compareGroups">'+cards.join("")+'</div>'+(limit<found.length?'<button id="moreStories" class="showmore">Show more stories</button>':"");
     const more=document.getElementById("moreStories");
@@ -395,8 +406,6 @@ function renderPage({restore,initialPage=false}={}) {
   else if(o)storyView(byId.get(o.story),o.slug);
   else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)));
   else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#motifs">Browse motif codes</a> or <a class="textlink" href="#titles">browse story titles</a>.</p></section>';
-  societyFeature?.contextualLink(main, r);
-  rewardsFeature?.contextualLink(main, r);
   const heading=main.querySelector("h1");heading.tabIndex=-1;
   document.title=heading.textContent+" · Arrive at Easterwine";
   if(document.getElementById("dialog").open)return;
@@ -415,21 +424,11 @@ function renderPage({restore,initialPage=false}={}) {
     }
   });
 }
-let societyFeature, rewardsFeature;
 async function init(){
-  const society = import("./society.js?v=1").then(module => module.loadSociety()).catch(() => null);
-  const rewards = import("./rewards.js?v=1").then(module => module.loadRewards()).catch(() => null);
   const response=await fetch("catalog.json",{cache:"no-cache"});
   if(!response.ok)throw Error("Could not load catalogue.");
   const data=await response.json();
-  societyFeature = await society;
-  if (societyFeature) {
-    try { societyFeature.integrate(data); } catch { societyFeature = null; }
-  }
-  rewardsFeature = await rewards;
-  rewardsFeature?.integrate(data);
   indexData(data);
-  rewardsFeature?.indexGlosses(searchWords, normalize);
   window.MotifTools.init({stories:data.stories,occurrences:data.occurrences,button:document.getElementById("compare"),dialog:document.getElementById("dialog")});
   history.scrollRestoration="manual";
   document.addEventListener("click",event=>{

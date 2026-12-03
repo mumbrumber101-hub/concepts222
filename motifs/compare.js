@@ -100,7 +100,7 @@
     return '<li><span class="mt-label">' + type + '</span> <a href="' +
       escape(entryURL("motif", ref.code)) + '">' + escape(ref.code) + " · " +
       escape(ref.motif) + '</a> <span class="mt-degree">' + escape(ref.degree) + '</span>' +
-      (gloss ? '<p class="mt-gloss">' + escape(gloss) + '</p>' : '') + '</li>';
+      (gloss ? '<p class="mt-gloss">' + escape(gloss) + '</p>' : '') + window.MotifReader.relatedSceneLinks(occurrence, ref) + '</li>';
   }
 
   function comparisonCard(slug) {

@@ -135,27 +135,46 @@ def add_summaries(catalog, coverage, statuses):
         story['review'] = summary
 
 
+def validate_scene_numbers(slug, code, numbers, scenes):
+    if not numbers or any(type(n) is not int or not 1 <= n <= len(scenes) for n in numbers):
+        raise ValueError(f'{slug}: invalid scene for {code}')
+    if numbers != sorted(set(numbers)):
+        raise ValueError(f'{slug}: expected distinct scenes in narrative order')
+    for n in numbers:
+        if {'code': code, 'decision': 'accepted'} not in scenes[n-1]['codeDecisions']:
+            raise ValueError(f'{slug}: {code} is not accepted in target scene {n}')
+
+
 def attach_scene_links(catalog, coverage, mapping):
     seen = set()
     for o in catalog['occurrences']:
         slug = o['slug']
         o.pop('sceneNumber', None)
         o.pop('sceneNumbers', None)
+        parallels = {ref['code']: ref for ref in o.get('parallels', [])}
+        for ref in parallels.values():
+            ref.pop('sceneNumbers', None)
         if slug not in mapping:
             continue
         target = mapping[slug]
+        related_targets = {}
+        if isinstance(target, dict):
+            if set(target) != {'primary', 'parallels'} or not isinstance(target['parallels'], dict):
+                raise ValueError(f'{slug}: invalid assignment scene map')
+            related_targets = target['parallels']
+            target = target['primary']
         multiple = isinstance(target, list)
         numbers = target if multiple else [target]
-        if multiple and (len(numbers) < 2 or numbers != sorted(set(numbers))):
-            raise ValueError(f'{slug}: expected distinct scenes in narrative order')
+        if multiple and len(numbers) < 2:
+            raise ValueError(f'{slug}: use a single number for one primary scene')
         scenes = coverage['reviews'][o['story']]['scenes']
-        for n in numbers:
-            if type(n) is not int or not 1 <= n <= len(scenes):
-                raise ValueError(f'bad scene link for {slug}')
-            if not any(d['code'] == o['code'] and d['decision'] == 'accepted'
-                       for d in scenes[n-1]['codeDecisions']):
-                raise ValueError(f'{slug}: primary code is not accepted in target scene {n}')
+        validate_scene_numbers(slug, o['code'], numbers, scenes)
         o['sceneNumbers' if multiple else 'sceneNumber'] = target
+        for code, related_numbers in related_targets.items():
+            if code not in parallels or not isinstance(related_numbers, list):
+                raise ValueError(f'{slug}: invalid scene map for related motif {code}')
+            validate_scene_numbers(slug, code, related_numbers, scenes)
+            parallels[code]['sceneNumbers'] = related_numbers
         seen.add(slug)
     stale = mapping.keys() - seen
     if stale:
@@ -226,6 +245,10 @@ def static_readings(catalog):
                 line = f'{escape(ref["code"])} · {escape(ref["motif"])} ({escape(ref["degree"])})'
                 if ref['code'] in notes:
                     line += '<br>'+escape(notes[ref['code']])
+                if ref is not o and ref.get('sceneNumbers'):
+                    line += '<br>'+' · '.join(
+                        f'<a href="coverage.html#scene-{sid}-{n}">Reading scene {n}</a>'
+                        for n in ref['sceneNumbers'])
                 lines.append(line)
             if o.get('supportingEdition'):
                 w = o['supportingEdition']
@@ -272,7 +295,8 @@ def build(titles_path, occurrences_path, register_path, output):
         raise ValueError('title directory markers missing')
     before = template.split(BEGIN)[0]
     after = template.split(END)[1]
-    payloads = {'catalog.json':encode(catalog),'coverage.json':encode(coverage),
+    compact_coverage = json.dumps(coverage, ensure_ascii=False, separators=(',', ':')) + '\n'
+    payloads = {'catalog.json':encode(catalog),'coverage.json':compact_coverage,
                 'title-variants.json':encode(variants),'readings.html':text,
                 'index.html':before+BEGIN+'\n'+directory+'\n'+END+after}
     output.mkdir(parents=True,exist_ok=True)

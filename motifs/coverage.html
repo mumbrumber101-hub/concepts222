@@ -137,6 +137,9 @@ function render(data,catalog) {
       indexedCodes.add(ref.code);
     }
     const sceneNumbers = new Set([row.sceneNumber, ...(Array.isArray(row.sceneNumbers) ? row.sceneNumbers : [])]);
+    for (const ref of row.parallels || []) {
+      for (const number of ref.sceneNumbers || []) sceneNumbers.add(number);
+    }
     for (const number of sceneNumbers) {
       if (!Number.isSafeInteger(number) || number < 1) continue;
       const key = row.story+"/"+number;

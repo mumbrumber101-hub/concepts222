@@ -13,6 +13,7 @@
   "a-luminous-ghost-dog-walks-in-the-local-legend": 23,
   "a-mouse-knocks-like-loretta": 11,
   "a-mynah-announces-new-bones-for-old": 12,
+  "a-new-country-rises-around-the-mooring-rock": 41,
   "a-passage-opens-in-the-rose-garden": 2,
   "a-post-across-the-gully": 4,
   "a-prince-for-bonta": 9,
@@ -49,6 +50,7 @@
   "agata-heckles-conrad-at-his-trial": 13,
   "agata-joins-the-laughing-ghosts": 12,
   "agnes-tastes-verys-flesh": 9,
+  "albert-receives-the-finnerty-hochmann-trophy": 14,
   "albert-takes-the-proverb-test": [
     17,
     18
@@ -97,7 +99,10 @@
   "austro-knows-what-happened-in-a-kansas-pool-hall": 8,
   "austros-people-set-up-the-equator": 7,
   "austros-rabbit-front-feet": 7,
-  "azazel-gets-back-into-his-cow": 3,
+  "azazel-gets-back-into-his-cow": [
+    3,
+    4
+  ],
   "bagby-offers-doc-a-bet-on-chombo": 5,
   "bagbys-bout-fails-to-deliver-jerry": 9,
   "bannock-serves-loaves-made-from-stone": 10,
@@ -114,11 +119,16 @@
   "berthold-sees-the-window-people": 8,
   "beth-calls-ori-her-lamb": 15,
   "beth-takes-peggys-place-at-the-window": 17,
+  "betty-feeds-her-sandwich-to-the-computer": 2,
   "big-saddles-fire": 1,
   "bigheart-on-horseback": 4,
   "bighearts-forecast-for-the-motorcar": 5,
   "birds-freeze-above-the-argo": 2,
-  "black-lightning-in-the-study": 13,
+  "black-lightning-in-the-study": [
+    13,
+    15,
+    17
+  ],
   "blackfoots-jug-of-milk": 18,
   "blackfoots-last-condition": 28,
   "blackie-remembers-the-shots": 22,
@@ -147,6 +157,7 @@
   "buford-strange-comes-apart-in-their-hands": 20,
   "cachiporro-catches-travelers-in-midstride": 18,
   "cachiporro-makes-the-waves-stand-still": 15,
+  "camiroi-schoolchildren-who-resist-discipline-are-hanged": 6,
   "carnadine-questions-mccarty-about-judges": 12,
   "carnadines-needle": 13,
   "casads-arrow-hangs-after-the-shaft-has-fallen": 2,
@@ -154,6 +165,10 @@
   "casey-gives-prescott-a-ghostly-body-of-his-own": 12,
   "caspar-outwits-the-bunker-watch": 13,
   "caspars-one-oclock-encounter": 19,
+  "cass-is-sentenced-to-hang-for-murder": [
+    26,
+    27
+  ],
   "catherine-answers-an-oil-investors-complaint": 2,
   "catherine-sells-her-streak-of-winners": 3,
   "celsus-breaks-the-chain": 5,
@@ -177,6 +192,10 @@
   "clarence-answers-the-fireplug-question": 3,
   "clarence-floods-the-street-with-his-sisters-secret": 2,
   "clarence-makes-the-neighbors-cat-disappear": 1,
+  "clarinda-claims-the-last-dollar-in-probate": [
+    20,
+    22
+  ],
   "clarissa-and-the-mayors-watch": 10,
   "clarissa-predicts-the-returns": 11,
   "clela-shows-the-marks-of-the-dream-wolf": 13,
@@ -195,11 +214,18 @@
   "cold-beer-in-the-empty-bar": 4,
   "collins-passes-the-bounty-hunters": 39,
   "concourse-and-the-sod-house": 4,
-  "conrad-and-the-judge-echo-hexe": [
-    6,
-    8,
-    17
-  ],
+  "conrad-and-the-judge-echo-hexe": {
+    "primary": [
+      6,
+      8,
+      17
+    ],
+    "parallels": {
+      "P510": [
+        17
+      ]
+    }
+  },
   "conversation-with-the-living-world": 17,
   "corbey-describes-a-werewolfs-ankles-and-tail": 9,
   "corn-times-the-journey-of-a-thought": 1,
@@ -258,6 +284,7 @@
   "elmer-offers-fulgence-half-a-minute": 12,
   "elroy-eats-from-his-own-dog-bowl": 13,
   "emma-collins-breaks-character": 43,
+  "emperor-charles-rewards-dorantes-for-saving-spain": 10,
   "end-of-the-line-01": 6,
   "end-of-the-line-02": 7,
   "end-of-the-line-03": 8,
@@ -301,6 +328,7 @@
   "fish-salute-the-argos-passengers": 24,
   "fish-tailed-women-on-the-galaxy-maps": 1,
   "five-seconds-at-moonwick": 2,
+  "flaherty-challenges-the-noise-ordinance": 7,
   "flammus-foresees-two-deaths": 3,
   "fleece-suspends-duffey-over-the-abyss": 1,
   "flight-in-the-first-age": 15,
@@ -343,6 +371,10 @@
   "get-off-the-world-09": 20,
   "ginger-speaks-from-beneath-the-water": 6,
   "ginny-outshouts-susanna-shonk": 1,
+  "ginny-sends-agar-and-dall-to-buy-provisions": [
+    8,
+    9
+  ],
   "gippo-demands-a-book-still-being-written": 4,
   "gippos-painted-sun-outshines-the-sun-in-the-sky": 13,
   "girl-of-the-month-01": 4,
@@ -392,6 +424,7 @@
   "great-heart-harktes-discovery-grass": 3,
   "gregory-and-his-horse-are-cast-asleep": 11,
   "gregory-asks-when-the-birds-entrails-were-read": 7,
+  "gregory-laughs-away-azazels-visions": 4,
   "gretchen-finds-the-hamster": 13,
   "grimoire-kills-the-man-certified-dead": 6,
   "grimoire-names-the-flaw-in-his-perfect-murder": 10,
@@ -477,6 +510,10 @@
   "hexe-knows-the-name-of-the-quarry": 6,
   "hexe-works-agata-into-a-fury": 12,
   "hilary-cuts-judys-hair": 4,
+  "hiram-is-strangled-at-the-voltaire-festival": [
+    15,
+    16
+  ],
   "hobble-puts-his-double-to-work": 10,
   "hodl-identifies-the-diamond-dealer": 5,
   "hodl-reads-his-life-line": 2,
@@ -533,11 +570,22 @@
   "hound-dogs-ear-17": 30,
   "hound-dogs-ear-18": 31,
   "hound-dogs-ear-19": 35,
+  "how-stutzamutza-gained-its-green-terraces": 11,
+  "how-the-thar-became-a-desert": [
+    1,
+    3,
+    9,
+    10
+  ],
   "how-they-gave-it-back-01": 1,
   "how-they-gave-it-back-02": 2,
   "how-they-gave-it-back-03": 4,
   "how-they-gave-it-back-04": 12,
   "how-they-gave-it-back-05": 10,
+  "hugo-names-the-settlers-who-passed-his-test": [
+    2,
+    21
+  ],
   "hugo-tells-of-the-first-serpent": 3,
   "i-dont-like-you-01": 3,
   "i-dont-like-you-02": 4,
@@ -551,11 +599,18 @@
   "i-dont-like-you-10": 26,
   "i-dont-like-you-11": 26,
   "ifrit-01": 5,
-  "ifrit-02": [
-    8,
-    16,
-    23
-  ],
+  "ifrit-02": {
+    "primary": [
+      8,
+      16,
+      23
+    ],
+    "parallels": {
+      "H1550": [
+        8
+      ]
+    }
+  },
   "ifrit-03": 9,
   "ifrit-04": 11,
   "ifrit-05": 13,
@@ -742,7 +797,15 @@
   "last-laugh-02": 3,
   "last-laugh-03": 4,
   "last-laugh-04": 4,
-  "last-laugh-05": 5,
+  "last-laugh-05": {
+    "primary": 5,
+    "parallels": {
+      "Q450": [
+        5,
+        10
+      ]
+    }
+  },
   "last-laugh-06": 7,
   "last-laugh-07": 9,
   "last-laugh-08": 12,
@@ -832,7 +895,15 @@
   "mad-man-06": 10,
   "mad-man-07": 12,
   "mad-man-08": 15,
-  "mad-man-09": 19,
+  "mad-man-09": {
+    "primary": 19,
+    "parallels": {
+      "P400": [
+        18,
+        19
+      ]
+    }
+  },
   "mad-man-gudge-goes-over-the-wall": 15,
   "madelon-names-the-sheriff-as-juless-killer": 17,
   "madelon-tells-how-a-paw-became-a-hand": 12,
@@ -906,7 +977,12 @@
   "mary-announces-the-sunshine-kid": 6,
   "mary-calls-for-an-earthquake": 7,
   "mary-catherine-has-dreamed-of-finnegan": 4,
+  "mary-imperial-can-no-longer-go-about": 2,
   "mary-mondo-finds-the-mice-spooky": 6,
+  "mary-mondo-laughs-at-austros-drawings-and-after-the-blast": [
+    5,
+    12
+  ],
   "mary-mondo-orders-a-fraidy-lady": 12,
   "mary-mondo-relays-a-message-from-austro": 9,
   "mary-mondo-sings-cantatas": 14,
@@ -980,7 +1056,15 @@
   "milly-09": 20,
   "moira-in-the-publishers-room": 4,
   "morgan-crawls-back-from-the-barrens": 11,
-  "morgan-draws-the-hunt-inward": 20,
+  "morgan-draws-the-hunt-inward": {
+    "primary": 20,
+    "parallels": {
+      "Q410": [
+        18,
+        20
+      ]
+    }
+  },
   "morgan-judges-the-instigator-by-his-fruits": 19,
   "morgan-recognizes-his-last-morning": 18,
   "moscow-asks-washington-to-stop-the-snow": 14,
@@ -1043,7 +1127,15 @@
   "new-people-13": 22,
   "new-people-14": 23,
   "new-people-15": 27,
-  "nine-condemned-men-send-their-last-messages": 9,
+  "nine-condemned-men-send-their-last-messages": {
+    "primary": 9,
+    "parallels": {
+      "Q410": [
+        6,
+        9
+      ]
+    }
+  },
   "nine-cuttings-of-clover-in-an-appalachian-year": 7,
   "noah-puts-his-passengers-to-sleep": 9,
   "nor-limestone-islands-01": 2,
@@ -1179,6 +1271,7 @@
   "one-minute-before-08": 14,
   "one-more-coin-in-matthews-pocketbook": 4,
   "one-seventh-of-caspars-soul": 25,
+  "only-part-of-the-cimarron-hotel-can-be-seen": 14,
   "or-little-ducks-each-day-01": 1,
   "or-little-ducks-each-day-02": 2,
   "or-little-ducks-each-day-03": 3,
@@ -1276,6 +1369,7 @@
   "peter-reaches-grolls-planet": 4,
   "peter-reads-the-coppertone-eagle": 15,
   "peter-sees-with-his-death-eyes": 19,
+  "peters-father-drains-the-tenants-psychic-reserves": 4,
   "peters-noose-shaped-birthmark": 2,
   "peters-wound-reaches-the-mouse": 20,
   "phelan-looks-back-at-his-body": 9,
@@ -1294,7 +1388,15 @@
   "pig-in-a-pokey-05": 9,
   "pig-in-a-pokey-06": 10,
   "pig-in-a-pokey-07": 11,
-  "pig-in-a-pokey-08": 12,
+  "pig-in-a-pokey-08": {
+    "primary": 12,
+    "parallels": {
+      "Q582": [
+        12,
+        13
+      ]
+    }
+  },
   "pine-castle-01": 1,
   "pine-castle-02": 7,
   "pine-castle-03": 10,
@@ -1336,10 +1438,17 @@
   "prescott-fits-the-casey-machines-with-dead-mens-eyes": 5,
   "prescott-foresees-the-loss-of-the-casey-condition": 9,
   "prescott-recovers-private-conversations-from-the-past": 3,
-  "promontory-goats-01": [
-    2,
-    3
-  ],
+  "promontory-goats-01": {
+    "primary": [
+      2,
+      3
+    ],
+    "parallels": {
+      "Q560": [
+        3
+      ]
+    }
+  },
   "promontory-goats-02": 5,
   "promontory-goats-03": 6,
   "promontory-goats-04": 8,
@@ -1435,6 +1544,7 @@
   "rang-dang-kaloof-04": 4,
   "rang-dang-kaloof-05": 10,
   "rang-dang-kaloof-06": 12,
+  "rattigan-commits-artless-on-the-old-jewel-theft-counts": 17,
   "rebuilding-the-city-three-times": 9,
   "red-headed-future-01": 1,
   "red-headed-future-02": 3,
@@ -1461,6 +1571,7 @@
   "ride-a-tin-can-shelni-den": 3,
   "ride-a-tin-can-sheltering-tree": 9,
   "ride-a-tin-can-tine-music": 13,
+  "riders-of-the-horse-fly-totem-are-executed": 3,
   "rivers-of-damascus-01": 2,
   "rivers-of-damascus-02": 3,
   "rivers-of-damascus-03": 7,
@@ -1658,6 +1769,7 @@
   "snuffles-is-first-to-the-guns": 15,
   "snuffles-learns-the-camp-chores": 3,
   "snuffles-speaks-from-a-distance": 8,
+  "soapy-is-hanged-for-another-killing": 27,
   "sodom-and-gomorrah-texas-01": 3,
   "sodom-and-gomorrah-texas-02": 5,
   "sodom-and-gomorrah-texas-03": 6,
@@ -1753,7 +1865,16 @@
   "teresa-rolls-peters-cigar-again": 6,
   "teresa-shows-her-stomach-rat-its-next-meal": 12,
   "teresas-faint-giggle-carries-for-blocks": 8,
-  "testing-the-swiss-movements-corks-the-bottle": 9,
+  "testing-the-swiss-movements-corks-the-bottle": {
+    "primary": 9,
+    "parallels": {
+      "K717": [
+        4,
+        5,
+        9
+      ]
+    }
+  },
   "the-absent-technicians": 7,
   "the-accusation-against-chalky": 21,
   "the-alien-points-at-a-child": 10,
@@ -1770,8 +1891,10 @@
   "the-ashes-at-the-opera-door": 30,
   "the-audience-grows-feathers": 11,
   "the-audience-jeers-at-its-own-reflection": 7,
+  "the-babcocks-refuse-to-give-up-their-children": 4,
   "the-baby-makes-book-on-a-slate": 9,
   "the-back-rooms-of-duffeys-establishment": 9,
+  "the-baron-has-gretchen-flogged": 13,
   "the-barroom-scholars-return-journeys": 5,
   "the-bead-spitter-accounts-for-the-beads": 8,
   "the-bear-explains-the-price-of-a-drink": 2,
@@ -1835,6 +1958,10 @@
   "the-congress-leaders-deaf-ear": 26,
   "the-contestant-grows-a-champions-muscles": 4,
   "the-country-boy-forbids-digging-at-the-grave": 10,
+  "the-coup-court-sentences-peter-to-a-pillar": [
+    12,
+    13
+  ],
   "the-coupons-in-the-morning-paper": 16,
   "the-crabs-draw-up-the-contracts": 11,
   "the-crew-extinguishes-veras-third-eye": 19,
@@ -1854,6 +1981,7 @@
   "the-devil-suggests-a-burial-place": 10,
   "the-devils-view-through-the-earth": 4,
   "the-diggers-uncover-anteros-in-basalt": 15,
+  "the-distorter-smiles-at-smirnov": 8,
   "the-dolphins-account-of-the-covenant": 37,
   "the-dragon-margaret-feeds": 17,
   "the-drawings-fight-through-fresh-paint": 1,
@@ -1878,7 +2006,15 @@
   "the-fetches-are-served-at-the-next-supper": 10,
   "the-fiddlers-play-inside-hondstarfer": 14,
   "the-fire-drakes-bite": 3,
-  "the-first-camiroi-hesitate": 9,
+  "the-first-camiroi-hesitate": {
+    "primary": 9,
+    "parallels": {
+      "H1550": [
+        8,
+        9
+      ]
+    }
+  },
   "the-first-female-dorg-comes-from-the-males-side": 9,
   "the-first-female-dorg-founds-the-herds": 10,
   "the-first-settlers-draw-ships-to-their-feeding-ground": 16,
@@ -1900,6 +2036,12 @@
     8,
     17
   ],
+  "the-four-tudor-witnesses-describe-their-executions": [
+    9,
+    11,
+    14,
+    17
+  ],
   "the-four-victims-can-be-repaired": 8,
   "the-free-booth-collects-the-bill": 6,
   "the-friends-are-already-inside-the-clock": 4,
@@ -1912,13 +2054,20 @@
   "the-game-ha-adamah-refuses": 13,
   "the-garbage-collector-identifies-the-fault": 10,
   "the-genie-in-the-pane": 2,
+  "the-geologists-club-kicks-waterwitch-out": 10,
   "the-giants-dig-homes-that-fit-them": 13,
   "the-girl-excuses-the-spider-that-bit-her": 1,
   "the-girls-order-mixed-up-engineers": 3,
   "the-globe-in-georges-hands": 6,
   "the-golden-fleece-wakes-the-sun-early": 2,
+  "the-government-voids-the-inventors-patents": 7,
   "the-great-beaver-omen": 22,
   "the-green-marks-at-duffeys-eyes": 8,
+  "the-green-rain-outlasts-the-dream": [
+    2,
+    5,
+    12
+  ],
   "the-guardian-bird-steals-the-otoole-diamond": 22,
   "the-hand-with-one-hundred-fingers-01": 2,
   "the-hand-with-one-hundred-fingers-02": 6,
@@ -1956,7 +2105,16 @@
   "the-iron-boy-at-supper": 5,
   "the-islanders-await-finns-return": 6,
   "the-islands-bronze-thunder": 18,
-  "the-islands-voice-condemns-peter": 22,
+  "the-islands-voice-condemns-peter": {
+    "primary": 22,
+    "parallels": {
+      "P500": [
+        13,
+        18,
+        22
+      ]
+    }
+  },
   "the-jet-draws-the-geese-into-its-intake": 2,
   "the-jilolos-eat-their-neighbors": 10,
   "the-joke-about-turning-armenia": 22,
@@ -2134,7 +2292,15 @@
   "the-only-tune-that-he-could-play-07": 13,
   "the-only-tune-that-he-could-play-08": 14,
   "the-only-tune-that-he-could-play-09": 19,
-  "the-only-tune-that-he-could-play-10": 20,
+  "the-only-tune-that-he-could-play-10": {
+    "primary": 20,
+    "parallels": {
+      "Q410": [
+        19,
+        20
+      ]
+    }
+  },
   "the-only-tune-that-he-could-play-11": 21,
   "the-other-side-of-the-moon-01": 3,
   "the-other-side-of-the-moon-02": 4,
@@ -2143,6 +2309,7 @@
   "the-other-side-of-the-moon-05": 10,
   "the-other-side-of-the-moon-06": 11,
   "the-other-side-of-the-moon-07": 12,
+  "the-outcasts-are-executed-for-remaining-in-public": 13,
   "the-partners-forget-their-own-hiding-places": [
     3,
     5
@@ -2153,6 +2320,7 @@
   "the-people-in-the-covered-valleys-wake": 8,
   "the-phelan-snakes-play-the-pipes": 1,
   "the-phone-rings-as-vivian-comes-home": 4,
+  "the-pilgrim-flogs-the-children": 12,
   "the-pilgrims-see-below-the-horizon": 3,
   "the-pipers-return-with-one-familiar-tune": 11,
   "the-pipers-son-at-the-reservoir": 27,
@@ -2171,6 +2339,10 @@
   "the-president-s-pilot-lands-on-the-drowned-city": 22,
   "the-press-calls-valery-a-liar": 5,
   "the-price-of-hodls-gift": 7,
+  "the-projectors-punish-baluster-for-refusing-their-services": [
+    5,
+    7
+  ],
   "the-prophecy-of-the-pope-of-bells": 45,
   "the-proverb-machine-talks-back": 12,
   "the-psychologist-warns-against-parting-boy-and-shell": 3,
@@ -2186,6 +2358,10 @@
   "the-reader-is-holding-the-proof": 17,
   "the-red-river-speaker-charges-the-neighbors-with-christmas-apples": 7,
   "the-red-river-speaker-complains-about-half-shares": 8,
+  "the-relief-crew-hangs-peter-on-the-floating-island": [
+    18,
+    19
+  ],
   "the-rental-man-hires-out-his-only-clock": 2,
   "the-reward-for-the-missing-dog": 18,
   "the-riverboat-on-fourteenth-street": 4,
@@ -2194,7 +2370,16 @@
   "the-rocks-promise-fairbridge-a-partner": 3,
   "the-rod-and-the-ring-01": 1,
   "the-rod-and-the-ring-02": 2,
-  "the-rod-and-the-ring-03": 4,
+  "the-rod-and-the-ring-03": {
+    "primary": 4,
+    "parallels": {
+      "D1610": [
+        4,
+        8,
+        9
+      ]
+    }
+  },
   "the-rod-and-the-ring-04": 6,
   "the-rod-and-the-ring-05": 7,
   "the-rod-and-the-ring-06": 8,
@@ -2252,6 +2437,7 @@
   "the-shape-were-in-13": 17,
   "the-shining-paint": 20,
   "the-sibyl-consults-her-python": 11,
+  "the-six-captains-dismiss-their-cooks": 1,
   "the-six-prisoners-dwindle-without-looking-fewer": 4,
   "the-skeletal-pilot-of-the-argo": 32,
   "the-skeptics-of-eden-acres": 15,
@@ -2274,7 +2460,16 @@
   "the-sleazy-seven-meet-again": 15,
   "the-sleepers-emerge-through-nine-openings": 10,
   "the-snake-above-shackletons-head": 6,
-  "the-snake-oil-speech-wins-the-prize": 5,
+  "the-snake-oil-speech-wins-the-prize": {
+    "primary": 5,
+    "parallels": {
+      "Q0": [
+        2,
+        5,
+        6
+      ]
+    }
+  },
   "the-snow-holds-only-stephens-footprints": 5,
   "the-sorcerer-meets-giant-gog-on-noahs-ark": 9,
   "the-spaltmans-walk-through-an-apartment-wall": 11,
@@ -2307,6 +2502,7 @@
   "the-town-blames-the-berrymans": 3,
   "the-town-under-the-quicksand": 8,
   "the-traders-pack-sunlight-into-coffers": 6,
+  "the-trades-dispute-peters-right-to-fit-wings": 1,
   "the-transcendent-tigers-bad-rhymes": 14,
   "the-transcendent-tigers-farmer-estimate": 7,
   "the-transcendent-tigers-inside-out-ball": 3,
@@ -2318,6 +2514,11 @@
   "the-transcendent-tigers-wire-puzzle": 2,
   "the-travelers-chant-the-yacht-back": 14,
   "the-travelers-comic-bestiary": 6,
+  "the-travelers-pass-thirteen-hanged-firebrands": [
+    2,
+    4,
+    5
+  ],
   "the-turtle-shares-a-smoke-with-miller": 4,
   "the-twelve-nuts-on-the-bush": 21,
   "the-twelve-prophets-have-returned": 4,
@@ -2326,7 +2527,15 @@
   "the-two-rites-before-midnight": 19,
   "the-unborn-traveler-leaves-and-returns": 4,
   "the-unborn-visitor-at-the-trefoil-lectures": 12,
-  "the-under-warden-takes-karl-back-to-the-prison-band": 16,
+  "the-under-warden-takes-karl-back-to-the-prison-band": {
+    "primary": 16,
+    "parallels": {
+      "P500": [
+        15,
+        16
+      ]
+    }
+  },
   "the-unpowered-movements-hold-the-spy-still": 3,
   "the-unseen-rider-at-the-livery-stable": 5,
   "the-used-car-lot-bargain": 5,
@@ -2348,6 +2557,11 @@
   "the-voices-in-the-broken-effigies": 6,
   "the-volcano-breaks-the-glass": 8,
   "the-walking-plants-in-the-museum": 22,
+  "the-wardens-treat-the-groups-remaining-palms": [
+    5,
+    10,
+    11
+  ],
   "the-weirdest-world-billy-moves-his-exhibit-into-the-snake-house": 8,
   "the-weirdest-world-eustace-and-pete-turn-their-gifts-against-their-friend": 20,
   "the-weirdest-world-his-friends-leave-when-his-money-is-gone": 20,
@@ -2367,6 +2581,7 @@
   "the-wind-strips-the-brass-goose": 10,
   "the-wiper-rubs-a-cloud-and-people-forget": 10,
   "the-witches-are-zoes-own-wraiths": 8,
+  "the-wolf-brothers-punish-the-two-who-denied-them": 23,
   "the-womans-confidence-gets-an-audience": 5,
   "the-workers-at-the-orichalcum-deposits": [
     8,
@@ -2401,7 +2616,10 @@
   "thousand-dollar-melon-07": 14,
   "three-artists-write-in-several-places": 5,
   "three-death-dates-on-the-berryhill-stones": 2,
-  "three-for-a-quarrel-01": 3,
+  "three-for-a-quarrel-01": [
+    3,
+    4
+  ],
   "three-for-a-quarrel-02": 4,
   "three-for-a-quarrel-03": 5,
   "three-for-a-quarrel-04": 6,
@@ -2418,10 +2636,19 @@
     6,
     9
   ],
+  "three-new-citizens-make-a-law-on-camiroi": [
+    2,
+    4
+  ],
   "three-voices-behind-epikts-mask": 8,
   "time-obeys-a-human-command": 12,
   "time-stops-when-the-duffeys-gather": 7,
   "timothy-makes-a-case-for-a-drink": 9,
+  "tir-reporters-deny-the-evidence-before-them": [
+    15,
+    24,
+    25
+  ],
   "titus-shoots-the-tips-off-noses": 15,
   "toffs-test-of-the-rhymes": 4,
   "tom-culpa-answers-gregorys-unspoken-thought": 14,
@@ -2458,6 +2685,7 @@
   "turkey-mountain-rises": 13,
   "twelve-children-wake-with-duck-feet": 7,
   "twelve-is-nearly-fewer-than-ten": 9,
+  "twenty-four-english-paupers-are-executed-at-tyburn": 1,
   "two-for-four-ninety-nine-01": [
     4,
     14
@@ -2538,6 +2766,7 @@
   "willy-cannot-tell-his-wife-from-his-daughter": 9,
   "willy-eats-bark-to-keep-his-anger": 12,
   "willy-invents-the-graf-doktor": 4,
+  "willy-jones-takes-margaret-from-the-dutch-ship": 3,
   "willys-tablet-names-adams-brothers": 1,
   "wolsey-translates-the-sales-prompt": 16,
   "x-answers-hackenschmidt": 19,
@@ -2553,5 +2782,6 @@
   "you-cant-go-back-town-in-the-sky": 5,
   "young-bears-act-out-the-stolen-comics": 5,
   "zabotskis-last-bellow": 33,
-  "zoe-goes-back-to-her-buried-husband": 8
+  "zoe-goes-back-to-her-buried-husband": 8,
+  "zornig-orders-the-pani-flogged": 6
 }
