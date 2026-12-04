@@ -9227,6 +9227,20 @@
       "story": "condillacs-statue",
       "title": "Rock-Head laughs before he can speak",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "The children say the stone figure smells and hears. Its eyes move and it laughs before the two experimenters give it the power of speech. Neither man can explain the laugh."
+        },
+        {
+          "code": "D1610",
+          "text": "After the fourth connection the granite figure tells Condillac to speak ordinary French. It already answers to the name the children gave it."
+        },
+        {
+          "code": "F647",
+          "text": "Old Rock can tell by smell which road dust has blown into the park, whether the crows have fed and whether a hot animal is a horse or a mule. The children know he can smell before anyone sees him move his stone nose."
+        }
+      ],
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Broad heading",
@@ -9234,46 +9248,197 @@
         {
           "code": "D1610",
           "motif": "Magic speaking objects",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3
+          ]
+        },
+        {
+          "code": "F647",
+          "motif": "Extraordinary sensitivity of the senses",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2
+          ]
         }
       ],
+      "sceneNumbers": [
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "rock-head-tells-the-abbe-where-he-belongs",
+      "story": "condillacs-statue",
+      "title": "Rock-Head tells the abbé where he belongs",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "Condillac insists that nothing can be in or out of its proper place. Rock-Head reminds him that he draws an abbé’s pay at Mureaux and tells him that his proper place is there. Condillac calls his statue flighty."
+        }
+      ],
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading",
       "sceneNumber": 3
     },
     {
       "slug": "rock-head-houses-a-family-of-wrens",
       "story": "condillacs-statue",
       "title": "Rock-Head houses a family of wrens",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "H793",
+          "text": "A family of wrens lives inside Rock-Head’s stone head. A bag of gold crowds them, and when the men carry his brain away he asks who will look after his birds. Their descendants still occupy the empty head."
+        }
+      ],
       "code": "H793",
       "motif": "Seven tongues in one head",
       "degree": "Analogue",
-      "sceneNumber": 4
+      "sceneNumbers": [
+        4,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "slug": "rock-head-foresees-a-bloody-revolution",
+      "story": "condillacs-statue",
+      "title": "Rock-Head foresees a bloody revolution",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "M340",
+          "text": "Condillac expects reason to govern the coming world. Rock-Head tells him that men fed on reason alone will cry out for blood and bring on a revolution. The narrator later says Jouhandeau’s men and their first sons will overturn the country."
+        }
+      ],
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        4,
+        11
+      ]
     },
     {
       "slug": "the-womans-confidence-gets-an-audience",
       "story": "condillacs-statue",
       "title": "The woman’s confidence gets an audience",
-      "sequence": 3,
+      "sequence": 5,
       "code": "D1612",
       "motif": "Tell-tale magic objects",
       "degree": "Close parallel",
       "sceneNumber": 5
     },
     {
+      "slug": "jouhandeau-fits-a-childs-brain-to-a-carp",
+      "story": "condillacs-statue",
+      "title": "Jouhandeau fits a child’s brain to a carp",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X1721.2",
+          "text": "Jouhandeau shows Rock-Head a carp in the horse trough. He says he wiped a human child’s brain clean and trimmed it to replace the fish’s own. The fish can still smell, hear and see. Rock-Head thinks the child in it is terrified."
+        }
+      ],
+      "code": "X1721.2",
+      "motif": "Skillful surgeon removes and replaces vital organs",
+      "degree": "Analogue",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "the-pursuers-beat-the-thief-who-hid-his-gold",
+      "story": "condillacs-statue",
+      "title": "The pursuers beat the thief who hid his gold",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "Q212",
+          "text": "A thief stuffs a bag of gold into Rock-Head’s head before the pursuing horsemen catch him. They beat him while he protests his innocence. The gold stays in the statue, and without the stolen goods the thief escapes hanging."
+        }
+      ],
+      "code": "Q212",
+      "motif": "Theft punished",
+      "degree": "Broad heading",
+      "sceneNumber": 8
+    },
+    {
+      "slug": "the-bag-of-gold-changes-rock-heads-politics",
+      "story": "condillacs-statue",
+      "title": "A bag of gold changes Rock-Head’s politics",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "U60",
+          "text": "The gold in his head makes Rock-Head feel like a man of property. When his followers start burning the estate, he calls for a revolution that respects property. They decide that a man with one bag of gold cannot be one of them, though a man with a thousand sometimes can. They kill him."
+        }
+      ],
+      "code": "U60",
+      "motif": "Wealth and poverty",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        8,
+        10
+      ]
+    },
+    {
       "slug": "jouhandeau-makes-revolutionaries-for-rock-head",
       "story": "condillacs-statue",
       "title": "Jouhandeau makes revolutionaries for Rock-Head",
-      "sequence": 4,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "K1955",
+          "text": "Jouhandeau says he stops travelers on the road and tells them they need an immediate cure for a disease he has invented. Under cover of treatment he alters their brains to produce the revolutionaries Rock-Head has requested."
+        },
+        {
+          "code": "X599.1*(a)",
+          "text": "Jouhandeau offers to alter the brains of people he stops on the road. He later reports a hundred converts, and his first hundred and their sons will overthrow the country."
+        }
+      ],
       "code": "X599.1*(a)",
       "motif": "Person lacking brain runs for office",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1955",
+          "motif": "A sham physician",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "slug": "condillac-refuses-to-believe-he-is-dead",
+      "story": "condillacs-statue",
+      "title": "Condillac refuses to believe he is dead",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "J2210",
+          "text": "Rock-Head asks how Condillac took the news of his death. Jouhandeau says the philosopher refuses to believe it. He regards life and death as innate ideas, and one of his principles is that there are no innate ideas."
+        }
+      ],
+      "code": "J2210",
+      "motif": "A faulty assumption leads to an absurd conclusion",
+      "degree": "Close parallel",
       "sceneNumber": 9
     },
     {
       "slug": "rock-head-speaks-from-two-hampers",
       "story": "condillacs-statue",
       "title": "Rock-Head speaks from two hampers",
-      "sequence": 5,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "E780",
@@ -9289,7 +9454,7 @@
       "slug": "the-wrens-pay-the-shrikes",
       "story": "condillacs-statue",
       "title": "The wrens pay the shrikes",
-      "sequence": 6,
+      "sequence": 12,
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Broad heading",
@@ -9320,16 +9485,66 @@
       "story": "condition-quick-a-dialog-for-two-dia-persons",
       "title": "VW considers printing a magazine on dynamite",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "J2259*(p)",
+          "text": "SS takes a magazine for a store of explosives and proposes putting the explosive ideas in it. VW follows that reasoning to its sticks of dynamite and suggests writing directly on them with a cold etcher."
+        }
+      ],
       "code": "J2259*(p)",
       "motif": "A fool acts on a pun",
       "degree": "Analogue",
-      "sceneNumber": 4
+      "sceneNumbers": [
+        4,
+        6
+      ]
+    },
+    {
+      "slug": "ss-says-the-sum-depends-on-how-fast-you-add",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "SS says the sum depends on how fast you add",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "J2213",
+          "text": "SS credits Lord Keynes with making the sum of a column depend on how fast the numbers are added. The world adopted an economics based on it, SS says, and the editors should expect the answer to change with the speed of their writing too."
+        }
+      ],
+      "code": "J2213",
+      "motif": "Illogical use of numbers",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
+      "slug": "the-editors-consider-printing-on-elephants-and-inside-eggs",
+      "story": "condition-quick-a-dialog-for-two-dia-persons",
+      "title": "The editors consider elephants and eggs as writing surfaces",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J2060",
+          "text": "SS suggests writing on elephants, or on alligators for people who lack an elephant. VW would put the writing inside duck, petrel or snake eggs. The two eventually choose paper."
+        }
+      ],
+      "code": "J2060",
+      "motif": "Absurd plans",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        6,
+        7
+      ]
     },
     {
       "slug": "vw-classifies-the-prospective-readership",
       "story": "condition-quick-a-dialog-for-two-dia-persons",
-      "title": "VW jokes that the readers haven’t hatched yet",
-      "sequence": 4,
+      "title": "SS and VW imagine their readers inside eggs",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "VW suggests writing inside duck, petrel and snake eggs. SS says that would make the readers birds, snakes and a little immature. VW replies that these are the readers they will get anyway."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
@@ -10412,6 +10627,24 @@
       "story": "the-doggone-highly-scientific-door",
       "title": "The door shuts on Elroy",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "F776",
+          "text": "The park gates separate Elroy and the dogs from a moving crowd. A truckload of watermelons goes through, and a clown rides a mule inside. Whizzer says the seven gates make their decisions independently."
+        },
+        {
+          "code": "D1550",
+          "text": "The gate opens for a toddler or a cyclist and closes before Elroy and King can follow through the same gap. Elroy tries the other entrances and gets the same result. The park credits the timing to its electrical equipment."
+        },
+        {
+          "code": "D1600",
+          "text": "The gate shuts on Elroy after admitting children, a toddler, a cyclist, and other traffic. He and the dogs find the same automatic selection at the entrances on other streets."
+        },
+        {
+          "code": "D1310",
+          "text": "The gates admit the mule, the crowd and Whizzer himself. They repeatedly shut Elroy out along with the dogs. Whizzer says the seven gates decide independently and explains what they take Elroy to be."
+        }
+      ],
       "code": "D1600",
       "motif": "An object acts automatically",
       "degree": "Analogue",
@@ -10419,20 +10652,69 @@
         {
           "code": "D1310",
           "motif": "An object gives supernatural information",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            9,
+            11
+          ]
+        },
+        {
+          "code": "F776",
+          "motif": "Extraordinary gate",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            5,
+            6,
+            7,
+            11
+          ]
+        },
+        {
+          "code": "D1550",
+          "motif": "A magic object miraculously opens and closes",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
         }
       ],
-      "sceneNumber": 1
+      "sceneNumbers": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
     },
     {
       "slug": "king-and-elroy-agree-on-their-next-move",
       "story": "the-doggone-highly-scientific-door",
       "title": "King and Elroy agree on their next move",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "X1215.8(af)",
+          "text": "King and Elroy exchange a look before charging the gate together. Later the dog cocks his head at Elroy, and both set out to try another street entrance."
+        }
+      ],
       "code": "X1215.8(af)",
       "motif": "A hunting dog signals where its master should go",
       "degree": "Analogue",
-      "sceneNumber": 3
+      "sceneNumbers": [
+        3,
+        6
+      ]
     },
     {
       "slug": "king-races-the-closing-gate",
@@ -10445,14 +10727,34 @@
       "sceneNumber": 4
     },
     {
-      "slug": "curtis-beats-the-milk-bottle-game",
+      "slug": "dumbo-snickers-at-elroy-and-king",
       "story": "the-doggone-highly-scientific-door",
-      "title": "Curtis beats the milk-bottle game",
+      "title": "Dumbo snickers at Elroy and King",
       "sequence": 4,
       "assignmentGlosses": [
         {
+          "code": "B200",
+          "text": "The clown rides his trick mule through the gate that keeps shutting on Elroy and King. Dumbo snickers at them as he passes. The narrator says the mule knows something they do not."
+        }
+      ],
+      "code": "B200",
+      "motif": "Animals with human traits",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
+      "slug": "curtis-beats-the-milk-bottle-game",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "Curtis beats the milk-bottle game",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
           "code": "Q0",
-          "text": "Curtis can knock the wooden milk bottles down with the booth’s lopsided baseballs. He comes out with three dog bowls he has won, one of them already bearing his dog King’s name."
+          "text": "After winning the first bowls, Curtis brings Pepper the prize he won by knocking over the bottles. He returns with Donnicker’s bowl and a bowl marked Elroy, the last prize the booth allowed him to try for."
+        },
+        {
+          "code": "X943",
+          "text": "Curtis explains the pitch on his first visit, reports knocking down the bottles to win Pepper’s bowl on his second, and returns a final time with the news that the booth has stopped him throwing."
         }
       ],
       "code": "X943",
@@ -10464,17 +10766,39 @@
           "motif": "Rewards and punishments",
           "degree": "Broad heading",
           "sceneNumbers": [
-            8
+            8,
+            10,
+            12
           ]
         }
       ],
-      "sceneNumber": 8
+      "sceneNumbers": [
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "slug": "elroy-hears-the-park-gate-giggle",
+      "story": "the-doggone-highly-scientific-door",
+      "title": "Elroy thinks the gate giggles at him",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "As Whizzer goes through, the gate shuts slowly. Elroy swears he hears it giggle at him. Nobody else reports hearing it."
+        }
+      ],
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Analogue",
+      "sceneNumber": 11
     },
     {
       "slug": "elroy-eats-from-his-own-dog-bowl",
       "story": "the-doggone-highly-scientific-door",
       "title": "Elroy eats from his own dog bowl",
-      "sequence": 5,
+      "sequence": 7,
       "code": "D130",
       "motif": "A human being changes into a domestic mammal",
       "degree": "Analogue",
@@ -10811,6 +11135,14 @@
         {
           "code": "F235",
           "text": "Justin asks his five companions to look beneath their table. They glance down and seem to see nothing unusual where he can see six diners and their waitress."
+        },
+        {
+          "code": "D1825.4",
+          "text": "Justin sees six people and their drinks beneath the table. His five companions glance there and give no sign of seeing the diners. At the session he can even count the speakers under the platform."
+        },
+        {
+          "code": "F239.4.3",
+          "text": "The little woman rests against Justin’s cuff while ten small speakers meet under the platform table."
         }
       ],
       "code": "F239.4.3",
@@ -10821,28 +11153,87 @@
           "code": "F235",
           "motif": "Visibility of fairies",
           "degree": "Broad heading"
+        },
+        {
+          "code": "D1825.4",
+          "motif": "Magic power to see concealed things",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2,
+            5
+          ]
         }
       ],
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        5
+      ]
+    },
+    {
+      "slug": "the-birdwatchers-end-each-speech-with-a-call",
+      "story": "the-emperors-shoestrings",
+      "title": "The birdwatchers end each speech with a call",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "Members must end each speech with the common nuthatch’s call. Justin remembers it just after a question on the stairs. Gladys deliberately drops it, and the judge challenges Justin when he answers without it."
+        }
+      ],
+      "code": "Z18",
+      "motif": "Formalistic conversations",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        2,
+        4,
+        9,
+        15,
+        17
+      ]
     },
     {
       "slug": "justin-hears-the-speakers-under-the-platform",
       "story": "the-emperors-shoestrings",
       "title": "Justin hears the speakers under the platform table",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1827",
+          "text": "Justin follows a separate conversation under his lunch table before he hears the smaller speakers beneath the platform."
+        }
+      ],
       "code": "D1827",
       "motif": "Magic hearing",
       "degree": "Analogue",
-      "sceneNumber": 5
+      "sceneNumbers": [
+        2,
+        5
+      ]
     },
     {
       "slug": "two-speakers-retell-the-emperors-new-clothes",
       "story": "the-emperors-shoestrings",
       "title": "Two speakers retell the emperor’s new clothes",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "F336(a)",
+          "text": "Justin says the ruler takes off his shoes to spare the little kingdoms under his feet. Baughman’s landowner leaves a fairy meeting place unploughed. Both men change what they do on the ground for the sake of its other inhabitants."
+        }
+      ],
       "code": "K445",
       "motif": "The emperor’s new clothes",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F336(a)",
+          "motif": "A man spares a fairy meeting place and gains wisdom from the food the fairies leave",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
       "sceneNumbers": [
         6,
         16
@@ -10852,11 +11243,15 @@
       "slug": "berthold-sees-the-window-people",
       "story": "the-emperors-shoestrings",
       "title": "Berthold sees the window people",
-      "sequence": 4,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "F370",
           "text": "An old woman tells Berthold that the people in the windows sometimes invite passersby up, and that those who accept never come back down. Berthold sees the occupied windows himself. The visits are the woman’s report."
+        },
+        {
+          "code": "F770",
+          "text": "Berthold looks up at a row of occupied windows unlike any others in the building. When he goes in to find their floor, there is no room for it. Back outside, he can no longer see the windows."
         }
       ],
       "code": "F235.2",
@@ -10867,25 +11262,63 @@
           "code": "F370",
           "motif": "Visit to fairyland",
           "degree": "Broad heading"
+        },
+        {
+          "code": "F770",
+          "motif": "Extraordinary buildings and furnishings",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
       "sceneNumber": 8
     },
     {
+      "slug": "the-birdwatchers-share-justins-sensations",
+      "story": "the-emperors-shoestrings",
+      "title": "The birdwatchers share Justin’s sensations",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1785",
+          "text": "Sulky shares the music Justin enjoys. Next morning Gladys describes the smells and sights around him, and Berthold feels how the low ceiling cramps his neck in sleep."
+        }
+      ],
+      "code": "D1785",
+      "motif": "Telepathy",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        9,
+        10,
+        12,
+        13
+      ]
+    },
+    {
       "slug": "the-birdwatchers-hear-music-from-justins-visit",
       "story": "the-emperors-shoestrings",
       "title": "The birdwatchers hear music from Justin’s visit",
-      "sequence": 5,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "F262",
+          "text": "Gladys offers Rolf another set of comparisons for the music heard where Justin is."
+        }
+      ],
       "code": "F262",
       "motif": "Fairies make music",
       "degree": "Analogue",
-      "sceneNumber": 10
+      "sceneNumbers": [
+        10,
+        12
+      ]
     },
     {
       "slug": "the-pipers-return-with-one-familiar-tune",
       "story": "the-emperors-shoestrings",
       "title": "The pipers return with one familiar tune",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
@@ -10899,24 +11332,64 @@
       "sceneNumber": 11
     },
     {
+      "slug": "a-little-speaker-praises-the-dogs-back-home",
+      "story": "the-emperors-shoestrings",
+      "title": "A little speaker praises the dogs back home",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "F241.6",
+          "text": "A voice from under the chairs boasts about the dogs where the little people live. The speaker extends the compliment even to the dogs’ fleas."
+        },
+        {
+          "code": "D1827",
+          "text": "Marjory tells the voice beneath the chairs to go away. Her answer shows that another birdwatcher besides Justin can hear one of the little people speaking."
+        }
+      ],
+      "code": "F241.6",
+      "motif": "Fairies have dogs",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1827",
+          "motif": "Magic hearing",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            12
+          ]
+        }
+      ],
+      "sceneNumber": 12
+    },
+    {
       "slug": "the-searchers-forget-whose-shoes-they-know",
       "story": "the-emperors-shoestrings",
       "title": "The searchers forget whose shoes they know",
-      "sequence": 7,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D2000",
+          "text": "Berthold recognizes the shoes on the first descent without naming their owner. When the group finally hauls Justin out by the heels it also sees him throw off his amnesia."
+        }
+      ],
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
-      "sceneNumber": 13
+      "sceneNumbers": [
+        10,
+        13,
+        14
+      ]
     },
     {
       "slug": "rolfs-group-draws-justin-out-by-the-heels",
       "story": "the-emperors-shoestrings",
       "title": "Rolf’s group draws Justin out by the heels",
-      "sequence": 8,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "D1960",
-          "text": "When the friends pull Justin out by his heels, he remains partly enchanted and wakes section by section."
+          "text": "Berthold describes Justin sleeping with his neck cramped. When the group pulls him out, the narrator confirms that he is still in a partly enchanted sleep."
         }
       ],
       "code": "F379.5*(a)",
@@ -10926,46 +11399,175 @@
         {
           "code": "D1960",
           "motif": "Magic sleep",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13,
+            14
+          ]
         }
       ],
       "sceneNumber": 14
     },
     {
+      "slug": "the-judge-calls-for-evidence-against-justin",
+      "story": "the-emperors-shoestrings",
+      "title": "The judge calls for evidence against Justin",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "P510",
+          "text": "The convention gives its judge full powers. He asks Justin to renounce his faults, invites the company to give evidence and hears Marjory’s charge. The hearing is still under way when Justin leaves."
+        }
+      ],
+      "code": "P510",
+      "motif": "Law courts",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "slug": "gladys-catches-the-judge-omitting-the-call",
+      "story": "the-emperors-shoestrings",
+      "title": "Gladys catches the judge omitting the call",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "H1557.2",
+          "text": "The judge challenges Justin for leaving the birdcall out of an answer. When Justin slips away, the judge forgets to end his own question with it. Gladys points out the omission to him."
+        }
+      ],
+      "code": "H1557.2",
+      "motif": "Someone who blames Adam or Eve for disobedience promptly disobeys",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        15,
+        17
+      ]
+    },
+    {
       "slug": "justin-goes-back-with-the-little-woman",
       "story": "the-emperors-shoestrings",
       "title": "Justin goes back with the little woman",
-      "sequence": 9,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "D1273.1.6",
+          "text": "The little woman repeatedly names the thirteenth floor as her destination. Rolf dismisses the number as a superstition. Berthold remembers another building where the exceptional windows were at just that level."
+        },
+        {
+          "code": "R200",
+          "text": "Warned by the little woman that the judges may kill him, Justin walks out with her. The judge tries to trace the prisoner to the cubicle and the assembled birdwatchers search for it."
+        },
+        {
+          "code": "F370",
+          "text": "The woman who eventually leads Justin away first asks him under the table, then renews the invitation before the other five meet without him."
+        }
+      ],
       "code": "F370",
       "motif": "Visit to fairyland",
       "degree": "Close parallel",
-      "sceneNumber": 17
+      "parallels": [
+        {
+          "code": "D1273.1.6",
+          "motif": "Thirteen as magic number",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            8,
+            17
+          ]
+        },
+        {
+          "code": "R200",
+          "motif": "Escapes and pursuits",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            17,
+            18
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        3,
+        7,
+        17
+      ]
     },
     {
       "slug": "a-little-man-like-justin-kicks-the-judge",
       "story": "the-emperors-shoestrings",
       "title": "A little man like Justin kicks the judge",
-      "sequence": 10,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "E542",
+          "text": "Gladys has just said that Justin was murdered. A little man who looks like him kicks the judge at shoestring height. The judge cries out in pain and goes on speaking without looking down."
+        }
+      ],
       "code": "E422.3.1",
       "motif": "A revenant appears as a small man",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E542",
+          "motif": "A dead person touches the living",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            19
+          ]
+        }
+      ],
       "sceneNumber": 19
     },
     {
-      "slug": "the-birdwatchers-share-justins-sensations",
+      "slug": "gladys-recalls-how-justin-passed-as-a-grown-man",
       "story": "the-emperors-shoestrings",
-      "title": "The birdwatchers share Justin’s sensations",
-      "sequence": 11,
+      "title": "Gladys recalls how Justin passed as a grown man",
+      "sequence": 16,
       "assignmentGlosses": [
         {
-          "code": "D1785",
-          "text": "Baughman includes feelings shared at a distance. The friends call their own access empathy. Rolf says he cannot feel what Justin feels."
+          "code": "F329.4",
+          "text": "Berthold says Justin faked his size all his life. Gladys says he was always one of the little people and made himself as big as a grown man. His old companions knew him at that size."
+        },
+        {
+          "code": "F251.2",
+          "text": "The little woman’s red throat line is called a fairy mark and a mark of some murder victims. Justin asks what souls the little people are. Gladys later says he shared their mark and had been murdered."
+        },
+        {
+          "code": "H50",
+          "text": "Gladys remembers the line Justin always had around his throat. The same mark circles the necks of the little people playing nearby. It helps her explain who he was, though she doubts she could pick him out among them."
         }
       ],
-      "code": "D1785",
-      "motif": "Telepathy",
+      "code": "F329.4",
+      "motif": "Fairies who stay with mortals",
       "degree": "Close parallel",
-      "sceneNumber": 9
+      "parallels": [
+        {
+          "code": "F251.2",
+          "motif": "Fairies are souls of the departed",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "code": "H50",
+          "motif": "Recognition by bodily marks or physical attributes",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            18,
+            19
+          ]
+        }
+      ],
+      "sceneNumber": 19
     },
     {
       "slug": "casads-arrow-hangs-after-the-shaft-has-fallen",
@@ -14476,44 +15078,88 @@
       "sceneNumber": 20
     },
     {
-      "slug": "old-shep-smells-the-ghost",
+      "slug": "the-midnight-visitor-to-the-tool-room",
       "story": "ghost-in-the-corn-crib",
-      "title": "Old Shep smells the ghost",
+      "title": "The midnight visitor to the tool room",
       "sequence": 1,
-      "code": "B733",
-      "motif": "Animals can perceive spirits",
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "In the June 1973 magazine printing, George says the tinker left a candle in the loft. The family measured what was left and reckoned it had burned until midnight. George uses their estimate to put an hour to the tinker’s disappearance."
+        },
+        {
+          "code": "E587.5",
+          "text": "Latterdale gives midnight as the ghost’s visiting hour. George puts the tinker and the harvest hand there at that hour and gives the same rule for later namesakes. The boys time their vigil by it. Johnston says the visitor arrived just as their reckoning ran out."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "“Ghost in the Corn Crib,” The Haunt of Horror 1, no. 1 (June 1973).",
+        "note": "In the magazine George says the family measured the burned candle to establish the time. The later collected text omits the measurement."
+      },
+      "code": "E587.5",
+      "motif": "Ghosts walk at midnight",
       "degree": "Close parallel",
-      "sceneNumber": 17
+      "parallels": [
+        {
+          "code": "J50",
+          "motif": "Knowledge acquired from observation",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            6
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        2,
+        6,
+        7,
+        8,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "slug": "george-explains-why-johnny-ran-three-days",
+      "story": "ghost-in-the-corn-crib",
+      "title": "George explains why Johnny ran for three days",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "E421.1.2(a)",
+          "text": "George says Johnny the pony ran off the night the hired man disappeared. The sheriff found him three days later near Downer Town. To George, three days is exactly how long a pony runs when a ghost frightens it."
+        }
+      ],
+      "code": "E421.1.2(a)",
+      "motif": "Ghost scares horse",
+      "degree": "Close parallel",
+      "sceneNumber": 4
     },
     {
       "slug": "the-unseen-rider-at-the-livery-stable",
       "story": "ghost-in-the-corn-crib",
       "title": "The unseen rider at the livery stable",
-      "sequence": 2,
+      "sequence": 3,
       "code": "F473.4.1",
       "motif": "A spirit wears out horses or mules by riding them at night",
       "degree": "Close parallel",
       "sceneNumber": 5
     },
     {
-      "slug": "the-dead-mans-rope",
+      "slug": "george-cuts-down-his-count-of-hangings",
       "story": "ghost-in-the-corn-crib",
-      "title": "The dead man brings his own rope",
-      "sequence": 3,
-      "code": "E266.2",
-      "motif": "A ghost drives people to suicide",
-      "degree": "Close parallel",
-      "sceneNumber": 15
-    },
-    {
-      "slug": "the-midnight-visitor-to-the-tool-room",
-      "story": "ghost-in-the-corn-crib",
-      "title": "The midnight visitor to the tool room",
+      "title": "George revises the number of hangings",
       "sequence": 4,
-      "code": "E587.5",
-      "motif": "Ghosts walk at midnight",
+      "assignmentGlosses": [
+        {
+          "code": "X904.2",
+          "text": "George says the ghost made about a dozen other people hang themselves in the loft. Johnston asks if there were really that many. George settles for three or four and carries on with his story."
+        }
+      ],
+      "code": "X904.2",
+      "motif": "A liar reduces a claim when challenged",
       "degree": "Close parallel",
-      "sceneNumber": 2
+      "sceneNumber": 7
     },
     {
       "slug": "the-surname-of-the-false-witness",
@@ -14524,6 +15170,14 @@
         {
           "code": "Q410",
           "text": "George says that false testimony sent a man to the gallows. He uses that hanging to explain why the dead man seeks anyone who bears the witness’s name."
+        },
+        {
+          "code": "K2100",
+          "text": "George says a man lied about someone and got him hanged. The dead man knows the liar’s surname and takes his revenge on people who share it."
+        },
+        {
+          "code": "E233*",
+          "text": "George says the hanged man comes back for people with his accuser’s name. Johnston says the ghost first took his own name for Johnson and admitted its error when he repeated it."
         }
       ],
       "code": "E233*",
@@ -14537,35 +15191,42 @@
           "sceneNumbers": [
             8
           ]
+        },
+        {
+          "code": "K2100",
+          "motif": "False accusations",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8
+          ]
         }
       ],
-      "sceneNumber": 8
+      "sceneNumbers": [
+        8,
+        15
+      ]
     },
     {
-      "slug": "the-boys-keep-watch-in-the-tool-room",
+      "slug": "sheps-tucked-tail-plows-the-ground",
       "story": "ghost-in-the-corn-crib",
-      "title": "The boys keep watch in the tool room",
+      "title": "Shep plows a furrow with his tail",
       "sequence": 6,
-      "code": "H1411",
-      "motif": "A test of fear by staying in a haunted house",
-      "degree": "Close parallel",
-      "sceneNumber": 12
-    },
-    {
-      "slug": "the-name-johnston-must-keep-secret",
-      "story": "ghost-in-the-corn-crib",
-      "title": "The name Johnston must keep secret",
-      "sequence": 7,
-      "code": "C420",
-      "motif": "A prohibition against telling a secret",
-      "degree": "Close parallel",
-      "sceneNumber": 16
+      "assignmentGlosses": [
+        {
+          "code": "X1215.13*",
+          "text": "George says Papa chained Shep in the loft with a log chain three inches thick. At midnight the dog snapped it and ran howling to the house with his tail so tightly tucked that it cut a furrow behind him."
+        }
+      ],
+      "code": "X1215.13*",
+      "motif": "Other tall tales about remarkable dogs",
+      "degree": "Broad heading",
+      "sceneNumber": 9
     },
     {
       "slug": "the-country-boy-forbids-digging-at-the-grave",
       "story": "ghost-in-the-corn-crib",
       "title": "The country boy forbids digging at the grave",
-      "sequence": 8,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "C523",
@@ -14578,10 +15239,81 @@
       "sceneNumber": 10
     },
     {
+      "slug": "the-man-who-pulls-his-grave-in-after-him",
+      "story": "ghost-in-the-corn-crib",
+      "title": "A man pulls his grave in after him",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "H1020",
+          "text": "Jimmy Latterdale says one of the ghost’s victims had to dig his own grave in the hay meadow and bury himself in it. Johnston asks how a man already in his grave could cover himself. Latterdale says Papa told him the man pulled the grave in after him."
+        }
+      ],
+      "code": "H1020",
+      "motif": "Tasks contrary to the laws of nature",
+      "degree": "Analogue",
+      "sceneNumber": 10
+    },
+    {
+      "slug": "the-hole-in-the-swimming-place-comes-and-goes",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The bottomless hole comes and goes",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X1540",
+          "text": "The boys mend the dam and go swimming in water up to their waists. Latterdale says one of the ghost’s victims drowned here. The swimming place looks shallow, he says, but sometimes a hole with no bottom opens in it."
+        }
+      ],
+      "code": "X1540",
+      "motif": "Lies about water features",
+      "degree": "Broad heading",
+      "sceneNumber": 11
+    },
+    {
+      "slug": "the-boys-keep-watch-in-the-tool-room",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The boys keep watch in the tool room",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "H1411",
+          "text": "Each boy agrees to enter the loft if the other goes. They keep a foot ready for the ladder as midnight approaches. Johnston considers seeing how much fright he can stand and later says he went back up to face the ghost."
+        }
+      ],
+      "code": "H1411",
+      "motif": "A test of fear by staying in a haunted house",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "slug": "the-boys-tell-time-by-the-sounds-of-the-farm",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The boys tell time by the sounds of the farm",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "The calf bawls at ten, the windmill groans at half past and a Ford backfires when it leaves at eleven. The boys use these sounds to time their visit. In the loft they listen for an owl, a donkey and the old workhorse as midnight draws near."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        12,
+        13
+      ]
+    },
+    {
       "slug": "old-sheps-howl-sends-the-boys-running",
       "story": "ghost-in-the-corn-crib",
       "title": "Old Shep’s howl sends the boys running",
-      "sequence": 9,
+      "sequence": 12,
       "assignmentGlosses": [
         {
           "code": "B521",
@@ -14592,6 +15324,102 @@
       "motif": "Animals warn people of danger",
       "degree": "Broad heading",
       "sceneNumber": 13
+    },
+    {
+      "slug": "the-dead-mans-rope",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The dead man brings his own rope",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "E266.2",
+          "text": "George says the ghost forced a harvest hand to hang himself and makes the same demand of the false witness’s namesakes. Johnston says it fitted the noose to him, then let him go when it heard his name a second time."
+        },
+        {
+          "code": "E538.2",
+          "text": "Johnston says the hanged man came with his noose still about his neck and put it on him. In the morning Shep recognizes its smell. Baughman’s rope belonged to a suicide. George says this man was hanged on false testimony."
+        }
+      ],
+      "code": "E266.2",
+      "motif": "A ghost drives people to suicide",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E538.2",
+          "motif": "The rope of someone who died by suicide reappears",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15,
+            17
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        7,
+        8,
+        15
+      ]
+    },
+    {
+      "slug": "the-name-johnston-must-keep-secret",
+      "story": "ghost-in-the-corn-crib",
+      "title": "The name Johnston must keep secret",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "C430",
+          "text": "The ghost threatens to come back and kill Johnston if he tells anyone it is looking for a Johnson. Johnston lets the surname slip while he is quoting the warning."
+        }
+      ],
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "C430",
+          "motif": "A taboo on names",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
+      "sceneNumber": 16
+    },
+    {
+      "slug": "old-shep-smells-the-ghost",
+      "story": "ghost-in-the-corn-crib",
+      "title": "Old Shep smells the ghost",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "E544",
+          "text": "The boys give incompatible accounts of the visit. The next morning Shep picks up the dead man’s smell on Johnston. He knows the rope was around the boy’s neck."
+        },
+        {
+          "code": "B733",
+          "text": "Latterdale says Shep saw the ghost. George tells of the chained dog fleeing at midnight, and the boys listen for his howl during their vigil. Only the final growl receives the narrator’s explanation. Shep remembers the dead man’s smell."
+        }
+      ],
+      "code": "B733",
+      "motif": "Animals can perceive spirits",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E544",
+          "motif": "Ghost leaves evidence of his appearance",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            17
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        1,
+        9,
+        13,
+        17
+      ]
     },
     {
       "slug": "ginny-outshouts-susanna-shonk",
@@ -15848,9 +16676,25 @@
       "story": "hand-of-the-potter-an-idyll",
       "title": "Patrick hears the boy coming",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X936",
+          "text": "Patrick hears a barefoot boy holding his breath and estimates his age, weight and the value of what he carries. He later corrects the birth date."
+        }
+      ],
       "code": "D1922",
       "motif": "Magic power of hearing",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X936",
+          "motif": "A person claims remarkable hearing",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1
+          ]
+        }
+      ],
       "sceneNumber": 1
     },
     {
@@ -15858,26 +16702,89 @@
       "story": "hand-of-the-potter-an-idyll",
       "title": "The autograph signed with the left hand",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "Lad tells Patrick which hand the signer used. Later the narrator confirms that God signed the page with his left hand."
+        }
+      ],
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Analogue",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        21
+      ]
+    },
+    {
+      "slug": "patrick-and-dugan-bow-before-the-autograph",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Patrick and Dugan bow before the autograph",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "V130",
+          "text": "Patrick lies face down before the page for a full minute. When Dugan comes to examine it, he also prostrates himself. The page bears the signature of God the Father."
+        }
+      ],
+      "code": "V130",
+      "motif": "Sacred objects used in worship",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        2,
+        5
+      ]
     },
     {
       "slug": "hand-of-the-potter-an-idyll-03",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The warning about Old-York Square",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "M340",
+          "text": "Nostradamus foretells that refugees will inundate the square. John’s-Head later expects a flood there and pays carpenters to build an ark."
+        }
+      ],
       "code": "M340",
       "motif": "Unfavorable prophecies",
       "degree": "Broad heading",
-      "sceneNumber": 4
+      "sceneNumbers": [
+        4,
+        23
+      ]
+    },
+    {
+      "slug": "dugan-compares-the-sixth-signature-with-five-others",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Dugan compares the sixth signature with five others",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "Dugan recognizes the writing because he has personally examined all five verified signatures. He can name the example Patrick has never seen."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
+      "sceneNumber": 5
     },
     {
       "slug": "hand-of-the-potter-an-idyll-04",
       "story": "hand-of-the-potter-an-idyll",
       "title": "John’s-Head joins the conversation",
-      "sequence": 4,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "K1971",
+          "text": "Patrick made the head. His friends say he makes it talk by ventriloquism. The narrator confirms that Patrick does speak for it on some occasions. A spirit also lives in the head."
+        },
+        {
+          "code": "D1610",
+          "text": "The model head asks how the autograph was obtained. At the palace it tells Patrick which visitor is approaching and addresses him as the Devil."
+        }
+      ],
       "code": "D1610",
       "motif": "Magic speaking objects",
       "degree": "Close parallel",
@@ -15886,35 +16793,119 @@
           "code": "F473",
           "motif": "Poltergeist",
           "degree": "Analogue"
+        },
+        {
+          "code": "K1971",
+          "motif": "Man behind statue (tree) speaks and pretends to be God (spirit)",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6
+          ]
         }
       ],
+      "sceneNumbers": [
+        6,
+        16
+      ]
+    },
+    {
+      "slug": "patrick-fits-his-monkey-with-a-brass-tail",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Patrick fits his monkey with a brass tail",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "X1211.2",
+          "text": "After the monkey loses its tail, Patrick makes it a jointed brass one. The monkey swings by its replacement. In Baughman the owner fits a cat with a wooden leg, which it uses to club mice."
+        }
+      ],
+      "code": "X1211.2",
+      "motif": "A cat uses a wooden leg to kill mice",
+      "degree": "Analogue",
       "sceneNumber": 6
     },
     {
       "slug": "hand-of-the-potter-an-idyll-05",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The walker above the pavement",
-      "sequence": 5,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D2135.0.1",
+          "text": "Lad points out that the walker’s feet miss the ground. When Patrick resumes the same walk he says the man can walk on the ground or just above it at will."
+        }
+      ],
       "code": "D2135.0.1",
       "motif": "Levitation",
       "degree": "Close parallel",
-      "sceneNumber": 7
+      "sceneNumbers": [
+        7,
+        14
+      ]
     },
     {
       "slug": "hand-of-the-potter-an-idyll-06",
       "story": "hand-of-the-potter-an-idyll",
       "title": "Three claimants at the autograph tables",
-      "sequence": 6,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "K1900",
+          "text": "Three look-alikes take Jim Jam’s place at the autograph tables, show bleeding ears and sign for his admirers. Their signatures receive a price as imitations."
+        }
+      ],
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1900",
+          "motif": "Impostures",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
+    },
+    {
+      "slug": "le-cannonnier-accidentally-shoots-two-boys",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "Le Cannonnier accidentally shoots two boys",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "N320",
+          "text": "Le Cannonnier fires his cannon during the autograph fair and kills two boys. The narrator calls both deaths accidental."
+        }
+      ],
+      "code": "N320",
+      "motif": "A person is killed unwittingly",
+      "degree": "Close parallel",
+      "sceneNumber": 10
+    },
+    {
+      "slug": "the-palace-attendants-bury-two-boys-in-secret",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "The palace attendants bury two boys in secret",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "V61",
+          "text": "After Le Cannonnier’s cannon kills two boys, attendants carry their bodies out of the palace and bury them in a secret place to avoid a disturbance."
+        }
+      ],
+      "code": "V61",
+      "motif": "Ways of disposing of the dead",
+      "degree": "Broad heading",
+      "sceneNumber": 10
     },
     {
       "slug": "hand-of-the-potter-an-idyll-07",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The seller of the third wall",
-      "sequence": 7,
+      "sequence": 12,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
@@ -15924,7 +16915,7 @@
       "slug": "hand-of-the-potter-an-idyll-08",
       "story": "hand-of-the-potter-an-idyll",
       "title": "Lad looks back between his legs",
-      "sequence": 8,
+      "sequence": 13,
       "code": "D1821",
       "motif": "Means of acquiring magic sight",
       "degree": "Analogue",
@@ -15941,27 +16932,84 @@
       "slug": "hand-of-the-potter-an-idyll-09",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The visitor at the dealers’ table",
-      "sequence": 9,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "G303.4.8.1",
+          "text": "Patrick notices a new smell before he knows which Jim Jam is approaching. The room smells of tigers when the genuine visitor stops at their table, and John’s-Head addresses him as the Devil. In Baughman it is the smell of sulphur that accompanies the Devil."
+        },
+        {
+          "code": "G303.3.1",
+          "text": "John’s-Head addresses the man at the palace as the Devil. Later Dugan says that Jim Jam is Satan and that he and God both walked the world incognito."
+        }
+      ],
       "code": "G303.3.1",
       "motif": "The Devil in human form",
       "degree": "Close parallel",
-      "sceneNumber": 16
+      "parallels": [
+        {
+          "code": "G303.4.8.1",
+          "motif": "The devil has a sulphurous odor",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        16,
+        24
+      ]
+    },
+    {
+      "slug": "johns-head-answers-jim-jams-boast",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "John’s-Head answers Jim Jam’s boast",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "Jim Jam says the Devil’s best trick is making people doubt he exists. John’s-Head answers that his best trick is making them doubt what they are watching. Madam Jingo then says she doubts the whole performance."
+        }
+      ],
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        16,
+        19
+      ]
     },
     {
       "slug": "hand-of-the-potter-an-idyll-10",
       "story": "hand-of-the-potter-an-idyll",
       "title": "Jim Jam’s walking stick",
-      "sequence": 10,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "D440",
+          "text": "Jim Jam throws down his walking stick and it becomes a snake. After the head backs down, Jim Jam turns the snake into his stick again."
+        }
+      ],
       "code": "D440",
       "motif": "An object changes into an animal",
       "degree": "Close parallel",
-      "sceneNumber": 17
+      "sceneNumbers": [
+        17,
+        19
+      ]
     },
     {
       "slug": "hand-of-the-potter-an-idyll-11",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The snake bites Jim Jam",
-      "sequence": 11,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "D1273.1.3",
+          "text": "Jim Jam says that each of the seven corruptions in his blood kills the snake once after it bites him. He brings it back to life seven times."
+        }
+      ],
       "code": "X1321.4.6*",
       "motif": "A snake bites someone or something more poisonous than itself",
       "degree": "Close parallel",
@@ -15970,6 +17018,14 @@
           "code": "E0",
           "motif": "Resuscitation",
           "degree": "Broad heading"
+        },
+        {
+          "code": "D1273.1.3",
+          "motif": "Seven as a magic number",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            18
+          ]
         }
       ],
       "sceneNumber": 18
@@ -15978,47 +17034,72 @@
       "slug": "hand-of-the-potter-an-idyll-12",
       "story": "hand-of-the-potter-an-idyll",
       "title": "The appetite of John’s-Head",
-      "sequence": 12,
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "F473.6.4",
+          "text": "Young people feed the spirit that lives in Patrick’s model head. It snaps up whole hamburgers, eats many other dishes and drinks twelve gallons of coffee. Its neck is sealed shut."
+        }
+      ],
       "code": "X931(e)",
       "motif": "Capacity of the remarkable eater",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F473.6.4",
+          "motif": "Spirit eats food",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            20
+          ]
+        }
+      ],
       "sceneNumber": 20
     },
     {
       "slug": "hand-of-the-potter-an-idyll-13",
       "story": "hand-of-the-potter-an-idyll",
       "title": "What Patrick gave the buyers",
-      "sequence": 13,
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "M211.11*",
+          "text": "Patrick says a vital part of his soul went with the paper. When asked who bought it at that price, he identifies seven men from Trenton."
+        }
+      ],
       "code": "M211.11*",
       "motif": "A man sells his soul to the Devil for riches",
       "degree": "Analogue",
-      "sceneNumber": 22
+      "sceneNumbers": [
+        22,
+        24
+      ]
+    },
+    {
+      "slug": "an-asylum-attendant-looks-for-george-gregory",
+      "story": "hand-of-the-potter-an-idyll",
+      "title": "An asylum attendant looks for George Gregory",
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "R200",
+          "text": "An attendant follows an anonymous report to Patrick’s shop. An inmate left the asylum nearly a week earlier and took the legal middle name God-the-Father on the day of his escape. Patrick says nobody there has seen him."
+        }
+      ],
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading",
+      "sceneNumber": 25
     },
     {
       "slug": "hand-of-the-potter-an-idyll-14",
       "story": "hand-of-the-potter-an-idyll",
       "title": "Dugan recalls the warning about Trenton",
-      "sequence": 14,
+      "sequence": 21,
       "code": "M340",
       "motif": "Unfavorable prophecies",
       "degree": "Broad heading",
       "sceneNumber": 26
-    },
-    {
-      "slug": "le-cannonnier-accidentally-shoots-two-boys",
-      "story": "hand-of-the-potter-an-idyll",
-      "title": "Le Cannonnier accidentally shoots two boys",
-      "sequence": 15,
-      "assignmentGlosses": [
-        {
-          "code": "N320",
-          "text": "The narrator calls the two deaths a double accident."
-        }
-      ],
-      "code": "N320",
-      "motif": "A person is killed unwittingly",
-      "degree": "Broad heading",
-      "sceneNumber": 10
     },
     {
       "slug": "the-hand-with-one-hundred-fingers-01",
@@ -31725,20 +32806,150 @@
       "sceneNumber": 26
     },
     {
+      "slug": "the-boys-tell-of-a-light-in-charleys-empty-hut",
+      "story": "rain-mountain",
+      "title": "The boys tell of a light in Charley’s empty hut",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "E530.1.0.1(c)",
+          "text": "The boys say that on some nights a fire can be seen in the rock hut where Charley Coldstream lived. He has been dead seven years. Stanely later says that Charley would light the fire to announce the panther’s return."
+        },
+        {
+          "code": "E338.1",
+          "text": "The patrol says that Charley Coldstream comes back at night to the hut that was once his home. The fire marks his visits, and Stanely gives the returning man a reason to light it."
+        }
+      ],
+      "code": "E530.1.0.1(c)",
+      "motif": "Building seen to light up strangely at night when unoccupied",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E338.1",
+          "motif": "A harmless ghost haunts a house or castle",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            2,
+            6
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        2,
+        6
+      ]
+    },
+    {
       "slug": "rain-mountain-initiation-warning",
       "story": "rain-mountain",
       "title": "Terry warns the newcomers about their first night",
-      "sequence": 1,
+      "sequence": 2,
       "code": "H1410",
       "motif": "A test of fear by staying in a frightening place",
       "degree": "Close parallel",
       "sceneNumber": 3
     },
     {
+      "slug": "tommy-describes-the-storybook-panther",
+      "story": "rain-mountain",
+      "title": "Tommy describes the storybook panther",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "B15",
+          "text": "Tommy repeats his father’s description of a panther made from four animals. It has a tiger’s head, a leopard’s body, a bear’s paws and a lion’s tail. Tommy offers this as a creature from books."
+        },
+        {
+          "code": "B10",
+          "text": "Tommy repeats his father’s description of a storybook panther with a tiger’s head, a leopard’s body, a bear’s paws and a lion’s tail. He uses that description to argue that the Black Panther is imaginary."
+        }
+      ],
+      "code": "B15",
+      "motif": "Animals with unusual limbs or members",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "B10",
+          "motif": "Mythical beasts",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
+      "sceneNumber": 3
+    },
+    {
+      "slug": "dionigi-attributes-his-woodcraft-to-a-tribal-identity",
+      "story": "rain-mountain",
+      "title": "Dionigi tells the patrol he belongs to the Anadarko",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "K1900",
+          "text": "Dionigi attributes his skill at laying a fire to being Anadarko. Terry remembers when the other boys first played along and how they came to accept what Dionigi told them. His skill at laying the fire is real."
+        }
+      ],
+      "code": "K1900",
+      "motif": "Impostures",
+      "degree": "Broad heading",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "hayden-describes-weasels-drinking-sleepers-blood",
+      "story": "rain-mountain",
+      "title": "Hayden describes weasels drinking sleepers’ blood",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "B766",
+          "text": "Hayden tells the boys that weasels can make a hole in a sleeper’s throat and drink without waking the victim. Tiredness the next morning is the only sign. He reassures them that the weasels have been feeding on prairie chickens."
+        }
+      ],
+      "code": "B766",
+      "motif": "Fanciful dangers from animals",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
+      "slug": "the-storytellers-shout-panther-at-their-listeners",
+      "story": "rain-mountain",
+      "title": "The storytellers shout an alarm to their listeners",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "Z13.1",
+          "text": "Hayden tells of the panther and Stanely supplies the dead man’s warning. Later, when Carl gives the practiced scream, the same two storytellers shout that the panther is there. Their four listeners run."
+        }
+      ],
+      "code": "Z13.1",
+      "motif": "The teller scares the listener",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
       "slug": "rain-mountain-ghost-warning",
       "story": "rain-mountain",
       "title": "Stanely describes a dead man’s warning fire",
-      "sequence": 2,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "E530.1.5",
+          "text": "Stanely says that if the panther returns, Charley’s ghost will light the fire in his old hut. Everyone around the mountain would see it and know the danger had returned."
+        },
+        {
+          "code": "E425.2.4",
+          "text": "The boys name Charley Coldstream, the former resident of the rock hut, as the man who returns after death. When Terry sees the fire, he recalls the story about the dead Indian and names Charley as its maker."
+        },
+        {
+          "code": "D1273.1.3",
+          "text": "Hayden dates Charley’s death to the same night seven years earlier. Stanely tells of the return of the panther, and the older boys have Dionigi count out the seven-year interval for himself."
+        }
+      ],
       "code": "E363.3",
       "motif": "A ghost warns the living",
       "degree": "Close parallel",
@@ -31746,7 +32957,29 @@
         {
           "code": "D1273.1.3",
           "motif": "Seven as a magic number",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            6
+          ]
+        },
+        {
+          "code": "E530.1.5",
+          "motif": "Ghost light indicates impending calamity",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6
+          ]
+        },
+        {
+          "code": "E425.2.4",
+          "motif": "A Native American person appears as a ghost",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            2,
+            6,
+            7
+          ]
         }
       ],
       "sceneNumber": 6
@@ -31755,17 +32988,42 @@
       "slug": "rain-mountain-fire-on-the-ridge",
       "story": "rain-mountain",
       "title": "Terry takes Carl’s fire for a ghost’s warning",
-      "sequence": 3,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "K1970",
+          "text": "Carl climbs the far side of the mountain, lights the dead man’s signal himself and throws stones until the younger boys see it. From their camp they count everyone who appears to be asleep and take the fire as evidence that Charley has returned."
+        },
+        {
+          "code": "J1782",
+          "text": "Terry recognizes the light at the hut as a real fire. Counting the others apparently asleep, he takes it as proof that Charley’s ghost has come back to light it. Carl lit it, then threw stones to wake the boys."
+        }
+      ],
       "code": "J1782",
       "motif": "Things mistaken for ghosts",
-      "degree": "Close parallel",
-      "sceneNumber": 7
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K1970",
+          "motif": "Sham miracles",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        7,
+        8
+      ]
     },
     {
       "slug": "rain-mountain-feigning-sleep",
       "story": "rain-mountain",
       "title": "Hayden and Stanely pretend to sleep through Carl’s signal",
-      "sequence": 4,
+      "sequence": 9,
       "code": "K1860",
       "motif": "Deception by feigned death",
       "degree": "Close parallel",
@@ -31775,40 +33033,114 @@
       "slug": "rain-mountain-panther-call",
       "story": "rain-mountain",
       "title": "Carl imitates a panther to frighten the recruits",
-      "sequence": 5,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "K1887",
+          "text": "Carl has practiced a panther’s rising scream until it scares even the dogs and crows at home. The recruits take his voice for the beast. The real puma’s call lacks the sobs and strangled notes Carl put into his."
+        },
+        {
+          "code": "H1410",
+          "text": "When Hayden explains Carl’s part in the scare, he tells the younger boys that they have now become full members of the patrol."
+        }
+      ],
       "code": "H1410",
       "motif": "A test of fear by staying in a frightening place",
       "degree": "Close parallel",
-      "sceneNumber": 8
+      "parallels": [
+        {
+          "code": "K1887",
+          "motif": "Illusory sounds",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        8,
+        9
+      ]
     },
     {
       "slug": "rain-mountain-carl-meets-atorrante",
       "story": "rain-mountain",
       "title": "Carl’s imitation draws a real puma up the mountain",
-      "sequence": 6,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "K1682.1(c)",
+          "text": "At Meldon Bridge a hidden accomplice voices a local spirit. The party’s flight disturbs a cow that frightens him. Carl stages the dead man’s signal and the panther’s scream, then has to flee the real animal his cry has disturbed."
+        }
+      ],
       "code": "K1682.1(g)",
       "motif": "A person who sets out to frighten others gets a fright",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1682.1(c)",
+          "motif": "A ghost prank ends when an animal scares the prankster",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8,
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "rain-mountain-atorrante-leaps",
       "story": "rain-mountain",
       "title": "Atorrante leaps over recruits and pranksters alike",
-      "sequence": 7,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "The boys hear a second kind of cry, without Carl’s elaborate sobbing. This panther has hair and a smell of its own. All seven fall flat as the real animal comes up to them."
+        }
+      ],
       "code": "K1682.1(g)",
       "motif": "A person who sets out to frighten others gets a fright",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "H50",
+          "motif": "Recognition by bodily marks or physical attributes",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
+        }
+      ],
       "sceneNumber": 10
     },
     {
       "slug": "rain-mountain-seventh-anniversary",
       "story": "rain-mountain",
       "title": "Seven years later the patrol has another panther story",
-      "sequence": 8,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "H1410",
+          "text": "Later members keep initiating boys on the same mountain. They practice Carl’s scream and now have the encounter with the real puma to add to the story they use for the test."
+        }
+      ],
       "code": "D1273.1.3",
       "motif": "Seven as a magic number",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "H1410",
+          "motif": "A test of fear by staying in a frightening place",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
       "sceneNumber": 11
     },
     {
@@ -34230,10 +35562,58 @@
       "sceneNumber": 11
     },
     {
+      "slug": "raffel-prefers-minnie-jos-death-to-the-future-she-feared",
+      "story": "seven-story-dream",
+      "title": "Mrs. Raffel welcomes the intervention she prayed for",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "J215",
+          "text": "Mrs. Raffel tells the police she is glad Minnie Jo died before she could become the kind of woman her landlady feared. She had prayed that something would intervene. She voices her preference only after Minnie Jo is dead."
+        }
+      ],
+      "code": "J215",
+      "motif": "A present evil is preferred to a change for the worse",
+      "degree": "Analogue",
+      "sceneNumber": 2
+    },
+    {
+      "slug": "izzard-says-minnie-jo-kept-refusing-him",
+      "story": "seven-story-dream",
+      "title": "Izzard says Minnie Jo kept refusing him",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "Izzard gives Minnie Jo things from his shop and hopes his attentions will succeed. He admits she repeatedly turns him down, gently enough that he keeps bringing gifts."
+        }
+      ],
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "nazworthy-keeps-changing-what-he-heard",
+      "story": "seven-story-dream",
+      "title": "Nazworthy keeps changing what he heard",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "J1155.1.1*",
+          "text": "Nazworthy says he can identify the killer and heard shots. Told that Minnie Jo was not shot, he claims to have heard a knife. Once the captains tell him how they think she died, he claims he heard the strangling and the fall."
+        }
+      ],
+      "code": "J1155.1.1*",
+      "motif": "A braggart changes his story",
+      "degree": "Analogue",
+      "sceneNumber": 5
+    },
+    {
       "slug": "seven-story-dream-01",
       "story": "seven-story-dream",
       "title": "Dillahunty claims he foresaw Minnie Jo’s death",
-      "sequence": 1,
+      "sequence": 4,
       "code": "D1825.1",
       "motif": "Second sight reveals future events",
       "degree": "Analogue",
@@ -34243,17 +35623,33 @@
       "slug": "seven-story-dream-02",
       "story": "seven-story-dream",
       "title": "The dew narrows the detectives’ search",
-      "sequence": 2,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J1140",
+          "text": "The police place the attack after the dew fell. Only Gadberry’s feet have crossed the wet ground away from the building by the time the body is discovered, so they begin with the residents."
+        }
+      ],
       "code": "J50",
       "motif": "Knowledge acquired from observation",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1140",
+          "motif": "Cleverness in discovering the truth",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
       "slug": "seven-story-dream-03",
       "story": "seven-story-dream",
       "title": "Handle dreams of a wake and walnut shells",
-      "sequence": 3,
+      "sequence": 6,
       "assignmentGlosses": [
         {
           "code": "V60",
@@ -34269,40 +35665,121 @@
       "slug": "seven-story-dream-04",
       "story": "seven-story-dream",
       "title": "Handle confesses when Gold asks about the killer",
-      "sequence": 4,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "K2150",
+          "text": "Handle confesses to strangling Minnie Jo and throwing her out of the window. When the captains question him again, he repeats the same words."
+        }
+      ],
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        11,
+        13
+      ]
     },
     {
       "slug": "seven-story-dream-05",
       "story": "seven-story-dream",
       "title": "Handle’s repeated answer sends the captains to his room",
-      "sequence": 5,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "J1140",
+          "text": "The captains hear the same words again and search for a recording. When they play the tape they hear the question, the repeated answer and the private details that Handle knew."
+        }
+      ],
       "code": "J1140",
       "motif": "Cleverness in discovering the truth",
       "degree": "Close parallel",
-      "sceneNumber": 13
+      "sceneNumbers": [
+        13,
+        15
+      ]
     },
     {
       "slug": "seven-story-dream-06",
       "story": "seven-story-dream",
       "title": "Gadberry gives up the recording to avoid a long playback",
-      "sequence": 6,
+      "sequence": 9,
       "code": "J1141",
       "motif": "A confession is obtained by a ruse",
       "degree": "Analogue",
       "sceneNumber": 14
     },
     {
+      "slug": "gadberry-explains-why-he-killed-minnie-jo",
+      "story": "seven-story-dream",
+      "title": "Gadberry explains why he killed Minnie Jo",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "W137",
+          "text": "Gadberry first tells Gold that the sight of Minnie Jo dead gives him a fuller view of her. When the detectives confront him, he admits he killed her in part because he wanted to see how she would look dead."
+        },
+        {
+          "code": "W181",
+          "text": "When asked why he killed Minnie Jo, Gadberry names jealousy along with frustration and curiosity. The admission is his own."
+        },
+        {
+          "code": "W183*",
+          "text": "Gadberry says he wants to destroy anything that comes close to being a masterpiece and falls short. Minnie Jo infuriated him on those terms. He admits his earlier account of her appearance was false."
+        }
+      ],
+      "code": "W137",
+      "motif": "Curiosity",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "W181",
+          "motif": "Jealousy",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
+        },
+        {
+          "code": "W183*",
+          "motif": "Anger",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            14,
+            15
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        3,
+        14
+      ]
+    },
+    {
       "slug": "seven-story-dream-07",
       "story": "seven-story-dream",
       "title": "Gadberry’s voice tells Handle how to answer",
-      "sequence": 7,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "K1600",
+          "text": "Gadberry records a confession to put the blame on Handle. Its exact repetition makes the captains look for a recording. When they play it, they hear Gadberry teaching the answer and describing the murder he planned."
+        }
+      ],
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K1600",
+          "motif": "The deceiver falls into his own trap",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13,
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
@@ -35190,9 +36667,25 @@
       "story": "slippery",
       "title": "Austro makes the pranksters immune by touching their heads",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D1751",
+          "text": "Austro lays his hands on each prankster’s head. He says a little of his own species juice passes to the other person, who can then stay on his feet while spreading the mist."
+        }
+      ],
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1751",
+          "motif": "Magic passes from one person to another",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
       "sceneNumber": 3
     },
     {
@@ -35200,26 +36693,104 @@
       "story": "slippery",
       "title": "Pranksters make beds shed their sleepers and dishes slide",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "X1747*",
+          "text": "A deck of cards scatters in fifty-two directions and money slides off the table and then off the floor. Later the nails holding a room together lose their grip. Baughman’s logs keep sliding beyond the limits ordinary friction would impose."
+        },
+        {
+          "code": "J1782",
+          "text": "People tumble out of houses where the beds, dishes, and furniture have slid out of place. They swear the houses are haunted. The reader has seen the pranksters take the mist inside."
+        },
+        {
+          "code": "D2137",
+          "text": "The same loss of friction that sends household goods sliding later loosens nails and opens taps. The morning jokers send bodies sliding from mortuary slabs and out into the street."
+        }
+      ],
       "code": "D2137",
       "motif": "Natural law is suspended",
       "degree": "Close parallel",
-      "sceneNumber": 4
+      "parallels": [
+        {
+          "code": "X1747*",
+          "motif": "Object behaves without regard for natural friction",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            4,
+            9
+          ]
+        },
+        {
+          "code": "J1782",
+          "motif": "Things mistaken for ghosts",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        4,
+        9
+      ]
     },
     {
       "slug": "slippery-04",
       "story": "slippery",
       "title": "Austro gives struggling townspeople a grip again",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D1751",
+          "text": "People crawl to the workshop and plead for relief. Austro puts his hands on their heads and lets some of his own species juice flow into them, extending the protection he gave his friends."
+        }
+      ],
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1751",
+          "motif": "Magic passes from one person to another",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
+    },
+    {
+      "slug": "austro-asks-what-a-tree-could-pay",
+      "story": "slippery",
+      "title": "Austro asks what a tree could pay",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J1291",
+          "text": "Barnaby asks why Austro sent the slippery mist after people. Austro asks in turn what dogs, trees, or insects could pay a blackmailer. The absurdity of collecting from a tree supplies his answer about people."
+        }
+      ],
+      "code": "J1291",
+      "motif": "A question answered by an absurd counterquestion",
+      "degree": "Analogue",
+      "sceneNumber": 6
     },
     {
       "slug": "slippery-05",
       "story": "slippery",
       "title": "Austro demands a payoff while the general lies pinned",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X1747*",
+          "text": "The aides’ papers slide out of their cases. Then the writing slides off the pages. Austro claims that friction alone was holding the marks on the paper."
+        },
+        {
+          "code": "K443",
+          "text": "Austro first asks the general to arrange payment while the officials slide to the floor. He renews the demand with threats about slipping rock strata and human brains."
+        }
+      ],
       "code": "K443",
       "motif": "Money or other things acquired by blackmail",
       "degree": "Analogue",
@@ -35228,35 +36799,98 @@
           "code": "D2137",
           "motif": "Natural law is suspended",
           "degree": "Close parallel"
+        },
+        {
+          "code": "X1747*",
+          "motif": "Object behaves without regard for natural friction",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
         }
       ],
-      "sceneNumber": 7
+      "sceneNumbers": [
+        7,
+        10
+      ]
     },
     {
       "slug": "slippery-06",
       "story": "slippery",
       "title": "The doctor takes Austro’s samples under cover of a cure",
-      "sequence": 6,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1380",
+          "text": "Austro puts his hands on the doctor’s head and passes him the substance that lets him stand on the slippery floor. Once upright, the doctor can retrieve his bag and take the samples the general needs."
+        },
+        {
+          "code": "J1291",
+          "text": "When Austro asks whether the general would try to trick him, Gamaliel asks whether he would dare try it on such a great trickster. Austro accepts the flattery just as the general is arranging to deceive him."
+        }
+      ],
       "code": "K1600",
       "motif": "The deceiver falls into his own trap",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1380",
+          "motif": "A magic object protects",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        },
+        {
+          "code": "J1291",
+          "motif": "A question answered by an absurd counterquestion",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
       "slug": "slippery-07",
       "story": "slippery",
       "title": "Austro feels a distant kinsman’s fall",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D1785.1.1*",
+          "text": "Austro cries out in America as his older kinsman falls on the rocks in Africa. Austro feels the man’s fear and disorientation. Baughman’s girl feels horror when her twin brother drowns abroad. The fallen kinsman survives, and Austro shares the connection with his whole species."
+        },
+        {
+          "code": "D1785",
+          "text": "Austro first feels one relative’s fear across the ocean. His plea becomes a cry to spare all the others as ninety-seven more fall on the slope. The narrator identifies an empathic connection throughout their species."
+        }
+      ],
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Close parallel",
-      "sceneNumber": 11
+      "parallels": [
+        {
+          "code": "D1785.1.1*",
+          "motif": "A girl feels horror and convulsions as her twin brother drowns abroad",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        11,
+        12
+      ]
     },
     {
       "slug": "slippery-08",
       "story": "slippery",
       "title": "Gamaliel turns Austro’s blackmail against him",
-      "sequence": 8,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "Q580",
@@ -35287,7 +36921,7 @@
       "slug": "slippery-09",
       "story": "slippery",
       "title": "A counter-spray frees the officers from the floor",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D700",
       "motif": "A person is disenchanted",
       "degree": "Analogue",
@@ -35297,7 +36931,7 @@
       "slug": "slippery-10",
       "story": "slippery",
       "title": "Austro’s stock pitch ends in two more tumbles",
-      "sequence": 10,
+      "sequence": 11,
       "assignmentGlosses": [
         {
           "code": "Q580",
@@ -39355,8 +40989,48 @@
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "Cris builds a reputation for Goldbeater",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X370",
+          "text": "Cris and several teachers invent a distinguished writer to see how many people will discuss books they have never read. He gives the Guild volumes he has rebound under Goldbeater’s name. The students admire the writer enough to send him a travel fund."
+        },
+        {
+          "code": "K1900",
+          "text": "Cris puts apparently genuine Goldbeater books into circulation. When the narrator says he has handled them, Cris explains how he removed the title pages and covers of older books and printed replacements."
+        }
+      ],
       "code": "K1900",
       "motif": "Impostures",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "X370",
+          "motif": "Jokes on scholars",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3,
+            9
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        3,
+        9
+      ]
+    },
+    {
+      "slug": "austro-turns-two-authors-names-into-a-reply",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Austro turns two authors’ names into a reply",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "Cris praises Goldbeater’s storytelling above the work of Samuel Lover and Charles Lever. Austro takes the surnames as an invitation to love her and leave her."
+        }
+      ],
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
       "degree": "Broad heading",
       "sceneNumber": 3
     },
@@ -39364,27 +41038,78 @@
       "slug": "barnaby-defends-the-condition-of-his-house",
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "Barnaby defends the condition of his house",
-      "sequence": 2,
+      "sequence": 3,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
       "sceneNumber": 5
     },
     {
+      "slug": "clement-replies-with-the-limerick-about-the-ballplayers",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Clement recites a limerick about ballplayers",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X700",
+          "text": "A Guild member asks Clement to name his greatest poem. He recites his favorite limerick about a woman who gives money to ballplayers, sleeps with them, and becomes pregnant. The punch line turns athlete’s foot into athlete’s fetus."
+        }
+      ],
+      "code": "X700",
+      "motif": "Humor concerning sex",
+      "degree": "Broad heading",
+      "sceneNumber": 7
+    },
+    {
+      "slug": "both-goldbeaters-recognize-the-ghostly-guests",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Both Goldbeaters recognize the ghostly visitors",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "E421.5",
+          "text": "At tea Clement S. recognizes Loretta and Mary as ghosts. When Clement T. arrives, he notices the same two women and describes them in different Irish words. The narrator twice wonders how the guests knew. The cousins never compare accounts."
+        }
+      ],
+      "code": "E421.5",
+      "motif": "Two or more witnesses corroborate a ghost sighting",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        7,
+        12
+      ]
+    },
+    {
       "slug": "goldbeater-answers-cris-about-who-made-him",
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "Goldbeater answers Cris about who made him",
-      "sequence": 3,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "J1262",
+          "text": "When Cris says he made the visitor up, Clement says God made him. He reminds Cris that human beings are only weakly made in God’s image."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J1262",
+          "motif": "Repartee based on doctrinal discussion",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
       "slug": "the-second-goldbeater-digs-up-his-fare",
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "The second Goldbeater digs up his fare",
-      "sequence": 4,
+      "sequence": 7,
       "code": "N511.1.8",
       "motif": "Treasure buried in a chest, cask, kettle or cannon barrel",
       "degree": "Analogue",
@@ -39394,21 +41119,93 @@
       "slug": "clement-t-takes-austro-s-face-for-irish",
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "Clement T. takes Austro’s face for Irish",
-      "sequence": 5,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "The first cousin sees Austro and welcomes him as an Irish lad. The second repeats the identification and specifies the shape of Austro’s face as his evidence. Austro answers both in Irish."
+        }
+      ],
       "code": "H50",
       "motif": "Recognition by bodily marks or physical attributes",
       "degree": "Analogue",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        6,
+        11
+      ]
+    },
+    {
+      "slug": "mary-turns-the-mess-of-pottage-around",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "Mary turns the mess of pottage around",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "Clement T. complains that his cousin got both the blessing and the biblical mess of pottage. Mary replies that it beats a pot of message, exchanging the sounds of the two words."
+        }
+      ],
+      "code": "J1250",
+      "motif": "Clever verbal retorts",
+      "degree": "Broad heading",
+      "sceneNumber": 12
     },
     {
       "slug": "cris-steps-between-the-cousins-and-gets-a-beating",
       "story": "the-two-headed-lion-of-cris-benedetti",
       "title": "Cris steps between the cousins and gets a beating",
-      "sequence": 6,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "J2376",
+          "text": "Cris steps between the swinging canes to demonstrate that the men have no substance. Both strike his head. Baughman’s judge tries out an implausible account of an injury and hurts his own head making the experiment."
+        },
+        {
+          "code": "J1250",
+          "text": "Barnaby asks whether hot air raised the lumps on Cris’s head. Cris says it was his own hot air to begin with. He concedes the beating by turning the phrase back on the stories that started the quarrel."
+        }
+      ],
       "code": "K1600",
       "motif": "The deceiver falls into his own trap",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J2376",
+          "motif": "A man injures himself testing whether someone could bite off his own ear",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            13
+          ]
+        },
+        {
+          "code": "J1250",
+          "motif": "Clever verbal retorts",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
+    },
+    {
+      "slug": "the-goldbeater-cousins-fight-with-blackthorn-sticks",
+      "story": "the-two-headed-lion-of-cris-benedetti",
+      "title": "The Goldbeater cousins fight with blackthorn sticks",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "X691.7.1*",
+          "text": "The two cousins from Dublin suburbs begin beating each other with their blackthorn sticks. They are still swinging when Austro draws them. The narrator describes the spectacle as a fight peculiar to old Irishmen."
+        }
+      ],
+      "code": "X691.7.1*",
+      "motif": "Irishmen portrayed as eager to fight",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        13,
+        14
+      ]
     },
     {
       "slug": "bonny-predicts-polycarps-death",
