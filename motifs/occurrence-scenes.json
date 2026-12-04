@@ -150,6 +150,8 @@
     }
   },
   "aloys-begs-for-his-meal-before-the-prize-ceremony": 3,
+  "aloys-greatcoat-barks-at-the-cleaners": 3,
+  "aloys-works-free-behind-the-cloakroom": 7,
   "aloysius-remembers-conning-the-restaurant-keeper": 18,
   "amata-describes-the-shape-of-a-soul": 6,
   "amelia-draws-rain-into-the-birdbath": 3,
@@ -167,8 +169,25 @@
   "angela-counts-herself-among-the-results": 8,
   "angela-foretells-the-sound-of-the-flyers-feathers": 6,
   "another-couple-offers-rooms-at-the-avalon": 14,
-  "anteros-eats-the-deer-he-says-he-was": 6,
-  "anteros-identifies-the-buried-finds": 4,
+  "anteros-eats-the-deer-he-says-he-was": {
+    "primary": [
+      3,
+      6
+    ],
+    "parallels": {
+      "D110": [
+        3
+      ]
+    }
+  },
+  "anteros-identifies-the-buried-finds": {
+    "primary": 4,
+    "parallels": {
+      "F647": [
+        4
+      ]
+    }
+  },
   "anteross-blast-brings-down-stones-from-the-night-sky": 5,
   "anthony-the-badger-guards-the-cave-bones": 6,
   "antoinette-dresses-frederiks-wounds": 22,
@@ -293,9 +312,31 @@
   "catherine-orders-alfred-to-steal-from-the-diamond-thief": 22,
   "catherine-sells-her-streak-of-winners": 3,
   "celsus-breaks-the-chain": 5,
+  "chalky-explains-his-peoples-saturday-night-shine": [
+    6,
+    11
+  ],
+  "chalky-grows-eight-inches-after-leaving-school": 25,
   "chalky-on-the-football-field": 4,
-  "chalky-senses-the-murders-at-a-distance": 24,
-  "chalkys-account-of-the-ko-el": 9,
+  "chalky-senses-the-murders-at-a-distance": {
+    "primary": 24,
+    "parallels": {
+      "D1817": [
+        21,
+        24
+      ]
+    }
+  },
+  "chalky-shortens-his-stay-under-the-quicksand": 11,
+  "chalkys-account-of-the-ko-el": {
+    "primary": 9,
+    "parallels": {
+      "E541": [
+        9
+      ]
+    }
+  },
+  "chalkys-people-bury-their-dead-in-quicksand": 10,
   "chalkys-story-about-walls": 6,
   "chancel-recalls-leaving-his-living-counterpart": 13,
   "chancel-tells-the-explorers-to-leave-by-capsule": 18,
@@ -338,7 +379,18 @@
   "clarinda-works-for-four-dollars-after-giving-away-her-millions": 17,
   "clarissa-and-the-mayors-watch": 10,
   "clarissa-predicts-the-returns": 11,
-  "clela-shows-the-marks-of-the-dream-wolf": 13,
+  "clela-shows-the-marks-of-the-dream-wolf": {
+    "primary": 13,
+    "parallels": {
+      "D113.1": [
+        13
+      ],
+      "H210": [
+        13,
+        22
+      ]
+    }
+  },
   "clem-answers-his-own-hotel-telephone": 3,
   "clem-eats-at-three-places": 2,
   "clem-finds-himself-still-in-the-trade-papers": 4,
@@ -376,7 +428,18 @@
   "corn-times-the-journey-of-a-thought": 1,
   "crag-takes-out-his-own-dead-body": 19,
   "crayola-tells-the-scientists-to-touch-clay": 12,
-  "crayolas-bear-shaped-cousin-wins-at-dominoes": 8,
+  "crayolas-bear-shaped-cousin-wins-at-dominoes": {
+    "primary": 8,
+    "parallels": {
+      "D110": [
+        8
+      ]
+    }
+  },
+  "crayolas-mother-copies-a-magazine-picture": [
+    3,
+    8
+  ],
   "cris-builds-a-reputation-for-goldbeater": 3,
   "cris-steps-between-the-cousins-and-gets-a-beating": 13,
   "crocker-is-shot-for-his-vote": 18,
@@ -397,19 +460,63 @@
       ]
     }
   },
+  "dandy-george-stands-to-the-wolf": 4,
   "darwins-promised-noontime-stars": 8,
   "daumiers-estimate-of-hens-eggs": 4,
   "day-torch-corrects-cottonwood-creek": 8,
   "delado-remembers-a-hundred-thousand-faces": 1,
   "diehard-gives-hector-a-bolt-of-lightning": 19,
-  "dig-a-crooked-hole-01": 2,
+  "dig-a-crooked-hole-01": [
+    2,
+    4
+  ],
   "dig-a-crooked-hole-02": 6,
   "dig-a-crooked-hole-03": 8,
-  "dig-a-crooked-hole-04": 10,
-  "dig-a-crooked-hole-05": 15,
+  "dig-a-crooked-hole-04": {
+    "primary": [
+      8,
+      9,
+      10
+    ],
+    "parallels": {
+      "R0": [
+        10,
+        11
+      ]
+    }
+  },
+  "dig-a-crooked-hole-05": {
+    "primary": [
+      11,
+      15
+    ],
+    "parallels": {
+      "D1751": [
+        11,
+        15
+      ]
+    }
+  },
   "dig-a-crooked-hole-06": 14,
-  "dig-a-crooked-hole-07": 15,
-  "dig-a-crooked-hole-08": 16,
+  "dig-a-crooked-hole-07": {
+    "primary": 15,
+    "parallels": {
+      "R100": [
+        15
+      ],
+      "B520": [
+        15
+      ]
+    }
+  },
+  "dig-a-crooked-hole-08": {
+    "primary": 16,
+    "parallels": {
+      "R70": [
+        16
+      ]
+    }
+  },
   "diogenes-calls-in-another-diogenes": 5,
   "disembodied-minds-enter-the-housings": 4,
   "doctor-drakos-gets-austro-breathing-again": 25,
@@ -421,7 +528,22 @@
   "dordogne-invents-the-dorg": 6,
   "dordogne-redraws-the-bellies": 14,
   "dorner-foretells-the-failure-of-the-mars-expedition": 5,
-  "dotty-foretells-a-killing-that-night": 5,
+  "dotty-foretells-a-killing-that-night": {
+    "primary": [
+      5,
+      11
+    ],
+    "parallels": {
+      "M341.1": [
+        5,
+        11
+      ],
+      "M341": [
+        5,
+        13
+      ]
+    }
+  },
   "dotty-plays-what-the-dancers-are-thinking": 4,
   "drakos-presents-his-made-mice": 1,
   "drakos-recoils-at-the-destruction-of-a-mouse": 8,
@@ -672,9 +794,28 @@
   "great-day-in-the-morning-12": 22,
   "great-green-goat-01": 2,
   "great-green-goat-02": 6,
-  "great-green-goat-03": 8,
+  "great-green-goat-03": {
+    "primary": [
+      5,
+      8
+    ],
+    "parallels": {
+      "K1271": [
+        6,
+        7,
+        8
+      ]
+    }
+  },
   "great-green-goat-04": 9,
-  "great-green-goat-05": 10,
+  "great-green-goat-05": {
+    "primary": 10,
+    "parallels": {
+      "J2259*(p)": [
+        10
+      ]
+    }
+  },
   "great-heart-harktes-discovery-grass": 3,
   "gregory-and-his-horse-are-cast-asleep": 11,
   "gregory-asks-when-the-birds-entrails-were-read": 7,
@@ -1186,9 +1327,22 @@
   "judy-shares-the-small-bread-with-amphirropos": 6,
   "judys-bulls-keep-guard": 2,
   "judys-glass-of-trouble-dissolver": 1,
-  "jules-answers-the-question-about-his-mutton": 7,
-  "jules-seems-to-have-received-the-wolfs-wounds": 16,
-  "juless-three-brothers-change-beside-the-sheriff": 24,
+  "jules-answers-the-question-about-his-mutton": {
+    "primary": 7,
+    "parallels": {
+      "J1291": [
+        7
+      ]
+    }
+  },
+  "jules-seems-to-have-received-the-wolfs-wounds": [
+    16,
+    21
+  ],
+  "juless-three-brothers-change-beside-the-sheriff": [
+    23,
+    24
+  ],
   "junkyard-checkmates-the-detective": [
     21,
     29
@@ -1227,7 +1381,15 @@
   "koster-stops-the-rumor-in-people-s-mouths": 16,
   "kradzesh-takes-the-credit-for-the-crisley-communicator": 1,
   "ladions-success-finds-a-publisher-for-mouser": 6,
-  "lagrume-the-drifting-tree-saves-finnegan": 7,
+  "lagrume-the-drifting-tree-saves-finnegan": {
+    "primary": 7,
+    "parallels": {
+      "R100": [
+        7,
+        9
+      ]
+    }
+  },
   "lake-yahola-drains-through-its-bed": 1,
   "lamberts-recording-of-the-spokelspuk": 2,
   "landing-in-the-garden": 5,
@@ -1291,6 +1453,11 @@
   "levi-and-gregory-outpace-a-horse-on-foot": 13,
   "lightning-balls-devour-the-glowing-mice": 15,
   "lightning-over-the-model": 4,
+  "lila-leaves-her-things-in-both-houses": [
+    1,
+    3,
+    7
+  ],
   "lisetta-knows-what-fairbridge-has-dug-up": 4,
   "little-harry-takes-pidgeon-to-the-road": 3,
   "live-it-again-01": 2,
@@ -1421,8 +1588,20 @@
     }
   },
   "mad-man-gudge-goes-over-the-wall": 15,
-  "madelon-names-the-sheriff-as-juless-killer": 17,
-  "madelon-tells-how-a-paw-became-a-hand": 12,
+  "madelon-names-the-sheriff-as-juless-killer": [
+    17,
+    18
+  ],
+  "madelon-tells-how-a-paw-became-a-hand": {
+    "primary": 12,
+    "parallels": {
+      "K2150": [
+        8,
+        12,
+        20
+      ]
+    }
+  },
   "magazine-section-01": 3,
   "magazine-section-02": 5,
   "magazine-section-03": 10,
@@ -1443,13 +1622,25 @@
   "magazine-section-11": 23,
   "magazine-section-12": 29,
   "magdalen-brings-back-the-buck": 2,
-  "magdalen-locates-the-buck": 2,
+  "magdalen-locates-the-buck": {
+    "primary": [
+      2,
+      6
+    ],
+    "parallels": {
+      "D1825.2(b)": [
+        2
+      ]
+    }
+  },
   "magdalen-refuses-the-stone-courtship": [
     3,
     5,
     7,
     9,
-    10
+    10,
+    11,
+    15
   ],
   "mahoon-s-monitor-finds-the-meal-missing": 7,
   "mahoon-s-stake-breaks-against-crag": 21,
@@ -1466,8 +1657,27 @@
   "make-sure-the-eyes-are-big-enough-11": 20,
   "make-sure-the-eyes-are-big-enough-12": 24,
   "make-sure-the-eyes-are-big-enough-13": 27,
-  "malcom-in-the-chalky-mask": 26,
-  "malcom-sees-chalky-return": 23,
+  "malcom-in-the-chalky-mask": [
+    18,
+    26
+  ],
+  "malcom-sees-chalky-return": {
+    "primary": 23,
+    "parallels": {
+      "E231.5": [
+        23,
+        24
+      ],
+      "J1782": [
+        23,
+        24
+      ]
+    }
+  },
+  "malcom-supplies-the-hounds-dying-howl": [
+    16,
+    26
+  ],
   "maleficent-morning-bruised-throat": 12,
   "maleficent-morning-choice-of-gun": 14,
   "maleficent-morning-elevator-frame": 8,
@@ -1514,6 +1724,12 @@
   "margarets-rope-of-fire": 32,
   "marion-offers-to-place-a-bet": 8,
   "marks-on-the-cardinals-skin": 25,
+  "marlow-passes-the-ball-in-place-of-the-spoken-formulas": [
+    2,
+    5,
+    8,
+    11
+  ],
   "marsilia-v-01": 1,
   "marsilia-v-02": 4,
   "marsilia-v-03": 5,
@@ -1639,6 +1855,10 @@
   "milly-07": 15,
   "milly-08": 19,
   "milly-09": 20,
+  "mitzi-gives-marlow-a-clue-about-the-goggles": [
+    8,
+    12
+  ],
   "moira-in-the-publishers-room": 4,
   "morgan-crawls-back-from-the-barrens": 11,
   "morgan-draws-the-hunt-inward": {
@@ -2110,16 +2330,34 @@
   "people-turn-to-stone-in-the-forgotten-millennium": 6,
   "peter-and-teresa-prosper-after-marriage": 11,
   "peter-and-the-mouse-make-their-covenant": 11,
+  "peter-follows-his-fathers-advice-about-pigeons": [
+    2,
+    5,
+    14,
+    15
+  ],
   "peter-hears-the-net-drawn-in": 9,
   "peter-lands-on-the-floating-island": 17,
   "peter-lunas-clock-stops": 16,
   "peter-marries-the-fishermans-daughter": 10,
   "peter-prepares-four-of-his-children-for-the-pan": 13,
+  "peter-pumps-the-deposits-up-to-his-pillar": [
+    13,
+    15,
+    16
+  ],
   "peter-reaches-grolls-planet": 4,
   "peter-reads-the-coppertone-eagle": 15,
   "peter-sees-with-his-death-eyes": 19,
   "peter-talks-about-the-stars-with-the-poor": 4,
-  "peters-father-drains-the-tenants-psychic-reserves": 4,
+  "peters-father-drains-the-tenants-psychic-reserves": {
+    "primary": 4,
+    "parallels": {
+      "K440": [
+        4
+      ]
+    }
+  },
   "peters-noose-shaped-birthmark": 2,
   "peters-wound-reaches-the-mouse": 20,
   "phelan-looks-back-at-his-body": 9,
@@ -2143,7 +2381,16 @@
   "phoenic-05": 8,
   "phoenic-06": 11,
   "phoenic-07": 12,
-  "pidgeon-stakes-the-wolf-after-it-is-shot": 15,
+  "pidgeon-stakes-the-wolf-after-it-is-shot": [
+    14,
+    15
+  ],
+  "pidgeon-works-out-who-killed-jules": [
+    4,
+    19,
+    20,
+    21
+  ],
   "pig-in-a-pokey-01": 2,
   "pig-in-a-pokey-02": 4,
   "pig-in-a-pokey-03": 7,
@@ -2232,6 +2479,10 @@
   "prescott-fits-the-casey-machines-with-dead-mens-eyes": 5,
   "prescott-foresees-the-loss-of-the-casey-condition": 9,
   "prescott-recovers-private-conversations-from-the-past": 3,
+  "professor-eimer-accounts-for-the-sunless-sky": [
+    7,
+    10
+  ],
   "promontory-goats-01": {
     "primary": [
       2,
@@ -2451,8 +2702,30 @@
   },
   "regina-the-giant-spider-eats-homer": 9,
   "revelry-outlasts-the-nephews": 7,
-  "ribaul-gives-the-tame-wolf-juless-blaze": 21,
-  "ribaul-makes-wolf-and-human-tracks-meet": 6,
+  "ribaul-gives-the-tame-wolf-juless-blaze": {
+    "primary": 21,
+    "parallels": {
+      "H50": [
+        5,
+        11,
+        21
+      ]
+    }
+  },
+  "ribaul-makes-wolf-and-human-tracks-meet": {
+    "primary": [
+      5,
+      6,
+      20
+    ],
+    "parallels": {
+      "K1699*(j)": [
+        5,
+        6,
+        20
+      ]
+    }
+  },
   "riddles-third-cerebral-hemisphere": 4,
   "ride-a-tin-can-bell-wagon": 16,
   "ride-a-tin-can-burial-tooth": {
@@ -2500,7 +2773,15 @@
   "rivers-of-damascus-08": 16,
   "rivers-of-damascus-09": 18,
   "rivers-of-damascus-10": 21,
-  "robert-foresees-the-badger": 9,
+  "robert-compares-the-chimney-with-the-riverbank": 11,
+  "robert-foresees-the-badger": {
+    "primary": 9,
+    "parallels": {
+      "D1825.2": [
+        9
+      ]
+    }
+  },
   "rock-head-houses-a-family-of-wrens": 4,
   "rock-head-laughs-before-he-can-speak": 3,
   "rock-head-speaks-from-two-hampers": 10,
@@ -2960,7 +3241,19 @@
       ]
     }
   },
-  "steinleser-reads-the-future-rock": 15,
+  "steinleser-reads-the-future-rock": {
+    "primary": 15,
+    "parallels": {
+      "F800": [
+        8,
+        10,
+        11,
+        14,
+        15
+      ]
+    }
+  },
+  "steinleser-recognizes-the-transitional-points": 4,
   "steinleser-tries-to-decipher-an-osage-orange": 13,
   "stonefoot-names-the-price-of-the-colosseums-sound": 11,
   "stones-in-the-valley-grieve-for-rome": 23,
@@ -3037,7 +3330,13 @@
     }
   },
   "the-absent-technicians": 7,
-  "the-accusation-against-chalky": 21,
+  "the-accusation-against-chalky": [
+    16,
+    18,
+    20,
+    21,
+    26
+  ],
   "the-alien-points-at-a-child": 10,
   "the-alphabet-blocks-wake-and-talk": {
     "primary": 1,
@@ -3220,7 +3519,16 @@
       ]
     }
   },
-  "the-comet-drives-his-buggy-among-the-stars": 11,
+  "the-comet-drives-his-buggy-among-the-stars": [
+    11,
+    14,
+    15
+  ],
+  "the-comet-identifies-the-cimarron-as-ocean": 14,
+  "the-comet-recognizes-velikof-by-his-face": [
+    14,
+    16
+  ],
   "the-commentators-report-the-theft-of-caseys-body": [
     23,
     28
@@ -3355,13 +3663,49 @@
   "the-fissure-opens-over-finnegans-cave": 5,
   "the-five-foot-valley": 6,
   "the-five-step-through-lunas-aura": 19,
-  "the-flats-people-enter-the-river-to-escape-drowning": 15,
+  "the-flats-people-enter-the-river-to-escape-drowning": {
+    "primary": [
+      2,
+      15
+    ],
+    "parallels": {
+      "R100": [
+        15
+      ],
+      "J21": [
+        15
+      ],
+      "J2600": [
+        15
+      ],
+      "F531.5.1": [
+        15
+      ],
+      "X1737": [
+        2,
+        15
+      ]
+    }
+  },
+  "the-flats-people-keep-their-footing-in-the-mud": 9,
   "the-fleece-that-yields-its-gold": 26,
   "the-flocks-feed-on-the-rocky-hills": 10,
   "the-fly-on-the-curtain": 15,
   "the-flyers-grow-pinions-where-they-need-hands": 4,
   "the-flyers-make-wings-for-one-another": 4,
-  "the-fog-erases-the-camps-memories": 12,
+  "the-fog-erases-the-camps-memories": {
+    "primary": [
+      12,
+      14,
+      15
+    ],
+    "parallels": {
+      "D902.1": [
+        12,
+        13
+      ]
+    }
+  },
   "the-four-men-imitate-welkins-parachuteless-jump": [
     8,
     17
@@ -3386,7 +3730,10 @@
   "the-garbage-collector-identifies-the-fault": 10,
   "the-genie-in-the-pane": 2,
   "the-geologists-club-kicks-waterwitch-out": 10,
-  "the-giants-dig-homes-that-fit-them": 13,
+  "the-giants-dig-homes-that-fit-them": [
+    10,
+    13
+  ],
   "the-girl-excuses-the-spider-that-bit-her": 1,
   "the-girls-order-mixed-up-engineers": 3,
   "the-globe-in-georges-hands": {
@@ -3440,7 +3787,21 @@
   "the-horn-player-selects-his-listener": 5,
   "the-horse-that-sits-down-on-fish": 14,
   "the-horse-traders-salve-lasts-only-until-the-sale": 6,
+  "the-host-describes-the-penalties-for-burglary": 6,
   "the-host-takes-back-his-only-fork": 8,
+  "the-hunters-bring-two-tractors-for-chalky": {
+    "primary": [
+      16,
+      20,
+      21
+    ],
+    "parallels": {
+      "Q580": [
+        16,
+        20
+      ]
+    }
+  },
   "the-hunters-name-ishmael-in-advance": 9,
   "the-hurricane-bird-and-the-islands": 8,
   "the-husbands-and-their-bodily-boxes": 25,
@@ -3491,7 +3852,18 @@
       ]
     }
   },
-  "the-kiowa-stone-sets-the-morning": 11,
+  "the-kiowa-stone-sets-the-morning": {
+    "primary": [
+      11,
+      14
+    ],
+    "parallels": {
+      "M341": [
+        7,
+        14
+      ]
+    }
+  },
   "the-knot-at-the-edge-of-the-turnover": 3,
   "the-last-astronomer-01": 1,
   "the-last-astronomer-02": 2,
@@ -3646,7 +4018,19 @@
   "the-many-years-inside-one": 14,
   "the-margarets-draw-visitors-to-the-house": 13,
   "the-margarets-take-the-besok-nut": 11,
-  "the-marks-on-the-corral-posts": 26,
+  "the-marks-on-the-corral-posts": {
+    "primary": [
+      17,
+      26
+    ],
+    "parallels": {
+      "N271": [
+        23,
+        25,
+        26
+      ]
+    }
+  },
   "the-martyr-bell-warns-the-island": {
     "primary": 24,
     "parallels": {
@@ -3660,7 +4044,9 @@
   "the-medlars-in-the-mirage": 11,
   "the-meeting-gives-its-members-complete-knowledge": 4,
   "the-men-at-the-store-look-for-a-tail": 10,
+  "the-men-on-the-freighter-keep-aloys-alive": 2,
   "the-midnight-visitor-to-the-tool-room": 2,
+  "the-minister-forbids-anyone-to-touch-chalky": 24,
   "the-moguls-choice-of-runosake": 20,
   "the-moguls-fingers-in-the-conclave-room": {
     "primary": 40,
@@ -3712,6 +4098,7 @@
   "the-name-on-szilds-papers": 4,
   "the-narrator-recounts-the-broken-mirror": 10,
   "the-new-neighbors-pass-for-human": 2,
+  "the-new-rulers-seize-peters-drills": 13,
   "the-newsreel-camera-follows-the-fireplug": 6,
   "the-nine-casino-owners-climb-the-stairs": 8,
   "the-nullifier-at-the-trade-fair": 8,
@@ -3781,15 +4168,50 @@
   "the-pipers-son-at-the-reservoir": 27,
   "the-pistol-at-the-range": 5,
   "the-pocket-mouse-answers-in-harrys-voice": 1,
-  "the-polite-people-of-pudibundia-euphemistic-homicide": 7,
+  "the-polite-people-of-pudibundia-euphemistic-homicide": {
+    "primary": 7,
+    "parallels": {
+      "W181": [
+        7
+      ]
+    }
+  },
   "the-polite-people-of-pudibundia-first-glance": 13,
   "the-polite-people-of-pudibundia-hosts-name": 4,
   "the-polite-people-of-pudibundia-iris-room": 11,
-  "the-polite-people-of-pudibundia-mitzi-copies-irma": 10,
+  "the-polite-people-of-pudibundia-mitzi-copies-irma": {
+    "primary": 10,
+    "parallels": {
+      "D640": [
+        10
+      ]
+    }
+  },
   "the-polite-people-of-pudibundia-protective-lenses": 1,
   "the-polite-people-of-pudibundia-reason-for-shielding": 14,
-  "the-polite-people-of-pudibundia-second-glance": 15,
-  "the-polite-people-of-pudibundia-visitors-likeness": 9,
+  "the-polite-people-of-pudibundia-second-glance": {
+    "primary": 15,
+    "parallels": {
+      "J21": [
+        15
+      ],
+      "J2130": [
+        15
+      ]
+    }
+  },
+  "the-polite-people-of-pudibundia-visitors-likeness": {
+    "primary": [
+      2,
+      9
+    ],
+    "parallels": {
+      "D640": [
+        2,
+        9
+      ]
+    }
+  },
   "the-pomegranate-in-the-garden": 11,
   "the-poor-collect-the-money-swept-from-the-exchange": 8,
   "the-president-s-pilot-lands-on-the-drowned-city": 22,
@@ -3877,7 +4299,22 @@
   "the-rooky-dukes-writing-hand": 2,
   "the-rooms-behind-henrys-shop": 2,
   "the-sand-covering-the-arabian-kingdoms-is-lifted": 7,
-  "the-saturday-night-specter": 19,
+  "the-saturday-night-specter": {
+    "primary": [
+      19,
+      27
+    ],
+    "parallels": {
+      "J1782": [
+        19,
+        27
+      ],
+      "E532(c)": [
+        19,
+        27
+      ]
+    }
+  },
   "the-sausage-and-the-third-wish": 9,
   "the-saving-grace-01": 1,
   "the-saving-grace-02": 1,
@@ -4006,6 +4443,20 @@
       "L144": [
         5,
         7
+      ],
+      "K1900": [
+        5,
+        6,
+        7
+      ],
+      "X370": [
+        5,
+        6,
+        7
+      ],
+      "H561.2": [
+        5,
+        7
       ]
     }
   },
@@ -4077,7 +4528,15 @@
   "the-thunder-note-on-the-mountain": 18,
   "the-token-party": 10,
   "the-town-blames-the-berrymans": 3,
-  "the-town-under-the-quicksand": 8,
+  "the-town-under-the-quicksand": {
+    "primary": 8,
+    "parallels": {
+      "E423.2.9": [
+        8,
+        10
+      ]
+    }
+  },
   "the-townspeople-force-harker-into-the-scorners-seat": [
     4,
     18
@@ -4158,7 +4617,14 @@
   "the-visitors-carry-off-los-angeles": 11,
   "the-visitors-eat-the-lizards-detachable-tails": 3,
   "the-visitors-explain-why-they-left-the-little-sky": 6,
-  "the-voice-that-rouses-chalky": 24,
+  "the-voice-that-rouses-chalky": {
+    "primary": 24,
+    "parallels": {
+      "R100": [
+        24
+      ]
+    }
+  },
   "the-voices-in-the-broken-effigies": 6,
   "the-volcano-and-the-sculptors-make-a-mural": 12,
   "the-volcano-breaks-the-glass": 8,
@@ -4528,12 +4994,21 @@
   "willy-brings-the-basin": 11,
   "willy-cannot-tell-his-wife-from-his-daughter": 9,
   "willy-eats-bark-to-keep-his-anger": 12,
-  "willy-invents-the-graf-doktor": 4,
+  "willy-invents-the-graf-doktor": {
+    "primary": 4,
+    "parallels": {
+      "K710": [
+        4,
+        7
+      ]
+    }
+  },
   "willy-jones-takes-margaret-from-the-dutch-ship": 3,
   "willys-tablet-names-adams-brothers": 1,
   "winchilsea-drives-out-the-kitchen-staff": 11,
   "wolff-looks-for-the-second-river": 8,
   "wolsey-translates-the-sales-prompt": 16,
+  "women-collect-the-dead-men-each-morning": 9,
   "x-answers-hackenschmidt": {
     "primary": 19,
     "parallels": {

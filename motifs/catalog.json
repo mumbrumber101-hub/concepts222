@@ -4934,10 +4934,26 @@
       "sceneNumber": 15
     },
     {
+      "slug": "the-men-on-the-freighter-keep-aloys-alive",
+      "story": "aloys",
+      "title": "The men on the freighter keep Aloys alive",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "The men who discover Aloys hiding aboard the freighter make him stay in a bunker. Some days their bucket holds offal and some days it holds food. The narrator credits those meals with keeping him alive until the ship reaches port."
+        }
+      ],
+      "code": "R100",
+      "motif": "Rescues",
+      "degree": "Broad heading",
+      "sceneNumber": 2
+    },
+    {
       "slug": "aloys-begs-for-his-meal-before-the-prize-ceremony",
       "story": "aloys",
       "title": "Aloys begs for his meal before the prize ceremony",
-      "sequence": 1,
+      "sequence": 2,
       "assignmentGlosses": [
         {
           "code": "U60",
@@ -4950,20 +4966,57 @@
       "sceneNumber": 3
     },
     {
+      "slug": "aloys-greatcoat-barks-at-the-cleaners",
+      "story": "aloys",
+      "title": "Aloys’s greatcoat barks at the cleaners",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "F990",
+          "text": "The cleaners give Aloys back his greatcoat untouched. They say it barked at the workers and frightened them. Aloys says the coat sometimes does that."
+        }
+      ],
+      "supportingEdition": {
+        "citation": "“Aloys,” collected text in The Man Who Talled Tales, version 5.1.",
+        "note": "In the collected text, the cleaners report that the coat barked. The August 1961 Galaxy printing goes directly from the cleaning to the award ceremony."
+      },
+      "code": "F990",
+      "motif": "An inanimate object acts as if it were alive",
+      "degree": "Close parallel",
+      "sceneNumber": 3
+    },
+    {
       "slug": "willy-invents-the-graf-doktor",
       "story": "aloys",
       "title": "Willy invents the Graf-Doktor",
-      "sequence": 2,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "K710",
+          "text": "Willy offers the frightened professor a private room where he can compose himself. Aloys goes with him. Only after the ceremony do we learn that he lay bound and gagged behind the cloakroom while Willy took his place."
+        }
+      ],
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K710",
+          "motif": "A victim is enticed into captivity or helplessness",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            4,
+            7
+          ]
+        }
+      ],
       "sceneNumber": 4
     },
     {
       "slug": "the-snake-oil-speech-wins-the-prize",
       "story": "aloys",
       "title": "A snake-oil speech wins a scholar’s prize",
-      "sequence": 3,
+      "sequence": 5,
       "assignmentGlosses": [
         {
           "code": "Q0",
@@ -4972,6 +5025,18 @@
         {
           "code": "L144",
           "text": "Two scholars struggle to follow the lecture Willy McGilly gives in Aloys’s place. They applaud his brilliance. Willy later tells Aloys that he once gave the same speech to sell snake oil."
+        },
+        {
+          "code": "K1900",
+          "text": "Willy stands up as Professor Aloys before an audience that scarcely knows the real scholar by sight. He accepts the prize in Aloys’s place and persuades the patron to cash the check Aloys had carried across the ocean."
+        },
+        {
+          "code": "X370",
+          "text": "The scholars applaud Willy’s lecture as a breakthrough. Afterward even those who had understood something of the subject can make nothing of it. Willy tells Aloys he first gave the speech to sell snake oil."
+        },
+        {
+          "code": "H561.2",
+          "text": "Willy takes a distinguished scholar’s place on the platform. The real Aloys, tied up behind the cloakroom, later tells him he could hear part of the performance."
         }
       ],
       "code": "H607.2.1(b)",
@@ -4981,7 +5046,11 @@
         {
           "code": "H561.2",
           "motif": "A herdsman takes an abbot’s place and answers the king’s riddles",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            7
+          ]
         },
         {
           "code": "Q0",
@@ -5001,9 +5070,45 @@
             5,
             7
           ]
+        },
+        {
+          "code": "K1900",
+          "motif": "Impostures",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "code": "X370",
+          "motif": "Jokes on scholars",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5,
+            6,
+            7
+          ]
         }
       ],
       "sceneNumber": 5
+    },
+    {
+      "slug": "aloys-works-free-behind-the-cloakroom",
+      "story": "aloys",
+      "title": "Aloys works free behind the cloakroom",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "R200",
+          "text": "Aloys loosens his bonds, gets the shackles off his ankles and leaves the building. He is several blocks away before he takes the gag from his mouth."
+        }
+      ],
+      "code": "R200",
+      "motif": "Escapes and pursuits",
+      "degree": "Broad heading",
+      "sceneNumber": 7
     },
     {
       "slug": "the-childrens-afternoon-lasts-for-centuries",
@@ -6162,19 +6267,73 @@
       "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
       "title": "Dotty foretells a killing that night",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "M341.1",
+          "text": "On the dance floor Dotty tells Finnegan he will kill a man that night. Before he swims back to shore, he has killed Saxon Seaworthy."
+        },
+        {
+          "code": "D1812",
+          "text": "Dotty tells Finnegan before the summons arrives that he will kill a man that night. His encounter with Seaworthy fulfills that part of her prediction."
+        },
+        {
+          "code": "M341",
+          "text": "Dotty warns Finnegan that the man he kills will set a pursuer on him and cause his death. After Seaworthy dies, Finnegan remembers that X gave him the same warning. He hears steps following him across the water."
+        }
+      ],
       "code": "D1812",
       "motif": "Magic power of prophecy",
       "degree": "Close parallel",
-      "sceneNumber": 5
+      "parallels": [
+        {
+          "code": "M341.1",
+          "motif": "Prophecy: death at certain time",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5,
+            11
+          ]
+        },
+        {
+          "code": "M341",
+          "motif": "Death prophesied",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5,
+            13
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        5,
+        11
+      ]
     },
     {
       "slug": "lagrume-the-drifting-tree-saves-finnegan",
       "story": "apocryphal-passage-of-the-last-night-of-count-finnegan-on-galveston-island",
       "title": "Lagrume the drifting tree saves Finnegan",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Finnegan swims five counts ahead of Lagrume, a drifting tree. When Saxon fires, the tree strikes his boat and the shot wounds Finnegan in the jaw. The narrator credits Lagrume with saving him."
+        }
+      ],
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7,
+            9
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
@@ -6984,10 +7143,29 @@
       "sceneNumber": 12
     },
     {
+      "slug": "crayolas-mother-copies-a-magazine-picture",
+      "story": "boomer-flats",
+      "title": "Crayola’s mother copies a magazine picture",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "B751",
+          "text": "A student knows the tale that bears lick their cubs into shape. The man he interviews says Crayola’s mother shaped her daughter the same way, copying the girl in a movie magazine. Crayola says her mother gave her that face as a joke."
+        }
+      ],
+      "code": "B751",
+      "motif": "Animals’ fanciful treatment of their young",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        3,
+        8
+      ]
+    },
+    {
       "slug": "the-elixir-of-boomer-flats",
       "story": "boomer-flats",
       "title": "An informant describes the elixir of Boomer Flats",
-      "sequence": 1,
+      "sequence": 2,
       "code": "D1242",
       "motif": "A magic fluid",
       "degree": "Broad heading",
@@ -6997,7 +7175,7 @@
       "slug": "arpads-green-snake-finishes-his-drink",
       "story": "boomer-flats",
       "title": "Arpad’s green snake finishes his drink",
-      "sequence": 2,
+      "sequence": 3,
       "code": "E721",
       "motif": "Soul journeys from the body",
       "degree": "Close parallel",
@@ -7014,37 +7192,79 @@
       "slug": "crayolas-bear-shaped-cousin-wins-at-dominoes",
       "story": "boomer-flats",
       "title": "Crayola’s bear-shaped cousin wins at dominoes",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D110",
+          "text": "Crayola tells the scientists that the bear at the domino table is her cousin. His mother licked him into the shape of a bear for a joke when he was a baby."
+        }
+      ],
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D110",
+          "motif": "A person changes into a wild mammal",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
     },
     {
       "slug": "arpad-asks-crayola-where-to-find-her-people",
       "story": "boomer-flats",
       "title": "Arpad asks Crayola where to find her people",
-      "sequence": 4,
+      "sequence": 5,
       "code": "J2022",
       "motif": "A fool cannot find the ass he is riding",
       "degree": "Analogue",
       "sceneNumber": 9
     },
     {
+      "slug": "the-flats-people-keep-their-footing-in-the-mud",
+      "story": "boomer-flats",
+      "title": "The Flats people keep their footing in the mud",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X916(h)",
+          "text": "As the scientists search the banks, they sometimes sink to their hips. The broad-footed people who live there seem to cross the mud without sinking."
+        }
+      ],
+      "code": "X916(h)",
+      "motif": "Remarkable legs and feet",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
       "slug": "the-comet-drives-his-buggy-among-the-stars",
       "story": "boomer-flats",
       "title": "The Comet drives his buggy among the stars",
-      "sequence": 5,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D2135",
+          "text": "The Comet names the horse and buggy he drives beyond the planets and describes changing horses on his orbit. When the flood comes, he says he will ride above it. The narrator supposes that he did."
+        }
+      ],
       "code": "D2135",
       "motif": "A magical journey through the air",
       "degree": "Broad heading",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        11,
+        14,
+        15
+      ]
     },
     {
       "slug": "crayola-tells-the-scientists-to-touch-clay",
       "story": "boomer-flats",
       "title": "Crayola tells the scientists to touch clay",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D1380",
       "motif": "A magic object protects",
       "degree": "Broad heading",
@@ -7054,17 +7274,26 @@
       "slug": "the-giants-dig-homes-that-fit-them",
       "story": "boomer-flats",
       "title": "The Giants dig homes that fit them",
-      "sequence": 7,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "F531.2",
+          "text": "A clam digger tells the visitors that giants live in the riverbank caves. The entrances are high enough for a nine-footer. At the hotel Crayola explains why her tall uncles dig homes in the bank."
+        }
+      ],
       "code": "F531.2",
       "motif": "The size of a giant",
       "degree": "Broad heading",
-      "sceneNumber": 13
+      "sceneNumbers": [
+        10,
+        13
+      ]
     },
     {
       "slug": "only-part-of-the-cimarron-hotel-can-be-seen",
       "story": "boomer-flats",
       "title": "Only part of the Cimarron Hotel can be seen",
-      "sequence": 8,
+      "sequence": 10,
       "assignmentGlosses": [
         {
           "code": "F770",
@@ -7077,10 +7306,67 @@
       "sceneNumber": 14
     },
     {
+      "slug": "the-comet-identifies-the-cimarron-as-ocean",
+      "story": "boomer-flats",
+      "title": "The Comet identifies the Cimarron as Ocean",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "F700",
+          "text": "Willy wants to know why comets come all the way to the Cimarron to change horses. The Comet tells him the local river is Ocean, which runs around all the worlds."
+        }
+      ],
+      "code": "F700",
+      "motif": "Extraordinary places",
+      "degree": "Broad heading",
+      "sceneNumber": 14
+    },
+    {
+      "slug": "the-comet-recognizes-velikof-by-his-face",
+      "story": "boomer-flats",
+      "title": "The Comet recognizes Velikof by his face",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "The Comet identifies Velikof as one of the people the scientists have been looking for. He points to Velikof’s face. The narrator later specifies the brows, jaw and receding chin."
+        }
+      ],
+      "code": "H50",
+      "motif": "Recognition by bodily marks or physical attributes",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        14,
+        16
+      ]
+    },
+    {
       "slug": "the-flats-people-enter-the-river-to-escape-drowning",
       "story": "boomer-flats",
       "title": "The Flats people enter the river to escape drowning",
-      "sequence": 9,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "As the flood arrives, a giant secures the people who have taken shelter on the riverbed. They surface alive three days later. Arpad runs from Crayola’s help and drowns."
+        },
+        {
+          "code": "J21",
+          "text": "Crayola tells the visitors how her people survive a flood. Willy and Velikof take her advice and come through alive. Arpad runs from her and drowns."
+        },
+        {
+          "code": "J2600",
+          "text": "Arpad panics and runs from Crayola when she tries to save him. He drowns. The storyteller calls his death foolish, though Arpad has good reason to be frightened by what the others do."
+        },
+        {
+          "code": "X1654.4*(b)",
+          "text": "On the tape, a local man explains how his people lie on the riverbed to survive floods. When the waters rise, the two scientists who follow their example survive with them."
+        },
+        {
+          "code": "X1737",
+          "text": "A man tells the interviewer that his people can wait underwater until a flood passes. When Willy and Velikof join them, they stay on the riverbed for three days."
+        }
+      ],
       "code": "X1654.4*(b)",
       "motif": "People jump into a river to keep from drowning",
       "degree": "Close parallel",
@@ -7088,15 +7374,49 @@
         {
           "code": "X1737",
           "motif": "A person stays underwater for a long time",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            2,
+            15
+          ]
         },
         {
           "code": "F531.5.1",
           "motif": "A giant is friendly to people",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15
+          ]
+        },
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15
+          ]
+        },
+        {
+          "code": "J21",
+          "motif": "Advice borne out by experience",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15
+          ]
+        },
+        {
+          "code": "J2600",
+          "motif": "Cowardly fool",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
-      "sceneNumber": 15
+      "sceneNumbers": [
+        2,
+        15
+      ]
     },
     {
       "slug": "roy-cannot-teach-austro-to-forget",
@@ -9176,6 +9496,12 @@
       "story": "continued-on-next-rock",
       "title": "Magdalen locates the hidden buck",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.2",
+          "text": "Magdalen gives Robert the position of the buck in the draw. At the next supper, she and Anteros can both locate a turtle hidden beneath a ledge in the river."
+        }
+      ],
       "code": "D1825.2",
       "motif": "The power to see distant objects",
       "degree": "Close parallel",
@@ -9183,10 +9509,16 @@
         {
           "code": "D1825.2(b)",
           "motif": "A seer describes a sick animal in a distant stable",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2
+          ]
         }
       ],
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        6
+      ]
     },
     {
       "slug": "magdalen-brings-back-the-buck",
@@ -9203,42 +9535,75 @@
       "story": "continued-on-next-rock",
       "title": "Anteros eats the deer he says he was",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D100",
+          "text": "Anteros eats the buck at the fire and says he was that animal two hours earlier. When he fetches a turtle the following evening, he again identifies himself with the animal."
+        },
+        {
+          "code": "D110",
+          "text": "As he eats the venison, Anteros tells the archaeologists that he was the buck Robert shot that afternoon."
+        }
+      ],
       "code": "D100",
       "motif": "A human being turns into an animal",
       "degree": "Analogue",
-      "sceneNumber": 6
+      "parallels": [
+        {
+          "code": "D110",
+          "motif": "A person changes into a wild mammal",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        3,
+        6
+      ]
     },
     {
       "slug": "anteros-identifies-the-buried-finds",
       "story": "continued-on-next-rock",
       "title": "Anteros identifies the finds before digging",
       "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "F647",
+          "text": "Anteros says he can smell the shape of the flint points and the scent still on a mastodon bone. He tells Steinleser what is underground, then digs up what he named."
+        }
+      ],
       "code": "D1825.4",
       "motif": "Magic power to see concealed things",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F647",
+          "motif": "Extraordinary sensitivity of the senses",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
       "sceneNumber": 4
     },
     {
-      "slug": "magdalen-refuses-the-stone-courtship",
+      "slug": "steinleser-recognizes-the-transitional-points",
       "story": "continued-on-next-rock",
-      "title": "Magdalen refuses the courtship on the stones",
+      "title": "Steinleser recognizes the transitional points",
       "sequence": 5,
       "assignmentGlosses": [
         {
-          "code": "T70",
-          "text": "Magdalen recognizes Anteros’s courtship in the inscriptions Steinleser deciphers. The script changes from one stone to the next, but the suitor still offers her riches, and she still refuses him."
+          "code": "J50",
+          "text": "The flint points Anteros unearths have a shape and flaking that fit a gap between two archaeological periods. Steinleser recognizes the missing forms and is suspicious of how neatly they fit."
         }
       ],
-      "code": "T70",
-      "motif": "The scorned lover",
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
       "degree": "Broad heading",
-      "sceneNumbers": [
-        3,
-        5,
-        7,
-        9,
-        10
-      ]
+      "sceneNumber": 4
     },
     {
       "slug": "anteross-blast-brings-down-stones-from-the-night-sky",
@@ -9257,10 +9622,34 @@
       "sceneNumber": 5
     },
     {
+      "slug": "magdalen-refuses-the-stone-courtship",
+      "story": "continued-on-next-rock",
+      "title": "Magdalen refuses the courtship on the stones",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "On the third inscribed stone, the suitor again offers Magdalen everything he owns and asks her to come to him. The basalt figure at the end preserves Anteros’s grief at her refusal."
+        }
+      ],
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        11,
+        15
+      ]
+    },
+    {
       "slug": "the-bead-spitter-accounts-for-the-beads",
       "story": "continued-on-next-rock",
       "title": "The Bead-spitter accounts for the glass beads",
-      "sequence": 7,
+      "sequence": 8,
       "code": "D1454",
       "motif": "Parts of the human body furnish treasure",
       "degree": "Analogue",
@@ -9270,51 +9659,112 @@
       "slug": "robert-foresees-the-badger",
       "story": "continued-on-next-rock",
       "title": "Robert anticipates the badger",
-      "sequence": 8,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.2",
+          "text": "Before he sets out, Robert tells Magdalen there is a badger hole in the distant meadow she has begun to describe. He says he can now see things beyond his sight and returns with the badger."
+        }
+      ],
       "code": "D1825.7",
       "motif": "A person sees an incident before it happens",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1825.2",
+          "motif": "The power to see distant objects",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
+        }
+      ],
       "sceneNumber": 9
     },
     {
       "slug": "the-kiowa-stone-sets-the-morning",
       "story": "continued-on-next-rock",
       "title": "The third inscription names the morning",
-      "sequence": 9,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "M341.1",
+          "text": "The Kiowa inscription warns that Magdalen will be shattered if she comes unwillingly in the morning. The capstone and Magdalen fall together that morning."
+        },
+        {
+          "code": "M341",
+          "text": "The first flint inscription says the woman will fall broken below the cliff, her last word unspoken. It gives no date. A later stone names the morning, and Magdalen falls with the capstone."
+        }
+      ],
       "code": "M341.1",
       "motif": "Prophecy: death at certain time",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "M341",
+          "motif": "Death prophesied",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            14
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        11,
+        14
+      ]
+    },
+    {
+      "slug": "robert-compares-the-chimney-with-the-riverbank",
+      "story": "continued-on-next-rock",
+      "title": "Robert dates the chimney by the riverbank",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "Robert traces the sandstone above and below the site. He finds matching deposits for most of the chimney. The top ten feet have no counterpart, and he concludes that their centuries still lie ahead."
+        }
+      ],
+      "code": "J50",
+      "motif": "Knowledge acquired from observation",
+      "degree": "Broad heading",
       "sceneNumber": 11
     },
     {
       "slug": "the-fog-erases-the-camps-memories",
       "story": "continued-on-next-rock",
       "title": "The fog takes the diggers’ memories",
-      "sequence": 10,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D2000",
+          "text": "Ethyl loses the names of Magdalen and Anteros as the fog comes down. After the collapse she remembers a girl around the camp, and Terrence needs Robert’s prompting to recall the digger."
+        },
+        {
+          "code": "D902.1",
+          "text": "Ethyl forgets the names of the two missing people as fog descends on the camp. The narrator calls the fog amnesic. It is still passing when Steinleser tries to read the writing he sees in a tree."
+        }
+      ],
       "code": "D2000",
       "motif": "Magic forgetfulness",
       "degree": "Close parallel",
-      "sceneNumber": 12
-    },
-    {
-      "slug": "the-diggers-uncover-anteros-in-basalt",
-      "story": "continued-on-next-rock",
-      "title": "The diggers uncover Anteros in basalt",
-      "sequence": 11,
-      "code": "D231",
-      "motif": "A person turns to stone",
-      "degree": "Analogue",
-      "sceneNumber": 15
-    },
-    {
-      "slug": "steinleser-reads-the-future-rock",
-      "story": "continued-on-next-rock",
-      "title": "Steinleser reads the future rock",
-      "sequence": 12,
-      "code": "D1311",
-      "motif": "An object is used for divination",
-      "degree": "Analogue",
-      "sceneNumber": 15
+      "parallels": [
+        {
+          "code": "D902.1",
+          "motif": "Magic mist",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            12,
+            13
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        12,
+        14,
+        15
+      ]
     },
     {
       "slug": "steinleser-tries-to-decipher-an-osage-orange",
@@ -9331,6 +9781,46 @@
       "motif": "One object is mistaken for another",
       "degree": "Close parallel",
       "sceneNumber": 13
+    },
+    {
+      "slug": "the-diggers-uncover-anteros-in-basalt",
+      "story": "continued-on-next-rock",
+      "title": "The diggers uncover Anteros in basalt",
+      "sequence": 14,
+      "code": "D231",
+      "motif": "A person turns to stone",
+      "degree": "Analogue",
+      "sceneNumber": 15
+    },
+    {
+      "slug": "steinleser-reads-the-future-rock",
+      "story": "continued-on-next-rock",
+      "title": "Steinleser reads the future rock",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "F800",
+          "text": "Terrence climbs the chimney to check the dark cap he has seen and finds it gone. It appears again, and Steinleser identifies the fallen fragments as rock from a stratum still in the future."
+        }
+      ],
+      "code": "D1311",
+      "motif": "An object is used for divination",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "F800",
+          "motif": "Extraordinary rocks and stones",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            8,
+            10,
+            11,
+            14,
+            15
+          ]
+        }
+      ],
+      "sceneNumber": 15
     },
     {
       "slug": "florin-converses-with-his-newspaper",
@@ -9606,10 +10096,19 @@
       "story": "dig-a-crooked-hole",
       "title": "The McGuires drill for buried thoughts",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X1084.4*",
+          "text": "Peter’s grandfather draws underground deposits of human thought to the upper floors. Peter’s father drills into the same substance under an apartment building and pumps it almost dry."
+        }
+      ],
       "code": "X1084.4*",
       "motif": "A driller bores through extraordinary strata and pools",
       "degree": "Close parallel",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        4
+      ]
     },
     {
       "slug": "peters-father-drains-the-tenants-psychic-reserves",
@@ -9620,11 +10119,25 @@
         {
           "code": "D2064",
           "text": "Peter’s father pumps out the psychic reserves beneath an apartment building. The tenants fall into psychosis, and the psychoanalyst who has already advertised there shares his fees with the driller."
+        },
+        {
+          "code": "K440",
+          "text": "Peter’s father drains the deposits beneath a prosperous apartment building. A psychoanalyst has already advertised there, and the two men divide the patients’ fees after the tenants fall ill."
         }
       ],
       "code": "D2064",
       "motif": "Magic sickness",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "K440",
+          "motif": "Other cheats",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
       "sceneNumber": 4
     },
     {
@@ -9665,16 +10178,75 @@
       "story": "dig-a-crooked-hole",
       "title": "Peter gets the coup leaders to use his chosen cell",
       "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "D1785",
+          "text": "In the underground cell Peter picks up the detained conspirators’ thoughts. After his release he works through his shafts to give the plotters an idea of his own. They imprison the former government in the cell he chose."
+        },
+        {
+          "code": "R0",
+          "text": "The new rulers crowd the president and thirty advisers into a secret underground cell. Peter chose it for the effect he believes the buried deposits will have on the prisoners."
+        }
+      ],
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Analogue",
-      "sceneNumber": 10
+      "parallels": [
+        {
+          "code": "R0",
+          "motif": "Captivity",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10,
+            11
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "slug": "dig-a-crooked-hole-05",
+      "story": "dig-a-crooked-hole",
+      "title": "The imprisoned president finds himself growing wiser",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1300",
+          "text": "Peter pumps the deposits into the cell and expects the survivors to gain the talents of the dead. The president, left alone, reports that he is growing smarter and hates the experience."
+        },
+        {
+          "code": "D1751",
+          "text": "Peter says the surviving prisoners gain the faculties of each adviser who dies in the cell. The president outlives them all and feels himself growing cleverer. Peter has also pumped the buried deposits into the cell."
+        }
+      ],
+      "code": "D1300",
+      "motif": "A magic object gives extraordinary wisdom",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1751",
+          "motif": "Magic passes from one person to another",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            11,
+            15
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        11,
+        15
+      ]
     },
     {
       "slug": "the-coup-court-sentences-peter-to-a-pillar",
       "story": "dig-a-crooked-hole",
       "title": "The coup court sentences Peter to a pillar",
-      "sequence": 6,
+      "sequence": 7,
       "assignmentGlosses": [
         {
           "code": "P510",
@@ -9705,43 +10277,134 @@
       ]
     },
     {
-      "slug": "dig-a-crooked-hole-05",
+      "slug": "the-new-rulers-seize-peters-drills",
       "story": "dig-a-crooked-hole",
-      "title": "The imprisoned president finds himself growing wiser",
-      "sequence": 7,
+      "title": "The new rulers seize Peter’s drilling equipment",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "P500",
+          "text": "After the coup, an official tells Peter that the new rulers have seized his equipment. They intend to monitor people’s buried thoughts so they can anticipate what citizens will think the next day."
+        }
+      ],
+      "code": "P500",
+      "motif": "Government",
+      "degree": "Broad heading",
+      "sceneNumber": 13
+    },
+    {
+      "slug": "peter-pumps-the-deposits-up-to-his-pillar",
+      "story": "dig-a-crooked-hole",
+      "title": "Peter pumps the deposits up to his pillar",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "D1300",
+          "text": "Peter projects long shafts from his perch to the buried pools. He says the material he draws up makes him wiser by the minute, even as he struggles to think of a way down."
+        }
+      ],
       "code": "D1300",
       "motif": "A magic object gives extraordinary wisdom",
       "degree": "Analogue",
-      "sceneNumber": 15
+      "sceneNumbers": [
+        13,
+        15,
+        16
+      ]
     },
     {
       "slug": "dig-a-crooked-hole-06",
       "story": "dig-a-crooked-hole",
       "title": "The pigeons’ territory keeps vultures away from Peter",
-      "sequence": 8,
+      "sequence": 10,
       "code": "B576",
       "motif": "Animal as guard",
       "degree": "Close parallel",
       "sceneNumber": 14
     },
     {
+      "slug": "peter-follows-his-fathers-advice-about-pigeons",
+      "story": "dig-a-crooked-hole",
+      "title": "Peter follows his father’s advice about pigeons",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J21",
+          "text": "Peter’s grandfather and father both say a driller may one day need pigeons for friends. Peter takes up their practice. When he is stranded on the pillar, the pigeons keep the vultures away and feed him."
+        }
+      ],
+      "code": "J21",
+      "motif": "Advice borne out by experience",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        2,
+        5,
+        14,
+        15
+      ]
+    },
+    {
       "slug": "dig-a-crooked-hole-07",
       "story": "dig-a-crooked-hole",
       "title": "Pigeons feed Peter on the pillar",
-      "sequence": 9,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Peter has no food or water on his pillar. The town’s pigeons feed him enough crop milk to keep him alive there."
+        },
+        {
+          "code": "B520",
+          "text": "The pigeons regurgitate enough crop milk to sustain Peter on the pillar. He says their feeding has kept him from dying of hunger and thirst."
+        }
+      ],
       "code": "B530",
       "motif": "Animals provide nourishment for a person",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            15
+          ]
+        },
+        {
+          "code": "B520",
+          "motif": "Animals save a person’s life",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15
+          ]
+        }
+      ],
       "sceneNumber": 15
     },
     {
       "slug": "dig-a-crooked-hole-08",
       "story": "dig-a-crooked-hole",
       "title": "Pigeons supply the paper for Peter’s appeal",
-      "sequence": 10,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "R70",
+          "text": "From his prison atop the pillar, Peter writes an appeal for resistance using a pigeon feather and droppings. He counts on the birds to drop the sheets through open windows."
+        }
+      ],
       "code": "B292",
       "motif": "An animal works in a person’s service",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R70",
+          "motif": "Behavior of captives",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            16
+          ]
+        }
+      ],
       "sceneNumber": 16
     },
     {
@@ -14679,10 +15342,30 @@
       "sceneNumber": 22
     },
     {
+      "slug": "lila-leaves-her-things-in-both-houses",
+      "story": "great-green-goat",
+      "title": "Lila leaves her things in both houses",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "W115",
+          "text": "Peter finds scraps of food, a dirty garden tool and an open ink bottle on Lila’s bed. Dishes are lying in the bathroom. At Freddy’s house Peter can tell where Lila has gone by the clothes she has dropped on the way upstairs."
+        }
+      ],
+      "code": "W115",
+      "motif": "Slovenliness",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
       "slug": "great-green-goat-01",
       "story": "great-green-goat",
       "title": "Lila lists food for fish already dead",
-      "sequence": 1,
+      "sequence": 2,
       "code": "J2000",
       "motif": "Absurd absent-mindedness",
       "degree": "Broad heading",
@@ -14692,7 +15375,7 @@
       "slug": "great-green-goat-02",
       "story": "great-green-goat",
       "title": "Peter recognizes Absentia despite her altered voice",
-      "sequence": 2,
+      "sequence": 3,
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Analogue",
@@ -14702,17 +15385,42 @@
       "slug": "great-green-goat-03",
       "story": "great-green-goat",
       "title": "Lila tells Peter that Freddy is her cousin",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "K1271",
+          "text": "Absentia tells Peter where Lila has gone. At Freddy’s house he follows Lila’s clothes upstairs and finds them together. Lila immediately introduces Freddy as her cousin."
+        },
+        {
+          "code": "K1500",
+          "text": "Alice Anne tells Peter that she has finished covering for Lila. When Peter finds Lila with Freddy, Lila says she has just learned that Freddy is her cousin."
+        }
+      ],
       "code": "K1500",
       "motif": "Deception connected with adultery",
       "degree": "Broad heading",
-      "sceneNumber": 8
+      "parallels": [
+        {
+          "code": "K1271",
+          "motif": "Amorous intrigue observed and exposed",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        5,
+        8
+      ]
     },
     {
       "slug": "great-green-goat-04",
       "story": "great-green-goat",
       "title": "Peter offers Freddy advice on storing clothes",
-      "sequence": 4,
+      "sequence": 5,
       "code": "X700",
       "motif": "Humor concerning sex",
       "degree": "Broad heading",
@@ -14722,10 +15430,26 @@
       "slug": "great-green-goat-05",
       "story": "great-green-goat",
       "title": "Peter means the pistol and Lila means the gopher",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "J2259*(p)",
+          "text": "Peter asks why Lila failed to clean his gun after shooting a gopher. Lila takes him to mean dressing the gopher and wonders whether it is good to eat."
+        }
+      ],
       "code": "J1713",
       "motif": "Foolish married couples",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J2259*(p)",
+          "motif": "A fool acts on a pun",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
+        }
+      ],
       "sceneNumber": 10
     },
     {
@@ -15702,10 +16426,35 @@
       "sceneNumber": 6
     },
     {
+      "slug": "chalky-explains-his-peoples-saturday-night-shine",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky explains his people’s Saturday-night shine",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "E421.3",
+          "text": "Chalky says people call his kin the Saturday Night Specters because they shine in the dark. He attributes the light to swamp gas and mica caught in their fur. He says their dead sometimes glitter too."
+        }
+      ],
+      "code": "E421.3",
+      "motif": "Luminous ghosts",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        6,
+        11
+      ]
+    },
+    {
       "slug": "the-town-under-the-quicksand",
       "story": "happening-in-chosky-bottoms",
       "title": "The town under the quicksand",
-      "sequence": 4,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "E423.2.9",
+          "text": "Chalky says some of his buried people become ko-el. Mud or even a film of water outlines the ghosts’ bodies, which look like those of the living Quick-Louts on a larger scale."
+        }
+      ],
       "code": "E421.1",
       "motif": "Invisible ghosts",
       "degree": "Close parallel",
@@ -15714,6 +16463,15 @@
           "code": "F721",
           "motif": "A subterranean world",
           "degree": "Analogue"
+        },
+        {
+          "code": "E423.2.9",
+          "motif": "A revenant resembling both a man and an ape",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8,
+            10
+          ]
         }
       ],
       "sceneNumber": 8
@@ -15722,7 +16480,13 @@
       "slug": "chalkys-account-of-the-ko-el",
       "story": "happening-in-chosky-bottoms",
       "title": "Chalky’s account of the ko-el",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "E541",
+          "text": "Chalky says a ko-el leaves a child’s remains where it killed the child, then returns each day to eat one piece. He identifies the ko-el as the restless dead of his own people."
+        }
+      ],
       "code": "F420.5.2",
       "motif": "Malevolent water spirits",
       "degree": "Broad heading",
@@ -15731,6 +16495,14 @@
           "code": "G10",
           "motif": "Cannibalism",
           "degree": "Analogue"
+        },
+        {
+          "code": "E541",
+          "motif": "Revenants eat",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9
+          ]
         }
       ],
       "sceneNumber": 9
@@ -15739,54 +16511,172 @@
       "slug": "voices-above-the-quicksand-graves",
       "story": "happening-in-chosky-bottoms",
       "title": "Voices above the quicksand graves",
-      "sequence": 6,
+      "sequence": 7,
       "code": "E545",
       "motif": "The dead speak",
       "degree": "Close parallel",
       "sceneNumber": 10
     },
     {
-      "slug": "the-saturday-night-specter",
+      "slug": "chalkys-people-bury-their-dead-in-quicksand",
       "story": "happening-in-chosky-bottoms",
-      "title": "The Saturday Night Specter",
-      "sequence": 7,
-      "code": "E421.3",
-      "motif": "Luminous ghosts",
-      "degree": "Close parallel",
-      "parallels": [
+      "title": "Chalky’s people bury their dead in quicksand",
+      "sequence": 8,
+      "assignmentGlosses": [
         {
-          "code": "E532(c)",
-          "motif": "A ghost appears in a photograph",
-          "degree": "Analogue"
+          "code": "V61",
+          "text": "Chalky says his people put their dead into the quicksand without weights. The bodies sink at first, and some later rise to the surface."
         }
       ],
-      "sceneNumber": 19
+      "code": "V61",
+      "motif": "Ways of disposing of the dead",
+      "degree": "Broad heading",
+      "sceneNumber": 10
+    },
+    {
+      "slug": "chalky-shortens-his-stay-under-the-quicksand",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Crescent asks how long Chalky can stay under",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X904.2",
+          "text": "Chalky tells his classmates that his people spend as long as half a day under the quicksand. When Crescent asks for a serious answer, he reduces the time he says he can survive there to fifteen minutes."
+        }
+      ],
+      "code": "X904.2",
+      "motif": "A liar reduces a claim when challenged",
+      "degree": "Close parallel",
+      "sceneNumber": 11
     },
     {
       "slug": "malcom-in-the-chalky-mask",
       "story": "happening-in-chosky-bottoms",
       "title": "Malcom in the Chalky mask",
-      "sequence": 8,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "K1810",
+          "text": "People who knew Chalky recognize his face in the trail photographs. At Malcom’s hiding place they find the ape suit and the modeled face he wore at Halloween."
+        }
+      ],
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
-      "sceneNumber": 26
+      "sceneNumbers": [
+        18,
+        26
+      ]
+    },
+    {
+      "slug": "the-saturday-night-specter",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The Saturday Night Specter",
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J1782",
+          "text": "People who see the glowing figure in the Saturday-night photograph take it for Chalky turned into a ghost. The ape suit and gas cylinder found in Malcom’s hiding place suggest how he could have made the figure shine."
+        },
+        {
+          "code": "E421.3",
+          "text": "The figure in the photograph shines so brightly that viewers take it for a ghost. After Malcom’s costume and gas cylinder turn up, the searchers suggest a way he could have produced the light."
+        },
+        {
+          "code": "E532(c)",
+          "text": "The Saturday-night photograph seems to show a shining ghost. The cylinder and costume in Malcom’s hiding place later suggest how the photograph could have been staged."
+        }
+      ],
+      "code": "E421.3",
+      "motif": "Luminous ghosts",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E532(c)",
+          "motif": "A ghost appears in a photograph",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            19,
+            27
+          ]
+        },
+        {
+          "code": "J1782",
+          "motif": "Things mistaken for ghosts",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            19,
+            27
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        19,
+        27
+      ]
+    },
+    {
+      "slug": "the-hunters-bring-two-tractors-for-chalky",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The hunters bring two tractors for Chalky",
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "Q416",
+          "text": "Men who blame Chalky for tearing his victims apart threaten to kill him the same way. They bring two tractors after the children are found. Chalky survives the threatened execution."
+        },
+        {
+          "code": "Q580",
+          "text": "The hunters say Chalky should die as they believe his victims died. They bring two tractors to carry out the threatened punishment. The crowd never puts him to death."
+        }
+      ],
+      "code": "Q416",
+      "motif": "Drawing a condemned person apart with horses",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "Q580",
+          "motif": "The punishment fits the offense",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            16,
+            20
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        16,
+        20,
+        21
+      ]
     },
     {
       "slug": "the-accusation-against-chalky",
       "story": "happening-in-chosky-bottoms",
       "title": "The accusation against Chalky",
-      "sequence": 9,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "K2150",
+          "text": "The hound’s wounds and the photographs persuade the hunters that Chalky has been killing. When the children are found, men prepare to tear him apart. Malcom’s hidden equipment finally shows how he framed his teammate."
+        }
+      ],
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
-      "sceneNumber": 21
+      "sceneNumbers": [
+        16,
+        18,
+        20,
+        21,
+        26
+      ]
     },
     {
       "slug": "the-great-beaver-omen",
       "story": "happening-in-chosky-bottoms",
       "title": "The great beaver omen",
-      "sequence": 10,
+      "sequence": 14,
       "code": "B147",
       "motif": "Animals furnish omens",
       "degree": "Broad heading",
@@ -15796,7 +16686,17 @@
       "slug": "malcom-sees-chalky-return",
       "story": "happening-in-chosky-bottoms",
       "title": "Malcom sees Chalky return",
-      "sequence": 11,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "E231.5",
+          "text": "Malcom thinks the boy he shot has risen from the bog to kill him. At the sight of Chalky he cries out that he killed the children. Chalky later says the shot only grazed his head."
+        },
+        {
+          "code": "J1782",
+          "text": "Malcom sees what he takes for Chalky risen from the dead. Chalky says he had been unconscious, and Crescent explains the shining mud on his body by the mica it contains."
+        }
+      ],
       "code": "N384",
       "motif": "Death from fright",
       "degree": "Close parallel",
@@ -15804,7 +16704,20 @@
         {
           "code": "J1782",
           "motif": "Things mistaken for ghosts",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            23,
+            24
+          ]
+        },
+        {
+          "code": "E231.5",
+          "motif": "A ghost returns and makes the murderer confess",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            23,
+            24
+          ]
         }
       ],
       "sceneNumber": 23
@@ -15813,17 +16726,106 @@
       "slug": "the-voice-that-rouses-chalky",
       "story": "happening-in-chosky-bottoms",
       "title": "The voice that rouses Chalky",
-      "sequence": 12,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "R100",
+          "text": "Chalky says he would have drowned unconscious in the bog. Malcom’s wish for him to die reaches him there and wakes him in time to rise."
+        }
+      ],
       "code": "D1785",
       "motif": "Telepathy",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            24
+          ]
+        }
+      ],
       "sceneNumber": 24
+    },
+    {
+      "slug": "chalky-senses-the-murders-at-a-distance",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky senses the murders at a distance",
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "D1813",
+          "text": "He learns what is happening at another place. The subsequent taunting exchange between the two men is a separate incident."
+        },
+        {
+          "code": "D1817",
+          "text": "Chalky tells the crowd that he felt Malcom killing the children in his mind. That is how he knew whom to accuse when he came up from the Bottoms."
+        }
+      ],
+      "code": "D1813",
+      "motif": "Magic knowledge of events in a distant place",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1817",
+          "motif": "Magic detection of crime",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            21,
+            24
+          ]
+        }
+      ],
+      "sceneNumber": 24
+    },
+    {
+      "slug": "the-minister-forbids-anyone-to-touch-chalky",
+      "story": "happening-in-chosky-bottoms",
+      "title": "The minister forbids anyone to touch Chalky",
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "C0",
+          "text": "Reverend Handsome believes Chalky has risen from the dead. He warns the crowd to leave him alone because the fire he carries from God or the Devil could burn anyone who touches him."
+        }
+      ],
+      "code": "C0",
+      "motif": "Taboo against contact with the supernatural",
+      "degree": "Analogue",
+      "sceneNumber": 24
+    },
+    {
+      "slug": "chalky-grows-eight-inches-after-leaving-school",
+      "story": "happening-in-chosky-bottoms",
+      "title": "Chalky grows eight inches after leaving school",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "X912(c)",
+          "text": "Goodbeaver notices how much bigger Chalky has become. Chalky says he is about nine, has grown eight inches since leaving school in winter and expects to reach his full height within the year."
+        }
+      ],
+      "code": "X912(c)",
+      "motif": "Rapid growth of the hero",
+      "degree": "Analogue",
+      "sceneNumber": 25
     },
     {
       "slug": "the-marks-on-the-corral-posts",
       "story": "happening-in-chosky-bottoms",
       "title": "The marks on the corral posts",
-      "sequence": 13,
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "J50",
+          "text": "The hunters wonder whether something has chewed the corral posts. When Goodbeaver sees Malcom’s fence-stretcher, he realizes the marks show where the machine was anchored."
+        },
+        {
+          "code": "N271",
+          "text": "Malcom confesses when Chalky rises. Crescent then shows where Malcom kept his costume and equipment, and the marks on the fenceposts help the searchers explain the killings."
+        }
+      ],
       "code": "J50",
       "motif": "Knowledge acquired from observation",
       "degree": "Broad heading",
@@ -15831,26 +16833,37 @@
         {
           "code": "N271",
           "motif": "Murder will out",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            23,
+            25,
+            26
+          ]
         }
       ],
-      "sceneNumber": 26
+      "sceneNumbers": [
+        17,
+        26
+      ]
     },
     {
-      "slug": "chalky-senses-the-murders-at-a-distance",
+      "slug": "malcom-supplies-the-hounds-dying-howl",
       "story": "happening-in-chosky-bottoms",
-      "title": "Chalky senses the murders at a distance",
-      "sequence": 14,
+      "title": "Malcom’s imitation of a dying hound",
+      "sequence": 21,
       "assignmentGlosses": [
         {
-          "code": "D1813",
-          "text": "He learns what is happening at another place. The subsequent taunting exchange between the two men is a separate incident."
+          "code": "K1887",
+          "text": "The hunters hear a hound cry out and find it already torn apart. Jonathan recalls that Malcom used to imitate a dying dog at football games. He thinks Malcom gave the cry after hiding the equipment, making the hunters think the killing had just happened."
         }
       ],
-      "code": "D1813",
-      "motif": "Magic knowledge of events in a distant place",
-      "degree": "Broad heading",
-      "sceneNumber": 24
+      "code": "K1887",
+      "motif": "Illusory sounds",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        16,
+        26
+      ]
     },
     {
       "slug": "haruspex-01",
@@ -28853,10 +29866,45 @@
       "sceneNumber": 9
     },
     {
+      "slug": "women-collect-the-dead-men-each-morning",
+      "story": "parthen",
+      "title": "Women collect the dead men each morning",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "V61",
+          "text": "Each morning women come through in disposal trucks. They shovel up the bodies of the men who have died on the streets and carry them away."
+        }
+      ],
+      "code": "V61",
+      "motif": "Ways of disposing of the dead",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
+      "slug": "professor-eimer-accounts-for-the-sunless-sky",
+      "story": "parthen",
+      "title": "Professor Eimer accounts for the sunless sky",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D2140",
+          "text": "The sun has been hidden for months. Roy reads that Professor Eimer believed the visitors could not bear sunlight and had changed the atmosphere to keep it out. Sam dismisses the idea that anything is wrong with the weather."
+        }
+      ],
+      "code": "D2140",
+      "motif": "Magical control of the elements",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        7,
+        10
+      ]
+    },
+    {
       "slug": "parthen-welcoming-snow",
       "story": "parthen",
       "title": "Sam welcomes deep snow as the men die off",
-      "sequence": 7,
+      "sequence": 9,
       "code": "J2130",
       "motif": "Foolish disregard of personal danger",
       "degree": "Analogue",
@@ -29372,50 +30420,162 @@
       "sceneNumber": 4
     },
     {
+      "slug": "marlow-passes-the-ball-in-place-of-the-spoken-formulas",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Marlow passes a ball in place of the spoken formulas",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "Marlow’s host lends him a ball inscribed with the phrases a speaker must use. Passing the ball from hand to hand counts as saying them. When Marlow nearly forgets, his host clears his throat. At a club the formulas are built into the walls."
+        }
+      ],
+      "code": "Z18",
+      "motif": "Formalistic conversations",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        2,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "slug": "the-host-describes-the-penalties-for-burglary",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "The host describes the penalties for burglary",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "Q212",
+          "text": "Marlow’s host says that a burglar caught in the act must leave the loot. When losses get bad enough, he says, a burglar can even die of shame. He admits this last expression is a euphemism."
+        }
+      ],
+      "code": "Q212",
+      "motif": "Theft punished",
+      "degree": "Broad heading",
+      "sceneNumber": 6
+    },
+    {
       "slug": "the-polite-people-of-pudibundia-euphemistic-homicide",
       "story": "the-polite-people-of-pudibundia",
       "title": "The police official describes murder as a death from shame",
-      "sequence": 3,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "W181",
+          "text": "Asked what could move anyone on Pudibundia to violence, the official gives Marlow the example of a jealous husband who might kill his wife and her lover."
+        }
+      ],
       "code": "J1499.12*",
       "motif": "Euphemisms about murder",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "W181",
+          "motif": "Jealousy",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
       "slug": "the-polite-people-of-pudibundia-visitors-likeness",
       "story": "the-polite-people-of-pudibundia",
       "title": "Marlow recognizes his own features in the Pudibundian women",
-      "sequence": 4,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D640",
+          "text": "A pilot reports that the Puds copy a visitor’s appearance as a courtesy. Marlow grows used to the men looking like him, then recognizes a version of his own face in the women."
+        },
+        {
+          "code": "D400",
+          "text": "Bently reports that a Pud can copy the particular human being in front of him. Marlow meets men who look like him and recognizes his own features in the local women."
+        }
+      ],
       "code": "D400",
       "motif": "Other forms of transformation",
       "degree": "Broad heading",
-      "sceneNumber": 9
+      "parallels": [
+        {
+          "code": "D640",
+          "motif": "Reasons for voluntary transformation",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2,
+            9
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        2,
+        9
+      ]
     },
     {
       "slug": "the-polite-people-of-pudibundia-mitzi-copies-irma",
       "story": "the-polite-people-of-pudibundia",
       "title": "Mitzi copies Irma’s face and adjusts her hair",
-      "sequence": 5,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D640",
+          "text": "Mitzi tells Marlow that she wants to please him. At his request she takes the face of a woman in his photograph and adjusts her hair and figure as he directs."
+        }
+      ],
       "code": "D447",
       "motif": "Parts of an animal or human body are transformed",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D640",
+          "motif": "Reasons for voluntary transformation",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            10
+          ]
+        }
+      ],
       "sceneNumber": 10
     },
     {
       "slug": "the-polite-people-of-pudibundia-iris-room",
       "story": "the-polite-people-of-pudibundia",
       "title": "Clubgoers remove their goggles in filtered light",
-      "sequence": 6,
+      "sequence": 8,
       "code": "C310",
       "motif": "A taboo on looking at a certain person or thing",
       "degree": "Close parallel",
       "sceneNumber": 11
     },
     {
+      "slug": "mitzi-gives-marlow-a-clue-about-the-goggles",
+      "story": "the-polite-people-of-pudibundia",
+      "title": "Mitzi gives Marlow a clue about the goggles",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "C420",
+          "text": "The police official tells Marlow he cannot explain the reason for Pudibundian manners. Mitzi also says she cannot tell him. She reminds him that the filtered light made it safe to take off their goggles and says she has already said too much."
+        }
+      ],
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        8,
+        12
+      ]
+    },
+    {
       "slug": "the-polite-people-of-pudibundia-first-glance",
       "story": "the-polite-people-of-pudibundia",
       "title": "Marlow asks to see his host’s eyes",
-      "sequence": 7,
+      "sequence": 10,
       "code": "D2061.2.1",
       "motif": "The death-giving glance",
       "degree": "Close parallel",
@@ -29432,7 +30592,7 @@
       "slug": "the-polite-people-of-pudibundia-reason-for-shielding",
       "story": "the-polite-people-of-pudibundia",
       "title": "The host explains why his people shield their eyes",
-      "sequence": 8,
+      "sequence": 11,
       "code": "C310",
       "motif": "A taboo on looking at a certain person or thing",
       "degree": "Close parallel",
@@ -29442,7 +30602,17 @@
       "slug": "the-polite-people-of-pudibundia-second-glance",
       "story": "the-polite-people-of-pudibundia",
       "title": "A second glance kills Marlow before his gun can help",
-      "sequence": 9,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "J21",
+          "text": "The host warns Marlow against trying his gun. A second glance, he says, kills instantly. Marlow challenges him to see which is faster and dies at once."
+        },
+        {
+          "code": "J2130",
+          "text": "Marlow knows that one look will kill him in a few weeks. Told a second will kill him at once, he wagers that his gun is quicker. He dies immediately."
+        }
+      ],
       "code": "D2061.2.1",
       "motif": "The death-giving glance",
       "degree": "Close parallel",
@@ -29451,6 +30621,22 @@
           "code": "C920",
           "motif": "Death for breaking a taboo",
           "degree": "Analogue"
+        },
+        {
+          "code": "J21",
+          "motif": "Advice borne out by experience",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15
+          ]
+        },
+        {
+          "code": "J2130",
+          "motif": "Foolish disregard of personal danger",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -37124,30 +38310,88 @@
       "sceneNumber": 3
     },
     {
+      "slug": "dandy-george-stands-to-the-wolf",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Dandy George stands up to the wolf",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "B576",
+          "text": "At Danby’s sheepfold Pidgeon finds the dead dog Dandy George. The tracks around the body show where the dog stood up to the wolf that raided the flock."
+        }
+      ],
+      "code": "B576",
+      "motif": "Animal as guard",
+      "degree": "Broad heading",
+      "sceneNumber": 4
+    },
+    {
       "slug": "ribaul-makes-wolf-and-human-tracks-meet",
       "story": "three-shadows-of-the-wolf",
       "title": "Ribaul makes wolf and human tracks meet",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "K1699*(j)",
+          "text": "Pidgeon recruits Ribaul to find the sheep raider. Ribaul has been stealing the sheep himself. He leads Pidgeon to a trail he has arranged to point to Jules."
+        },
+        {
+          "code": "K2150",
+          "text": "Ribaul follows what he calls a change from a wolf’s scent to a man’s. He identifies the footprints after the wolf tracks as Jules’s. After his arrest he admits that the trail was a trick."
+        }
+      ],
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
-      "sceneNumber": 6
+      "parallels": [
+        {
+          "code": "K1699*(j)",
+          "motif": "A trickster outwits the person trying to catch him",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5,
+            6,
+            20
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        5,
+        6,
+        20
+      ]
     },
     {
       "slug": "jules-answers-the-question-about-his-mutton",
       "story": "three-shadows-of-the-wolf",
       "title": "Jules accounts for the mutton on his table",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "J1291",
+          "text": "Pidgeon asks how Jules can have mutton on his table when he keeps no sheep. Jules asks how he can have coffee when he owns no plantation."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J1291",
+          "motif": "A question answered by an absurd counterquestion",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
       "sceneNumber": 7
     },
     {
       "slug": "corbey-describes-a-werewolfs-ankles-and-tail",
       "story": "three-shadows-of-the-wolf",
       "title": "Corbey describes the making of a wolf",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D113.1.1",
       "motif": "A man periodically takes wolf form",
       "degree": "Close parallel",
@@ -37157,7 +38401,7 @@
       "slug": "the-men-at-the-store-look-for-a-tail",
       "story": "three-shadows-of-the-wolf",
       "title": "The men at the store look for a tail",
-      "sequence": 5,
+      "sequence": 6,
       "code": "H210",
       "motif": "Test of guilt or innocence",
       "degree": "Broad heading",
@@ -37167,67 +38411,180 @@
       "slug": "madelon-tells-how-a-paw-became-a-hand",
       "story": "three-shadows-of-the-wolf",
       "title": "Madelon reports a paw turning into a hand",
-      "sequence": 6,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "K2150",
+          "text": "Madelon tells Pidgeon that Jules stayed out all night. Later she says she saw the claws drawing back into his hand. Pidgeon discovers that she helped invent the werewolf story to cast suspicion on Jules."
+        }
+      ],
       "code": "D300",
       "motif": "An animal changes into a person",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "K2150",
+          "motif": "An innocent person is made to appear guilty",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            8,
+            12,
+            20
+          ]
+        }
+      ],
       "sceneNumber": 12
     },
     {
       "slug": "clela-shows-the-marks-of-the-dream-wolf",
       "story": "three-shadows-of-the-wolf",
       "title": "Clela shows Pidgeon the bites from her dream",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "D113.1",
+          "text": "Clela says that Jules came toward her as a man in her dream and had become a wolf by the time he bit her shoulder."
+        },
+        {
+          "code": "H210",
+          "text": "Clela asks Pidgeon to compare the teeth with the bites on her shoulder. When he asks her about the marks again, she asks for both Jules’s head and the wolf’s so he can see which teeth fit."
+        }
+      ],
       "code": "F1068.2",
       "motif": "A wound received in a dream",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D113.1",
+          "motif": "A man takes the form of a wolf",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13
+          ]
+        },
+        {
+          "code": "H210",
+          "motif": "Test of guilt or innocence",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            13,
+            22
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
       "slug": "pidgeon-stakes-the-wolf-after-it-is-shot",
       "story": "three-shadows-of-the-wolf",
       "title": "Pidgeon stakes the dead wolf",
-      "sequence": 8,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "E442",
+          "text": "Ribaul brings a stake so the wolf will stay dead. After Pidgeon shoots the wolf, he drives it through the animal’s chest."
+        }
+      ],
       "code": "E442",
       "motif": "A stake driven into a grave lays a ghost",
       "degree": "Analogue",
-      "sceneNumber": 15
+      "sceneNumbers": [
+        14,
+        15
+      ]
     },
     {
       "slug": "jules-seems-to-have-received-the-wolfs-wounds",
       "story": "three-shadows-of-the-wolf",
       "title": "Jules appears to have received the wolf’s wounds",
-      "sequence": 9,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D2061.2.2",
+          "text": "The dead man bears the same two wounds as the wolf. Pidgeon later explains that Madelon shot Jules at the matching spot and that Ribaul supplied two stakes cut alike."
+        }
+      ],
       "code": "D2061.2.2",
       "motif": "Killing a person by injuring an animal or object",
       "degree": "Analogue",
-      "sceneNumber": 16
+      "sceneNumbers": [
+        16,
+        21
+      ]
     },
     {
       "slug": "madelon-names-the-sheriff-as-juless-killer",
       "story": "three-shadows-of-the-wolf",
       "title": "Madelon accuses the sheriff of killing Jules",
-      "sequence": 10,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "K2150",
+          "text": "Madelon accuses Pidgeon of shooting Jules. After he finds his own marked bullet in the dead man, the coroner asks the sheriff to arrest himself."
+        }
+      ],
       "code": "K2150",
       "motif": "An innocent person is made to appear guilty",
       "degree": "Close parallel",
-      "sceneNumber": 17
+      "sceneNumbers": [
+        17,
+        18
+      ]
     },
     {
       "slug": "ribaul-gives-the-tame-wolf-juless-blaze",
       "story": "three-shadows-of-the-wolf",
       "title": "Ribaul gives the tame wolf Jules’s white blaze",
-      "sequence": 11,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "H50",
+          "text": "The white patch on the wolf’s head resembles the streak in Jules’s hair. Pidgeon sees it first when a figure approaches Clela in the dark. He later learns that Ribaul renewed the patch each time he let the animal out."
+        }
+      ],
       "code": "K1810",
       "motif": "Deception by disguise",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "H50",
+          "motif": "Recognition by bodily marks or physical attributes",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            11,
+            21
+          ]
+        }
+      ],
       "sceneNumber": 21
+    },
+    {
+      "slug": "pidgeon-works-out-who-killed-jules",
+      "story": "three-shadows-of-the-wolf",
+      "title": "Pidgeon works out who killed Jules",
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "J1140",
+          "text": "Truck tracks and bits of brass make Pidgeon suspect a sheep thief. After talking to Bartholdy, he works out how Ribaul and Madelon made two separate killings look like the work of one bullet. He arrests them for Jules’s murder."
+        }
+      ],
+      "code": "J1140",
+      "motif": "Cleverness in discovering the truth",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        4,
+        19,
+        20,
+        21
+      ]
     },
     {
       "slug": "ragley-explains-the-wounds-on-clela",
       "story": "three-shadows-of-the-wolf",
       "title": "Ragley explains Clela’s wounds",
-      "sequence": 12,
+      "sequence": 14,
       "code": "F473.3(f)",
       "motif": "A spirit pinches a person it dislikes",
       "degree": "Analogue",
@@ -37237,7 +38594,7 @@
       "slug": "the-wolf-brothers-punish-the-two-who-denied-them",
       "story": "three-shadows-of-the-wolf",
       "title": "The wolf brothers report the deaths of Madelon and Ribaul",
-      "sequence": 13,
+      "sequence": 15,
       "assignmentGlosses": [
         {
           "code": "Q582",
@@ -37253,11 +38610,20 @@
       "slug": "juless-three-brothers-change-beside-the-sheriff",
       "story": "three-shadows-of-the-wolf",
       "title": "Jules’s brothers change beside the sheriff",
-      "sequence": 14,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "D113.1.1",
+          "text": "Two brothers turn into wolves while they walk with Pidgeon. The third bites his throat as a man and begins to change as Pidgeon lies dying."
+        }
+      ],
       "code": "D113.1.1",
       "motif": "A man periodically takes wolf form",
       "degree": "Close parallel",
-      "sceneNumber": 24
+      "sceneNumbers": [
+        23,
+        24
+      ]
     },
     {
       "slug": "cogsworth-sees-mr-dottle-through-smirnovs-eyes",
