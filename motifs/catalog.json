@@ -5760,20 +5760,70 @@
       "sceneNumber": 12
     },
     {
+      "slug": "doomdaily-hears-the-case-against-the-visitors",
+      "story": "and-some-in-velvet-gowns",
+      "title": "Doomdaily hears the case against the visitors",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "P510",
+          "text": "Doomdaily orders his two aides to prepare a case against the newcomers. He questions Sam about the neighbors, challenges the prisoners' account of their numbers and hears how Thelma discovered a substitute for her husband. Buck gives evidence about the fair. The changed judge returns to dispose of the case."
+        }
+      ],
+      "code": "P510",
+      "motif": "Law courts",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13
+      ]
+    },
+    {
       "slug": "the-new-neighbors-pass-for-human",
       "story": "and-some-in-velvet-gowns",
       "title": "The new neighbors pass for human",
-      "sequence": 1,
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "F402.1.4",
+          "text": "Sam welcomes the newcomers because they look human to him. Their bright coverings supply what their bodies lack, and Delphina's dissonant voice sounds like a young woman's to a casual listener. Buck says the crabs in Bridget's ears and the scent she mixes with her own smell complete the impression."
+        }
+      ],
       "code": "F402.1.4",
       "motif": "Demons assume human forms in order to deceive",
       "degree": "Analogue",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        5,
+        9
+      ]
     },
     {
       "slug": "the-six-prisoners-dwindle-without-looking-fewer",
       "story": "and-some-in-velvet-gowns",
       "title": "The judge keeps counting six prisoners",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "Z21",
+          "text": "Six prisoners sit in the dock at the start. As each summons draws away a court official, the prisoners give their number again. Five become four, then three, and after each change they challenge the people in court to see anything but six."
+        },
+        {
+          "code": "K1889(b)",
+          "text": "Doomdaily counts six prisoners when only five remain. At the next summons the four who are left still look like six. Fulgence finally works out that three of them are keeping up the same appearance with paint."
+        },
+        {
+          "code": "X1759*(ec)",
+          "text": "Baughman's camouflage experts paint themselves and are counted absent. The prisoners make their paint conceal an absence. Five, then four, then three of them keep up the appearance of six in the dock."
+        }
+      ],
       "code": "K1889(b)",
       "motif": "A man makes a small herd look larger by driving it repeatedly around a hill",
       "degree": "Analogue",
@@ -5781,26 +5831,63 @@
         {
           "code": "X1759*(ec)",
           "motif": "Camouflage experts paint themselves and are charged with being absent",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            4,
+            8,
+            11
+          ]
+        },
+        {
+          "code": "Z21",
+          "motif": "Chains based on numbers",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            4,
+            8,
+            11
+          ]
         }
       ],
-      "sceneNumber": 4
+      "sceneNumbers": [
+        4,
+        8,
+        11
+      ]
     },
     {
       "slug": "doomdaily-believes-the-painted-chains",
       "story": "and-some-in-velvet-gowns",
       "title": "Doomdaily believes the prisoners are in irons",
-      "sequence": 3,
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X1788.1*",
+          "text": "Doomdaily takes the painted irons for real restraints until he remembers the court has none. He later mistakes Elmer's painted feet for shoes. Thelma makes the same mistake about the clothes Madras seems to be wearing."
+        }
+      ],
       "code": "X1788.1*",
       "motif": "People or animals mistake a painting for the thing it depicts",
       "degree": "Close parallel",
-      "sceneNumber": 5
+      "sceneNumbers": [
+        1,
+        5,
+        7,
+        13
+      ]
     },
     {
       "slug": "the-wrong-words-give-caleb-away",
       "story": "and-some-in-velvet-gowns",
       "title": "The wrong words give Caleb away",
-      "sequence": 4,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "K1910",
+          "text": "For a week Thelma takes the wittier Caleb in her house for the man she married. His account of a sexual difficulty finally gives him away. She hears him use words her husband would never have known and reports the impostor."
+        }
+      ],
       "code": "F321.1.1.1",
       "motif": "A changeling betrays its age by speaking in surprise",
       "degree": "Analogue",
@@ -5809,6 +5896,14 @@
           "code": "F322.1",
           "motif": "Fairies steal a bride and leave a substitute",
           "degree": "Analogue"
+        },
+        {
+          "code": "K1910",
+          "motif": "Marital impostors",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            6
+          ]
         }
       ],
       "sceneNumber": 6
@@ -5817,7 +5912,17 @@
       "slug": "bridget-weighs-nothing-at-the-fair",
       "story": "and-some-in-velvet-gowns",
       "title": "Bridget registers no weight at the fair",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "N95*",
+          "text": "The weight-guesser claims he has won because his guess of two pounds is within three pounds of zero. Bridget argues that any weight at all is immeasurably far from weighing nothing. Buck says she frightens him into handing over the box of candy."
+        },
+        {
+          "code": "X1015*",
+          "text": "The professional weight-guesser takes one look at Bridget and guesses two pounds. She weighs nothing on his scales. He claims the result falls inside his promised three-pound margin, and she contests that claim."
+        }
+      ],
       "code": "H234",
       "motif": "A suspected witch is weighed against a Bible",
       "degree": "Analogue",
@@ -5825,7 +5930,20 @@
         {
           "code": "X1015*",
           "motif": "A remarkable ability to estimate weight",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9,
+            10
+          ]
+        },
+        {
+          "code": "N95*",
+          "motif": "A wager won by ingenuity",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            9,
+            10
+          ]
         }
       ],
       "sceneNumber": 9
@@ -5834,7 +5952,7 @@
       "slug": "elmer-offers-fulgence-half-a-minute",
       "story": "and-some-in-velvet-gowns",
       "title": "Elmer offers Fulgence half a minute a day",
-      "sequence": 6,
+      "sequence": 7,
       "code": "E728",
       "motif": "An evil spirit possesses a person",
       "degree": "Analogue",
@@ -5844,10 +5962,28 @@
       "slug": "the-changed-judge-takes-charge-of-the-case",
       "story": "and-some-in-velvet-gowns",
       "title": "The changed judge takes charge of the case",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "E728",
+          "text": "Madras comes back looking different and challenges Doomdaily to try passing for her. Anthony also returns changed. When the judge comes back, Thelma picks out all three. Doomdaily now speaks for the visitors who have found bodies in the court."
+        }
+      ],
       "code": "K1900",
       "motif": "Impostures",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "E728",
+          "motif": "An evil spirit possesses a person",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            5,
+            11,
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
@@ -6611,26 +6747,54 @@
       "story": "beautiful-dreamer",
       "title": "Vivian’s car pulls into the drive",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "E581.8*",
+          "text": "Stephen sees his wife's headlights and hears her tires on the fresh snow. The drive is empty when he searches it. On the night after the funeral the lights sweep his window and the car crunches over the snow again."
+        }
+      ],
       "code": "E581.8*",
       "motif": "A ghost rides in an automobile",
       "degree": "Analogue",
-      "sceneNumber": 2
+      "sceneNumbers": [
+        2,
+        8
+      ]
     },
     {
       "slug": "the-bird-whistles-vivians-welcome",
       "story": "beautiful-dreamer",
       "title": "The bird whistles Vivian’s welcome",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "B733",
+          "text": "Each time Stephen hears Vivian arrive, the bird breaks into song and changes to the tune she taught it. The doctor thinks it might have picked up Stephen's expectation the first time. Its full welcome comes again when he is trying to explain her away."
+        }
+      ],
       "code": "B733",
       "motif": "Animals can perceive spirits",
       "degree": "Close parallel",
-      "sceneNumber": 3
+      "sceneNumbers": [
+        3,
+        8
+      ]
     },
     {
       "slug": "the-phone-rings-as-vivian-comes-home",
       "story": "beautiful-dreamer",
       "title": "The phone rings as Vivian comes home",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "E586.0.1",
+          "text": "Stephen hears Vivian arrive before anyone has told him she is dead. He even asks her to answer the telephone. The caller brings the first news, and the doctor later puts her death at least half an hour before the homecoming Stephen heard."
+        },
+        {
+          "code": "D1827.1.4(h)",
+          "text": "Stephen hears Vivian's familiar footsteps and calls to her to answer the telephone on the stairs. The call brings word of her death elsewhere. His doctor puts her death at least half an hour before those steps."
+        }
+      ],
       "code": "E574",
       "motif": "A ghost’s appearance makes a death known",
       "degree": "Close parallel",
@@ -6638,7 +6802,21 @@
         {
           "code": "D1827.1.4(h)",
           "motif": "Footsteps are heard when someone dies at a distance",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            4
+          ]
+        },
+        {
+          "code": "E586.0.1",
+          "motif": "A ghost returns before burial",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2,
+            3,
+            4
+          ]
         }
       ],
       "sceneNumber": 4
@@ -6654,10 +6832,64 @@
       "sceneNumber": 5
     },
     {
+      "slug": "the-doctor-blames-the-wind",
+      "story": "beautiful-dreamer",
+      "title": "The doctor blames the wind",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "J1782.3",
+          "text": "The doctor asks Stephen to believe that wind shook the wooden house and sounded like Vivian coming up the stairs. He admits he cannot prove it. When Stephen hears her again, he tries that explanation and remembers the night is still."
+        }
+      ],
+      "code": "J1782.3",
+      "motif": "House noises are thought to come from ghosts",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        7,
+        8
+      ]
+    },
+    {
+      "slug": "stephen-spends-the-night-at-home",
+      "story": "beautiful-dreamer",
+      "title": "Stephen spends the night at home",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "H1411",
+          "text": "Since Vivian's death Stephen has slept elsewhere. His doctor tells him to spend the night at home so that fear will have no claim on him. Stephen puts off going back but sleeps in the house. When he hears Vivian at his door, he piles furniture against it."
+        }
+      ],
+      "code": "H1411",
+      "motif": "A test of fear by staying in a haunted house",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
       "slug": "vivian-climbs-the-stairs-humming",
       "story": "beautiful-dreamer",
       "title": "Vivian climbs the stairs humming",
-      "sequence": 5,
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "E402.1.2",
+          "text": "From his bedroom Stephen recognizes Vivian’s footsteps on the stairs. After her funeral he hears them again, this time all the way to the landing. On both occasions he recognizes her by sound while the staircase is out of his sight."
+        },
+        {
+          "code": "E338(e)",
+          "text": "Stephen first hears Vivian mount the stairs while the telephone rings beside her. On the next visit he follows the sound of her steps all the way to the landing."
+        },
+        {
+          "code": "E402.1.1.4",
+          "text": "The bird whistles the tune Vivian taught it. Stephen also hears Vivian herself humming the tune on the stairs, both before he learns of her death and on the night she comes to the bedroom door."
+        }
+      ],
       "code": "E338(e)",
       "motif": "A female ghost goes up or down the stairs",
       "degree": "Close parallel",
@@ -6665,16 +6897,42 @@
         {
           "code": "E402.1.1.4",
           "motif": "A ghost sings",
-          "degree": "Close parallel"
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            3,
+            9
+          ]
+        },
+        {
+          "code": "E402.1.2",
+          "motif": "Footsteps of an invisible ghost are heard",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            9
+          ]
         }
       ],
-      "sceneNumber": 9
+      "sceneNumbers": [
+        3,
+        9
+      ]
     },
     {
       "slug": "vivian-crosses-the-barricaded-door",
       "story": "beautiful-dreamer",
       "title": "Vivian crosses the barricaded door",
-      "sequence": 6,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "E586.1",
+          "text": "Stephen goes straight from Vivian's funeral to the doctor, who tells him to sleep at home that night. Before morning he hears her key and her steps. He calls out that she is dead as she comes through his bedroom door."
+        },
+        {
+          "code": "E322",
+          "text": "Vivian comes home humming the song she taught the bird. When she comes back after her funeral Stephen remembers she never harmed anyone, although he blocks his bedroom door in terror. Her purpose remains unknown when she enters."
+        }
+      ],
       "code": "E572",
       "motif": "A ghost walks through solid matter",
       "degree": "Close parallel",
@@ -6682,7 +6940,23 @@
         {
           "code": "E322",
           "motif": "A dead wife makes a friendly return",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            9,
+            10
+          ]
+        },
+        {
+          "code": "E586.1",
+          "motif": "The dead return on the day of burial",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            8,
+            9,
+            10
+          ]
         }
       ],
       "sceneNumber": 10
@@ -8740,14 +9014,34 @@
       "assignmentGlosses": [
         {
           "code": "Z10",
-          "text": "Galli asks his listeners to imagine a rising flute as he begins his tale. The soldier he teaches closes his own account with a song and the sound of the flute descending."
+          "text": "Galli explains the false start, calls for a pause before a raid, supplies the whispered opening of a conspiracy, and asks listeners to hear imaginary flute notes while Willy courts Margaret. He signals the lovers’ interlude and his own ending with songs. The narrator tries the opening trick and ends his account with a song and an absent flute of his own."
+        },
+        {
+          "code": "Q0",
+          "text": "The narrator steals the Wonder Woman comic Galli wants. In gratitude, Galli teaches him to tell a story and gives him the tale of Willy Jones."
         }
       ],
       "code": "Z10",
       "motif": "A formula frames the telling of a tale",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "Q0",
+          "motif": "Rewards and punishments",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            2
+          ]
+        }
+      ],
       "sceneNumbers": [
+        1,
         2,
+        3,
+        5,
+        6,
+        8,
+        14,
         15
       ]
     },
@@ -8778,24 +9072,135 @@
       "sceneNumber": 4
     },
     {
+      "slug": "margaret-refuses-her-captor",
+      "story": "cliffs-that-laughed",
+      "title": "Margaret refuses the man who took her island",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "T70",
+          "text": "Willy courts Margaret for a year. She refuses him because he killed her father, destroyed the ship she called home and stole her island. He sings three songs to her. At the end of that year they become mates, though Galli says she still feels the wrong he did her."
+        }
+      ],
+      "code": "T70",
+      "motif": "The scorned lover",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "slug": "a-bird-nests-on-the-moon-in-gallis-telling",
+      "story": "cliffs-that-laughed",
+      "title": "Galli asks his listener to imagine a moon-nesting bird",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "B750",
+          "text": "To introduce Willy’s first song to Margaret, Galli asks his listener to imagine the Permata bird, which nests on the moon and is famous for both its passion and its song. The bird belongs to Galli’s performance of the courtship."
+        }
+      ],
+      "code": "B750",
+      "motif": "Fanciful habits of animals",
+      "degree": "Broad heading",
+      "sceneNumber": 5
+    },
+    {
+      "slug": "willy-feeds-the-nine-sick-sailors",
+      "story": "cliffs-that-laughed",
+      "title": "Willy feeds the nine sick sailors",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "F950",
+          "text": "Nine wasted men bring the ship back and ask Willy to take command. He washes and feeds them. Three days later the men who looked like living skeletons are fat and fit. The extraordinary detail is the speed of the recovery."
+        }
+      ],
+      "code": "F950",
+      "motif": "Marvelous cures",
+      "degree": "Analogue",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "margaret-foretells-willys-long-absence",
+      "story": "cliffs-that-laughed",
+      "title": "Margaret foresees the length of Willy’s absence",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "M340",
+          "text": "Willy says he will put his old ship back in order and return in a week and a day. Margaret warns that if he sails he will be away for years. He concedes one year at most. Twenty pass before he reaches her shore again."
+        }
+      ],
+      "code": "M340",
+      "motif": "Unfavorable prophecies",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        6,
+        9
+      ]
+    },
+    {
       "slug": "margarets-golem-explains-who-made-him",
       "story": "cliffs-that-laughed",
       "title": "The golem explains who made him",
-      "sequence": 4,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "E720",
+          "text": "When Margaret doubts a mechanical servant can help her frighten Willy, Meshuarat says that the makers built only the bodies. Spirits without homes enter such bodies of their own accord. He counts himself among them."
+        },
+        {
+          "code": "F990",
+          "text": "Three golems refit Willy’s ship. The one left with Margaret, Meshuarat, later answers her request for advice and tells Willy how the slain daughter grew until she and her mother looked alike. He says the human makers built bodies which spirits took up as homes."
+        }
+      ],
       "code": "F990",
       "motif": "An inanimate object acts as if it were alive",
       "degree": "Analogue",
-      "sceneNumber": 8
+      "parallels": [
+        {
+          "code": "E720",
+          "motif": "A soul leaves or enters a body",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        6,
+        8,
+        10,
+        11
+      ]
     },
     {
       "slug": "willy-cannot-tell-his-wife-from-his-daughter",
       "story": "cliffs-that-laughed",
       "title": "Willy cannot tell his wife from his daughter",
-      "sequence": 5,
+      "sequence": 9,
       "assignmentGlosses": [
         {
           "code": "T410.1",
-          "text": "Willy comes home after twenty years and tries to embrace a woman he takes for his wife. She knocks him down and says she is his daughter, and he never settles which Margaret met him on the shore."
+          "text": "Willy tries to take the woman on the shore in his arms. She says she is the daughter he left in the womb. The golem confirms that Margaret bore a daughter. After the women change places, the possibility of touching his own daughter still defeats his claim on his wife."
+        },
+        {
+          "code": "T70",
+          "text": "Before Willy sails, his wife warns that she will refuse to claim him as her husband if he abandons her. Twenty years later the woman he tries to embrace knocks him flat and says she is his daughter. A Margaret turns him away again after he consults the golem."
+        },
+        {
+          "code": "C500",
+          "text": "A Margaret tells Willy that both women have been in the grave and forbids him to touch either of them. A Margaret repeats the prohibition and says the women exchanged places while he spoke to the golem. His fear of approaching his own daughter keeps it in force."
+        },
+        {
+          "code": "K2310",
+          "text": "Willy thinks the speaker who remembers his wife’s threat must be his wife. When he returns from questioning the golem, he again declares his certainty that the woman is Margaret. She points out that both of them are Margaret and says they have changed places while he was away."
+        },
+        {
+          "code": "E221",
+          "text": "If Willy leaves, Margaret warns, she will rise from her grave to face him and he will never know her again for certain. After his return a Margaret sends him to the grave and keeps that promise of uncertainty. Both women claim to have lain there."
         }
       ],
       "code": "T410.1",
@@ -8805,16 +9210,68 @@
         {
           "code": "E221",
           "motif": "A dead spouse returns with hostile intent",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6,
+            9,
+            11
+          ]
+        },
+        {
+          "code": "T70",
+          "motif": "The scorned lover",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6,
+            9,
+            11
+          ]
+        },
+        {
+          "code": "C500",
+          "motif": "A prohibition against touching",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            9,
+            11
+          ]
+        },
+        {
+          "code": "K2310",
+          "motif": "Deception by equivocation",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            9,
+            11
+          ]
         }
       ],
+      "sceneNumbers": [
+        9,
+        11
+      ]
+    },
+    {
+      "slug": "a-margaret-flattens-willy-on-the-shore",
+      "story": "cliffs-that-laughed",
+      "title": "One blow lays Willy flat on the shore",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "X945",
+          "text": "After twenty years away, Willy tries to embrace the young woman he takes for his wife. She knocks him flat on the sand so hard that for a moment he thinks she has taken his head off. She then tells him she is his daughter."
+        }
+      ],
+      "code": "X945",
+      "motif": "A person who can strike an extraordinary blow",
+      "degree": "Close parallel",
       "sceneNumber": 9
     },
     {
       "slug": "margarets-dead-daughter-grows-up",
       "story": "cliffs-that-laughed",
       "title": "Margaret’s dead daughter grows up",
-      "sequence": 6,
+      "sequence": 11,
       "code": "E425.3",
       "motif": "A revenant appears as a child",
       "degree": "Close parallel",
@@ -8824,37 +9281,143 @@
       "slug": "the-margarets-take-the-besok-nut",
       "story": "cliffs-that-laughed",
       "title": "The Margarets time their doses of the besok nut",
-      "sequence": 7,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D1030",
+          "text": "Willy suggests that a nut could account for the young face before him. Galli explains its effect, and Meshuarat says the mother ate one first. The daughter waited until she looked the same age as her mother before eating hers. A book the narrator consults later also credits the nut with retarding age."
+        }
+      ],
       "code": "D1030",
       "motif": "Magic food",
       "degree": "Broad heading",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        9,
+        11,
+        15
+      ]
     },
     {
       "slug": "willy-eats-bark-to-keep-his-anger",
       "story": "cliffs-that-laughed",
       "title": "Willy eats bark to keep his anger",
-      "sequence": 8,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "Already angry, Willy eats bitter bark to make his rage last. Galli says he keeps killing visitors for centuries. The soldier remembers an angry man directing the attack, and the narrator later reads of bark capable of rousing even a gentle person to violence."
+        }
+      ],
       "code": "D1350",
       "motif": "A magic object changes a person’s disposition",
       "degree": "Close parallel",
-      "sceneNumber": 12
+      "sceneNumbers": [
+        12,
+        13,
+        15
+      ]
     },
     {
       "slug": "the-margarets-draw-visitors-to-the-house",
       "story": "cliffs-that-laughed",
       "title": "The Margarets draw visitors to the house",
-      "sequence": 9,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "K810",
+          "text": "When Willy vows to kill every visitor, a Margaret offers to draw visitors for him. Galli says the women attract men to the house and Willy kills them. The soldier remembers reaching the women and then finding three cold figures and their furious leader upon him and his companions."
+        },
+        {
+          "code": "W137",
+          "text": "The soldier in the bar says that the three men wanted to see the old house before they left the island. Curiosity takes them outside their perimeter. Only after they reach the building do they see the two women and run to them."
+        },
+        {
+          "code": "D1355",
+          "text": "Galli says the two Margarets ate a substance that draws men to them. The soldiers rush to the women at the old house. From the beginning of his account to his departure, the survivor insists that he will walk another twenty years for a second encounter, even knowing the danger."
+        }
+      ],
       "code": "D1355",
       "motif": "An object that produces love",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "K810",
+          "motif": "A victim is tricked into another’s power and killed",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            7,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "code": "W137",
+          "motif": "Curiosity",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        1,
+        7,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "slug": "galli-explains-why-the-males-approach",
+      "story": "cliffs-that-laughed",
+      "title": "Galli explains why the males approach",
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "B754",
+          "text": "Galli compares the men who die after going to the Margarets with males that give their lives in mating. He says that in such species, whether insects or shelled creatures, the female has eaten the same substance and the males cannot stay away."
+        }
+      ],
+      "code": "B754",
+      "motif": "Mating habits of animals",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        13,
+        14
+      ]
+    },
+    {
+      "slug": "galli-imitates-the-americans-and-australians",
+      "story": "cliffs-that-laughed",
+      "title": "Galli imitates the soldiers for one another",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "X600",
+          "text": "Galli works as an interpreter on the island. He entertains Australians by imitating the way American soldiers speak and does the reverse for the Americans. The narrator credits him with choosing whatever sort of English suits his audience."
+        }
+      ],
+      "code": "X600",
+      "motif": "Humor about national or ethnic groups",
+      "degree": "Broad heading",
       "sceneNumber": 13
     },
     {
       "slug": "the-third-soldier-falls-into-the-middle-land",
       "story": "cliffs-that-laughed",
       "title": "The third soldier falls into the middle land",
-      "sequence": 10,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "F721",
+          "text": "The soldier says that a middle world lies beneath the earthquake belt. He recalls walking through a gray country with bars much like those at home, and also wonders whether his head injury could explain it. The narrator later finds a book describing the same legend of a land below."
+        },
+        {
+          "code": "F0",
+          "text": "The soldier says he walked through the world below for more than twenty years. Galli tells how one American fell into it and had to walk home. The man in the bar wants to take the same route back to the women, and the narrator finds he has already left town."
+        }
+      ],
       "code": "F92",
       "motif": "A pit or hole gives access to the lower world",
       "degree": "Close parallel",
@@ -8862,7 +9425,22 @@
         {
           "code": "F0",
           "motif": "Journey to other world",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            7,
+            14,
+            15
+          ]
+        },
+        {
+          "code": "F721",
+          "motif": "A subterranean world",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7,
+            14,
+            15
+          ]
         }
       ],
       "sceneNumber": 14
@@ -15706,21 +16284,20 @@
       "sceneNumber": 17
     },
     {
-      "slug": "leo-in-cuthberts-bowl",
+      "slug": "the-angel-will-open-everyones-history",
       "story": "goldfish",
-      "title": "Leo in Cuthbert’s bowl",
+      "title": "An angel keeps the full account for the last day",
       "sequence": 1,
-      "code": "E720",
-      "motif": "A soul leaves or enters a body",
-      "degree": "Close parallel",
-      "parallels": [
+      "assignmentGlosses": [
         {
-          "code": "E730",
-          "motif": "The soul takes animal form",
-          "degree": "Analogue"
+          "code": "V230",
+          "text": "The narrator breaks off the explanation of Leo's predicament to say when the entire story will be known. On the last afternoon a great angel will open the book in which every person's history is written. The present account then returns to Leo in his chair."
         }
       ],
-      "sceneNumber": 7
+      "code": "V230",
+      "motif": "Angels",
+      "degree": "Broad heading",
+      "sceneNumber": 2
     },
     {
       "slug": "leo-practises-detachment",
@@ -15753,14 +16330,66 @@
       "sceneNumber": 6
     },
     {
-      "slug": "mathilde-at-the-window",
+      "slug": "leo-in-cuthberts-bowl",
       "story": "goldfish",
-      "title": "Mathilde at the window",
+      "title": "Leo in Cuthbert’s bowl",
       "sequence": 5,
       "assignmentGlosses": [
         {
+          "code": "E721",
+          "text": "While Gorden takes aim, Leo leaves his body. The bullet makes it impossible for him to return, so his disembodied mind crosses to the bowl and enters Cuthbert. The goldfish gives up control and goes to sleep in a corner of his own mind."
+        },
+        {
+          "code": "E720",
+          "text": "The fish that fears drowning recognizes himself as the man who once named Cuthbert. In his recollection he has already left his human body when Gorden fires. He then enters the living fish, whose own mind yields to him."
+        },
+        {
+          "code": "E730",
+          "text": "When Gwendoline rubs noses with him, Leo remembers being Mathilde's husband as well as occupying the body of Gwendoline's mate. His account of entering Cuthbert explains how both histories have come to belong to one fish."
+        }
+      ],
+      "code": "E720",
+      "motif": "A soul leaves or enters a body",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E730",
+          "motif": "The soul takes animal form",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            1,
+            7
+          ]
+        },
+        {
+          "code": "E721",
+          "motif": "Soul journeys from the body",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6,
+            7
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "slug": "mathilde-at-the-window",
+      "story": "goldfish",
+      "title": "Mathilde at the window",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
           "code": "J2301",
-          "text": "Leo sees Mathilde rehearse her scream and tidy the scene. Even after her lover confesses, Leo still trusts his wife and tells her who he is."
+          "text": "Gorden has claimed that he and Mathilde planned Leo's death. From the fishbowl Leo watches her arrange her appearance before she screams. He still thinks he can trust her and lays out his name for her to read. It is Gorden who sees it."
+        },
+        {
+          "code": "K1500",
+          "text": "Gorden tells Leo that he has been attending to Mathilde and that the two of them have decided to dispose of him. After Gorden shoots, Mathilde arranges her appearance before raising the alarm. Leo later hears the pair address each other as lovers."
         }
       ],
       "code": "K1500",
@@ -15770,36 +16399,93 @@
         {
           "code": "J2301",
           "motif": "Gullible husbands",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            8,
+            10,
+            12,
+            13
+          ]
         }
       ],
-      "sceneNumber": 8
+      "sceneNumbers": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "slug": "leo-plans-a-message-longer-than-his-alphabet",
+      "story": "goldfish",
+      "title": "Leo composes a message with thirteen pebbles",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "J2060",
+          "text": "From the fishbowl Leo plans to identify himself, direct Mathilde to a numbered notebook and specify which paragraphs to read. When he counts the stones he has to write with, there are thirteen, just enough to spell his three-letter name. Even that takes until morning."
+        }
+      ],
+      "code": "J2060",
+      "motif": "Absurd plans",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        10,
+        11
+      ]
     },
     {
       "slug": "thirteen-pebbles-for-leos-name",
       "story": "goldfish",
       "title": "Thirteen pebbles for Leo’s name",
-      "sequence": 6,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "B200",
+          "text": "Using Cuthbert's nose, Leo pushes thirteen pebbles into the letters of his name. When Gorden approaches, Leo tries to erase the word. Gwendoline pushes the pebbles back, and the murderer reads the name meant for Mathilde."
+        }
+      ],
       "code": "B200",
       "motif": "Animals with human traits",
       "degree": "Analogue",
-      "sceneNumber": 11
+      "sceneNumbers": [
+        11,
+        13
+      ]
     },
     {
       "slug": "gorden-brings-fang",
       "story": "goldfish",
       "title": "Gorden brings Fang",
-      "sequence": 7,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "K910",
+          "text": "Gorden privately tells Leo what Fang can do, while assuring Mathilde the fish will get along. Once the two humans leave, Fang attacks and breaks Cuthbert in half. Leo has just managed to get out."
+        }
+      ],
       "code": "K910",
       "motif": "Murder by strategy",
       "degree": "Close parallel",
-      "sceneNumber": 14
+      "sceneNumbers": [
+        14,
+        15
+      ]
     },
     {
       "slug": "the-fly-on-the-curtain",
       "story": "goldfish",
       "title": "The fly on the curtain",
-      "sequence": 8,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "D671",
+          "text": "As Gorden shoots, Leo gets free of his body and enters Cuthbert. When Fang comes for the kill, Leo leaves the fish as well. The frightened fly on the curtain begins to remember in the same way the goldfish did."
+        },
+        {
+          "code": "Z10",
+          "text": "A creature newly conscious of being a goldfish fears drowning and gradually remembers his earlier life. After Fang kills Cuthbert the opening pattern returns. This time the frightened creature clings to a curtain as a fly and memory comes back to him there."
+        }
+      ],
       "code": "E720",
       "motif": "A soul leaves or enters a body",
       "degree": "Close parallel",
@@ -15812,20 +16498,73 @@
         {
           "code": "D671",
           "motif": "Transformation flight",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            6,
+            7,
+            15
+          ]
+        },
+        {
+          "code": "Z10",
+          "motif": "A formula frames the telling of a tale",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            15
+          ]
         }
       ],
       "sceneNumber": 15
     },
     {
-      "slug": "gray-ghost-a-reminiscence-01",
+      "slug": "anselm-tells-of-the-boy-the-devil-took",
       "story": "gray-ghost-a-reminiscence",
-      "title": "The club’s handshake",
+      "title": "Anselm tells of the boy the Devil took",
       "sequence": 1,
       "assignmentGlosses": [
         {
+          "code": "R11.2",
+          "text": "Anselm warns Hector that the Devil once pulled a clever boy all the way to Hell during the Devil’s Handshake. He places the loss nine years earlier. The boys hear about it from him alone."
+        },
+        {
+          "code": "F92",
+          "text": "Anselm describes the Devil’s Handshake as a way a boy was pulled to Hell. At the initiation, a boy who says he has no fear reaches into the hole. When the hidden hand grips him, he believes the descent has begun. The narrator traces the opening to a tunnel dug into the riverbank."
+        }
+      ],
+      "code": "R11.2",
+      "motif": "Abduction by the Devil",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "F92",
+          "motif": "A pit or hole gives access to the lower world",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            2,
+            3
+          ]
+        }
+      ],
+      "sceneNumber": 2
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-01",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The club’s handshake",
+      "sequence": 2,
+      "assignmentGlosses": [
+        {
           "code": "K1870",
-          "text": "Dugan hides beneath the hand-hole and seizes the new boy’s arm. The boy believes the Devil is pulling him into Hell until someone who knows the trick intervenes."
+          "text": "Dugan takes hold of a boy’s hand from a hidden tunnel. The boy thinks the Devil is pulling him toward Hell. Hector calls Dugan by name, and the boys see him climb out after the child gets free."
+        },
+        {
+          "code": "R100",
+          "text": "Hector goes to the tunnel mouth, calls Dugan by name and warns him about the shifting sand. The frightened boy gets his hand loose and runs back toward the lights of Electric Park."
+        },
+        {
+          "code": "H1400",
+          "text": "The bigger boys make the Devil’s Handshake a condition of joining their club. Their recruit reaches into the hole and screams when the hand below holds him fast. Hector calls to Dugan and the boy escapes."
         }
       ],
       "code": "H1400",
@@ -15835,26 +16574,82 @@
         {
           "code": "K1870",
           "motif": "Illusions",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            3,
+            4
+          ]
+        },
+        {
+          "code": "R100",
+          "motif": "Rescues",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4
+          ]
         }
       ],
-      "sceneNumber": 3
+      "sceneNumbers": [
+        3,
+        4
+      ]
     },
     {
       "slug": "gray-ghost-a-reminiscence-02",
       "story": "gray-ghost-a-reminiscence",
       "title": "The annual visit to Captain Diehard",
-      "sequence": 2,
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "E587.2",
+          "text": "Amos takes the boys to the grave for Diehard’s yearly Halloween waking. The captain answers when Amos lowers the brandy, and at the end of the visit he bids the boys good night until the same night the following year."
+        }
+      ],
       "code": "E587.2",
       "motif": "Ghosts walk on Halloween",
       "degree": "Close parallel",
-      "sceneNumber": 5
+      "sceneNumbers": [
+        5,
+        6,
+        18,
+        19
+      ]
+    },
+    {
+      "slug": "what-they-buried-with-captain-diehard",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "What they buried with Captain Diehard",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "V61",
+          "text": "Amos opens a capped iron pipe leading down through Diehard’s monument. The captain later says that his burial party put his knife in the grave and left out his dice. Years afterward he used the knife to make a pair."
+        }
+      ],
+      "code": "V61",
+      "motif": "Ways of disposing of the dead",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        5,
+        6,
+        13
+      ]
     },
     {
       "slug": "gray-ghost-a-reminiscence-03",
       "story": "gray-ghost-a-reminiscence",
       "title": "Brandy lowered to the grave",
-      "sequence": 3,
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "E556.1",
+          "text": "Amos sends a glass of brandy down to Diehard, who wakes and praises it. Later the captain asks Amos to fill the snifter again."
+        },
+        {
+          "code": "E380",
+          "text": "Amos invites five witnesses to the annual waking and calls down the grave pipe. The first call gets no answer. When he lowers the brandy, the captain wakes and speaks."
+        }
+      ],
       "code": "E556.1",
       "motif": "A ghost drinks an alcoholic beverage",
       "degree": "Close parallel",
@@ -15862,53 +16657,122 @@
         {
           "code": "E380",
           "motif": "A ghost is summoned",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            5,
+            6
+          ]
         }
       ],
+      "sceneNumbers": [
+        6,
+        11
+      ]
+    },
+    {
+      "slug": "diehard-praises-the-strength-of-amoss-brandy",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard praises the strength of Amos’s brandy",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "X1784*(b)",
+          "text": "Roused by the brandy Amos lowers into his grave, Diehard praises the drink by crediting it with stripping the fur from a possum’s tail."
+        }
+      ],
+      "code": "X1784*(b)",
+      "motif": "Tall tales about strong liquor",
+      "degree": "Close parallel",
       "sceneNumber": 6
+    },
+    {
+      "slug": "the-boys-feel-the-dead-captains-hand",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The boys feel the dead captain’s hand",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "E542",
+          "text": "Diehard asks the boys to reach down the grave pipe and shakes their hands in turn. Laff feels bare bones and trembles. He shivers again when he touches the hand to pay his loss at dice."
+        }
+      ],
+      "code": "E542",
+      "motif": "A dead person touches the living",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        6,
+        7,
+        8,
+        14
+      ]
     },
     {
       "slug": "gray-ghost-a-reminiscence-04",
       "story": "gray-ghost-a-reminiscence",
       "title": "Laff answers the captain",
-      "sequence": 4,
+      "sequence": 8,
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Close parallel",
       "sceneNumber": 7
     },
     {
+      "slug": "diehard-lets-his-smell-decoy-the-soldiers",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard lets his smell decoy the soldiers",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "K2350",
+          "text": "Diehard tells Dugan that Union soldiers once took his smell for evidence of a thousand men. They chased him, just as his comrades wanted, and his side won the encounter."
+        }
+      ],
+      "code": "K2350",
+      "motif": "Military strategy",
+      "degree": "Broad heading",
+      "sceneNumber": 9
+    },
+    {
       "slug": "gray-ghost-a-reminiscence-05",
       "story": "gray-ghost-a-reminiscence",
       "title": "Bets on the six races",
-      "sequence": 5,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "N0",
+          "text": "Amos lists the six dogs he has backed for Diehard, who wants the accumulated winnings to outfit troops. From the graveyard Amos identifies the fifth-race winner by the crowd’s roar and explains how the captain’s bones guide his selections."
+        }
+      ],
       "code": "N0",
       "motif": "Wagers and gambling",
       "degree": "Broad heading",
-      "sceneNumber": 10
+      "sceneNumbers": [
+        10,
+        16,
+        17
+      ]
     },
     {
-      "slug": "gray-ghost-a-reminiscence-06",
+      "slug": "diehard-questions-the-silver-bullet-legend",
       "story": "gray-ghost-a-reminiscence",
-      "title": "The captain’s racing dog",
-      "sequence": 6,
-      "code": "E521.2",
-      "motif": "The ghost of a dog",
-      "degree": "Close parallel",
-      "parallels": [
+      "title": "Diehard questions the silver bullet legend",
+      "sequence": 11,
+      "assignmentGlosses": [
         {
-          "code": "E521.1.3",
-          "motif": "A ghost racehorse defeats living horses",
-          "degree": "Analogue"
+          "code": "D1402",
+          "text": "Diehard tells the boys that a silver bullet cannot kill a ghost or devil. He credits a different, silver-looking bullet with that power and offers its shine as the source of the legend. No one tries the claim."
         }
       ],
-      "sceneNumber": 16
+      "code": "D1402",
+      "motif": "Magic object kills",
+      "degree": "Broad heading",
+      "sceneNumber": 11
     },
     {
       "slug": "gray-ghost-a-reminiscence-07",
       "story": "gray-ghost-a-reminiscence",
       "title": "The apples in the graveyard",
-      "sequence": 7,
+      "sequence": 12,
       "code": "X1410",
       "motif": "Tall tales about remarkable fruit",
       "degree": "Broad heading",
@@ -15918,17 +16782,50 @@
       "slug": "gray-ghost-a-reminiscence-08",
       "story": "gray-ghost-a-reminiscence",
       "title": "Diehard’s ankle-bone dice",
-      "sequence": 8,
+      "sequence": 13,
       "code": "D1278",
       "motif": "A charm made from part of a corpse or something associated with it",
       "degree": "Analogue",
       "sceneNumber": 13
     },
     {
+      "slug": "diehard-calls-the-throws-from-under-the-stone",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard calls the throws from under the stone",
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.4",
+          "text": "Although he has no eyes and lies beneath the monument, Diehard calls the numbers rolled on its surface. The people above can see the dice and confirm that he has read them correctly."
+        }
+      ],
+      "code": "D1825.4",
+      "motif": "Magic power to see concealed things",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        13,
+        14
+      ]
+    },
+    {
       "slug": "gray-ghost-a-reminiscence-09",
       "story": "gray-ghost-a-reminiscence",
       "title": "Prime Seven on the gravestone",
-      "sequence": 9,
+      "sequence": 15,
+      "assignmentGlosses": [
+        {
+          "code": "E577",
+          "text": "From his grave, Diehard plays Prime Seven against Amos and each boy in turn. He rolls below the monument, shows his dice when Barnaby challenges him and pays Grover for the one throw that beats him."
+        },
+        {
+          "code": "E544.1",
+          "text": "When Grover wins, Diehard reaches up through the grave pipe and gives him a faded Confederate dollar. Grover takes the bill, and Amos explains its color to the boys."
+        },
+        {
+          "code": "N0",
+          "text": "Diehard offers to play Amos and each boy for a dollar. He collects on his wins and pays Grover. When Dugan cannot pay his loss, the captain says Dugan will owe him a trick instead."
+        }
+      ],
       "code": "N0",
       "motif": "Wagers and gambling",
       "degree": "Broad heading",
@@ -15937,45 +16834,207 @@
           "code": "H1433",
           "motif": "A game with a reassembled dead man tests a person’s courage",
           "degree": "Analogue"
+        },
+        {
+          "code": "E577",
+          "motif": "The dead play games",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "code": "E544.1",
+          "motif": "A ghost leaves an object behind",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            14
+          ]
         }
       ],
-      "sceneNumber": 14
+      "sceneNumbers": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "slug": "gray-ghost-a-reminiscence-06",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "The captain’s racing dog",
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "E521.2",
+          "text": "Gray Ghost keeps Diehard company in the grave. The captain says his dog has left for the track, Amos recognizes the crowd cheering its victory, and the boys see the dog return with a winner’s ribbon and pass through the stone."
+        },
+        {
+          "code": "E521.1.3",
+          "text": "Amos expects the dead dog to join the living racers. From the cemetery he hears the crowd roar and takes it to mean Gray Ghost has won. The boys later see the dog with its winner’s ribbon. Baughman’s returning racer is a horse."
+        }
+      ],
+      "code": "E521.2",
+      "motif": "The ghost of a dog",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E521.1.3",
+          "motif": "A ghost racehorse defeats living horses",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10,
+            16,
+            20
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        10,
+        16,
+        20
+      ]
     },
     {
       "slug": "gray-ghost-a-reminiscence-10",
       "story": "gray-ghost-a-reminiscence",
       "title": "The captain’s bones pick the winners",
-      "sequence": 10,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "E545.17",
+          "text": "Amos says that when he calls down from the monument, Diehard’s bones guide his hand to mark the dogs that will win. The dead man supplies the predictions without knowing he has done it."
+        }
+      ],
       "code": "D1311",
       "motif": "An object is used for divination",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "E545.17",
+          "motif": "The dead foretell the future",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            17
+          ]
+        }
+      ],
       "sceneNumber": 17
+    },
+    {
+      "slug": "diehard-snores-in-his-grave",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard snores in his grave",
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "E568",
+          "text": "While Amos explains how he chooses the winning dogs, the boys can hear Diehard snoozing below. The captain wakes again and describes the uprising he hopes to see."
+        }
+      ],
+      "code": "E568",
+      "motif": "The dead lie down and sleep",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        17,
+        18
+      ]
     },
     {
       "slug": "gray-ghost-a-reminiscence-11",
       "story": "gray-ghost-a-reminiscence",
       "title": "Diehard’s plan for the Confederate dead",
-      "sequence": 11,
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "E422.1.11.4",
+          "text": "Diehard wants the Confederate leaders to rise from their graves as bare skeletons. He expects their appearance to frighten their enemies. He describes the scene to the boys while the other dead remain in their graves."
+        }
+      ],
       "code": "E502",
       "motif": "The sleeping army of the dead",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E422.1.11.4",
+          "motif": "A revenant appears as a skeleton",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            18
+          ]
+        }
+      ],
       "sceneNumber": 18
+    },
+    {
+      "slug": "diehard-gives-hector-a-bolt-of-lightning",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Diehard gives Hector a bolt of lightning",
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "D2149.1.1",
+          "text": "The dead soldier grants a particular sign on request. A witch produces the bolt in Baughman’s entry."
+        },
+        {
+          "code": "E544",
+          "text": "Hector asks Diehard for a sign that their meeting was real. A lightning flash follows the captain’s assent. Later, four miles from the grave, the boys hear the bugle call he also promised."
+        }
+      ],
+      "code": "D2149.1.1",
+      "motif": "A witch produces lightning",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "E544",
+          "motif": "Ghost leaves evidence of his appearance",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            19,
+            22
+          ]
+        }
+      ],
+      "sceneNumber": 19
     },
     {
       "slug": "gray-ghost-a-reminiscence-12",
       "story": "gray-ghost-a-reminiscence",
       "title": "Gray Ghost passes through the stone",
-      "sequence": 12,
+      "sequence": 21,
       "code": "E572",
       "motif": "A ghost walks through solid matter",
       "degree": "Close parallel",
       "sceneNumber": 20
     },
     {
+      "slug": "anselm-hears-the-boys-sing-on-the-way-home",
+      "story": "gray-ghost-a-reminiscence",
+      "title": "Anselm hears the boys sing on the way home",
+      "sequence": 22,
+      "assignmentGlosses": [
+        {
+          "code": "X800",
+          "text": "The boys sing their way back to Tulsa. When Hector says they each drank three cups of graveyard cider, Anselm recognizes that it was hard cider and tells them they are drunk."
+        }
+      ],
+      "code": "X800",
+      "motif": "Humor based on drunkenness",
+      "degree": "Broad heading",
+      "sceneNumber": 21
+    },
+    {
       "slug": "gray-ghost-a-reminiscence-13",
       "story": "gray-ghost-a-reminiscence",
       "title": "Reveille heard from town",
-      "sequence": 13,
+      "sequence": 23,
+      "assignmentGlosses": [
+        {
+          "code": "E554",
+          "text": "Diehard promises the boys a reveille on his bugle. After their ride back to Tulsa they hear it four miles from the grave, and realize that he has blown through the angry wasps in the mouthpiece."
+        }
+      ],
       "code": "E554",
       "motif": "A ghost plays a musical instrument",
       "degree": "Close parallel",
@@ -15986,23 +17045,10 @@
           "degree": "Close parallel"
         }
       ],
-      "sceneNumber": 22
-    },
-    {
-      "slug": "diehard-gives-hector-a-bolt-of-lightning",
-      "story": "gray-ghost-a-reminiscence",
-      "title": "Diehard gives Hector a bolt of lightning",
-      "sequence": 14,
-      "assignmentGlosses": [
-        {
-          "code": "D2149.1.1",
-          "text": "The dead soldier grants a particular sign on request. A witch produces the bolt in Baughman’s entry."
-        }
-      ],
-      "code": "D2149.1.1",
-      "motif": "A witch produces lightning",
-      "degree": "Analogue",
-      "sceneNumber": 19
+      "sceneNumbers": [
+        19,
+        22
+      ]
     },
     {
       "slug": "great-day-in-the-morning-01",
@@ -19210,6 +20256,20 @@
       "story": "horns-on-their-heads",
       "title": "Annina calls the bushes after her",
       "sequence": 2,
+      "assignmentGlosses": [
+        {
+          "code": "D2072",
+          "text": "Annina sings to passing cars and motorcycles. Their engines falter and stop. The same verse has the opposite effect on the trees and bushes, which pull up their roots and follow her."
+        },
+        {
+          "code": "F970",
+          "text": "The stunted shrubs and trees pull their roots free at Annina's call, follow her with a barking sound and multiply as they go. When they put their roots down again, they break through the pavement."
+        },
+        {
+          "code": "D1273",
+          "text": "Annina tells the vehicles to stumble and calls the bushes after her. Engines stop and the plants follow her, just as her rhyme directs."
+        }
+      ],
       "code": "D1717",
       "motif": "Magic power of children",
       "degree": "Broad heading",
@@ -19218,6 +20278,30 @@
           "code": "D1427.1",
           "motif": "A magic pipe compels someone to follow",
           "degree": "Analogue"
+        },
+        {
+          "code": "D2072",
+          "motif": "Magic paralysis",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            4
+          ]
+        },
+        {
+          "code": "F970",
+          "motif": "Extraordinary behavior of trees and plants",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            4
+          ]
+        },
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            4
+          ]
         }
       ],
       "sceneNumber": 4
@@ -19227,9 +20311,37 @@
       "story": "horns-on-their-heads",
       "title": "Daniel stops the Lions",
       "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D2072.0.5",
+          "text": "When Daniel chants, the men in both Lion gangs lose the power to move, speak and see. The children exchange their glasses while they stand there. The men recover once the spell passes."
+        },
+        {
+          "code": "D1273",
+          "text": "Daniel chants an order to freeze. The street enforcers lose their power to move, speak or see, giving the children time to switch their identity glasses."
+        }
+      ],
       "code": "D2072",
       "motif": "Magic paralysis",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D2072.0.5",
+          "motif": "A person is paralyzed",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        },
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            5
+          ]
+        }
+      ],
       "sceneNumber": 5
     },
     {
@@ -19243,30 +20355,194 @@
       "sceneNumber": 6
     },
     {
+      "slug": "mick-brings-the-trippers-down",
+      "story": "horns-on-their-heads",
+      "title": "Mick brings the trippers down",
+      "sequence": 5,
+      "assignmentGlosses": [
+        {
+          "code": "D1717",
+          "text": "Quick Mick sings as he passes. Everyone in earshot who was on a drug trip comes down at once, and the trippers have little cause to welcome the boy's song."
+        },
+        {
+          "code": "D1273",
+          "text": "Quick Mick sings for the trippers to come down. Everyone nearby who is on a trip comes out of it at once, to their dismay."
+        }
+      ],
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            7
+          ]
+        }
+      ],
+      "sceneNumber": 7
+    },
+    {
       "slug": "horns-on-their-heads-05",
       "story": "horns-on-their-heads",
       "title": "Zorro moves the houses",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1273",
+          "text": "Zorro sings for roofs and walls to rise and change places. The people who eventually leave their houses find themselves on new streets or even in new towns."
+        }
+      ],
       "code": "D2135.0.2",
       "motif": "A witch makes an object rise into the air and defy gravity",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            8
+          ]
+        }
+      ],
       "sceneNumber": 8
+    },
+    {
+      "slug": "zorro-opens-the-pavement-for-his-foxes",
+      "story": "horns-on-their-heads",
+      "title": "Zorro makes room for his foxes",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "D1717",
+          "text": "Zorro brings flocks of birds and groups of squirrels and chipmunks from a place the narrator cannot name. For his foxes he breaks open the pavement so they can dig their dens."
+        }
+      ],
+      "code": "D1717",
+      "motif": "Magic power of children",
+      "degree": "Close parallel",
+      "sceneNumber": 9
+    },
+    {
+      "slug": "a-whale-is-declared-both-god-and-devil",
+      "story": "horns-on-their-heads",
+      "title": "A whale is declared both God and Devil",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "J1760",
+          "text": "After a storm, a whale lies dead on high ground by the sea. People who say they saw it fall call it the body of God. An official examination declares it the single body of God and the Devil. Men familiar with whales recall storms that threw larger animals even farther up the same beach."
+        },
+        {
+          "code": "H50",
+          "text": "The examiners cite marks on the whale's body as proof that God and the Devil were one being. The skeptics cannot say what those marks are supposed to be. The verdict nevertheless becomes the official account of the carcass."
+        }
+      ],
+      "code": "J1760",
+      "motif": "An animal or person is mistaken for something else",
+      "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "H50",
+          "motif": "Recognition by bodily marks or physical attributes",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            10
+          ]
+        }
+      ],
+      "sceneNumber": 10
+    },
+    {
+      "slug": "the-judas-offers-to-deliver-his-companions",
+      "story": "horns-on-their-heads",
+      "title": "The informer offers to deliver his companions",
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "W181",
+          "text": "The boy called Judas tells a Lion why he left the four children. He could do what they did, but they did it better. He still wants to join their outing. Instead he promises to lead the Lions to his former companions when they are lost in adoration."
+        }
+      ],
+      "code": "W181",
+      "motif": "Jealousy",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        11,
+        14
+      ]
+    },
+    {
+      "slug": "the-three-philosophers-in-iron-collars",
+      "story": "horns-on-their-heads",
+      "title": "Three philosophers wear iron collars",
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "R70",
+          "text": "Two of the imprisoned philosophers threw themselves against their chains and broke their necks. Their skeletons still wear the collars. The third keeps himself alive, and the Lions look after him because he remembers what the authorities have outlawed."
+        },
+        {
+          "code": "R0",
+          "text": "The Lions keep a philosopher chained to the wall because he remembers things they still want to ask him. Two other philosophers broke their necks pulling against their collars. A Lion points to the survivor’s chain when he challenges the official account."
+        }
+      ],
+      "code": "R70",
+      "motif": "Behavior of captives",
+      "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "R0",
+          "motif": "Captivity",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            12,
+            13
+          ]
+        }
+      ],
+      "sceneNumber": 12
     },
     {
       "slug": "horns-on-their-heads-06",
       "story": "horns-on-their-heads",
       "title": "The philosopher answers the Lion",
-      "sequence": 6,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "J1280",
+          "text": "The Big Lion asks what the philosopher's iron collar says about his claim to know more than other men. The prisoner allows that his captor has him there, then points to the irony in the Lion's iron proof."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "J1280",
+          "motif": "Repartee with a ruler or judge",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            13
+          ]
+        }
+      ],
       "sceneNumber": 13
     },
     {
       "slug": "horns-on-their-heads-07",
       "story": "horns-on-their-heads",
       "title": "Rain on the disfavored",
-      "sequence": 7,
+      "sequence": 12,
+      "assignmentGlosses": [
+        {
+          "code": "D2060",
+          "text": "The children's downpour drenches people they disapprove of and kills several of them. The others stay dry even as the rain falls around them."
+        }
+      ],
       "code": "D2143.1",
       "motif": "Rain produced by magic",
       "degree": "Close parallel",
@@ -19275,6 +20551,14 @@
           "code": "D2149.1.1",
           "motif": "A witch produces lightning",
           "degree": "Analogue"
+        },
+        {
+          "code": "D2060",
+          "motif": "Death or bodily injury by magic",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            15
+          ]
         }
       ],
       "sceneNumber": 15
@@ -19283,27 +20567,59 @@
       "slug": "horns-on-their-heads-08",
       "story": "horns-on-their-heads",
       "title": "The rocks and the hills move",
-      "sequence": 8,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "D1273",
+          "text": "Quick Mick calls on the hills to jump and the billabongs to gambol. The hills hop and the streams skip as he sings."
+        }
+      ],
       "code": "D1641.2",
       "motif": "Stones move of their own accord",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1273",
+          "motif": "A spoken formula works as a charm",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            17
+          ]
+        }
+      ],
       "sceneNumber": 17
     },
     {
       "slug": "horns-on-their-heads-09",
       "story": "horns-on-their-heads",
       "title": "The last passage through the pads",
-      "sequence": 9,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "D2060",
+          "text": "In the final outing the narrator gives a literal consequence of what the children do to their enemies. In some houses their passage leaves pieces of brain on the floor, walls and ceiling."
+        }
+      ],
       "code": "D2050",
       "motif": "Destructive magic power",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D2060",
+          "motif": "Death or bodily injury by magic",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            18
+          ]
+        }
+      ],
       "sceneNumber": 18
     },
     {
       "slug": "horns-on-their-heads-10",
       "story": "horns-on-their-heads",
       "title": "Azorro holds the sun still",
-      "sequence": 10,
+      "sequence": 15,
       "code": "D2137",
       "motif": "Natural law is suspended",
       "degree": "Close parallel",
@@ -19313,17 +20629,32 @@
       "slug": "horns-on-their-heads-11",
       "story": "horns-on-their-heads",
       "title": "Lifting the children from the flint",
-      "sequence": 11,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "D1654",
+          "text": "The philosopher tells the Lions how hard it will be to lift a child in ecstasy, recalling the children at Garabandal. At the arrest eight or ten men are needed for each of the three they touch. Daniel gets up for himself."
+        }
+      ],
       "code": "D1654",
       "motif": "An immovable object",
       "degree": "Analogue",
-      "sceneNumber": 20
+      "sceneNumbers": [
+        14,
+        20
+      ]
     },
     {
       "slug": "horns-on-their-heads-12",
       "story": "horns-on-their-heads",
       "title": "The shoe test at the furnaces",
-      "sequence": 12,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "G303.4.5.4",
+          "text": "Annina's shoes first arouse the suspicion that she has split feet. The judge orders all four children to go barefoot, then hurriedly reverses his order when the ground burns the onlookers. The narrator finally allows them shadows of hoofs among other shapes and describes their actual feet as human."
+        }
+      ],
       "code": "G303.4.5.3.1",
       "motif": "The Devil is detected by his hoofs",
       "degree": "Analogue",
@@ -19331,7 +20662,12 @@
         {
           "code": "G303.4.5.4",
           "motif": "The Devil has a cloven goat hoof",
-          "degree": "Analogue"
+          "degree": "Analogue",
+          "sceneNumbers": [
+            3,
+            21,
+            25
+          ]
         },
         {
           "code": "H210",
@@ -19345,11 +20681,11 @@
       "slug": "horns-on-their-heads-13",
       "story": "horns-on-their-heads",
       "title": "The burning bush at the hearing",
-      "sequence": 13,
+      "sequence": 18,
       "assignmentGlosses": [
         {
           "code": "P510",
-          "text": "The judging Lion orders the people to abjure the burning bush as part of the tribunal’s judgment. He admits that its meaning is lost. The people must still answer the demand."
+          "text": "As part of the judgment the chief Lion asks the four children to renounce the burning bush. He acknowledges that the judges have forgotten what the demand means. Mick answers it on the children's behalf and sets their accusers' hair on fire."
         }
       ],
       "code": "K2310",
@@ -19364,26 +20700,61 @@
         {
           "code": "P510",
           "motif": "Law courts",
-          "degree": "Broad heading"
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            22
+          ]
         }
       ],
       "sceneNumber": 22
     },
     {
+      "slug": "the-lion-requires-three-professions-of-allegiance",
+      "story": "horns-on-their-heads",
+      "title": "The Lion requires three professions of allegiance",
+      "sequence": 19,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "The Lion asks the four children in turn to take the approved drugs, wear the prescribed wigs and sing the official song. He repeats the form of his demand, and the children answer each time with a refusal. Daniel explains what singing it would desecrate."
+        }
+      ],
+      "code": "Z18",
+      "motif": "Formalistic conversations",
+      "degree": "Broad heading",
+      "sceneNumber": 23
+    },
+    {
       "slug": "horns-on-their-heads-14",
       "story": "horns-on-their-heads",
       "title": "The name the judge demands",
-      "sequence": 14,
+      "sequence": 20,
+      "assignmentGlosses": [
+        {
+          "code": "C432",
+          "text": "Asked to name their father, Azorro says his name may not be spoken. When the Lion supplies the Devil’s name, Mick says the Devil belongs to the accusers."
+        }
+      ],
       "code": "C430",
       "motif": "A taboo on names",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "C432",
+          "motif": "A supernatural being’s name must not be spoken",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            24
+          ]
+        }
+      ],
       "sceneNumber": 24
     },
     {
       "slug": "horns-on-their-heads-15",
       "story": "horns-on-their-heads",
       "title": "The white horns",
-      "sequence": 15,
+      "sequence": 21,
       "assignmentGlosses": [
         {
           "code": "V222",
@@ -19403,10 +20774,29 @@
       "sceneNumber": 25
     },
     {
+      "slug": "the-lions-sentence-dan-to-be-eaten",
+      "story": "horns-on-their-heads",
+      "title": "The Lions sentence Dan to be eaten",
+      "sequence": 22,
+      "assignmentGlosses": [
+        {
+          "code": "G10",
+          "text": "Judas calls on the Lions to eat Dan. At the judgment their leader says the men will eat the boy alive. Their teeth chatter when they face him, and the narrator leaves it open whether they are hungry or afraid."
+        }
+      ],
+      "code": "G10",
+      "motif": "Cannibalism",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        14,
+        26
+      ]
+    },
+    {
       "slug": "horns-on-their-heads-16",
       "story": "horns-on-their-heads",
       "title": "The three enter the furnace",
-      "sequence": 16,
+      "sequence": 23,
       "code": "H220",
       "motif": "Ordeals",
       "degree": "Analogue",
@@ -21776,10 +23166,21 @@
       "story": "interglossia-to-the-devil-is-dead",
       "title": "Stein weighs the stories of Finnegan’s deaths",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "X900",
+          "text": "An army doctor says he saw Finnegan die, yet the letter reaches Stein on the day Finnegan arrives. X claims to have counted him among the dead at Naxos and then spent time with him. Stein sets these reports beside the disputed killings at sea, Tangiers and Galveston. He includes Finnegan among the people he suspects of telling tall stories."
+        }
+      ],
       "code": "X900",
       "motif": "Exaggeration in tall tales",
       "degree": "Broad heading",
-      "sceneNumber": 5
+      "sceneNumbers": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "slug": "interglossia-to-the-devil-is-dead-stein-watches-a-dinner-he-cannot-reach",
@@ -24092,14 +25493,23 @@
       "sceneNumber": 22
     },
     {
-      "slug": "lord-torpedo-lord-gyroscope-eight-day-old-pupil",
+      "slug": "lord-torpedo-lord-gyroscope-a-chemist-sends-the-drug-for-kindness",
       "story": "lord-torpedo-lord-gyroscope",
-      "title": "The infant who chose his school",
+      "title": "A chemist sends the drug for kindness",
       "sequence": 1,
-      "code": "X912(i)",
-      "motif": "Extraordinary deeds of a precocious child",
-      "degree": "Close parallel",
-      "sceneNumber": 7
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "Epstein implants the preparation his chemist supplied before Nastasia recognizes the mistake. They meant to make their son vicious. The boy who grows up on the other drug is personable and amiable, even when he gets his way at someone else’s expense."
+        }
+      ],
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        2,
+        4
+      ]
     },
     {
       "slug": "lord-torpedo-lord-gyroscope-six-daily-meals",
@@ -24129,10 +25539,29 @@
       "sceneNumber": 6
     },
     {
+      "slug": "lord-torpedo-lord-gyroscope-eight-day-old-pupil",
+      "story": "lord-torpedo-lord-gyroscope",
+      "title": "The infant who chose his school",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "X912(i)",
+          "text": "Karl enters the institution at eight days old after his parents die. At nine he tells Hoxie that the infant made the choice himself. He says he had already worked out where his energy was to come from."
+        }
+      ],
+      "code": "X912(i)",
+      "motif": "Extraordinary deeds of a precocious child",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        3,
+        7
+      ]
+    },
+    {
       "slug": "lord-torpedo-lord-gyroscope-adjoining-fields",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "Several games on adjoining fields",
-      "sequence": 4,
+      "sequence": 5,
       "code": "X1796.2.1*",
       "motif": "A tall tale about an exceptionally fast ballplayer",
       "degree": "Close parallel",
@@ -24149,47 +25578,149 @@
       "slug": "lord-torpedo-lord-gyroscope-third-apple",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "The third apple in the metric mile",
-      "sequence": 5,
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1413",
+          "text": "Karl is already ahead when he bites Emily’s third apple. A device inside it seeks his ankles and throws him. It then fastens his hands behind his back and binds them to his feet, leaving him helpless on the track."
+        },
+        {
+          "code": "K1200",
+          "text": "The trap in Emily’s third apple has already won her the race when it finishes trussing Karl. She comes back with a fourth apple and puts it in his mouth, exhibiting him like a pig ready for the table. Karl finds the trick a further reason to like her."
+        },
+        {
+          "code": "K11",
+          "text": "Emily throws apples during the mile. Karl expected that trick and catches them without losing his stride. What he did not foresee was the device inside the third apple. It brings him down after he has passed her, and she keeps the title."
+        }
+      ],
       "code": "K11",
       "motif": "A race won by deception",
       "degree": "Close parallel",
-      "sceneNumber": 11
+      "parallels": [
+        {
+          "code": "D1413",
+          "motif": "A magic object holds a person fast",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            11
+          ]
+        },
+        {
+          "code": "K1200",
+          "motif": "A trick puts someone in a humiliating position",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            11
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        10,
+        11
+      ]
+    },
+    {
+      "slug": "lord-torpedo-lord-gyroscope-karl-arrests-the-director-he-replaces",
+      "story": "lord-torpedo-lord-gyroscope",
+      "title": "Karl arrests the director he replaces",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "P500",
+          "text": "At fifteen Karl invokes an emergency provision, makes a citizen’s arrest of the city’s director and takes his place. Years later he explains one advantage of holding the post for life. He chose the signals the chairman’s men obey."
+        }
+      ],
+      "code": "P500",
+      "motif": "Government",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        14,
+        25
+      ]
+    },
+    {
+      "slug": "lord-torpedo-lord-gyroscope-the-enterprises-karl-starts-at-fifteen",
+      "story": "lord-torpedo-lord-gyroscope",
+      "title": "The enterprises Karl starts on his birthday",
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "X1796.4*(e)",
+          "text": "On his fifteenth birthday Karl orders an institution built, installs himself as city director, founds companies, sets housing construction in motion and rearranges funds that have just matured. The narrator counts how much business he can transact as soon as he comes of age."
+        }
+      ],
+      "code": "X1796.4*(e)",
+      "motif": "An executive works at extraordinary speed",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        14,
+        15
+      ]
     },
     {
       "slug": "lord-torpedo-lord-gyroscope-solid-music",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "Music stored in a solid morsel",
-      "sequence": 6,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X1623.2.1(a)",
+          "text": "Karl and Emily turn complete works of music into solid morsels by speeding them up. The listener gets every note in an instant. When the chairman confronts them, Emily takes a dozen pieces and gives herself over to the music."
+        }
+      ],
       "code": "X1623.2.1(a)",
       "motif": "Words or songs are heard when they thaw in spring",
       "degree": "Analogue",
-      "sceneNumber": 17
+      "sceneNumbers": [
+        17,
+        26
+      ]
     },
     {
       "slug": "lord-torpedo-lord-gyroscope-turnover",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "Turnover at Pleasant Meadows",
-      "sequence": 7,
+      "sequence": 10,
+      "assignmentGlosses": [
+        {
+          "code": "E251.3.3(a)",
+          "text": "Some of the gifted neighbors sicken and die. Emily admits in private that the couple take too much from them. When the chairman questions the families’ disappointing progress, Karl identifies the residents as their source of energy. The chairman says it can take years to kill one."
+        }
+      ],
       "code": "E251.3.3(a)",
       "motif": "A vampire drains its relatives by unknown means",
       "degree": "Analogue",
-      "sceneNumber": 19
+      "sceneNumbers": [
+        19,
+        22,
+        23,
+        24
+      ]
     },
     {
       "slug": "lord-torpedo-lord-gyroscope-domestic-clock",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "The couple’s domestic timetable",
-      "sequence": 8,
+      "sequence": 11,
+      "assignmentGlosses": [
+        {
+          "code": "X1796.6*",
+          "text": "Karl and Emily argue over ten seconds of lovemaking and schedule their encounters between bouts of simultaneous dreaming. The narrator counts eight sets of dreams for Karl and reckons that the couple can experience 216,000 minutes in an hour."
+        }
+      ],
       "code": "X1796.6*",
       "motif": "Other tall tales about speed",
       "degree": "Broad heading",
-      "sceneNumber": 20
+      "sceneNumbers": [
+        20,
+        21
+      ]
     },
     {
       "slug": "lord-torpedo-lord-gyroscope-broadcasts-through-the-soles",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "Two broadcasts through the soles",
-      "sequence": 9,
+      "sequence": 12,
       "code": "X939",
       "motif": "Extraordinary senses or bodily powers in a tall tale",
       "degree": "Broad heading",
@@ -24199,7 +25730,17 @@
       "slug": "lord-torpedo-lord-gyroscope-false-all-clear",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "The whistle sends the all-clear",
-      "sequence": 10,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "K1887",
+          "text": "The chairman holds the whistle and then throws it across the room. In both places he hears it play. Karl has thrown his voice to the whistle and supplied the tune that tells the waiting drivers to leave."
+        },
+        {
+          "code": "K1699*(j)",
+          "text": "The chairman tells Karl that he has brought help to stop the couple from feeding on their neighbors. Karl, who set the official signals himself, makes the chairman’s own whistle seem to send his men home."
+        }
+      ],
       "code": "K1870",
       "motif": "Illusions",
       "degree": "Close parallel",
@@ -24213,6 +25754,23 @@
           "code": "K500",
           "motif": "Escape from death or danger by deception",
           "degree": "Close parallel"
+        },
+        {
+          "code": "K1887",
+          "motif": "Illusory sounds",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            25
+          ]
+        },
+        {
+          "code": "K1699*(j)",
+          "motif": "A trickster outwits the person trying to catch him",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            24,
+            25
+          ]
         }
       ],
       "sceneNumber": 25
@@ -24221,11 +25779,37 @@
       "slug": "lord-torpedo-lord-gyroscope-sweet-clover",
       "story": "lord-torpedo-lord-gyroscope",
       "title": "The chairman and the sweet clover",
-      "sequence": 11,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "E251.3.3",
+          "text": "The chairman accuses the couple of feeding on blood. Karl names ichor as their food. As the chairman grows dizzy, Emily says he has too little to spare. Karl smells the clover through his nasal plug and takes the last of the man’s energy and pleasure."
+        },
+        {
+          "code": "K910",
+          "text": "Karl makes the chairman’s backup leave by sounding a false all-clear. Emily calls a doctor she says will arrive too late and rehearses their account of his death. Karl draws the remaining energy from him while they wait."
+        }
+      ],
       "code": "E251.3.3",
       "motif": "A vampire sucks blood",
       "degree": "Analogue",
-      "sceneNumber": 28
+      "parallels": [
+        {
+          "code": "K910",
+          "motif": "Murder by strategy",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            25,
+            27,
+            28
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        26,
+        27,
+        28
+      ]
     },
     {
       "slug": "love-affair-with-ten-thousand-springs-01",
@@ -25897,9 +27481,25 @@
       "story": "the-man-who-walked-through-cracks",
       "title": "What Cromwell hears",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "D1820",
+          "text": "Cromwell tells Sanger that he can see sights closed to other professors, along with sounds and smells they miss. He gives Sanger no demonstration before leaving the room."
+        }
+      ],
       "code": "D1922",
       "motif": "Magic power of hearing",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "D1820",
+          "motif": "Magic sight",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            4
+          ]
+        }
+      ],
       "sceneNumber": 4
     },
     {
@@ -25923,20 +27523,61 @@
       "sceneNumber": 8
     },
     {
+      "slug": "the-faculty-make-the-world-look-ordinary",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The faculty make the world look ordinary",
+      "sequence": 4,
+      "assignmentGlosses": [
+        {
+          "code": "D2031",
+          "text": "Cromwell says that the Powers conceal immense regions by making them look like thin cracks. At the hearing, Thumbsdown describes how little of the world anyone perceives, and Lustlife claims that the faculty work to preserve the appearance of an ordinary world."
+        }
+      ],
+      "code": "D2031",
+      "motif": "Magic illusion",
+      "degree": "Analogue",
+      "sceneNumbers": [
+        8,
+        13,
+        15
+      ]
+    },
+    {
       "slug": "the-man-who-walked-through-cracks-04",
       "story": "the-man-who-walked-through-cracks",
       "title": "The silent flute",
-      "sequence": 4,
+      "sequence": 5,
       "code": "D1400",
       "motif": "A magic object overcomes a person",
       "degree": "Analogue",
       "sceneNumber": 10
     },
     {
+      "slug": "the-faculty-put-the-cromwells-in-the-dock",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The faculty put the Cromwells in the dock",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "P510",
+          "text": "Dean Anwalt announces Cromwell’s removal before the accused arrive. The faculty then lock the couple in an antique dock, unveil their kangaroo plaque and hear accusations against Tom."
+        }
+      ],
+      "code": "P510",
+      "motif": "Law courts",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        12,
+        16,
+        17,
+        19
+      ]
+    },
+    {
       "slug": "the-man-who-walked-through-cracks-05",
       "story": "the-man-who-walked-through-cracks",
       "title": "The unreadable arrival date",
-      "sequence": 5,
+      "sequence": 7,
       "code": "D1960",
       "motif": "Magic sleep",
       "degree": "Close parallel",
@@ -25953,7 +27594,7 @@
       "slug": "the-man-who-walked-through-cracks-06",
       "story": "the-man-who-walked-through-cracks",
       "title": "The students breach the buildings",
-      "sequence": 6,
+      "sequence": 8,
       "code": "D2050",
       "motif": "Destructive magic power",
       "degree": "Broad heading",
@@ -25963,17 +27604,33 @@
       "slug": "the-man-who-walked-through-cracks-07",
       "story": "the-man-who-walked-through-cracks",
       "title": "Catherine outside the dock",
-      "sequence": 7,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "J1250",
+          "text": "Anwalt tells Catherine that the locked dock makes escape impossible. Finding her outside it, he orders her back in. Catherine points out that he has locked it."
+        }
+      ],
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
+      "parallels": [
+        {
+          "code": "J1250",
+          "motif": "Clever verbal retorts",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            17
+          ]
+        }
+      ],
       "sceneNumber": 17
     },
     {
       "slug": "the-man-who-walked-through-cracks-08",
       "story": "the-man-who-walked-through-cracks",
       "title": "Tom outside the locked room",
-      "sequence": 8,
+      "sequence": 10,
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Broad heading",
@@ -25983,7 +27640,7 @@
       "slug": "the-man-who-walked-through-cracks-09",
       "story": "the-man-who-walked-through-cracks",
       "title": "Dorothy in two places",
-      "sequence": 9,
+      "sequence": 11,
       "code": "E723",
       "motif": "Wraiths of a living person separate from the body",
       "degree": "Analogue",
@@ -25993,7 +27650,7 @@
       "slug": "the-man-who-walked-through-cracks-10",
       "story": "the-man-who-walked-through-cracks",
       "title": "The dean opens two vials",
-      "sequence": 10,
+      "sequence": 12,
       "code": "D1242",
       "motif": "A magic fluid",
       "degree": "Analogue",
@@ -26003,27 +27660,54 @@
       "slug": "the-man-who-walked-through-cracks-11",
       "story": "the-man-who-walked-through-cracks",
       "title": "Through cracks in the air",
-      "sequence": 11,
+      "sequence": 13,
+      "assignmentGlosses": [
+        {
+          "code": "D2120",
+          "text": "Cromwell declines to use the classroom door and vanishes. At the hearing he disappears from the locked room and comes back. He tells his colleagues that he goes out by one crack and returns by another."
+        }
+      ],
       "code": "D2120",
       "motif": "Magical transportation",
       "degree": "Close parallel",
-      "sceneNumber": 23
+      "sceneNumbers": [
+        9,
+        18,
+        23
+      ]
     },
     {
       "slug": "the-man-who-walked-through-cracks-12",
       "story": "the-man-who-walked-through-cracks",
       "title": "Boats and cars from the horn",
-      "sequence": 12,
+      "sequence": 14,
+      "assignmentGlosses": [
+        {
+          "code": "D1825.4",
+          "text": "Catherine can see what pours from Tom’s horn at frequencies beyond the other onlookers. She names the boats, cars, food and wine as they come out. Thumbsdown disputes what Catherine sees."
+        }
+      ],
       "code": "D1470",
       "motif": "A magic object acts as a provider",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1825.4",
+          "motif": "Magic power to see concealed things",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            26,
+            28
+          ]
+        }
+      ],
       "sceneNumber": 26
     },
     {
       "slug": "the-man-who-walked-through-cracks-13",
       "story": "the-man-who-walked-through-cracks",
       "title": "The horn draws blood",
-      "sequence": 13,
+      "sequence": 15,
       "code": "D2060",
       "motif": "Death or bodily injury by magic",
       "degree": "Broad heading",
@@ -26033,37 +27717,106 @@
       "slug": "the-man-who-walked-through-cracks-14",
       "story": "the-man-who-walked-through-cracks",
       "title": "Provisions for two feasts",
-      "sequence": 14,
+      "sequence": 16,
+      "assignmentGlosses": [
+        {
+          "code": "D1472.1",
+          "text": "Catherine names the roasted hippopotami, skewered whales and wine coming out of Cromwell’s horn for their departure and their homecoming. Thumbsdown has warned that what Catherine sees as riches is refuse."
+        }
+      ],
       "code": "D1472",
       "motif": "Food and drink from a magic object",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D1472.1",
+          "motif": "A magic object supplies food and drink",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            28
+          ]
+        }
+      ],
       "sceneNumber": 28
     },
     {
       "slug": "the-man-who-walked-through-cracks-15",
       "story": "the-man-who-walked-through-cracks",
       "title": "The boy in the pavement crack",
-      "sequence": 15,
+      "sequence": 17,
+      "assignmentGlosses": [
+        {
+          "code": "C920",
+          "text": "Quickshanks explains the childhood rule against stepping on cracks by recalling a boy who fell through one in the pavement and died. The boy’s family said diphtheria killed him."
+        },
+        {
+          "code": "E551",
+          "text": "Quickshanks says his childhood friend struck something far below the pavement and died at dark. The children still heard him crying from below all night. His family gave a different account of his death."
+        }
+      ],
       "code": "F92",
       "motif": "A pit or hole gives access to the lower world",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "C920",
+          "motif": "Death for breaking a taboo",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            29
+          ]
+        },
+        {
+          "code": "E551",
+          "motif": "A dead man sobs",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            29
+          ]
+        }
+      ],
       "sceneNumber": 29
     },
     {
       "slug": "the-man-who-walked-through-cracks-16",
       "story": "the-man-who-walked-through-cracks",
       "title": "The train comes through the lounge",
-      "sequence": 16,
+      "sequence": 18,
+      "assignmentGlosses": [
+        {
+          "code": "D2151.2.5",
+          "text": "When Catherine asks to travel by boat, a boat appears with a waterway for it to run on. As people climb aboard, Anwalt calls for a river warden and Diller volunteers."
+        },
+        {
+          "code": "D2121",
+          "text": "The train breaks into the hearing room. Students and townspeople set off with the pipers by train, boat, car and on foot. Their journey through the cracks first takes them inside the glass sphere. They reach the meadows after breaking free."
+        }
+      ],
       "code": "D2121",
       "motif": "Magical journey",
       "degree": "Broad heading",
-      "sceneNumber": 30
+      "parallels": [
+        {
+          "code": "D2151.2.5",
+          "motif": "A stream appears by magic",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            30
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        30,
+        31,
+        32,
+        35
+      ]
     },
     {
       "slug": "the-man-who-walked-through-cracks-17",
       "story": "the-man-who-walked-through-cracks",
       "title": "Hamelin’s company follows the pipers",
-      "sequence": 17,
+      "sequence": 19,
       "code": "D1427.1",
       "motif": "A magic pipe compels someone to follow",
       "degree": "Analogue",
@@ -26073,17 +27826,39 @@
       "slug": "the-man-who-walked-through-cracks-18",
       "story": "the-man-who-walked-through-cracks",
       "title": "The wardens bottle the travelers",
-      "sequence": 18,
+      "sequence": 20,
       "code": "E464",
       "motif": "A returning spirit is tricked into a bottle and corked inside",
       "degree": "Analogue",
       "sceneNumber": 32
     },
     {
+      "slug": "lustlife-and-anwalt-exchange-the-guards-ritual-lines",
+      "story": "the-man-who-walked-through-cracks",
+      "title": "The guards exchange their ritual lines",
+      "sequence": 21,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "As the wardens prepare to stop the travelers, Lustlife gives the customary reminder that a few get through each century. Dean Anwalt gives the prescribed reply about the reprimand the guards receive each time."
+        }
+      ],
+      "code": "Z18",
+      "motif": "Formalistic conversations",
+      "degree": "Close parallel",
+      "sceneNumber": 32
+    },
+    {
       "slug": "the-man-who-walked-through-cracks-19",
       "story": "the-man-who-walked-through-cracks",
       "title": "The pipers break the bottle",
-      "sequence": 19,
+      "sequence": 22,
+      "assignmentGlosses": [
+        {
+          "code": "R200",
+          "text": "Cromwell and the other pipers play from inside the second sphere until the travelers break out. Looking in again, the wardens see that their prisoners have gone on to the meadows."
+        }
+      ],
       "code": "R200",
       "motif": "Escapes and pursuits",
       "degree": "Close parallel",
@@ -26094,23 +27869,43 @@
           "degree": "Close parallel"
         }
       ],
-      "sceneNumber": 33
+      "sceneNumbers": [
+        33,
+        35
+      ]
     },
     {
       "slug": "the-man-who-walked-through-cracks-20",
       "story": "the-man-who-walked-through-cracks",
       "title": "The wardens recognize themselves",
-      "sequence": 20,
+      "sequence": 23,
+      "assignmentGlosses": [
+        {
+          "code": "D2060",
+          "text": "When Cromwell and the other pipers play together, the blast cracks people as well as glass. All seven wardens taste their own blood before they recognize their injured likenesses in the first sphere."
+        }
+      ],
       "code": "E723.1",
       "motif": "A person sees his own wraith",
       "degree": "Analogue",
+      "parallels": [
+        {
+          "code": "D2060",
+          "motif": "Death or bodily injury by magic",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            33,
+            34
+          ]
+        }
+      ],
       "sceneNumber": 34
     },
     {
       "slug": "the-man-who-walked-through-cracks-21",
       "story": "the-man-who-walked-through-cracks",
       "title": "The meadows beyond the glass",
-      "sequence": 21,
+      "sequence": 24,
       "code": "F111",
       "motif": "Journey to an earthly paradise",
       "degree": "Close parallel",
@@ -26120,16 +27915,56 @@
       "slug": "the-man-who-walked-through-cracks-22",
       "story": "the-man-who-walked-through-cracks",
       "title": "The wardens’ nights in glass",
-      "sequence": 22,
+      "sequence": 25,
       "assignmentGlosses": [
         {
           "code": "Q580",
           "text": "The seven wardens tried to bottle the travelers. Now they teach by day, and every night they must shrink to fit inside the glass Hemisphere and stay there until morning."
+        },
+        {
+          "code": "D621",
+          "text": "When the seven wardens finish teaching each day, they must shrink themselves to fit inside the first glass sphere. They stay there until morning."
+        },
+        {
+          "code": "X1739.4*",
+          "text": "Every evening the seven wardens make themselves small enough to enter their glass prison. They spend the night inside and teach at the college by day."
+        },
+        {
+          "code": "K1600",
+          "text": "The seven wardens jeer at the travelers they have bottled. After the pipers break the trap, the wardens recognize themselves in the other glass sphere. They must spend every night in it."
         }
       ],
       "code": "Q580",
       "motif": "The punishment fits the offense",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "D621",
+          "motif": "Daily transformation",
+          "degree": "Close parallel",
+          "sceneNumbers": [
+            36
+          ]
+        },
+        {
+          "code": "X1739.4*",
+          "motif": "A person shrinks",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            36
+          ]
+        },
+        {
+          "code": "K1600",
+          "motif": "The deceiver falls into his own trap",
+          "degree": "Analogue",
+          "sceneNumbers": [
+            32,
+            34,
+            36
+          ]
+        }
+      ],
       "sceneNumber": 36
     },
     {
@@ -26619,10 +28454,36 @@
       "story": "mcgonigals-worm",
       "title": "New conceptions cease worldwide",
       "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "T500",
+          "text": "New pregnancies stop worldwide, but children already in the womb keep growing. The last birth comes after a pregnancy lasting 388 days. Thirteen years later the researchers find no sign that those last children have escaped the loss of fertility."
+        },
+        {
+          "code": "F960",
+          "text": "New conceptions stop at once across the world. A laboratory worker's complaint about apparently sterile mice brings scattered observations together. Thirteen years later the children who were in the womb when the change came still show no sign of escaping it."
+        }
+      ],
       "code": "F960",
       "motif": "Extraordinary natural phenomena",
       "degree": "Broad heading",
-      "sceneNumber": 1
+      "parallels": [
+        {
+          "code": "T500",
+          "motif": "Conception and birth",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            1,
+            3,
+            4
+          ]
+        }
+      ],
+      "sceneNumbers": [
+        1,
+        2,
+        4
+      ]
     },
     {
       "slug": "mcgonigals-worm-last-birth-wager",
@@ -26688,30 +28549,84 @@
       "sceneNumber": 11
     },
     {
+      "slug": "georgina-answers-the-worm-instructor",
+      "story": "mcgonigals-worm",
+      "title": "Georgina answers the worm instructor",
+      "sequence": 7,
+      "assignmentGlosses": [
+        {
+          "code": "Z18",
+          "text": "The instructor tells Georgina and the other recruits to see the worm as the world's hope, as a cousin, and finally as a child of their own. Georgina answers each appeal with the same grunt. When the worm becomes a cherished son, she grunts twice."
+        }
+      ],
+      "code": "Z18",
+      "motif": "Formalistic conversations",
+      "degree": "Broad heading",
+      "sceneNumber": 12
+    },
+    {
       "slug": "mcgonigals-worm-new-disease",
       "story": "mcgonigals-worm",
       "title": "Pregnancy mistaken for a new disease",
-      "sequence": 7,
+      "sequence": 8,
+      "assignmentGlosses": [
+        {
+          "code": "J1745",
+          "text": "The young doctors have never seen a pregnancy. When several women at the worm laboratory show the same signs, the doctors try to treat a new disease. The older psychiatrist examines the women and tells the young men they have mistaken a familiar condition for an illness."
+        }
+      ],
       "code": "J1745",
       "motif": "Absurd ignorance of sex",
       "degree": "Analogue",
-      "sceneNumber": 13
+      "sceneNumbers": [
+        13,
+        14
+      ]
     },
     {
       "slug": "mcgonigals-worm-older-doctor",
       "story": "mcgonigals-worm",
       "title": "The older doctor recognizes the condition",
-      "sequence": 8,
+      "sequence": 9,
+      "assignmentGlosses": [
+        {
+          "code": "X372",
+          "text": "The younger doctors know all the new diseases and give Georgina's condition a new name. They tell the psychiatrist who recognizes it that his training is decades out of date. Remembering pregnancy is the qualification his younger critics lack."
+        },
+        {
+          "code": "Z18",
+          "text": "The young doctors tell the psychiatrist that his training is out of date, that he misses the latest techniques and that he is an old fogy. He acknowledges each charge in nearly the same words. Then he tells them their supposedly new disease is a familiar condition."
+        }
+      ],
       "code": "J1250",
       "motif": "Clever verbal retorts",
       "degree": "Close parallel",
+      "parallels": [
+        {
+          "code": "X372",
+          "motif": "Jokes on doctors",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            13,
+            14
+          ]
+        },
+        {
+          "code": "Z18",
+          "motif": "Formalistic conversations",
+          "degree": "Broad heading",
+          "sceneNumbers": [
+            14
+          ]
+        }
+      ],
       "sceneNumber": 14
     },
     {
       "slug": "mcgonigals-worm-fertility-charm",
       "story": "mcgonigals-worm",
       "title": "The caged worm as a fertility charm",
-      "sequence": 9,
+      "sequence": 10,
       "code": "D1501",
       "motif": "A magic object assists a woman in childbearing",
       "degree": "Analogue",
@@ -26721,7 +28636,7 @@
       "slug": "mcgonigals-worm-radiation",
       "story": "mcgonigals-worm",
       "title": "The official account of returning fertility",
-      "sequence": 10,
+      "sequence": 11,
       "code": "F960",
       "motif": "Extraordinary natural phenomena",
       "degree": "Broad heading",
