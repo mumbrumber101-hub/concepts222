@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrive at Easterwine guides</title>
+<style>
+html, body { min-height: 100%; margin: 0; }
+a { display: none; }
+a:target { display: inline-block; margin: 1rem; color: #356269; font: 1rem Georgia, serif; }
+</style>
+</head>
+<body>
+<a id="ile-de-france-blueprint" href="https://mumbrumber101-hub.github.io/joiiiiii/">Ile de France Blueprint</a>
+<a id="sammy-bluefields-road-car" href="https://mumbrumber101-hub.github.io/carw/">Sammy Bluefield’s Road Car</a>
+<a id="misu-mound-sheets-24-and-25" href="https://mumbrumber101-hub.github.io/misu/#24">Misu Mound, Sheets 24 and 25</a>
+<a id="groaning-hinges-of-the-world" href="https://mumbrumber101-hub.github.io/groaninghinges/#1">“Groaning Hinges of the World”</a>
+<a id="the-elliptical-grave" href="https://mumbrumber101-hub.github.io/grave/#1">The Elliptical Grave</a>
+<a id="moonwick-plates" href="https://mumbrumber101-hub.github.io/rgerrrrrrrr/">Moonwick Plates</a>
+<a id="sandaliotis-plate-and-key" href="https://mumbrumber101-hub.github.io/001FORT/">Sandaliotis Plate and Key</a>
+<a id="sindbad-the-thirteenth-voyage" href="https://mumbrumber101-hub.github.io/sindbad/#1">Sindbad: The Thirteenth Voyage</a>
+<a id="the-century-of-enniscorthy-sweeny" href="https://mumbrumber101-hub.github.io/sgeeeeeweww/">The Century of Enniscorthy Sweeny</a>
+<a id="ocean-places-in-fair-hills-of-ocean-oh" href="https://mumbrumber101-hub.github.io/domdom/">Ocean Places in Fair Hills of Ocean, Oh!</a>
+<a id="sweeny-the-operas-and-the-wars" href="https://mumbrumber101-hub.github.io/eeeeeewetetwet/?blogLinks=teal">Sweeny, the Operas, and the Wars</a>
+<a id="three-armageddons-film" href="https://mumbrumber101-hub.github.io/htr5erte/">“Three Armageddons” Film</a>
+<a id="chart-no-3a-second-sky-configuration-of-the-north-shore" href="https://mumbrumber101-hub.github.io/northshore/second-sky.html">Chart No. 3A, Second Sky: “Configuration of the North Shore”</a>
+<a id="iron-tongue-of-midnight-plates" href="https://mumbrumber101-hub.github.io/ytcdfgtt/">Iron Tongue of Midnight Plates</a>
+<script>
+(() => {
+  const site = 'https://www.arriveateasterwine.com';
+  let link, observer, loading = false;
+  function openGuide() {
+    if (loading || !link) return;
+    loading = true;
+    if (observer) observer.disconnect();
+    location.replace(link.href);
+  }
+  function observeGuide() {
+    if (observer) observer.disconnect();
+    const target = document.getElementById(location.hash.slice(1));
+    link = target instanceof HTMLAnchorElement ? target : null;
+    if (!link) return;
+    if (parent === window || !('IntersectionObserver' in window)) {
+      openGuide();
+      return;
+    }
+    observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) openGuide();
+    });
+    observer.observe(document.documentElement);
+    parent.postMessage('aae-observe-guide', site);
+  }
+  window.addEventListener('message', event => {
+    if (event.origin === site && event.source === parent && event.data === 'aae-open-visible-guide') openGuide();
+  });
+  window.addEventListener('hashchange', observeGuide);
+  observeGuide();
+})();
+</script>
+</body>
+</html>
