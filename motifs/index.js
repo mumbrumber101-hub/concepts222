@@ -22,6 +22,7 @@ const featureCode = "E422.1.11.3";
 const featurePair = ["old-halloweens-on-the-guna-slopes-06", "the-rooky-dukes-writing-hand"];
 const phoneDirectory = window.matchMedia("(max-width:700px)");
 const directorySize = 32;
+const relatedPageSize = 6;
 const byId = new Map(), byAlias = new Map(), bySlug = new Map(), byStory = new Map(), byCode = new Map();
 const titleIndex = new Map(), namesByStory = new Map(), codeIndex = new Map(), searchWords = new Map();
 let stories = [], motifs = [], lastHash = null;
@@ -50,6 +51,7 @@ function format(state) {
   const p=new URLSearchParams();
   if(state.q)p.set("q",state.q);
   if(state.letter&&state.letter!=="All")p.set("letter",state.letter);
+  if(state.recurring)p.set("recurring","1");
   if(state.limit>directorySize)p.set("show",state.limit);
   const q=p.toString();
   return "#"+state.kind+(q?"?"+q:"");
@@ -58,8 +60,11 @@ function readRoute(){
   const hash=location.hash.slice(1);
   const sep=hash.indexOf("?"), path=sep<0?hash:hash.slice(0,sep), params=new URLSearchParams(sep<0?"":hash.slice(sep+1));
   const [kind,encoded]=path.split("/");
-  if(!kind||kind==="titles"||kind==="motifs")return {kind:kind||"motifs",q:params.get("q")||"",letter:params.get("letter")||"All",limit:realNumber(Number(params.get("show")),directorySize)};
-  try{return {kind,id:decodeURIComponent(encoded||"")}}catch{return {kind:"missing"}}
+  if(!kind||kind==="titles"||kind==="motifs")return {
+    kind:kind||"motifs",q:params.get("q")||"",letter:params.get("letter")||"All",
+    recurring:kind!=="titles" && params.get("recurring")==="1",limit:realNumber(Number(params.get("show")),directorySize)
+  };
+  try{return {kind,id:decodeURIComponent(encoded||""),byYear:params.get("sort")==="year"}}catch{return {kind:"missing"}}
 }
 function indexData(data) {
   for(const s of data.stories){
@@ -121,16 +126,27 @@ function storyCard(s,form=null) {
     '<div class="metadata">'+(year?year+'<span class="thin">·</span>':'')+plural(count,"occurrence")+checkLabel(s)+
     '</div>'+scope+'</div><span class="arrow" aria-hidden="true">→</span></a>';
 }
+function motifAddress(m,byYear) {
+  return route("motif",m.code)+(byYear?"?sort=year":"");
+}
+function orderControl(m,byYear) {
+  if(m.stories.size<2)return "";
+  return '<label class="reading-order">Sort by <select data-order="'+escape(m.code)+'" aria-label="Sort by title or publication year for '+escape(m.code)+'">'+
+    '<option value="title">Title</option><option value="year"'+(byYear?' selected':'')+'>Publication year</option></select></label>';
+}
 function motifDisclosure(m) {
   const code=escape(m.code);
+  const byYear=history.state?.yearCodes?.includes(m.code);
   return '<details class="family-readings" data-code="'+code+'"><summary class="code-heading" id="family-code-'+code+'">'+
     '<h2><span class="code">'+code+'</span> <span class="code-name">'+escape(m.name)+'</span></h2></summary>'+
-    '<p class="reading-meta"><span class="metadata">'+motifCounts(m)+'</span> '+
-    '<a class="code-permalink" href="'+route("motif",m.code)+'" aria-label="Open code page for '+code+'">Open code page</a></p></details>';
+    '<div class="reading-meta"><span class="metadata">'+motifCounts(m)+'</span> '+
+    '<a class="code-permalink" href="'+motifAddress(m,byYear)+'" aria-label="Open code page for '+code+'">Open code page</a>'+
+    orderControl(m,byYear)+'</div></details>';
 }
 function loadMotifReadings(disclosure) {
   if(disclosure.open && !disclosure.querySelector(".compareGroups")){
-    disclosure.insertAdjacentHTML("beforeend",motifStoryRows(byCode.get(disclosure.dataset.code)));
+    const byYear=disclosure.querySelector("select[data-order]")?.value==="year";
+    disclosure.insertAdjacentHTML("beforeend",motifStoryRows(byCode.get(disclosure.dataset.code),byYear));
   }
 }
 function openMotifs(container) {
@@ -177,8 +193,10 @@ function directory(state,restoredCodes=[]){
       (ch==="All"||keysUsed.has(ch)?"":" disabled")+'>'+label+'</button>';
   }).join("");
   const label=isTitle?"Search titles, scenes or motif codes":"Search motif names, codes or titles";
-  main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div>'+
-    (isTitle?'<h2>Story titles</h2>':'<h2 class="sr">Motif entries</h2><p class="numbers"></p>')+
+  main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div class="directory-options">'+
+    (isTitle?'<h2>Story titles</h2>':'<h2 class="sr">Motif entries</h2><p class="numbers" aria-live="polite"></p>'+
+      '<label class="recurring-option" title="Motifs found in at least two works"><input type="checkbox" id="recurring"'+
+      (state.recurring?' checked':'')+'> Recurring motifs only<span class="sr"> (in two or more works)</span></label>')+
     '</div><form class="searchform" role="search"><div class="searchwrap">'+
     '<span class="glass" aria-hidden="true"></span><label for="search" class="sr">'+label+'</label>'+
     '<input type="search" id="search" placeholder="'+(isTitle?'Title, scene, or motif code':'Motif, code, or title')+'" value="'+escape(state.q)+'" autocomplete="off" spellcheck="false">'+
@@ -214,33 +232,44 @@ function directory(state,restoredCodes=[]){
   function selectLetter(ch) {
     state.letter=ch;state.limit=directorySize;state.q="";input.value="";updateAddress();draw();
   }
+  const recurring=document.getElementById("recurring");
+  if(recurring)recurring.onchange=()=>{
+    state.recurring=recurring.checked;state.limit=directorySize;
+    updateAddress();draw(openMotifs(cards));
+  };
   for(const b of main.querySelectorAll("[data-letter]"))b.onclick=()=>{
     selectLetter(b.dataset.letter);
     if(letterToggle.offsetWidth){expandLetters(false);letterToggle.focus({preventScroll:true});}
   };
   input.oninput=()=>{state.q=input.value;state.limit=directorySize;if(state.q)state.letter="All";updateAddress();draw();};
-  main.querySelector("form").onsubmit=e=>{e.preventDefault();if(target)navigate(target);else{const first=cards.querySelector("summary, a");if(first)first.focus();}};
+  main.querySelector("form").onsubmit=e=>{
+    e.preventDefault();
+    if(target)navigate(cards.querySelector(".exact .code-permalink")?.getAttribute("href")||target);
+    else cards.querySelector("summary, a, button")?.focus();
+  };
   function draw(expandedCodes=[]) {
     const query=normalize(state.q);
     const matchedFamily=!isTitle&&!titleIndex.has(query) && familyQueries.get(normalize(state.q.replace(/&/g," and ")));
     activeLetter=matchedFamily||state.letter;
     const q=matchedFamily?"":query,words=q.split(" ").filter(Boolean);
+    const available=state.recurring?motifs.filter(m=>m.stories.size>=2):motifs;
     updateToggleLabel();
     if(!isTitle){
       const all=activeLetter==="All";
-      const entries=all?motifs:motifs.filter(m=>m.code[0]===activeLetter);
+      const entries=all?available:available.filter(m=>m.code[0]===activeLetter);
       document.title=(all?main.querySelector("h1").textContent:familyLabel(activeLetter))+" · Arrive at Easterwine";
-      main.querySelector(".numbers").textContent=all ? plural(entries.length,"code") : familySummary(entries);
+      if(!q)main.querySelector(".numbers").textContent=all ? plural(entries.length,"code") : familySummary(entries);
     }
     for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(activeLetter===b.dataset.letter));
     const exactWorks=titleIndex.get(q);
     const spelling=state.q.trim().toLowerCase();
-    const titleHits=exactWorks?[...exactWorks.values()].map(({story,forms})=>({
+    const titleHits=exactWorks&&!state.recurring?[...exactWorks.values()].map(({story,forms})=>({
       story, form:forms.find(v=>v.title.toLowerCase()===spelling)||forms[0]
     })):[];
-    const motifHit=state.q.trim()?codeIndex.get(normalizedCode(state.q)):null;
+    const exactCode=state.q.trim()?codeIndex.get(normalizedCode(state.q)):null;
+    const motifHit=state.recurring && exactCode?.stories.size<2?null:exactCode;
     const hitCount=titleHits.length+(motifHit?1:0);
-    target=matchedFamily?format({kind:"motifs",letter:matchedFamily}):
+    target=matchedFamily?format({kind:"motifs",letter:matchedFamily,recurring:state.recurring}):
       hitCount!==1?null:motifHit?route("motif",motifHit.code):formRoute(titleHits[0].story,titleHits[0].form);
     const matches=txt=>words.every(w=>txt.includes(w));
     const matchedForms=new Map();
@@ -250,8 +279,16 @@ function directory(state,restoredCodes=[]){
       if(form)matchedForms.set(s.id,form);
       return Boolean(form);
     });
-    const motifMatches=motifs.filter(m=>(activeLetter==="All"||m.code[0]===activeLetter) &&
-      (matches(normalize([m.code,m.name,families[m.code[0]]].join(" ")))||q&&normalizedCode(m.code).startsWith(normalizedCode(state.q))) && motifHit?.code!==m.code);
+    // In the filtered view a title search returns that work's recurring codes.
+    const workIds=state.recurring && q ? new Set(exactWorks?exactWorks.keys():titleMatches.map(s=>s.id)) : null;
+    const motifMatches=available.filter(m=>{
+      if((activeLetter!=="All" && m.code[0]!==activeLetter)||motifHit?.code===m.code)return false;
+      const inWork=workIds?.size && [...m.stories].some(id=>workIds.has(id));
+      if(state.recurring && exactWorks)return inWork;
+      return inWork || matches(normalize([m.code,m.name,families[m.code[0]]].join(" "))) ||
+        q && normalizedCode(m.code).startsWith(normalizedCode(state.q));
+    });
+    if(!isTitle && q)main.querySelector(".numbers").textContent=plural(motifMatches.length+(motifHit?1:0),"code");
     const group=isTitle?titleMatches:motifMatches;
     const slice=activeLetter==="All"?group.slice(0,state.limit):group;
     const fragments=[];
@@ -282,7 +319,7 @@ function directory(state,restoredCodes=[]){
     if(slice.length<group.length)fragments.push('<button class="showmore '+(isTitle?'load':'')+'" id="more">Show '+
       Math.min(directorySize,group.length-slice.length)+' more '+(isTitle?"titles":"motifs")+'</button>');
     let extra=0;
-    if(q){
+    if(q&&!state.recurring){
       if(isTitle&&motifMatches.length){const related=motifMatches.slice(0,6);extra+=related.length;
         fragments.push('<section class="extra-results"><h3>Matching motif codes</h3><ul>'+related.map(m=>'<li><a href="'+route("motif",m.code)+'"><span class="code">'+
           escape(m.code)+'</span> · '+escape(m.name)+'</a></li>').join("")+'</ul></section>');}
@@ -298,7 +335,11 @@ function directory(state,restoredCodes=[]){
           occurrences.slice(0,state.limit).map(o=>'<li><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><small>'+titleHTML(byId.get(o.story))+'</small></li>').join("")+
           '</ul>'+(occurrences.length>state.limit?'<button class="showmore" id="moreOccurrences">Show more occurrences</button>':'')+'</section>');}
     }
-    if(!hitCount&&!group.length&&!extra)fragments.push('<p class="empty">No matching entries. <button type="button" id="resetSearch">Clear search</button></p>');
+    if(!hitCount&&!group.length&&!extra){
+      if(state.recurring)fragments.push('<p class="empty">'+(exactCode?escape(exactCode.code)+' occurs in only one work.':'No recurring motifs found.')+
+        ' <button type="button" id="removeFilter">Include all motifs</button></p>');
+      else fragments.push('<p class="empty">No matching entries. <button type="button" id="resetSearch">Clear search</button></p>');
+    }
     cards.innerHTML=fragments.join("");
     for(const code of expandedCodes){
       const heading=document.getElementById("family-code-"+code);
@@ -318,6 +359,7 @@ function directory(state,restoredCodes=[]){
       cards.querySelectorAll(selector)[prior]?.focus();
     };}
     const reset=document.getElementById("resetSearch");if(reset)reset.onclick=()=>{selectLetter("All");input.focus();};
+    const remove=document.getElementById("removeFilter");if(remove)remove.onclick=()=>{recurring.click();input.focus();};
   }
   draw(restoredCodes);
 }
@@ -353,6 +395,33 @@ function backLink(kind) {
   const text=kind==="titles"?"Story titles":"Motif codes";
   return '<a class="back" data-return="'+kind+'" href="'+escape(previous?.hash||"#"+kind)+'">← '+text+'</a>';
 }
+function relatedStories(s) {
+  // A work is present only once in each motif's set, even for repeated scenes.
+  const shared=new Map();
+  for(const m of motifs){
+    if(!m.stories.has(s.id))continue;
+    for(const id of m.stories){
+      if(id===s.id)continue;
+      if(!shared.has(id))shared.set(id,[]);
+      shared.get(id).push(m);
+    }
+  }
+  // Stable sort leaves ties in the directory's filing order.
+  const matches=stories.filter(other=>shared.get(other.id)?.length>=2)
+    .sort((a,b)=>shared.get(b.id).length-shared.get(a.id).length);
+  if(!matches.length)return "";
+  const limit=realNumber(history.state?.relatedLimit,relatedPageSize);
+  const rows=matches.map((other,i)=>{
+    const common=shared.get(other.id);
+    const codes=common.map(m=>'<a id="shared-'+other.id+'-'+escape(m.code)+'" href="'+route("motif",m.code)+'">'+
+      '<span class="code">'+escape(m.code)+'</span> <span>'+escape(m.name)+'</span></a>').join("");
+    return '<li'+(i>=limit?' hidden':'')+'><div><h3><a id="related-'+other.id+'" href="'+route("story",other.id)+'">'+
+      titleHTML(other)+'</a></h3><p class="metadata">'+plural(common.length,"shared motif")+checkLabel(other)+'</p></div>'+
+      '<div class="shared-codes">'+codes+'</div></li>';
+  }).join("");
+  return '<section id="related-stories" aria-labelledby="related-heading"><h2 id="related-heading" class="secttitle">Related stories</h2>'+
+    '<ul>'+rows+'</ul>'+(matches.length>limit?'<button class="showmore" type="button">Show more related stories</button>':'')+'</section>';
+}
 function storyView(s,slug) {
   const occurrences=byStory.get(s.id),review=s.review||{},year=publicationYearLabel(s);
   const source=external(s.source),commentary=external(s.commentary);
@@ -378,7 +447,16 @@ function storyView(s,slug) {
     (review.partial&&review.scopeNote?'<p class="partialnote">'+escape(review.scopeNote)+'</p>':'')+
     '</header><div class="detailgrid"><section><h2 class="secttitle">Motif occurrences</h2><div id="occurrences"></div></section>'+
     '<aside><div class="sidebox"><h2>Sources and reading</h2>'+sources+'<a class="textlink record-link" href="'+
-    linkToRecord(s)+'">Reading record →</a></div></aside></div>';
+    linkToRecord(s)+'">Reading record →</a></div></aside></div>'+relatedStories(s);
+  const related=document.getElementById("related-stories");
+  const more=related?.querySelector("button");
+  if(more)more.onclick=()=>{
+    const hidden=[...related.querySelectorAll("li[hidden]")];
+    for(const item of hidden.slice(0,relatedPageSize))item.hidden=false;
+    history.replaceState({...history.state,relatedLimit:related.querySelectorAll("li:not([hidden])").length},"");
+    if(hidden.length<=relatedPageSize)more.remove();
+    hidden[0].querySelector("a").focus();
+  };
   const container=document.getElementById("occurrences");
   function display(){
     container.innerHTML=occurrences.slice(0,limit).map(o=>{
@@ -403,19 +481,39 @@ function familySummary(codes) {
   const readings = codes.reduce((count, m) => count + m.items.size, 0);
   return [plural(codes.length,"code"), plural(readings,"reading"), plural(works.size,"work")].join(" · ");
 }
-function motifStoryRows(m) {
-  const cards = stories.filter(s => m.stories.has(s.id)).map(s => {
+function publicationOrder(s) {
+  return publicationYearLabel(s)?Number(s.year):Number.MAX_SAFE_INTEGER;
+}
+function motifStoryRows(m,byYear=false) {
+  const works=stories.filter(s=>m.stories.has(s.id));
+  if(byYear)works.sort((a,b)=>publicationOrder(a)-publicationOrder(b));
+  const cards = works.map(s => {
     const pairs = byStory.get(s.id).filter(o => m.items.has(o.slug)).map(o => m.items.get(o.slug));
     const rows = pairs.map(({o,r}) =>
       '<div class="compareinc" data-code="'+escape(r.code)+'"><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><span class="degree">'+
       escape(r.degree)+(o.code!==r.code?' · Related motif':'')+'</span>'+glossHTML(o,r)+
       '<div class="actions">'+readingLinks(o,r)+window.MotifTools.controls(o.slug)+'</div></div>').join("");
-    return '<article class="compare"><div class="metadata">'+(publicationYearLabel(s)||"Short fiction")+checkLabel(s)+'</div>'+
+    return '<article class="compare"><div class="metadata">'+(publicationYearLabel(s)||(byYear?"Year unknown":"Short fiction"))+checkLabel(s)+'</div>'+
       '<h3><a href="'+route("story",s.id)+'">'+titleHTML(s)+'</a></h3>'+rows+'</article>';
   });
   return '<div class="compareGroups">'+cards.join("")+'</div>';
 }
-function motifView(m){
+function changeOrder(control) {
+  const m=byCode.get(control.dataset.order),byYear=control.value==="year";
+  const disclosure=control.closest(".family-readings");
+  const address=motifAddress(m,byYear);
+  if(disclosure){
+    const yearCodes=new Set(history.state?.yearCodes);
+    if(byYear)yearCodes.add(m.code);else yearCodes.delete(m.code);
+    history.replaceState({...history.state,yearCodes:[...yearCodes]},"");
+    disclosure.querySelector(".code-permalink").setAttribute("href",address);
+  }else{
+    history.replaceState(history.state,"",address);
+    lastHash=address;
+  }
+  (disclosure||main).querySelector(".compareGroups").outerHTML=motifStoryRows(m,byYear);
+}
+function motifView(m,byYear){
   const letter=m.code[0], familyHash=format({kind:"motifs",letter});
   const previous=history.state?.directories?.motifs?.hash;
   const backToResults=previous && previous!==familyHash ? backLink("motifs") : "";
@@ -424,7 +522,8 @@ function motifView(m){
     '<a class="back" href="'+escape(familyHash)+'"'+restoreFamily+'>All '+escape(letter)+' readings</a></div>'+
     '<p class="kicker">Baughman motif · <span class="code">'+escape(m.code)+'</span></p><h1>'+escape(m.name)+'</h1>'+
     '<p class="detailmeta">'+motifCounts(m)+'</p></header>'+
-    '<section class="directory"><h2 class="secttitle">Across the stories</h2>'+motifStoryRows(m)+'</section>';
+    '<section class="directory"><div class="reading-meta"><h2 class="secttitle">Across the stories</h2>'+
+    orderControl(m,byYear)+'</div>'+motifStoryRows(m,byYear)+'</section>';
 }
 function storePosition(focus=document.activeElement) {
   const selector=focus?.id?"#"+CSS.escape(focus.id):focus?.matches("a[href]")?'a[href="'+CSS.escape(focus.getAttribute("href"))+'"]':null;
@@ -433,10 +532,10 @@ function storePosition(focus=document.activeElement) {
 }
 function navigate(hash,returnKind) {
   const from=readRoute(),position=storePosition(),directories={...history.state?.directories};
-  if(["titles","motifs"].includes(from.kind))directories[from.kind]={hash:location.hash||route(from.kind),lettersOpen:Boolean(history.state?.lettersOpen),...position};
+  if(["titles","motifs"].includes(from.kind))directories[from.kind]={hash:location.hash||route(from.kind),lettersOpen:Boolean(history.state?.lettersOpen),yearCodes:history.state?.yearCodes,...position};
   const back=returnKind?directories[returnKind]:null;
   if(hash===location.hash){renderPage({restore:back});return;}
-  history.pushState({directories,...(back?{position:back,lettersOpen:back.lettersOpen}:{})},"",hash);
+  history.pushState({directories,...(back?{position:back,lettersOpen:back.lettersOpen,yearCodes:back.yearCodes}:{})},"",hash);
   renderPage({restore:back});
 }
 function renderPage({restore,initialPage=false}={}) {
@@ -448,7 +547,7 @@ function renderPage({restore,initialPage=false}={}) {
   if(r.kind==="titles"||r.kind==="motifs")directory(r,restore?.openCodes);
   else if(story)storyView(story,null);
   else if(o)storyView(byId.get(o.story),o.slug);
-  else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)));
+  else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)),r.byYear);
   else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#motifs">Browse motif codes</a> or <a class="textlink" href="#titles">browse story titles</a>.</p></section>';
   const heading=main.querySelector("h1");heading.tabIndex=-1;
   if(r.kind!=="motifs")document.title=heading.textContent+" · Arrive at Easterwine";
@@ -475,6 +574,9 @@ async function init(){
   indexData(data);
   window.MotifTools.init({stories:data.stories,occurrences:data.occurrences,button:document.getElementById("compare"),dialog:document.getElementById("dialog")});
   history.scrollRestoration="manual";
+  main.addEventListener("change",event=>{
+    if(event.target.matches("select[data-order]"))changeOrder(event.target);
+  });
   document.addEventListener("click",event=>{
     if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey)return;
     const link=event.target.closest("a");
