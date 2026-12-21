@@ -141,7 +141,7 @@
   }
 
   function update() {
-    trigger.textContent = "Compare (" + selected.size + ")";
+    trigger.textContent = selected.size ? "Compare (" + selected.size + ")" : "Compare";
     trigger.disabled = selected.size < 2;
     document.querySelectorAll("input[data-compare]").forEach(box => {
       box.checked = selected.has(box.dataset.compare);
@@ -268,7 +268,7 @@
     notice = document.createElement("p");
     notice.className = "mt-reader-status";
     notice.setAttribute("role","status");
-    trigger.closest(".tools")?.after(notice);
+    trigger.closest(".bar, .tools")?.after(notice);
     if (!notice.isConnected) trigger.after(notice);
     try {
       const stored = JSON.parse(sessionStorage.getItem(storageKey));
@@ -281,7 +281,8 @@
       else selected.delete(box.dataset.compare);
       remember();
       update();
-      announce(selected.size + (selected.size === 1 ? " entry selected. Choose another to compare." : " entries selected."));
+      announce(selected.size === 1 ? "1 entry selected. Choose another to compare." :
+        selected.size ? selected.size + " entries selected." : "");
     });
     document.addEventListener("click", event => {
       const feature = event.target.closest("a[data-feature-comparison]");

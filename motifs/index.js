@@ -2,6 +2,7 @@
 
 const {escape, titleHTML, publicationHTML, editionHTML, publicationYearLabel} = window.MotifBibliography;
 const main = document.getElementById("main");
+const indexHeading = main.querySelector(".listinghead").innerHTML;
 const collator = new Intl.Collator("en", {numeric:true, sensitivity:"base"});
 const families = {
   A:"Mythological motifs", B:"Animals", C:"Tabu", D:"Magic", E:"The dead", F:"Marvels",
@@ -139,13 +140,13 @@ function motifCounts(m) {
   return plural(m.items.size,"reading")+' · '+plural(m.stories.size,"work");
 }
 function directoryIntro(isTitle) {
-  if(!isTitle)return '<header class="listinghead"><p class="kicker">R. A. Lafferty · Short fiction</p><h1>Index of motifs</h1></header>';
+  if(!isTitle)return '<header class="listinghead">'+indexHeading+'</header>';
   const m=byCode.get(featureCode);
   const feature=m&&featurePair.every(id=>m.items.has(id))?'<div class="exhibit"><a class="feature feature-link" data-feature-comparison href="?compare='+
     featurePair.join(",")+'"><span class="kicker">A motif across stories</span><h2>'+
     escape(m.name)+'</h2><div class="featurefoot"><span>Compare 2 stories</span><span aria-hidden="true">→</span></div></a>'+
     '<a class="feature-listing" href="'+route("motif",m.code)+'">View motif '+escape(m.code)+'</a></div>':"";
-  return '<header class="hero"><div><p class="kicker">R. A. Lafferty · Short fiction</p><h1>The <i>Motif</i> Index</h1></div>'+feature+'</header>';
+  return '<header class="hero">'+indexHeading+feature+'</header>';
 }
 function positionTitleFeature(feature) {
   if (!feature) return;
@@ -163,14 +164,17 @@ function positionTitleFeature(feature) {
   if (focusedLink && focusedLink !== document.activeElement) focusedLink.focus({preventScroll:true});
 }
 function directory(state,restoredCodes=[]){
-  const isTitle=state.kind==="titles",keys=isTitle?[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ","#"]:Object.keys(families);
-  if(state.letter!=="All"&&!keys.includes(state.letter))state.letter="All";
+  const isTitle=state.kind==="titles",keys=isTitle?[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"]:Object.keys(families);
   const keysUsed=new Set(isTitle?[...stories.map(initial),...[...byId.values()].flatMap(s=>(s.variants||[]).map(initial))]:motifs.map(m=>m.code[0]));
+  if(isTitle && keysUsed.has("#"))keys.push("#");
+  // Old numeric-shelf bookmarks pointed to “The 99th Cubicle” alone.
+  if(isTitle && state.letter==="#" && !keysUsed.has("#"))state.letter="N";
+  if(state.letter!=="All"&&!keys.includes(state.letter))state.letter="All";
   const buttons=["All",...keys].map(ch=>{
-    const label=isTitle||ch==="All"?ch:familyLabel(ch);
+    const label=isTitle||ch==="All"?ch:'<span class="code">'+ch+'</span> '+escape(familyLabel(ch));
     const allLabel=ch==="All"?' aria-label="All '+(isTitle?"titles":"codes")+'"':"";
     return '<button type="button" data-letter="'+ch+'" aria-pressed="'+(ch===state.letter)+'"'+allLabel+
-      (ch==="All"||keysUsed.has(ch)?"":" disabled")+'>'+escape(label)+'</button>';
+      (ch==="All"||keysUsed.has(ch)?"":" disabled")+'>'+label+'</button>';
   }).join("");
   const label=isTitle?"Search titles, scenes or motif codes":"Search motif names, codes or titles";
   main.innerHTML=directoryIntro(isTitle)+'<section class="directory"><div class="toolshead"><div>'+
@@ -195,7 +199,7 @@ function directory(state,restoredCodes=[]){
       return;
     }
     const showFamily=activeLetter!=="All" && letterToggle.getAttribute("aria-expanded")==="false";
-    letterToggle.textContent=showFamily?familyLabel(activeLetter):"Browse motif families";
+    letterToggle.textContent=showFamily?activeLetter+" · "+familyLabel(activeLetter):"Browse motif families";
   }
   function expandLetters(open){
     letterToggle.setAttribute("aria-expanded",String(open));
@@ -224,10 +228,8 @@ function directory(state,restoredCodes=[]){
     updateToggleLabel();
     if(!isTitle){
       const all=activeLetter==="All";
-      const heading=all?"Index of motifs":familyLabel(activeLetter);
       const entries=all?motifs:motifs.filter(m=>m.code[0]===activeLetter);
-      main.querySelector("h1").textContent=heading;
-      document.title=heading+" · Arrive at Easterwine";
+      document.title=(all?main.querySelector("h1").textContent:familyLabel(activeLetter))+" · Arrive at Easterwine";
       main.querySelector(".numbers").textContent=all ? plural(entries.length,"code") : familySummary(entries);
     }
     for(const b of main.querySelectorAll("[data-letter]"))b.setAttribute("aria-pressed",String(activeLetter===b.dataset.letter));
@@ -449,7 +451,7 @@ function renderPage({restore,initialPage=false}={}) {
   else if(r.kind==="motif"&&codeIndex.has(normalizedCode(r.id)))motifView(codeIndex.get(normalizedCode(r.id)));
   else main.innerHTML='<section class="detailhead"><h1>Entry unavailable</h1><p><a class="textlink" href="#motifs">Browse motif codes</a> or <a class="textlink" href="#titles">browse story titles</a>.</p></section>';
   const heading=main.querySelector("h1");heading.tabIndex=-1;
-  document.title=heading.textContent+" · Arrive at Easterwine";
+  if(r.kind!=="motifs")document.title=heading.textContent+" · Arrive at Easterwine";
   if(document.getElementById("dialog").open)return;
   requestAnimationFrame(()=>{
     if(!heading.isConnected || document.getElementById("dialog").open)return;
@@ -467,7 +469,7 @@ function renderPage({restore,initialPage=false}={}) {
   });
 }
 async function init(){
-  const response=await fetch("catalog.json",{cache:"no-cache"});
+  const response=await fetch("catalog.json?v=2",{cache:"no-cache"});
   if(!response.ok)throw Error("Could not load catalogue.");
   const data=await response.json();
   indexData(data);

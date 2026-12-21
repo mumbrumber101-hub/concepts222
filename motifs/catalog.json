@@ -1,28 +1,6 @@
 {
   "stories": [
     {
-      "id": "the-99th-cubicle",
-      "title": "The 99th Cubicle",
-      "workType": "Short fiction",
-      "edition": "",
-      "sortTitle": "99th Cubicle",
-      "year": 1984,
-      "firstPublication": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
-      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas",
-      "commentary": "https://www.arriveateasterwine.com/post/the-ninety-ninth-cubicle-1984",
-      "publicationVariants": [
-        {
-          "title": "The Ninety-Ninth Cubicle",
-          "type": "publication",
-          "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas",
-          "citation": "Weird Tales 49, no. 1 (fall 1984)."
-        }
-      ],
-      "review": {
-        "scenes": 9
-      }
-    },
-    {
       "id": "about-a-secret-crocodile",
       "title": "About a Secret Crocodile",
       "workType": "Short fiction",
@@ -2393,6 +2371,28 @@
       }
     },
     {
+      "id": "the-99th-cubicle",
+      "title": "The 99th Cubicle",
+      "workType": "Short fiction",
+      "edition": "",
+      "sortTitle": "Ninety-Ninth Cubicle",
+      "year": 1984,
+      "firstPublication": "“The Ninety-Ninth Cubicle,” Weird Tales 49, no. 1 (Fall 1984).",
+      "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas",
+      "commentary": "https://www.arriveateasterwine.com/post/the-ninety-ninth-cubicle-1984",
+      "publicationVariants": [
+        {
+          "title": "The Ninety-Ninth Cubicle",
+          "type": "publication",
+          "source": "https://archive.org/details/Weird_Tales_v49n01_1984-Fa_AT-sas",
+          "citation": "Weird Tales 49, no. 1 (fall 1984)."
+        }
+      ],
+      "review": {
+        "scenes": 9
+      }
+    },
+    {
       "id": "nor-limestone-islands",
       "title": "Nor Limestone Islands",
       "workType": "Short fiction",
@@ -3884,103 +3884,6 @@
     }
   ],
   "occurrences": [
-    {
-      "slug": "simpson-promises-to-keep-the-cubicle-secret",
-      "story": "the-99th-cubicle",
-      "title": "Simpson promises to keep the cubicle secret",
-      "sequence": 1,
-      "assignmentGlosses": [
-        {
-          "code": "C420",
-          "text": "Jane makes Simpson promise to keep the hidden booth secret. Later Harold gives him the key and binds him to secrecy as well."
-        }
-      ],
-      "code": "C420",
-      "motif": "A prohibition against telling a secret",
-      "degree": "Broad heading",
-      "sceneNumbers": [
-        2,
-        5
-      ]
-    },
-    {
-      "slug": "the-partners-forget-their-own-hiding-places",
-      "story": "the-99th-cubicle",
-      "title": "The partners forget their own hiding places",
-      "sequence": 2,
-      "code": "D2000",
-      "motif": "Magic forgetfulness",
-      "degree": "Close parallel",
-      "sceneNumbers": [
-        3,
-        5
-      ]
-    },
-    {
-      "slug": "simpson-tries-being-a-show-off-and-a-sneak",
-      "story": "the-99th-cubicle",
-      "title": "Simpson tries being a show-off and a sneak",
-      "sequence": 3,
-      "assignmentGlosses": [
-        {
-          "code": "D1350",
-          "text": "Simpson tries the gray booth to shake a dull mood. In Gaudy Green he enjoys showing off, and in Lurking Lavender he takes pleasure in being sneaky. Each booth produces the frame of mind it advertises."
-        }
-      ],
-      "code": "D1350",
-      "motif": "A magic object changes a person’s disposition",
-      "degree": "Close parallel",
-      "sceneNumber": 4
-    },
-    {
-      "slug": "an-hour-of-everlasting-love",
-      "story": "the-99th-cubicle",
-      "title": "An hour of everlasting love",
-      "sequence": 4,
-      "code": "D1355",
-      "motif": "An object that produces love",
-      "degree": "Close parallel",
-      "sceneNumber": 4
-    },
-    {
-      "slug": "the-free-booth-collects-the-bill",
-      "story": "the-99th-cubicle",
-      "title": "The free booth collects the bill",
-      "sequence": 5,
-      "code": "D1350",
-      "motif": "A magic object changes a person’s disposition",
-      "degree": "Close parallel",
-      "sceneNumber": 6
-    },
-    {
-      "slug": "ogres-orange-gives-simpson-a-taste-for-murder",
-      "story": "the-99th-cubicle",
-      "title": "Ogre’s Orange gives Simpson a taste for murder",
-      "sequence": 6,
-      "assignmentGlosses": [
-        {
-          "code": "D1350",
-          "text": "The meek landlord goes from Sadistic Saffron to Ogre’s Orange, attacks four apparent victims and delights in the killings. When Jane tells him the victims can be repaired, he wants a booth that will let him kill real people."
-        }
-      ],
-      "code": "D1350",
-      "motif": "A magic object changes a person’s disposition",
-      "degree": "Close parallel",
-      "sceneNumbers": [
-        7,
-        8
-      ]
-    },
-    {
-      "slug": "the-four-victims-can-be-repaired",
-      "story": "the-99th-cubicle",
-      "title": "The four victims can be repaired",
-      "sequence": 7,
-      "code": "X1788.1*(d)",
-      "motif": "A cat attacks painted duck decoys as though they were real ducks",
-      "degree": "Analogue",
-      "sceneNumber": 8
-    },
     {
       "slug": "betty-feeds-her-sandwich-to-the-computer",
       "story": "about-a-secret-crocodile",
@@ -29798,6 +29701,103 @@
       "motif": "A cowboy laughs himself to death at a Bostonian in cowboy clothes",
       "degree": "Analogue",
       "sceneNumber": 13
+    },
+    {
+      "slug": "simpson-promises-to-keep-the-cubicle-secret",
+      "story": "the-99th-cubicle",
+      "title": "Simpson promises to keep the cubicle secret",
+      "sequence": 1,
+      "assignmentGlosses": [
+        {
+          "code": "C420",
+          "text": "Jane makes Simpson promise to keep the hidden booth secret. Later Harold gives him the key and binds him to secrecy as well."
+        }
+      ],
+      "code": "C420",
+      "motif": "A prohibition against telling a secret",
+      "degree": "Broad heading",
+      "sceneNumbers": [
+        2,
+        5
+      ]
+    },
+    {
+      "slug": "the-partners-forget-their-own-hiding-places",
+      "story": "the-99th-cubicle",
+      "title": "The partners forget their own hiding places",
+      "sequence": 2,
+      "code": "D2000",
+      "motif": "Magic forgetfulness",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        3,
+        5
+      ]
+    },
+    {
+      "slug": "simpson-tries-being-a-show-off-and-a-sneak",
+      "story": "the-99th-cubicle",
+      "title": "Simpson tries being a show-off and a sneak",
+      "sequence": 3,
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "Simpson tries the gray booth to shake a dull mood. In Gaudy Green he enjoys showing off, and in Lurking Lavender he takes pleasure in being sneaky. Each booth produces the frame of mind it advertises."
+        }
+      ],
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "an-hour-of-everlasting-love",
+      "story": "the-99th-cubicle",
+      "title": "An hour of everlasting love",
+      "sequence": 4,
+      "code": "D1355",
+      "motif": "An object that produces love",
+      "degree": "Close parallel",
+      "sceneNumber": 4
+    },
+    {
+      "slug": "the-free-booth-collects-the-bill",
+      "story": "the-99th-cubicle",
+      "title": "The free booth collects the bill",
+      "sequence": 5,
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "sceneNumber": 6
+    },
+    {
+      "slug": "ogres-orange-gives-simpson-a-taste-for-murder",
+      "story": "the-99th-cubicle",
+      "title": "Ogre’s Orange gives Simpson a taste for murder",
+      "sequence": 6,
+      "assignmentGlosses": [
+        {
+          "code": "D1350",
+          "text": "The meek landlord goes from Sadistic Saffron to Ogre’s Orange, attacks four apparent victims and delights in the killings. When Jane tells him the victims can be repaired, he wants a booth that will let him kill real people."
+        }
+      ],
+      "code": "D1350",
+      "motif": "A magic object changes a person’s disposition",
+      "degree": "Close parallel",
+      "sceneNumbers": [
+        7,
+        8
+      ]
+    },
+    {
+      "slug": "the-four-victims-can-be-repaired",
+      "story": "the-99th-cubicle",
+      "title": "The four victims can be repaired",
+      "sequence": 7,
+      "code": "X1788.1*(d)",
+      "motif": "A cat attacks painted duck decoys as though they were real ducks",
+      "degree": "Analogue",
+      "sceneNumber": 8
     },
     {
       "slug": "nor-limestone-islands-01",

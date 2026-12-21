@@ -66,7 +66,8 @@ def title_records(rows):
             raise ValueError(f'duplicate title ID: {sid}')
         story = dict(id=sid, title=ex.required(data, 'title'), workType=ex.required(data, 'workType'),
                      edition=(data.get('edition') or '').strip())
-        story['sortTitle'] = re.sub(r'^(?:a|an|the)\s+', '', story['title'], flags=re.I)
+        filing_title = 'The Ninety-Ninth Cubicle' if sid == 'the-99th-cubicle' else story['title']
+        story['sortTitle'] = re.sub(r'^(?:a|an|the)\s+', '', filing_title, flags=re.I)
         if data.get('publicationYear') is not None:
             story['year'] = ex.integer(data, 'publicationYear')
         if data.get('firstPublication'):
