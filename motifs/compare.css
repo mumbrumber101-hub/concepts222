@@ -5,34 +5,59 @@
   border: 0; padding: 2px 0; text-decoration: underline; text-underline-offset: .16em;
 }
 .mt-dialog {
+  --inset: clamp(16px, 3vw, 30px);
   box-sizing: border-box; color: var(--ink, #231f1a); background: var(--paper, #fcfbf7);
   width: min(920px, calc(100vw - 26px)); max-width: none; max-height: 88dvh;
-  padding: clamp(16px, 3vw, 30px); overflow: auto; overscroll-behavior: contain;
+  padding: var(--inset); overflow: auto; overscroll-behavior: contain;
+  scroll-padding-block-start: calc(80px + var(--inset));
   border: 1px solid var(--line, #cdc9bc); border-radius: 4px;
 }
 .mt-dialog::backdrop { background: rgb(25 25 20 / 48%); }
-.mt-dialog-head { display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
-.mt-dialog-head h2 { margin:0; font: normal clamp(25px, 5vw, 38px)/1.15 Georgia, serif; }
-.mt-dialog-head button { background:transparent; border:1px solid var(--line,#cdc9bc); border-radius:3px; padding:6px 12px; min-height:40px; }
+.mt-dialog-head {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  position:sticky; top:calc(-1 * var(--inset)); background:inherit;
+  margin-top:calc(-1 * var(--inset)); padding:var(--inset) 0 6px;
+}
+.mt-dialog-head h2 { margin:0; font: normal clamp(24px, 5vw, 38px)/1.15 var(--serif); }
+.mt-dialog-head button { background:transparent; border:1px solid var(--line,#cdc9bc); border-radius:3px; padding:6px 12px; min-height:40px; color:var(--forest); }
 .mt-share, .mt-item-actions { display:flex; flex-wrap:wrap; gap:5px 16px; align-items:center; font:14px/1.4 system-ui,sans-serif; }
-.mt-share { margin:10px 0; }
-.mt-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 24px; }
+.mt-share { margin:4px 0 10px; }
+.mt-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; }
 .mt-item { min-width:0; border-top:1px solid var(--line,#cdc9bc); padding:14px 0 0; overflow-wrap:anywhere; }
+.mt-item a { color:var(--forest); text-underline-offset:.15em; }
 .mt-story { margin:0 0 6px; }
-.mt-item h3 { font:normal 23px/1.25 Georgia,serif; margin:0 0 10px; }
+.mt-item h3 { font:normal 23px/1.25 var(--serif); margin:0 0 14px; }
 .mt-refs { list-style:none; margin:0; padding:0; }
-.mt-refs li { margin:8px 0; }
-.mt-label, .mt-degree, .mt-edition, .mt-feedback, .mt-reader-status { font:14px/1.4 system-ui,sans-serif; }
-.mt-label, .mt-degree { color:var(--muted,#605e53); }
-.mt-label { display:block; font-weight:650; }
-.mt-degree { display:block; }
-.mt-gloss { margin: .35em 0 .8em; line-height: 1.45; }
+.mt-refs li { margin:0 0 14px; line-height:1.4; }
+.mt-refs .actions { margin:4px 0 0; gap:4px 15px; }
+.mt-refs .code { font-size:14px; }
+.mt-description, .mt-edition, .mt-feedback, .mt-reader-status { font:14px/1.4 var(--sans); }
+.mt-description { margin-bottom:3px; color:var(--quiet); }
+.mt-common { font-weight:650; color:var(--forest); }
+.mt-gloss { margin:.35em 0; line-height:1.45; }
+.mt-rest summary { cursor:pointer; color:var(--forest); font:15px/1.5 var(--sans); padding:10px 0; }
+.mt-item-actions { padding-bottom:8px; }
+.mt-item:last-child .mt-item-actions, .mt-item:nth-last-child(2):nth-child(odd) .mt-item-actions { padding-bottom:0; }
+.mt-aligned + .mt-rest .mt-other { padding-top:14px; border-top:1px solid var(--line); }
 .mt-edition strong { display: block; }
 .mt-feedback:empty, .mt-reader-status:empty { margin:0; }
 .mt-feedback:not(:empty), .mt-reader-status:not(:empty) { margin:8px 0; }
-.mt-edition { margin:10px 0; }
+.mt-edition { margin:0 0 10px; }
 .mt-manual-copy { display:block; box-sizing:border-box; width:100%; min-height:80px; }
+@media(min-width:621px) {
+  /* Story title, scene heading, one track per shared code, then independent notes. */
+  @supports (grid-template-rows:subgrid) {
+    .mt-item { display:grid; grid-template-rows:subgrid; grid-row:span calc(3 + var(--aligned)); }
+    .mt-aligned { display:grid; grid-template-rows:subgrid; grid-row:span var(--aligned); }
+  }
+}
+@media(pointer:coarse), (max-width:620px) {
+  .mt-select, .mt-copy, .mt-dialog-head button { min-height:44px; }
+  .mt-refs .actions a { display:inline-flex; align-items:center; min-height:44px; }
+}
 @media(max-width:620px) {
   .mt-grid { grid-template-columns:1fr; }
-  .mt-select, .mt-copy, .mt-dialog-head button { min-height:44px; }
+  .mt-item + .mt-item { margin-top:10px; }
+  .mt-aligned li:last-child { margin-bottom:6px; }
+  .mt-description { font-size:13px; }
 }

@@ -3,7 +3,7 @@
   "use strict";
   let entries, works, trigger, dialog, notice;
   let selected = new Set();
-  let selectionBeforeFeature = null;
+  let selectionBeforeFeature = null, featureOpener = null;
   const storageKey = "motif-comparison:" + location.pathname;
   const escape = value => String(value ?? "").replace(/[&<>"']/g,
     c => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"}[c]));
@@ -95,28 +95,63 @@
       text: lines.map(plainText).join("\n")};
   }
 
-  function refRow(occurrence, ref, type) {
+  function refRow(occurrence, ref, count) {
     const gloss = glossFor(occurrence,ref);
-    return '<li><span class="mt-label">' + type + '</span> <a href="' +
-      escape(entryURL("motif", ref.code)) + '">' + escape(ref.code) + " · " +
-      escape(ref.motif) + '</a> <span class="mt-degree">' + escape(ref.degree) + '</span>' +
-      (gloss ? '<p class="mt-gloss">' + escape(gloss) + '</p>' : '') + window.MotifReader.relatedSceneLinks(occurrence, ref) + '</li>';
+    const type = ref === occurrence ? "Primary" : "Related";
+    const shared = count < 2 ? "" : selected.size === 2 ? "Shared" : "Shared by " + count;
+    return '<li><div class="mt-description">' +
+      (shared ? '<span class="mt-common">' + shared + '</span> · ' : '') +
+      '<span class="mt-label">' + type + '</span> · <span class="mt-degree">' + escape(ref.degree) + '</span></div>' +
+      '<a href="' + escape(entryURL("motif", ref.code)) + '"><span class="code">' + escape(ref.code) +
+      '</span> · ' + escape(ref.motif) + '</a>' +
+      (gloss ? '<p class="mt-gloss">' + escape(gloss) + '</p>' : '') +
+      '<div class="actions">' + window.MotifReader.readingLinks(occurrence, ref) + '</div></li>';
   }
 
-  function comparisonCard(slug) {
-    const o = entries.get(slug), s = works.get(o.story), key = escape(slug), name = escape(o.title);
+  function comparisonCard({o, refs}, aligned, counts) {
+    const s = works.get(o.story), key = escape(o.slug), name = escape(o.title);
     const witness = supportingEditionHTML(o);
     const edition = publicationLines(s).join(" ");
     const sourceLink = s.source && /^https?:\/\//i.test(s.source)
       ? '<a href="' + escape(s.source) + '">' + edition + '</a>' : edition;
-    return '<article class="mt-item"><p class="mt-story"><a href="' +
-      escape(entryURL("story", s.id)) + '">' + titleHTML(s) + '</a></p><h3><a href="' +
-      escape(entryURL("occurrence", slug)) + '">' + name + '</a></h3><ul class="mt-refs">' +
-      refRow(o,o,"Primary") + (o.parallels || []).map(r => refRow(o,r,"Related")).join("") + '</ul>' +
+    const list = (codes, css) => codes.length ? '<ul class="mt-refs ' + css + '">' +
+      codes.map(code => refRow(o, refs.get(code), counts.get(code))).join("") + '</ul>' : "";
+    const other = [...refs.keys()].filter(code => !aligned.includes(code))
+      .sort((a,b) => counts.get(b) - counts.get(a));
+    const rest = list(other, "mt-other");
+    const fold = aligned.length && other.length && window.matchMedia("(max-width:620px)").matches;
+    return '<article class="mt-item" style="--aligned:' + aligned.length + '"><p class="mt-story"><a href="' +
+      escape(entryURL("story", s.id)) + '">' + titleHTML(s) + '</a>' +
+      (s.review?.partial ? ' <strong class="partial">Partial reading</strong>' : '') + '</p><h3><a href="' +
+      escape(entryURL("occurrence", o.slug)) + '">' + name + '</a></h3>' +
+      list(aligned, "mt-aligned") + '<div class="mt-rest">' +
+      (fold ? '<details><summary>' + other.length + (other.length === 1 ? ' other motif' : ' other motifs') +
+        '</summary>' + rest + '</details>' : rest) +
       (witness ? '<p class="mt-edition"><strong>Edition for this scene</strong> ' + witness + '</p>' :
         edition ? '<p class="mt-edition">' + sourceLink + '</p>' : '') +
       '<div class="mt-item-actions">' + copyButton("citation",key,"Copy citation","Copy citation for " + name) +
-      " " + copyButton("link",key,"Copy link","Copy link to " + name) + '</div></article>';
+      " " + copyButton("link",key,"Copy link","Copy link to " + name) + '</div></div></article>';
+  }
+
+  function comparisonGrid() {
+    // A code can be primary in one reading and related in another. Keep the
+    // original assignments intact for citations and for the story pages.
+    const counts = new Map();
+    const cards = [...selected].map(slug => {
+      const o = entries.get(slug);
+      const refs = new Map([o, ...(o.parallels || [])].map(ref => [ref.code, ref]));
+      for (const code of refs.keys()) counts.set(code, (counts.get(code) || 0) + 1);
+      return {o, refs};
+    });
+    // Preserve selection order, aligning each adjacent pair independently.
+    let html = "";
+    for (let i = 0; i < cards.length; i += 2) {
+      const pair = cards.slice(i, i + 2);
+      const aligned = [...pair[0].refs.keys()].filter(code => pair[1]?.refs.has(code))
+        .sort((a,b) => counts.get(b) - counts.get(a));
+      html += pair.map(card => comparisonCard(card, aligned, counts)).join("");
+    }
+    return html;
   }
 
   function drawDialog(message = "") {
@@ -126,8 +161,9 @@
       '<div class="mt-share">' + copyButton("comparison","","Copy comparison link","Copy comparison link") +
       " " + copyButton("citations","","Copy citations","Copy all selected citations") + '</div>' +
       '<p class="mt-feedback" data-mt-dialog-status role="status"></p><div class="mt-grid">' +
-      [...selected].map(comparisonCard).join("") + '</div>';
+      comparisonGrid() + '</div>';
     dialog.querySelector('[data-mt-dialog-status]').textContent = message;
+    dialog.scrollTop = 0;
     if (!dialog.open) dialog.showModal();
   }
 
@@ -192,7 +228,7 @@
   }
 
   function focusOpener(featured) {
-    const opener = featured ? document.querySelector("a[data-feature-comparison]") : trigger;
+    const opener = featured ? (featureOpener?.isConnected ? featureOpener : document.querySelector("a[data-feature-comparison]")) : trigger;
     opener?.focus({preventScroll:true});
   }
 
@@ -291,6 +327,7 @@
         const ids = new Set((new URL(feature.href).searchParams.get("compare") || "").split(","));
         if (ids.size >= 2 && [...ids].every(id => entries.has(id))) {
           event.preventDefault();
+          featureOpener = feature;
           openComparison(ids,true);
         }
         return;

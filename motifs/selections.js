@@ -1,0 +1,26 @@
+// Each selection links two specific incidents under a single shared code.
+window.MotifSelections = [
+  ["X1321.1.1", "sammy-spans-the-distance-between-bases", "the-snake-above-shackletons-head"],
+  ["X1215.2", "austro-gets-dog-into-the-club", "what-big-tears-the-dinosaurs-the-pet-in-the-drawing-fills-the-house"],
+  ["D2122", "levi-and-gregory-outpace-a-horse-on-foot", "peegosh-overtakes-flambeaus-duesenberg"],
+  ["E574", "the-phone-rings-as-vivian-comes-home", "moira-in-the-publishers-room"],
+  ["E338(e)", "vivian-climbs-the-stairs-humming", "old-halloweens-on-the-guna-slopes-03"],
+  ["E402.1.1.4", "vivian-climbs-the-stairs-humming", "mary-mondo-sings-cantatas"],
+  ["E728", "gulo-enters-the-bird-master", "the-three-campaigners-under-one-power"],
+  ["D1652.5", "one-more-coin-in-matthews-pocketbook", "sorel-and-the-policeman-at-the-trough"],
+  ["E422.1.11.3", "a-prospective-tenant-sees-the-orange-ghost-hands", "old-halloweens-on-the-guna-slopes-06"],
+  ["H1020", "salt-proposes-the-mountain-test", "in-the-turpentine-trees-11"],
+  ["E1", "fish-hooks-of-hesebon-05", "posterior-analytics-05"],
+  ["D200", "the-voices-in-the-broken-effigies", "mud-violet-doll-body"],
+  ["K520", "get-off-the-world-01", "square-and-above-board-08"],
+  ["E422", "szilds-hand-at-the-counter", "crag-takes-out-his-own-dead-body"],
+  ["D2072.0.5", "horns-on-their-heads-03", "cachiporro-catches-travelers-in-midstride"],
+  ["E599.3", "in-the-turpentine-trees-08", "phelan-looks-back-at-his-body"],
+  ["W152.14", "lavare-01", "the-skinny-people-of-leptophlebo-street-11"],
+  ["D1761", "maleficent-morning-last-wish", "the-man-who-lost-his-magic-10"],
+  ["X1739.4*", "the-man-who-made-models-10", "the-three-leaders-dwindle-and-break-apart"],
+  ["B211.1.3", "the-man-who-never-was-03", "royal-licorice-10"],
+  ["F111", "the-man-who-walked-through-cracks-21", "nor-limestone-islands-03"],
+  ["J1790", "or-little-ducks-each-day-10", "selenium-ghosts-of-the-eighteen-seventies-13"],
+  ["N512", "saturday-you-die-pirate-goods-below-the-cave", "tongues-of-the-matagorda-dorantes-pays-the-dragon-in-florentine-gold"]
+];

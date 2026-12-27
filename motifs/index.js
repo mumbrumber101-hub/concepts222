@@ -105,7 +105,7 @@ function indexData(data) {
 function referenceLink(r) {
   return '<a href="'+route("motif",r.code)+'"><span class="code">'+escape(r.code)+'</span> &nbsp;'+escape(r.motif)+'</a>';
 }
-window.MotifReader={escape,titleHTML,publicationHTML,editionHTML,publicationYearLabel,refLink:referenceLink, relatedSceneLinks};
+window.MotifReader={escape,titleHTML,publicationHTML,editionHTML,publicationYearLabel,refLink:referenceLink, relatedSceneLinks, readingLinks};
 function linkToRecord(s) { return "coverage.html#review-"+encodeURIComponent(s.id); }
 function checkLabel(s){return s.review?.partial?' <span class="thin">·</span> <strong class="partial">Partial reading</strong>':"";}
 function formRoute(s,form) {
@@ -266,7 +266,9 @@ function directory(state,restoredCodes=[]){
     const titleHits=exactWorks&&!state.recurring?[...exactWorks.values()].map(({story,forms})=>({
       story, form:forms.find(v=>v.title.toLowerCase()===spelling)||forms[0]
     })):[];
-    const exactCode=state.q.trim()?codeIndex.get(normalizedCode(state.q)):null;
+    const codeKey=normalizedCode(state.q);
+    const codeQuery=/^[a-z]\d[.\d]*\*?(?:\([a-z]*\)?)?$/.test(codeKey);
+    const exactCode=codeIndex.get(codeKey);
     const motifHit=state.recurring && exactCode?.stories.size<2?null:exactCode;
     const hitCount=titleHits.length+(motifHit?1:0);
     target=matchedFamily?format({kind:"motifs",letter:matchedFamily,recurring:state.recurring}):
@@ -274,21 +276,31 @@ function directory(state,restoredCodes=[]){
     const matches=txt=>words.every(w=>txt.includes(w));
     const matchedForms=new Map();
     const titleMatches=stories.filter(s=>{
-      if(exactWorks?.has(s.id) || (state.letter!=="All" && initial(s)!==state.letter))return false;
+      if(codeQuery || exactWorks?.has(s.id) || (state.letter!=="All" && initial(s)!==state.letter))return false;
       const form=namesByStory.get(s.id).find(v=>matches(v.key));
       if(form)matchedForms.set(s.id,form);
       return Boolean(form);
     });
     // In the filtered view a title search returns that work's recurring codes.
     const workIds=state.recurring && q ? new Set(exactWorks?exactWorks.keys():titleMatches.map(s=>s.id)) : null;
+    // Dotted codes are identifiers. Matching their parts as separate words
+    // also finds unrelated codes containing the same digits in another order.
+    const codeMatches=code=>normalizedCode(code).startsWith(codeKey);
     const motifMatches=available.filter(m=>{
       if((activeLetter!=="All" && m.code[0]!==activeLetter)||motifHit?.code===m.code)return false;
+      if(codeQuery)return codeMatches(m.code);
       const inWork=workIds?.size && [...m.stories].some(id=>workIds.has(id));
       if(state.recurring && exactWorks)return inWork;
-      return inWork || matches(normalize([m.code,m.name,families[m.code[0]]].join(" "))) ||
-        q && normalizedCode(m.code).startsWith(normalizedCode(state.q));
+      return inWork || matches(normalize([m.code,m.name,families[m.code[0]]].join(" ")));
     });
-    if(!isTitle && q)main.querySelector(".numbers").textContent=plural(motifMatches.length+(motifHit?1:0),"code");
+    const occurrences=q&&!state.recurring ? [...bySlug.values()].filter(o=>codeQuery ?
+      elements(o).some(ref=>codeMatches(ref.code)) : matches(searchWords.get(o.slug))) : [];
+    const storyCount=titleHits.length+(state.recurring?0:titleMatches.length);
+    const codeCount=motifMatches.length+Number(Boolean(motifHit));
+    const countText=titleHits.length?plural(titleHits.length,"matching story","matching stories"):
+      codeCount?plural(codeCount,"code"):storyCount?plural(storyCount,"matching story","matching stories"):
+      occurrences.length?plural(occurrences.length,"matching occurrence"):state.recurring?"0 recurring codes":"No matches";
+    if(!isTitle && q)main.querySelector(".numbers").textContent=countText;
     const group=isTitle?titleMatches:motifMatches;
     const slice=activeLetter==="All"?group.slice(0,state.limit):group;
     const fragments=[];
@@ -318,24 +330,24 @@ function directory(state,restoredCodes=[]){
     }
     if(slice.length<group.length)fragments.push('<button class="showmore '+(isTitle?'load':'')+'" id="more">Show '+
       Math.min(directorySize,group.length-slice.length)+' more '+(isTitle?"titles":"motifs")+'</button>');
-    let extra=0;
     if(q&&!state.recurring){
-      if(isTitle&&motifMatches.length){const related=motifMatches.slice(0,6);extra+=related.length;
-        fragments.push('<section class="extra-results"><h3>Matching motif codes</h3><ul>'+related.map(m=>'<li><a href="'+route("motif",m.code)+'"><span class="code">'+
-          escape(m.code)+'</span> · '+escape(m.name)+'</a></li>').join("")+'</ul></section>');}
-      else if(!isTitle&&titleMatches.length){extra+=Math.min(6,titleMatches.length);fragments.push('<section class="extra-results"><h3>Matching titles</h3><ul>'+
+      const seeAll=(count,kind,label)=>count>6?'<p><a href="'+escape(format({kind,q:state.q}))+'">See all '+number(count)+' matching '+label+'</a></p>':"";
+      if(isTitle&&motifMatches.length){
+        fragments.push('<section class="extra-results"><h3>Matching motif codes</h3><ul>'+motifMatches.slice(0,6).map(m=>'<li><a href="'+route("motif",m.code)+'"><span class="code">'+
+          escape(m.code)+'</span> · '+escape(m.name)+'</a></li>').join("")+'</ul>'+seeAll(codeCount,"motifs","codes")+'</section>');}
+      else if(!isTitle&&titleMatches.length){fragments.push('<section class="extra-results"><h3>Matching titles</h3><ul>'+
         titleMatches.slice(0,6).map(s=>{
           const form=matchedForms.get(s.id);
           const detail=form.type?'<small>'+formLabel(form)+' '+alternateTitle(s,form)+'</small>':"";
           return '<li><a href="'+formRoute(s,form)+'">'+titleHTML(s)+'</a>'+detail+'</li>';
-        }).join("")+'</ul></section>');}
-      const occurrences=[...bySlug.values()].filter(o=>matches(searchWords.get(o.slug)));
-      if(occurrences.length){extra+=occurrences.length;
+        }).join("")+'</ul>'+seeAll(storyCount,"titles","stories")+'</section>');}
+      if(occurrences.length){
         fragments.push('<section class="extra-results"><h3>Matching occurrences · '+number(occurrences.length)+'</h3><ul>'+
           occurrences.slice(0,state.limit).map(o=>'<li><a href="'+route("occurrence",o.slug)+'">'+escape(o.title)+'</a><small>'+titleHTML(byId.get(o.story))+'</small></li>').join("")+
           '</ul>'+(occurrences.length>state.limit?'<button class="showmore" id="moreOccurrences">Show more occurrences</button>':'')+'</section>');}
     }
-    if(!hitCount&&!group.length&&!extra){
+    const empty=!storyCount&&!codeCount&&!occurrences.length;
+    if(empty){
       if(state.recurring)fragments.push('<p class="empty">'+(exactCode?escape(exactCode.code)+' occurs in only one work.':'No recurring motifs found.')+
         ' <button type="button" id="removeFilter">Include all motifs</button></p>');
       else fragments.push('<p class="empty">No matching entries. <button type="button" id="resetSearch">Clear search</button></p>');
@@ -350,8 +362,8 @@ function directory(state,restoredCodes=[]){
     }
     positionTitleFeature(feature);
     const results=document.getElementById("results");
-    results.classList.toggle("sr",!isTitle&&!q);
-    results.textContent=q?(hitCount>1?hitCount+" exact matches for “"+state.q+"”.":hitCount?"Exact match for “"+state.q+"”.":group.length||extra?"Search results for “"+state.q+"”.":"No matching titles, motifs or occurrences.") :
+    results.classList.toggle("sr",empty||!isTitle&&!q);
+    results.textContent=q?(hitCount>1?hitCount+" exact matches for “"+state.q+"”.":hitCount?"Exact match for “"+state.q+"”.":empty?"No matching entries.":"Search results for “"+state.q+"”.") :
       activeLetter!=="All"?(isTitle?activeLetter:familyLabel(activeLetter))+' · '+plural(group.length,isTitle?"title":"code"):"";
     for(const id of ["more","moreOccurrences"]){const button=document.getElementById(id);if(button)button.onclick=()=>{
       const prior=state.limit;state.limit+=directorySize;updateAddress();draw(openMotifs(cards));
@@ -396,27 +408,55 @@ function backLink(kind) {
   return '<a class="back" data-return="'+kind+'" href="'+escape(previous?.hash||"#"+kind)+'">← '+text+'</a>';
 }
 function relatedStories(s) {
-  // A work is present only once in each motif's set, even for repeated scenes.
-  const shared=new Map();
+  const strength = {"Close parallel":3, "Analogue":2, "Broad heading":1};
+  const shared = new Map();
+  // A repeated incident never increases the count. Use the best-supported
+  // occurrence on each side and the weaker of the two grades for ranking.
   for(const m of motifs){
-    if(!m.stories.has(s.id))continue;
-    for(const id of m.stories){
+    if(!m.stories.has(s.id) || m.stories.size<2)continue;
+    const best=new Map();
+    for(const {o,r} of m.items.values()){
+      const old=best.get(o.story);
+      if(!old||strength[r.degree]>old.grade)best.set(o.story,{grade:strength[r.degree]});
+    }
+    const here=best.get(s.id);
+    for(const [id,there] of best){
       if(id===s.id)continue;
       if(!shared.has(id))shared.set(id,[]);
-      shared.get(id).push(m);
+      shared.get(id).push({m,rank:Math.min(here.grade,there.grade),bothBroad:here.grade===1&&there.grade===1});
     }
   }
-  // Stable sort leaves ties in the directory's filing order.
-  const matches=stories.filter(other=>shared.get(other.id)?.length>=2)
-    .sort((a,b)=>shared.get(b.id).length-shared.get(a.id).length);
+  const selections=new Map();
+  for(const [code,one,two] of window.MotifSelections||[]){
+    const a=bySlug.get(one),b=bySlug.get(two);
+    if(!a||!b||![a.story,b.story].includes(s.id))continue;
+    const first=a.story===s.id?a:b, second=first===a?b:a;
+    const pair=shared.get(second.story);
+    if(pair?.length===1&&pair[0].m.code===code&&pair[0].rank===3)
+      selections.set(second.story,[first.slug,second.slug]);
+  }
+  const matches=[];
+  for(const other of stories){
+    const common=shared.get(other.id),pick=selections.get(other.id);
+    if(!common || (common.length<2&&!pick))continue;
+    common.sort((a,b)=>b.rank-a.rank);
+    matches.push({other,common,pick,onlyBroad:common.every(x=>x.bothBroad),
+      close:common.filter(x=>x.rank===3).length,analogous:common.filter(x=>x.rank===2).length});
+  }
+  // Keep filing order for ties.
+  matches.sort((a,b)=>b.close-a.close||b.analogous-a.analogous||
+    Number(a.onlyBroad)-Number(b.onlyBroad)||b.common.length-a.common.length);
   if(!matches.length)return "";
   const limit=realNumber(history.state?.relatedLimit,relatedPageSize);
-  const rows=matches.map((other,i)=>{
-    const common=shared.get(other.id);
-    const codes=common.map(m=>'<a id="shared-'+other.id+'-'+escape(m.code)+'" href="'+route("motif",m.code)+'">'+
+  const rows=matches.map(({other,common,pick,onlyBroad,close},i)=>{
+    const codes=common.map(({m})=>'<a id="shared-'+other.id+'-'+escape(m.code)+'" href="'+route("motif",m.code)+'">'+
       '<span class="code">'+escape(m.code)+'</span> <span>'+escape(m.name)+'</span></a>').join("");
+    const label=pick?"Selected close parallel":onlyBroad?plural(common.length,"shared broad heading")+" only":
+      plural(common.length,"shared code")+(close?" · "+plural(close,"close parallel"):"");
+    const compare=pick?'<a class="pair-link" id="pair-'+other.id+'" data-feature-comparison href="?compare='+pick.join(",")+
+      '" aria-label="Compare scenes with '+escape(other.title)+'">Compare scenes</a>':"";
     return '<li'+(i>=limit?' hidden':'')+'><div><h3><a id="related-'+other.id+'" href="'+route("story",other.id)+'">'+
-      titleHTML(other)+'</a></h3><p class="metadata">'+plural(common.length,"shared motif")+checkLabel(other)+'</p></div>'+
+      titleHTML(other)+'</a></h3><p class="metadata">'+label+checkLabel(other)+'</p>'+compare+'</div>'+
       '<div class="shared-codes">'+codes+'</div></li>';
   }).join("");
   return '<section id="related-stories" aria-labelledby="related-heading"><h2 id="related-heading" class="secttitle">Related stories</h2>'+
@@ -437,7 +477,7 @@ function storyView(s,slug) {
   }).join("");
   const tagged=slug?occurrences.find(o=>o.slug===slug):null;
   let limit=Math.max(4,tagged?occurrences.indexOf(tagged)+1:0,realNumber(history.state?.expanded,4));
-  main.innerHTML='<header class="detailhead">'+backLink("titles")+'<p class="kicker">'+
+  main.innerHTML='<header class="detailhead">'+backLink(history.state?.lastDirectory||"titles")+'<p class="kicker">'+
     escape(s.workType&&s.workType!=="story"&&s.workType!=="shortStory"?String(s.workType).replace(/([a-z])([A-Z])/g,"$1 $2").replace(/[_-]/g," "):"Short fiction")+
     '</p><h1>'+titleHTML(s)+'</h1><p class="detailmeta">'+(year?year+'<span class="thin">/</span>':'')+
     plural(occurrences.length,"motif occurrence")+(Number.isInteger(review.scenes)?'<span class="thin">/</span>'+
@@ -511,12 +551,16 @@ function changeOrder(control) {
     history.replaceState(history.state,"",address);
     lastHash=address;
   }
-  (disclosure||main).querySelector(".compareGroups").outerHTML=motifStoryRows(m,byYear);
+  // A keyboard selection can arrive before the disclosure's queued toggle.
+  const rows=(disclosure||main).querySelector(".compareGroups");
+  if(rows)rows.outerHTML=motifStoryRows(m,byYear);
+  else if(disclosure)loadMotifReadings(disclosure);
 }
 function motifView(m,byYear){
   const letter=m.code[0], familyHash=format({kind:"motifs",letter});
   const previous=history.state?.directories?.motifs?.hash;
-  const backToResults=previous && previous!==familyHash ? backLink("motifs") : "";
+  const backToResults=history.state?.lastDirectory==="titles"?backLink("titles"):
+    previous && previous!==familyHash ? backLink("motifs") : "";
   const restoreFamily=previous===familyHash?' data-return="motifs"':"";
   main.innerHTML='<header class="detailhead"><div class="motif-returns">'+backToResults+
     '<a class="back" href="'+escape(familyHash)+'"'+restoreFamily+'>All '+escape(letter)+' readings</a></div>'+
@@ -527,15 +571,19 @@ function motifView(m,byYear){
 }
 function storePosition(focus=document.activeElement) {
   const selector=focus?.id?"#"+CSS.escape(focus.id):focus?.matches("a[href]")?'a[href="'+CSS.escape(focus.getAttribute("href"))+'"]':null;
-  const state={...history.state,position:{y:window.scrollY,selector,openCodes:openMotifs(main)}};
+  // The same story or scene can appear in several expanded readings.
+  const index=selector?Array.from(document.querySelectorAll(selector)).indexOf(focus):0;
+  const state={...history.state,position:{y:window.scrollY,selector,index,openCodes:openMotifs(main)}};
   history.replaceState(state,"");return state.position;
 }
-function navigate(hash,returnKind) {
-  const from=readRoute(),position=storePosition(),directories={...history.state?.directories};
-  if(["titles","motifs"].includes(from.kind))directories[from.kind]={hash:location.hash||route(from.kind),lettersOpen:Boolean(history.state?.lettersOpen),yearCodes:history.state?.yearCodes,...position};
+function navigate(hash,returnKind,link) {
+  const from=readRoute(),position=storePosition(link),directories={...history.state?.directories};
+  const fromDirectory=["titles","motifs"].includes(from.kind);
+  const lastDirectory=fromDirectory?from.kind:history.state?.lastDirectory;
+  if(fromDirectory)directories[from.kind]={hash:location.hash||route(from.kind),lettersOpen:Boolean(history.state?.lettersOpen),yearCodes:history.state?.yearCodes,...position};
   const back=returnKind?directories[returnKind]:null;
   if(hash===location.hash){renderPage({restore:back});return;}
-  history.pushState({directories,...(back?{position:back,lettersOpen:back.lettersOpen,yearCodes:back.yearCodes}:{})},"",hash);
+  history.pushState({directories,lastDirectory,...(back?{position:back,lettersOpen:back.lettersOpen,yearCodes:back.yearCodes}:{})},"",hash);
   renderPage({restore:back});
 }
 function renderPage({restore,initialPage=false}={}) {
@@ -556,7 +604,7 @@ function renderPage({restore,initialPage=false}={}) {
     if(!heading.isConnected || document.getElementById("dialog").open)return;
     if(restore){
       let focus=null;
-      try{focus=restore.selector?document.querySelector(restore.selector):null;}catch{}
+      try{focus=restore.selector?document.querySelectorAll(restore.selector)[restore.index||0]:null;}catch{}
       (focus||heading).focus({preventScroll:true});window.scrollTo(0,restore.y||0);
     }else if(o){
       const scene=document.getElementById("o-"+o.slug);
@@ -568,7 +616,7 @@ function renderPage({restore,initialPage=false}={}) {
   });
 }
 async function init(){
-  const response=await fetch("catalog.json?v=2",{cache:"no-cache"});
+  const response=await fetch("catalog.json?v=3",{cache:"no-cache"});
   if(!response.ok)throw Error("Could not load catalogue.");
   const data=await response.json();
   indexData(data);
@@ -583,9 +631,12 @@ async function init(){
     if(!link)return;
     const href=link.getAttribute("href")||"";
     if(href==="#main"){event.preventDefault();main.focus();return;}
-    if(!/^#(?:titles|motifs|story\/|motif\/|occurrence\/)/.test(href))return;
+    if(!/^#(?:titles|motifs|story\/|motif\/|occurrence\/)/.test(href)){
+      if(href.startsWith("coverage.html"))storePosition(link);
+      return;
+    }
     if(document.getElementById("dialog").contains(link))return;
-    event.preventDefault();navigate(href,link.dataset.return);
+    event.preventDefault();navigate(href,link.dataset.return,link);
   });
   window.addEventListener("popstate",()=>{if(lastHash!==location.hash)renderPage({restore:history.state?.position});});
   window.addEventListener("hashchange",()=>{if(lastHash!==location.hash)renderPage({restore:history.state?.position});});

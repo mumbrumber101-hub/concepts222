@@ -14,7 +14,14 @@
   },
   "a-cork-cutter-kills-the-man-who-blesses-it": 33,
   "a-dead-sailor-answers-rousse": 5,
-  "a-disciple-finds-walnuts-on-an-apple-tree": 14,
+  "a-disciple-finds-walnuts-on-an-apple-tree": {
+    "primary": 14,
+    "parallels": {
+      "F971": [
+        14
+      ]
+    }
+  },
   "a-dolphin-dictates-an-algebra": 7,
   "a-fish-and-a-horse-in-the-same-carving": 2,
   "a-glacier-on-the-reel-and-a-draft-in-the-barn": 10,
@@ -50,12 +57,26 @@
   "a-mouse-knocks-like-loretta": 11,
   "a-mynah-announces-new-bones-for-old": 12,
   "a-new-country-rises-around-the-mooring-rock": 41,
-  "a-passage-opens-in-the-rose-garden": 2,
+  "a-passage-opens-in-the-rose-garden": {
+    "primary": 2,
+    "parallels": {
+      "X1545.1(b)": [
+        2
+      ]
+    }
+  },
   "a-post-across-the-gully": 4,
   "a-prince-for-bonta": 9,
   "a-prince-in-the-role-of-his-double": 31,
   "a-promoter-sells-the-little-people-a-world": 13,
-  "a-prospective-tenant-sees-the-orange-ghost-hands": 14,
+  "a-prospective-tenant-sees-the-orange-ghost-hands": {
+    "primary": 14,
+    "parallels": {
+      "E421.1.1": [
+        14
+      ]
+    }
+  },
   "a-reporter-tests-the-bodybuilding-winner": {
     "primary": 5,
     "parallels": {
@@ -64,6 +85,9 @@
         5
       ],
       "Q0": [
+        5
+      ],
+      "H1562.2": [
         5
       ]
     }
@@ -76,7 +100,14 @@
   "a-special-condition-in-summit-city-communication-restored": 13,
   "a-special-condition-in-summit-city-crams-nose": 12,
   "a-special-condition-in-summit-city-estranged-spouses": 7,
-  "a-special-condition-in-summit-city-friends-names": 2,
+  "a-special-condition-in-summit-city-friends-names": {
+    "primary": 2,
+    "parallels": {
+      "D1785": [
+        2
+      ]
+    }
+  },
   "a-special-condition-in-summit-city-guardsmen-lose-contact": 11,
   "a-special-condition-in-summit-city-officers-nose": 6,
   "a-special-condition-in-summit-city-scaffold-command": 5,
@@ -84,6 +115,9 @@
     "primary": 14,
     "parallels": {
       "Q410": [
+        14
+      ],
+      "P510": [
         14
       ]
     }
@@ -94,7 +128,14 @@
   "a-special-condition-in-summit-city-wife-unintelligible": 3,
   "a-spectator-sees-the-hairy-hill-walk-away": 8,
   "a-stranger-might-die-laughing": 13,
-  "a-thirty-year-old-dies-at-ninety": 16,
+  "a-thirty-year-old-dies-at-ninety": {
+    "primary": 16,
+    "parallels": {
+      "F377(d)": [
+        16
+      ]
+    }
+  },
   "a-thousand-in-which-currency": 25,
   "a-traveler-tells-luna-his-death-hour": 12,
   "a-voice-tells-the-sleepers-which-world-is-real": 9,
@@ -119,7 +160,14 @@
       ]
     }
   },
-  "agata-heckles-conrad-at-his-trial": 13,
+  "agata-heckles-conrad-at-his-trial": {
+    "primary": 13,
+    "parallels": {
+      "E231.5(ca)": [
+        13
+      ]
+    }
+  },
   "agata-joins-the-laughing-ghosts": 12,
   "agnes-tastes-verys-flesh": 9,
   "al-giour-fractures-the-great-stone": 8,
@@ -133,14 +181,38 @@
       ]
     }
   },
-  "albert-takes-the-proverb-test": [
-    17,
-    18
-  ],
+  "albert-takes-the-proverb-test": {
+    "primary": [
+      17,
+      18
+    ],
+    "parallels": {
+      "J2259*(p)": [
+        17
+      ],
+      "J2470": [
+        17
+      ]
+    }
+  },
   "alberts-actuary-machine": 7,
-  "alberts-company-of-inventors": 8,
+  "alberts-company-of-inventors": {
+    "primary": 8,
+    "parallels": {
+      "X1011(bb)": [
+        8
+      ]
+    }
+  },
   "alberts-copybook-pen": 3,
-  "alberts-first-logic-machine": 5,
+  "alberts-first-logic-machine": {
+    "primary": 5,
+    "parallels": {
+      "D1610": [
+        5
+      ]
+    }
+  },
   "alberts-machine-that-isnt-afraid": 4,
   "alberts-signs-for-right-and-left": {
     "primary": 2,
@@ -161,6 +233,9 @@
       "E234.0.1": [
         2,
         7
+      ],
+      "D1810.8.2.3": [
+        2
       ]
     }
   },
@@ -229,10 +304,31 @@
   "antoinette-dresses-frederiks-wounds": 22,
   "argos-fractured-mirrors-change-the-view": 31,
   "arpad-asks-crayola-where-to-find-her-people": 9,
-  "arpads-green-snake-finishes-his-drink": 7,
+  "arpads-green-snake-finishes-his-drink": {
+    "primary": 7,
+    "parallels": {
+      "E730": [
+        7
+      ]
+    }
+  },
   "arutinov-forecasts-two-new-faculties": 3,
-  "asarlai-cannot-spend-his-gold": 9,
-  "asarlai-sends-the-kite": 10,
+  "asarlai-cannot-spend-his-gold": {
+    "primary": 9,
+    "parallels": {
+      "U60": [
+        9
+      ]
+    }
+  },
+  "asarlai-sends-the-kite": {
+    "primary": 10,
+    "parallels": {
+      "B211": [
+        10
+      ]
+    }
+  },
   "ash-buries-the-terrace-banquet": 14,
   "atrox-judges-how-much-room-the-brain-affords": 13,
   "atrox-writes-the-lives-of-people-yet-to-come": 1,
@@ -245,14 +341,35 @@
   "austro-knows-what-happened-in-a-kansas-pool-hall": 8,
   "austro-turns-two-authors-names-into-a-reply": 3,
   "austros-people-set-up-the-equator": 7,
-  "austros-rabbit-front-feet": 7,
+  "austros-rabbit-front-feet": {
+    "primary": 7,
+    "parallels": {
+      "K2310": [
+        7
+      ]
+    }
+  },
   "azazel-gets-back-into-his-cow": [
     3,
     4
   ],
-  "bagby-offers-doc-a-bet-on-chombo": 5,
+  "bagby-offers-doc-a-bet-on-chombo": {
+    "primary": 5,
+    "parallels": {
+      "K261.1": [
+        6
+      ]
+    }
+  },
   "bagbys-bout-fails-to-deliver-jerry": 9,
-  "bannock-serves-loaves-made-from-stone": 10,
+  "bannock-serves-loaves-made-from-stone": {
+    "primary": 10,
+    "parallels": {
+      "D452.1.6": [
+        10
+      ]
+    }
+  },
   "barnaby-defends-the-condition-of-his-house": 5,
   "barnaby-hears-the-vultures-wings": 19,
   "barnaby-names-the-life-in-the-mice": 16,
@@ -260,7 +377,14 @@
   "barnabys-forecast-for-the-rocket": 2,
   "barnabys-watches-stop-on-bad-time": 3,
   "barra-proposes-aura-glasses-for-the-people-who-stay": 13,
-  "bascomb-orders-breakfast-at-cahills": 1,
+  "bascomb-orders-breakfast-at-cahills": {
+    "primary": 1,
+    "parallels": {
+      "X931(ef)": [
+        1
+      ]
+    }
+  },
   "basil-falsifies-the-market-indicator": 4,
   "basils-club-companions-turn-against-him": 10,
   "bea-stages-the-witches-bonfire": 4,
@@ -272,6 +396,9 @@
     "primary": 8,
     "parallels": {
       "F770": [
+        8
+      ],
+      "F370": [
         8
       ]
     }
@@ -287,7 +414,14 @@
   },
   "beth-takes-peggys-place-at-the-window": 17,
   "betty-feeds-her-sandwich-to-the-computer": 2,
-  "big-saddles-fire": 1,
+  "big-saddles-fire": {
+    "primary": 1,
+    "parallels": {
+      "A980": [
+        1
+      ]
+    }
+  },
   "bigheart-on-horseback": 4,
   "bighearts-forecast-for-the-motorcar": 5,
   "birds-freeze-above-the-argo": 2,
@@ -299,11 +433,20 @@
     9,
     12
   ],
-  "black-lightning-in-the-study": [
-    13,
-    15,
-    17
-  ],
+  "black-lightning-in-the-study": {
+    "primary": [
+      13,
+      15,
+      17
+    ],
+    "parallels": {
+      "M211.10*(a)": [
+        13,
+        15,
+        17
+      ]
+    }
+  },
   "blackfoots-jug-of-milk": 18,
   "blackfoots-last-condition": 28,
   "blackie-remembers-the-shots": 22,
@@ -315,7 +458,14 @@
   "bonny-predicts-polycarps-death": 7,
   "bonny-takes-moysha-away-from-the-waterfront": 9,
   "bontas-answer-to-philip": 16,
-  "bontas-rogha": 25,
+  "bontas-rogha": {
+    "primary": 25,
+    "parallels": {
+      "D300": [
+        25
+      ]
+    }
+  },
   "boshel-chooses-neither-host": 1,
   "boshel-must-wait-for-chance-to-write-shakespeare": {
     "primary": 2,
@@ -332,7 +482,14 @@
   "both-olivers-answer-helen": 5,
   "bowser-and-the-lamb": 19,
   "brannagan-makes-the-divers-forget": 11,
-  "brian-goes-over-the-cliff": 10,
+  "brian-goes-over-the-cliff": {
+    "primary": 10,
+    "parallels": {
+      "K894.5*": [
+        10
+      ]
+    }
+  },
   "briar-rose-remains-fifteen-in-her-sleep": 1,
   "bridget-weighs-nothing-at-the-fair": {
     "primary": 9,
@@ -348,17 +505,48 @@
     }
   },
   "bridie-asks-colin-to-leave-her-the-castle": 4,
-  "bright-eyes-explains-his-bent-back": 14,
+  "bright-eyes-explains-his-bent-back": {
+    "primary": 14,
+    "parallels": {
+      "F251.2": [
+        14
+      ]
+    }
+  },
   "brisco-tries-to-buy-tickets-from-peggys-corpse": 1,
   "brisco-volunteers-for-the-detector": 3,
   "browning-answers-from-beyond-the-grave": 4,
-  "buford-removes-his-head": 18,
+  "buford-removes-his-head": {
+    "primary": 18,
+    "parallels": {
+      "E780": [
+        18
+      ]
+    }
+  },
   "buford-strange-comes-apart-in-their-hands": 20,
   "cachiporro-catches-travelers-in-midstride": 18,
   "cachiporro-makes-the-waves-stand-still": 15,
   "camiroi-schoolchildren-who-resist-discipline-are-hanged": 6,
-  "carnadine-questions-mccarty-about-judges": 12,
-  "carnadines-needle": 13,
+  "carnadine-questions-mccarty-about-judges": {
+    "primary": 12,
+    "parallels": {
+      "J1140": [
+        12
+      ],
+      "H50": [
+        12
+      ]
+    }
+  },
+  "carnadines-needle": {
+    "primary": 13,
+    "parallels": {
+      "D2061.2.2.3(ba)": [
+        13
+      ]
+    }
+  },
   "carol-leads-the-guests-to-the-sewer-party": 5,
   "casads-arrow-hangs-after-the-shaft-has-fallen": 2,
   "casey-borrows-the-collectors-issues-to-burn-them": 1,
@@ -394,6 +582,9 @@
     "parallels": {
       "E541": [
         9
+      ],
+      "G10": [
+        9
       ]
     }
   },
@@ -407,7 +598,14 @@
   "charles-sees-an-empty-pawnshop": 30,
   "chavo-climbs-the-overhang-in-full-armor": 10,
   "chavo-defends-the-holy-instrument-of-the-oganta": 9,
-  "chavo-makes-the-stones-dance": 6,
+  "chavo-makes-the-stones-dance": {
+    "primary": 6,
+    "parallels": {
+      "F473.2": [
+        6
+      ]
+    }
+  },
   "chavo-places-the-birds-nests-on-successive-moons": 10,
   "chavo-saves-the-hunter-from-the-king-bear": 8,
   "chiara-shapes-the-wooded-draw": [
@@ -452,9 +650,26 @@
       ]
     }
   },
-  "clem-answers-his-own-hotel-telephone": 3,
+  "clem-answers-his-own-hotel-telephone": {
+    "primary": 3,
+    "parallels": {
+      "X1215.11(a)": [
+        3
+      ],
+      "H50": [
+        3
+      ]
+    }
+  },
   "clem-eats-at-three-places": 2,
-  "clem-finds-himself-still-in-the-trade-papers": 4,
+  "clem-finds-himself-still-in-the-trade-papers": {
+    "primary": 4,
+    "parallels": {
+      "J2010": [
+        4
+      ]
+    }
+  },
   "clem-makes-two-portraits-from-one-photograph": 7,
   "clement-replies-with-the-limerick-about-the-ballplayers": 7,
   "clement-t-takes-austro-s-face-for-irish": [
@@ -463,14 +678,49 @@
   ],
   "clivendons-voice-drives-morgan-back": 7,
   "cloudy-joes-drug-store-hangs-in-the-sky": 1,
-  "club-footed-steps-follow-finnegan-across-the-water": 12,
-  "cogsworth-directs-the-cow": 3,
+  "club-footed-steps-follow-finnegan-across-the-water": {
+    "primary": 12,
+    "parallels": {
+      "D2125.1": [
+        12
+      ]
+    }
+  },
+  "cogsworth-directs-the-cow": {
+    "primary": 3,
+    "parallels": {
+      "B211": [
+        3
+      ]
+    }
+  },
   "cogsworth-once-entered-valery-moks-mind": 2,
-  "cogsworth-sees-mr-dottle-through-smirnovs-eyes": 3,
-  "coke-assumes-the-judges-identity": 14,
+  "cogsworth-sees-mr-dottle-through-smirnovs-eyes": {
+    "primary": 3,
+    "parallels": {
+      "D1331.1": [
+        3
+      ]
+    }
+  },
+  "coke-assumes-the-judges-identity": {
+    "primary": 14,
+    "parallels": {
+      "K1810": [
+        14
+      ]
+    }
+  },
   "cold-beer-in-the-empty-bar": 4,
   "collins-passes-the-bounty-hunters": 39,
-  "concourse-and-the-sod-house": 4,
+  "concourse-and-the-sod-house": {
+    "primary": 4,
+    "parallels": {
+      "X599.1*": [
+        4
+      ]
+    }
+  },
   "condillac-refuses-to-believe-he-is-dead": 9,
   "conrad-and-the-judge-echo-hexe": {
     "primary": [
@@ -484,7 +734,14 @@
       ]
     }
   },
-  "conversation-with-the-living-world": 17,
+  "conversation-with-the-living-world": {
+    "primary": 17,
+    "parallels": {
+      "D1610": [
+        17
+      ]
+    }
+  },
   "cook-mistakes-peters-voice-for-johns": [
     1,
     2,
@@ -583,7 +840,14 @@
     4
   ],
   "dig-a-crooked-hole-02": 6,
-  "dig-a-crooked-hole-03": 8,
+  "dig-a-crooked-hole-03": {
+    "primary": 8,
+    "parallels": {
+      "K581": [
+        8
+      ]
+    }
+  },
   "dig-a-crooked-hole-04": {
     "primary": [
       8,
@@ -676,22 +940,57 @@
   "dotty-plays-what-the-dancers-are-thinking": 4,
   "drakos-presents-his-made-mice": 1,
   "drakos-recoils-at-the-destruction-of-a-mouse": 8,
-  "draoi-bargains-for-a-single-year-of-riches": 6,
-  "draois-crow-takes-his-place": 5,
+  "draoi-bargains-for-a-single-year-of-riches": {
+    "primary": 6,
+    "parallels": {
+      "U60": [
+        6
+      ]
+    }
+  },
+  "draois-crow-takes-his-place": {
+    "primary": 5,
+    "parallels": {
+      "B211": [
+        5
+      ]
+    }
+  },
   "dreams-on-the-household-windows": 7,
   "dude-flashes-the-original-portraits": 18,
   "dudes-second-flash-of-the-portraits": 18,
   "duffey-drinks-against-the-coming-thirst": 19,
-  "duffey-speaks-and-the-stutter-ceases": 16,
+  "duffey-speaks-and-the-stutter-ceases": {
+    "primary": 16,
+    "parallels": {
+      "D1273": [
+        16
+      ]
+    }
+  },
   "duffey-speaks-to-his-own-likeness": 21,
   "duffeys-ashes-smoke-when-his-flesh-returns": 22,
-  "duffeys-bones-resume-the-helm": 20,
+  "duffeys-bones-resume-the-helm": {
+    "primary": 20,
+    "parallels": {
+      "E545": [
+        20
+      ]
+    }
+  },
   "duffeys-dinner-invitation": [
     28,
     33,
     36
   ],
-  "duffeys-red-peach-rod": 11,
+  "duffeys-red-peach-rod": {
+    "primary": 11,
+    "parallels": {
+      "D1314.2.4": [
+        11
+      ]
+    }
+  },
   "duffeys-voyages-take-scarcely-a-day-ashore": 35,
   "dugan-compares-the-sixth-signature-with-five-others": 5,
   "dumbo-snickers-at-elroy-and-king": 5,
@@ -705,7 +1004,14 @@
   "eimer-prepares-a-refuge-on-the-equator": 4,
   "electronic-cores-attract-or-repel-the-bat": 2,
   "elmer-offers-fulgence-half-a-minute": 12,
-  "elroy-eats-from-his-own-dog-bowl": 13,
+  "elroy-eats-from-his-own-dog-bowl": {
+    "primary": 13,
+    "parallels": {
+      "J2013(b)": [
+        13
+      ]
+    }
+  },
   "elroy-hears-the-park-gate-giggle": 11,
   "emma-collins-breaks-character": 43,
   "emperor-charles-rewards-dorantes-for-saving-spain": 10,
@@ -715,6 +1021,9 @@
     "primary": 8,
     "parallels": {
       "D440": [
+        8
+      ],
+      "G265.8.1.1*(c)": [
         8
       ]
     }
@@ -749,7 +1058,14 @@
   },
   "epikt-and-the-bird-master-fish-the-cloud-pond": 5,
   "epikt-changes-bodies-and-keeps-the-injury": 8,
-  "epikt-collects-austros-royalties": 7,
+  "epikt-collects-austros-royalties": {
+    "primary": 7,
+    "parallels": {
+      "P400": [
+        7
+      ]
+    }
+  },
   "epikt-directs-his-own-assembly": 4,
   "epikt-gets-stuck-on-the-last-rhyme": [
     3,
@@ -760,7 +1076,14 @@
     8
   ],
   "epiktistes-compares-reports-of-apparitions-at-death": 10,
-  "eppel-answers-its-inventor": 2,
+  "eppel-answers-its-inventor": {
+    "primary": 2,
+    "parallels": {
+      "D1610": [
+        2
+      ]
+    }
+  },
   "eratosthenes-makes-fourteen-people": 6,
   "eustace-means-to-wash-his-hands": 2,
   "eva-chooses-a-long-sleep-in-the-ice": 3,
@@ -768,14 +1091,28 @@
   "ex-reads-the-answer-on-the-box": 8,
   "ex-supplies-two-rocks-to-witness-his-motor": 6,
   "eye-hears-the-world-ending": 7,
-  "faces-in-the-earth-night-cloud": 9,
+  "faces-in-the-earth-night-cloud": {
+    "primary": 9,
+    "parallels": {
+      "D1825.1.2(h)": [
+        9
+      ]
+    }
+  },
   "fairbridge-finds-judy-through-the-reeds": 4,
   "fairbridge-forgets-his-nightly-visits": 1,
   "fairbridge-gives-the-volcano-the-signal": 14,
   "fairbridges-mind-remains-with-his-wife": 15,
   "fairgoers-bet-on-five-days-of-bicycle-racing": 5,
   "familiar-faces-in-the-frost-glass": 6,
-  "father-briton-advises-an-escort": 21,
+  "father-briton-advises-an-escort": {
+    "primary": 21,
+    "parallels": {
+      "J50": [
+        21
+      ]
+    }
+  },
   "felicity-defends-timothy": 1,
   "finnegan-asks-saxon-for-one-last-quip": 9,
   "finnegan-orders-a-hundred-oysters": 12,
@@ -787,9 +1124,23 @@
   "fish-hooks-of-hesebon-03": 11,
   "fish-hooks-of-hesebon-04": 12,
   "fish-hooks-of-hesebon-05": 16,
-  "fish-hooks-of-hesebon-06": 17,
+  "fish-hooks-of-hesebon-06": {
+    "primary": 17,
+    "parallels": {
+      "F401.3": [
+        17
+      ]
+    }
+  },
   "fish-hooks-of-hesebon-07": 18,
-  "fish-salute-the-argos-passengers": 24,
+  "fish-salute-the-argos-passengers": {
+    "primary": 24,
+    "parallels": {
+      "B200": [
+        24
+      ]
+    }
+  },
   "fish-tailed-women-on-the-galaxy-maps": 1,
   "five-seconds-at-moonwick": 2,
   "flagman-tells-shakelton-where-his-search-will-fail": [
@@ -811,7 +1162,14 @@
   "flight-in-the-first-age": 15,
   "floating-justice-promises-the-weakest-a-treasure": 2,
   "florin-converses-with-his-newspaper": 1,
-  "forgotten-parades-fill-the-gap-between-house-and-garages": 11,
+  "forgotten-parades-fill-the-gap-between-house-and-garages": {
+    "primary": 11,
+    "parallels": {
+      "E535": [
+        11
+      ]
+    }
+  },
   "four-rogha-from-one": {
     "primary": 11,
     "parallels": {
@@ -822,7 +1180,14 @@
   },
   "four-words-in-thirty-pages": 7,
   "frank-sees-the-bunker-escape": 12,
-  "franks-substitute-in-the-mansion": 11,
+  "franks-substitute-in-the-mansion": {
+    "primary": 11,
+    "parallels": {
+      "K527": [
+        11
+      ]
+    }
+  },
   "franks-ten-minute-son": 22,
   "fred-frost-tries-to-remember-his-night": 4,
   "frederik-names-the-hidden-planets": 17,
@@ -845,7 +1210,14 @@
   },
   "gahn-admits-what-it-eats": 16,
   "gahn-fills-the-suggestion-accumulator": 3,
-  "gahn-makes-tell-the-wealthiest-man": 8,
+  "gahn-makes-tell-the-wealthiest-man": {
+    "primary": 8,
+    "parallels": {
+      "U60": [
+        8
+      ]
+    }
+  },
   "gahn-reads-tells-unspoken-list": 6,
   "galli-explains-why-the-males-approach": [
     13,
@@ -896,14 +1268,28 @@
   ],
   "georgina-answers-the-worm-instructor": 12,
   "georgina-carries-brian": 11,
-  "get-off-the-world-01": 20,
+  "get-off-the-world-01": {
+    "primary": 20,
+    "parallels": {
+      "K1860": [
+        20
+      ]
+    }
+  },
   "get-off-the-world-02": 8,
   "get-off-the-world-03": 16,
   "get-off-the-world-04": 11,
   "get-off-the-world-05": 13,
   "get-off-the-world-06": 15,
   "get-off-the-world-07": 15,
-  "get-off-the-world-08": 20,
+  "get-off-the-world-08": {
+    "primary": 20,
+    "parallels": {
+      "K335.0.5": [
+        18
+      ]
+    }
+  },
   "get-off-the-world-09": 20,
   "ginger-speaks-from-beneath-the-water": 6,
   "ginny-outshouts-susanna-shonk": 1,
@@ -947,7 +1333,14 @@
   },
   "glass-witches-fly-in-hobbles-workshop": 5,
   "gobbo-is-chosen-to-break-the-playing-barrier": 3,
-  "gobbo-swallows-the-ball": 4,
+  "gobbo-swallows-the-ball": {
+    "primary": 4,
+    "parallels": {
+      "X1341.1*": [
+        4
+      ]
+    }
+  },
   "gold-and-banknotes-for-eva": 7,
   "goldbeater-answers-cris-about-who-made-him": {
     "primary": 8,
@@ -1033,6 +1426,9 @@
       ],
       "E544.1": [
         14
+      ],
+      "H1433": [
+        14
       ]
     }
   },
@@ -1053,20 +1449,58 @@
     }
   },
   "gray-ghost-a-reminiscence-12": 20,
-  "gray-ghost-a-reminiscence-13": [
-    19,
-    22
-  ],
+  "gray-ghost-a-reminiscence-13": {
+    "primary": [
+      19,
+      22
+    ],
+    "parallels": {
+      "E402.1.3": [
+        22
+      ]
+    }
+  },
   "gray-squirrels-pack-for-the-arrival-of-the-reds": 2,
   "great-day-in-the-morning-01": 2,
   "great-day-in-the-morning-02": 3,
   "great-day-in-the-morning-03": 4,
-  "great-day-in-the-morning-04": 8,
-  "great-day-in-the-morning-05": 9,
+  "great-day-in-the-morning-04": {
+    "primary": 8,
+    "parallels": {
+      "D2137": [
+        8
+      ]
+    }
+  },
+  "great-day-in-the-morning-05": {
+    "primary": 9,
+    "parallels": {
+      "D2135.0.2": [
+        9
+      ],
+      "X1651.4.2*": [
+        9
+      ]
+    }
+  },
   "great-day-in-the-morning-06": 10,
   "great-day-in-the-morning-07": 12,
-  "great-day-in-the-morning-08": 14,
-  "great-day-in-the-morning-09": 15,
+  "great-day-in-the-morning-08": {
+    "primary": 14,
+    "parallels": {
+      "F990": [
+        14
+      ]
+    }
+  },
+  "great-day-in-the-morning-09": {
+    "primary": 15,
+    "parallels": {
+      "F990": [
+        15
+      ]
+    }
+  },
   "great-day-in-the-morning-10": 18,
   "great-day-in-the-morning-11": 21,
   "great-day-in-the-morning-12": 22,
@@ -1107,7 +1541,14 @@
   "griselda-chooses-the-paris-exit": 18,
   "griselda-enters-the-workshop-country": 13,
   "gulo-enters-the-bird-master": 8,
-  "gunboat-smith-argues-with-the-masters": 33,
+  "gunboat-smith-argues-with-the-masters": {
+    "primary": 33,
+    "parallels": {
+      "B211.1.7": [
+        33
+      ]
+    }
+  },
   "gunboat-smith-guards-the-argo": {
     "primary": 29,
     "parallels": {
@@ -1147,6 +1588,9 @@
     "parallels": {
       "K1971": [
         6
+      ],
+      "F473": [
+        6
       ]
     }
   },
@@ -1163,7 +1607,14 @@
     }
   },
   "hand-of-the-potter-an-idyll-07": 11,
-  "hand-of-the-potter-an-idyll-08": 14,
+  "hand-of-the-potter-an-idyll-08": {
+    "primary": 14,
+    "parallels": {
+      "F531.2": [
+        14
+      ]
+    }
+  },
   "hand-of-the-potter-an-idyll-09": {
     "primary": [
       16,
@@ -1184,6 +1635,9 @@
     "parallels": {
       "D1273.1.3": [
         18
+      ],
+      "E0": [
+        18
       ]
     }
   },
@@ -1203,7 +1657,14 @@
   "handful-of-fire-01": 11,
   "handful-of-fire-02": 4,
   "handful-of-fire-03": 8,
-  "handful-of-fire-04": 10,
+  "handful-of-fire-04": {
+    "primary": 10,
+    "parallels": {
+      "K1887": [
+        11
+      ]
+    }
+  },
   "handful-of-fire-05": {
     "primary": 12,
     "parallels": {
@@ -1216,27 +1677,75 @@
   "harry-sees-a-boyhood-self-with-his-head-half-severed": 12,
   "harrys-blow-to-the-mouse-hurts-drakos": 14,
   "harrys-public-opposition": 16,
-  "haruspex-01": 1,
+  "haruspex-01": {
+    "primary": 1,
+    "parallels": {
+      "B147": [
+        1
+      ],
+      "D1311.10.1": [
+        1
+      ]
+    }
+  },
   "haruspex-02": 7,
   "haruspex-03": 8,
   "haruspex-04": 10,
-  "haruspex-05": 11,
-  "haruspex-06": 16,
+  "haruspex-05": {
+    "primary": 11,
+    "parallels": {
+      "D1310": [
+        12
+      ],
+      "D1311": [
+        11
+      ]
+    }
+  },
+  "haruspex-06": {
+    "primary": 16,
+    "parallels": {
+      "D1311": [
+        17
+      ]
+    }
+  },
   "haruspex-07": 17,
   "haruspex-08": 18,
   "haruspex-09": 19,
   "haruspex-10": 21,
   "hayden-describes-weasels-drinking-sleepers-blood": 5,
   "heart-grow-fonder-01": 3,
-  "heart-grow-fonder-02": 4,
+  "heart-grow-fonder-02": {
+    "primary": 4,
+    "parallels": {
+      "K1500": [
+        4
+      ]
+    }
+  },
   "heart-grow-fonder-03": 12,
   "heart-grow-fonder-04": 15,
   "heart-grow-fonder-05": 16,
   "heart-grow-fonder-06": 17,
-  "heart-grow-fonder-07": 19,
+  "heart-grow-fonder-07": {
+    "primary": 19,
+    "parallels": {
+      "K1223.3": [
+        19
+      ]
+    }
+  },
   "heart-grow-fonder-08": 24,
   "heart-grow-fonder-09": 26,
-  "heart-grow-fonder-10": 28,
+  "heart-grow-fonder-10": {
+    "primary": 28,
+    "parallels": {
+      "K1699*(j)": [
+        28
+      ]
+    }
+  },
   "heart-grow-fonder-11": 29,
   "heart-of-stone-dear-01": {
     "primary": 2,
@@ -1246,8 +1755,22 @@
       ]
     }
   },
-  "heart-of-stone-dear-02": 5,
-  "heart-of-stone-dear-03": 3,
+  "heart-of-stone-dear-02": {
+    "primary": 5,
+    "parallels": {
+      "K1860": [
+        5
+      ]
+    }
+  },
+  "heart-of-stone-dear-03": {
+    "primary": 3,
+    "parallels": {
+      "D838": [
+        3
+      ]
+    }
+  },
   "heart-of-stone-dear-04": {
     "primary": 9,
     "parallels": {
@@ -1263,7 +1786,14 @@
   "heart-of-stone-dear-05": 8,
   "heart-of-stone-dear-06": 12,
   "heart-of-stone-dear-07": 15,
-  "heart-of-stone-dear-08": 17,
+  "heart-of-stone-dear-08": {
+    "primary": 17,
+    "parallels": {
+      "D1350": [
+        17
+      ]
+    }
+  },
   "heart-of-stone-dear-09": {
     "primary": 19,
     "parallels": {
@@ -1282,6 +1812,9 @@
     "primary": 21,
     "parallels": {
       "D1323.4": [
+        21
+      ],
+      "D1323": [
         21
       ]
     }
@@ -1320,7 +1853,14 @@
     }
   },
   "heros-plays-what-his-father-thinks": 12,
-  "hexe-kills-conrad-in-the-courtroom": 16,
+  "hexe-kills-conrad-in-the-courtroom": {
+    "primary": 16,
+    "parallels": {
+      "P511": [
+        16
+      ]
+    }
+  },
   "hexe-knows-the-name-of-the-quarry": 6,
   "hexe-works-agata-into-a-fury": 12,
   "high-plains-annexes-a-million-names": [
@@ -1333,7 +1873,14 @@
     15,
     16
   ],
-  "hobble-puts-his-double-to-work": 10,
+  "hobble-puts-his-double-to-work": {
+    "primary": 10,
+    "parallels": {
+      "D1601": [
+        10
+      ]
+    }
+  },
   "hodl-identifies-the-diamond-dealer": 5,
   "hodl-reads-his-life-line": 2,
   "hodl-submits-to-a-search": 15,
@@ -1357,9 +1904,26 @@
   "hooligs-04": 9,
   "hooligs-05": 6,
   "hooligs-06": 11,
-  "hooligs-07": 16,
+  "hooligs-07": {
+    "primary": 16,
+    "parallels": {
+      "F770": [
+        16
+      ],
+      "X1035": [
+        17
+      ]
+    }
+  },
   "horaces-left-hand-telephones": 12,
-  "horns-on-their-heads-01": 2,
+  "horns-on-their-heads-01": {
+    "primary": 2,
+    "parallels": {
+      "D1717": [
+        2
+      ]
+    }
+  },
   "horns-on-their-heads-02": {
     "primary": 4,
     "parallels": {
@@ -1370,6 +1934,9 @@
         4
       ],
       "D1273": [
+        4
+      ],
+      "D1427.1": [
         4
       ]
     }
@@ -1407,6 +1974,9 @@
     "parallels": {
       "D2060": [
         15
+      ],
+      "D2149.1.1": [
+        15
       ]
     }
   },
@@ -1438,6 +2008,9 @@
         3,
         21,
         25
+      ],
+      "H210": [
+        21
       ]
     }
   },
@@ -1445,6 +2018,9 @@
     "primary": 22,
     "parallels": {
       "P510": [
+        22
+      ],
+      "D2050": [
         22
       ]
     }
@@ -1457,7 +2033,14 @@
       ]
     }
   },
-  "horns-on-their-heads-15": 25,
+  "horns-on-their-heads-15": {
+    "primary": 25,
+    "parallels": {
+      "G303.4.1.6": [
+        25
+      ]
+    }
+  },
   "horns-on-their-heads-16": 27,
   "hound-dogs-ear-01": 4,
   "hound-dogs-ear-02": {
@@ -1465,23 +2048,53 @@
     "parallels": {
       "V70": [
         5
+      ],
+      "D1766": [
+        5
       ]
     }
   },
   "hound-dogs-ear-03": 19,
-  "hound-dogs-ear-04": [
-    7,
-    18,
-    36
-  ],
+  "hound-dogs-ear-04": {
+    "primary": [
+      7,
+      18,
+      36
+    ],
+    "parallels": {
+      "F540": [
+        7,
+        18,
+        36
+      ],
+      "D1331.1": [
+        18,
+        36
+      ]
+    }
+  },
   "hound-dogs-ear-05": 9,
   "hound-dogs-ear-06": 11,
   "hound-dogs-ear-07": 34,
   "hound-dogs-ear-08": 17,
-  "hound-dogs-ear-09": 14,
+  "hound-dogs-ear-09": {
+    "primary": 14,
+    "parallels": {
+      "X931(b)": [
+        14
+      ]
+    }
+  },
   "hound-dogs-ear-10": 16,
   "hound-dogs-ear-11": 21,
-  "hound-dogs-ear-12": 21,
+  "hound-dogs-ear-12": {
+    "primary": 21,
+    "parallels": {
+      "R100": [
+        36
+      ]
+    }
+  },
   "hound-dogs-ear-13": 26,
   "hound-dogs-ear-14": 24,
   "hound-dogs-ear-15": 27,
@@ -1497,8 +2110,22 @@
     10
   ],
   "how-they-gave-it-back-01": 1,
-  "how-they-gave-it-back-02": 2,
-  "how-they-gave-it-back-03": 4,
+  "how-they-gave-it-back-02": {
+    "primary": 2,
+    "parallels": {
+      "X599.1*": [
+        2
+      ]
+    }
+  },
+  "how-they-gave-it-back-03": {
+    "primary": 4,
+    "parallels": {
+      "P500": [
+        4
+      ]
+    }
+  },
   "how-they-gave-it-back-04": 12,
   "how-they-gave-it-back-05": 10,
   "hsu-recalls-the-forecast-of-the-wells-failure": 3,
@@ -1514,7 +2141,17 @@
   "i-dont-like-you-05": 10,
   "i-dont-like-you-06": 12,
   "i-dont-like-you-07": 19,
-  "i-dont-like-you-08": 23,
+  "i-dont-like-you-08": {
+    "primary": 23,
+    "parallels": {
+      "H210": [
+        23
+      ],
+      "N610": [
+        23
+      ]
+    }
+  },
   "i-dont-like-you-09": 25,
   "i-dont-like-you-10": [
     24,
@@ -1539,9 +2176,23 @@
   "ifrit-05": 13,
   "ifrit-06": 14,
   "ifrit-07": 18,
-  "ifrit-08": 22,
+  "ifrit-08": {
+    "primary": 22,
+    "parallels": {
+      "F802.1": [
+        22
+      ]
+    }
+  },
   "ifrit-09": 20,
-  "ifrit-10": 21,
+  "ifrit-10": {
+    "primary": 21,
+    "parallels": {
+      "J2470": [
+        21
+      ]
+    }
+  },
   "ildy-gives-basil-one-dollar-after-his-million-dollar-gift": {
     "primary": 11,
     "parallels": {
@@ -1552,11 +2203,35 @@
     }
   },
   "ill-see-it-done-and-then-ill-die-01": 2,
-  "ill-see-it-done-and-then-ill-die-02": 3,
+  "ill-see-it-done-and-then-ill-die-02": {
+    "primary": 3,
+    "parallels": {
+      "E765.3": [
+        3
+      ]
+    }
+  },
   "ill-see-it-done-and-then-ill-die-03": 12,
   "ill-see-it-done-and-then-ill-die-04": 14,
-  "ill-see-it-done-and-then-ill-die-05": 16,
-  "ill-see-it-done-and-then-ill-die-06": 17,
+  "ill-see-it-done-and-then-ill-die-05": {
+    "primary": 16,
+    "parallels": {
+      "K2310": [
+        16
+      ]
+    }
+  },
+  "ill-see-it-done-and-then-ill-die-06": {
+    "primary": 17,
+    "parallels": {
+      "N384": [
+        17
+      ],
+      "J2470": [
+        17
+      ]
+    }
+  },
   "ill-see-it-done-and-then-ill-die-07": 18,
   "ill-see-it-done-and-then-ill-die-08": 19,
   "in-the-turpentine-trees-01": 3,
@@ -1565,8 +2240,25 @@
   "in-the-turpentine-trees-04": 11,
   "in-the-turpentine-trees-05": 13,
   "in-the-turpentine-trees-06": 15,
-  "in-the-turpentine-trees-07": 17,
-  "in-the-turpentine-trees-08": 18,
+  "in-the-turpentine-trees-07": {
+    "primary": 17,
+    "parallels": {
+      "M341": [
+        14
+      ],
+      "D1402": [
+        17
+      ]
+    }
+  },
+  "in-the-turpentine-trees-08": {
+    "primary": 18,
+    "parallels": {
+      "E722": [
+        18
+      ]
+    }
+  },
   "in-the-turpentine-trees-09": 20,
   "in-the-turpentine-trees-10": 21,
   "in-the-turpentine-trees-11": 22,
@@ -1620,38 +2312,103 @@
       ]
     }
   },
-  "inventions-bright-and-new-10": 19,
+  "inventions-bright-and-new-10": {
+    "primary": 19,
+    "parallels": {
+      "E722": [
+        19
+      ]
+    }
+  },
   "irene-loses-her-style-even-in-death": [
     9,
     18
   ],
-  "ishmael-guides-children-to-the-barrens": 32,
-  "ishmael-impersonates-peelers-son": 33,
-  "ishmael-passes-for-a-dog": 30,
+  "ishmael-guides-children-to-the-barrens": {
+    "primary": 32,
+    "parallels": {
+      "X912(i)": [
+        32
+      ]
+    }
+  },
+  "ishmael-impersonates-peelers-son": {
+    "primary": 33,
+    "parallels": {
+      "D2031": [
+        33
+      ]
+    }
+  },
+  "ishmael-passes-for-a-dog": {
+    "primary": 30,
+    "parallels": {
+      "P230": [
+        30
+      ]
+    }
+  },
   "ishmael-senses-the-hunters-smelling-him": 36,
   "ishmael-whistles-before-birth": {
     "primary": 29,
     "parallels": {
       "T550.2": [
         29
+      ],
+      "X912(i)": [
+        29
       ]
     }
   },
-  "ishmaels-straight-run": 37,
+  "ishmaels-straight-run": {
+    "primary": 37,
+    "parallels": {
+      "J21": [
+        37
+      ]
+    }
+  },
   "izzard-says-minnie-jo-kept-refusing-him": 4,
   "jack-bangs-eyes-01": 2,
   "jack-bangs-eyes-02": 3,
   "jack-bangs-eyes-03": 4,
   "jack-bangs-eyes-04": 5,
-  "jack-bangs-eyes-05": 25,
+  "jack-bangs-eyes-05": {
+    "primary": 25,
+    "parallels": {
+      "F235.4.1(a)": [
+        25
+      ],
+      "C943": [
+        25
+      ],
+      "W181": [
+        25
+      ]
+    }
+  },
   "jack-bangs-eyes-06": 11,
   "jack-bangs-eyes-07": 12,
   "jack-bangs-eyes-08": 13,
   "jack-bangs-eyes-09": 16,
   "jack-bangs-eyes-10": 18,
   "jack-bangs-eyes-11": 19,
-  "jack-bangs-eyes-12": 20,
-  "jack-bangs-eyes-13": 21,
+  "jack-bangs-eyes-12": {
+    "primary": 20,
+    "parallels": {
+      "X938(b)": [
+        20
+      ]
+    }
+  },
+  "jack-bangs-eyes-13": {
+    "primary": 21,
+    "parallels": {
+      "N0": [
+        21
+      ]
+    }
+  },
   "jack-bangs-eyes-14": 22,
   "jack-bangs-eyes-15": 28,
   "jack-bangs-eyes-16": 30,
@@ -1663,7 +2420,14 @@
   "jaime-trots-a-thousand-paces-a-minute": 2,
   "janine-foresees-her-last-day-with-ishmael": 35,
   "janine-leaves-childbearing-to-morgan": 16,
-  "janine-leaves-in-the-sweepers-cart": 39,
+  "janine-leaves-in-the-sweepers-cart": {
+    "primary": 39,
+    "parallels": {
+      "K1875": [
+        39
+      ]
+    }
+  },
   "janine-turns-the-inspectors-command": 7,
   "janines-flowers-take-sides": 6,
   "jasher-foretells-the-mouses-thunder": 14,
@@ -1708,9 +2472,23 @@
   ],
   "john-salt-01": 4,
   "john-salt-02": 7,
-  "john-salt-03": 8,
+  "john-salt-03": {
+    "primary": 8,
+    "parallels": {
+      "K1970": [
+        8
+      ]
+    }
+  },
   "john-salt-04": 9,
-  "john-salt-05": 11,
+  "john-salt-05": {
+    "primary": 11,
+    "parallels": {
+      "K1870": [
+        11
+      ]
+    }
+  },
   "john-salt-06": 12,
   "john-salt-07": 15,
   "john-salt-08": 16,
@@ -1723,7 +2501,14 @@
     }
   },
   "john-salt-10": 19,
-  "john-thatcher-lays-his-hands-on-judy": 10,
+  "john-thatcher-lays-his-hands-on-judy": {
+    "primary": 10,
+    "parallels": {
+      "E1": [
+        10
+      ]
+    }
+  },
   "johnny-crookedhouse-01": 2,
   "johnny-crookedhouse-02": 3,
   "johnny-crookedhouse-03": 4,
@@ -1806,7 +2591,14 @@
   "junkyard-thoughts-09": 17,
   "junkyard-thoughts-10": 19,
   "junkyard-thoughts-11": 21,
-  "junkyard-thoughts-12": 22,
+  "junkyard-thoughts-12": {
+    "primary": 22,
+    "parallels": {
+      "D300": [
+        22
+      ]
+    }
+  },
   "junkyard-thoughts-13": 24,
   "junkyard-thoughts-14": 25,
   "junkyard-thoughts-15": 29,
@@ -1819,6 +2611,9 @@
       "D1825.4": [
         2,
         5
+      ],
+      "F235": [
+        2
       ]
     }
   },
@@ -1883,10 +2678,31 @@
   "landmaster-tells-a-joke-about-the-chiefs-wife": 10,
   "landmaster-thanks-barnaby-for-his-verdict": 8,
   "lands-lost-to-the-exhibitionists": 12,
-  "last-laugh-01": 2,
+  "last-laugh-01": {
+    "primary": 2,
+    "parallels": {
+      "C900": [
+        2
+      ]
+    }
+  },
   "last-laugh-02": 3,
-  "last-laugh-03": 4,
-  "last-laugh-04": 4,
+  "last-laugh-03": {
+    "primary": 4,
+    "parallels": {
+      "X100": [
+        4
+      ]
+    }
+  },
+  "last-laugh-04": {
+    "primary": 4,
+    "parallels": {
+      "J1262": [
+        4
+      ]
+    }
+  },
   "last-laugh-05": {
     "primary": 5,
     "parallels": {
@@ -1898,10 +2714,38 @@
   },
   "last-laugh-06": 7,
   "last-laugh-07": 9,
-  "last-laugh-08": 12,
-  "last-laugh-09": 14,
-  "last-laugh-10": 17,
-  "last-laugh-11": 18,
+  "last-laugh-08": {
+    "primary": 12,
+    "parallels": {
+      "J1250": [
+        12
+      ]
+    }
+  },
+  "last-laugh-09": {
+    "primary": 14,
+    "parallels": {
+      "E780": [
+        14
+      ]
+    }
+  },
+  "last-laugh-10": {
+    "primary": 17,
+    "parallels": {
+      "M341.1": [
+        17
+      ]
+    }
+  },
+  "last-laugh-11": {
+    "primary": 18,
+    "parallels": {
+      "J1250": [
+        18
+      ]
+    }
+  },
   "laughing-princes-desert-and-spring": {
     "primary": 19,
     "parallels": {
@@ -1980,10 +2824,24 @@
       ]
     }
   },
-  "live-it-again-05": 7,
+  "live-it-again-05": {
+    "primary": 7,
+    "parallels": {
+      "K2310": [
+        7
+      ]
+    }
+  },
   "live-it-again-06": 8,
   "live-it-again-07": 9,
-  "live-it-again-08": 11,
+  "live-it-again-08": {
+    "primary": 11,
+    "parallels": {
+      "J1540": [
+        11
+      ]
+    }
+  },
   "long-john-remembers-marseille": 12,
   "long-teeth-01": 2,
   "long-teeth-02": 6,
@@ -1991,16 +2849,37 @@
   "long-teeth-04": 8,
   "long-teeth-05": 9,
   "long-teeth-06": 11,
-  "long-teeth-07": 12,
+  "long-teeth-07": {
+    "primary": 12,
+    "parallels": {
+      "B520": [
+        12
+      ]
+    }
+  },
   "long-teeth-08": 18,
   "long-teeth-09": 21,
   "long-teeth-10": 22,
-  "lonnie-takes-the-throne-as-sigismund": 2,
+  "lonnie-takes-the-throne-as-sigismund": {
+    "primary": 2,
+    "parallels": {
+      "P500": [
+        2
+      ]
+    }
+  },
   "lord-torpedo-lord-gyroscope-a-chemist-sends-the-drug-for-kindness": [
     2,
     4
   ],
-  "lord-torpedo-lord-gyroscope-adjoining-fields": 8,
+  "lord-torpedo-lord-gyroscope-adjoining-fields": {
+    "primary": 8,
+    "parallels": {
+      "X1796.4*": [
+        8
+      ]
+    }
+  },
   "lord-torpedo-lord-gyroscope-broadcasts-through-the-soles": 23,
   "lord-torpedo-lord-gyroscope-domestic-clock": [
     20,
@@ -2019,6 +2898,12 @@
       "K1699*(j)": [
         24,
         25
+      ],
+      "D1601.18": [
+        25
+      ],
+      "K500": [
+        25
       ]
     }
   },
@@ -2027,7 +2912,14 @@
     25
   ],
   "lord-torpedo-lord-gyroscope-schoolboy-skills": 6,
-  "lord-torpedo-lord-gyroscope-six-daily-meals": 4,
+  "lord-torpedo-lord-gyroscope-six-daily-meals": {
+    "primary": 4,
+    "parallels": {
+      "X1796.4*": [
+        4
+      ]
+    }
+  },
   "lord-torpedo-lord-gyroscope-solid-music": [
     17,
     26
@@ -2073,8 +2965,22 @@
   "lorenzo-employs-the-guardian-dragons-father": 11,
   "loretta-breathes-and-laughs": 4,
   "loretta-reports-what-house-mice-do": 6,
-  "loretta-sheds-sawdust-when-she-winks": 10,
-  "loretta-sheen-joins-in-from-her-sawdust-body": 10,
+  "loretta-sheds-sawdust-when-she-winks": {
+    "primary": 10,
+    "parallels": {
+      "F480": [
+        10
+      ]
+    }
+  },
+  "loretta-sheen-joins-in-from-her-sawdust-body": {
+    "primary": 10,
+    "parallels": {
+      "D1610": [
+        10
+      ]
+    }
+  },
   "love-affair-with-ten-thousand-springs-01": {
     "primary": 1,
     "parallels": {
@@ -2102,7 +3008,17 @@
     }
   },
   "love-affair-with-ten-thousand-springs-08": 16,
-  "love-affair-with-ten-thousand-springs-09": 19,
+  "love-affair-with-ten-thousand-springs-09": {
+    "primary": 19,
+    "parallels": {
+      "F420.1.4": [
+        19
+      ],
+      "D535": [
+        19
+      ]
+    }
+  },
   "love-affair-with-ten-thousand-springs-10": 21,
   "love-affair-with-ten-thousand-springs-11": 22,
   "love-affair-with-ten-thousand-springs-12": {
@@ -2134,7 +3050,14 @@
     }
   },
   "love-affair-with-ten-thousand-springs-16": 30,
-  "lundquists-two-images-leave-the-bar": 1,
+  "lundquists-two-images-leave-the-bar": {
+    "primary": 1,
+    "parallels": {
+      "E723.7.1": [
+        1
+      ]
+    }
+  },
   "lustlife-and-anwalt-exchange-the-guards-ritual-lines": 32,
   "mad-man-01": 1,
   "mad-man-02": 2,
@@ -2149,6 +3072,9 @@
     "parallels": {
       "P400": [
         18,
+        19
+      ],
+      "K172": [
         19
       ]
     }
@@ -2171,9 +3097,30 @@
   "magazine-section-01": 3,
   "magazine-section-02": 5,
   "magazine-section-03": 10,
-  "magazine-section-04": 11,
-  "magazine-section-05": 14,
-  "magazine-section-06": 15,
+  "magazine-section-04": {
+    "primary": 11,
+    "parallels": {
+      "F50": [
+        11
+      ]
+    }
+  },
+  "magazine-section-05": {
+    "primary": 14,
+    "parallels": {
+      "X916(a)": [
+        14
+      ]
+    }
+  },
+  "magazine-section-06": {
+    "primary": 15,
+    "parallels": {
+      "D1652": [
+        15
+      ]
+    }
+  },
   "magazine-section-07": 16,
   "magazine-section-08": 18,
   "magazine-section-09": {
@@ -2181,12 +3128,22 @@
     "parallels": {
       "V222": [
         20
+      ],
+      "D1810.8.2.2": [
+        20
       ]
     }
   },
   "magazine-section-10": 21,
   "magazine-section-11": 23,
-  "magazine-section-12": 29,
+  "magazine-section-12": {
+    "primary": 29,
+    "parallels": {
+      "E723.4": [
+        29
+      ]
+    }
+  },
   "magdalen-brings-back-the-buck": 2,
   "magdalen-locates-the-buck": {
     "primary": [
@@ -2214,13 +3171,34 @@
   "make-sure-the-eyes-are-big-enough-02": 3,
   "make-sure-the-eyes-are-big-enough-03": 4,
   "make-sure-the-eyes-are-big-enough-04": 6,
-  "make-sure-the-eyes-are-big-enough-05": 8,
+  "make-sure-the-eyes-are-big-enough-05": {
+    "primary": 8,
+    "parallels": {
+      "D1827": [
+        8
+      ]
+    }
+  },
   "make-sure-the-eyes-are-big-enough-06": 9,
   "make-sure-the-eyes-are-big-enough-07": 10,
   "make-sure-the-eyes-are-big-enough-08": 11,
   "make-sure-the-eyes-are-big-enough-09": 17,
-  "make-sure-the-eyes-are-big-enough-10": 19,
-  "make-sure-the-eyes-are-big-enough-11": 20,
+  "make-sure-the-eyes-are-big-enough-10": {
+    "primary": 19,
+    "parallels": {
+      "D1030": [
+        19
+      ]
+    }
+  },
+  "make-sure-the-eyes-are-big-enough-11": {
+    "primary": 20,
+    "parallels": {
+      "F960": [
+        20
+      ]
+    }
+  },
   "make-sure-the-eyes-are-big-enough-12": 24,
   "make-sure-the-eyes-are-big-enough-13": 27,
   "malcom-in-the-chalky-mask": [
@@ -2244,16 +3222,44 @@
     16,
     26
   ],
-  "maleficent-morning-bruised-throat": 12,
+  "maleficent-morning-bruised-throat": {
+    "primary": 12,
+    "parallels": {
+      "F1068": [
+        12
+      ]
+    }
+  },
   "maleficent-morning-choice-of-gun": 14,
-  "maleficent-morning-elevator-frame": 8,
-  "maleficent-morning-first-wish": 6,
+  "maleficent-morning-elevator-frame": {
+    "primary": 8,
+    "parallels": {
+      "K443": [
+        8
+      ]
+    }
+  },
+  "maleficent-morning-first-wish": {
+    "primary": 6,
+    "parallels": {
+      "D1761.0.2": [
+        6
+      ]
+    }
+  },
   "maleficent-morning-interrupted-scream": 9,
   "maleficent-morning-last-wish": 16,
   "maleficent-morning-police-question": 5,
   "maleficent-morning-second-wish": 10,
   "maleficent-morning-shaving": 1,
-  "maleficent-morning-shot-in-bed": 17,
+  "maleficent-morning-shot-in-bed": {
+    "primary": 17,
+    "parallels": {
+      "F1068": [
+        17
+      ]
+    }
+  },
   "maleficent-morning-swerve": 4,
   "maleficent-morning-taxi": 13,
   "maleficent-morning-usual-kiss": 11,
@@ -2306,7 +3312,14 @@
       ]
     }
   },
-  "margarets-master-globes": 19,
+  "margarets-master-globes": {
+    "primary": 19,
+    "parallels": {
+      "D1310": [
+        19
+      ]
+    }
+  },
   "margarets-rope-of-fire": 32,
   "marion-offers-to-place-a-bet": 8,
   "marks-on-the-cardinals-skin": 25,
@@ -2321,7 +3334,14 @@
   "marsilia-v-03": 5,
   "marsilia-v-04": 10,
   "marsilia-v-05": 16,
-  "marsilia-v-06": 19,
+  "marsilia-v-06": {
+    "primary": 19,
+    "parallels": {
+      "K656": [
+        19
+      ]
+    }
+  },
   "marsilia-v-07": 21,
   "marsilia-v-08": 22,
   "martha-wins-her-freedom": 9,
@@ -2338,7 +3358,14 @@
   "mary-mondo-relays-a-message-from-austro": 9,
   "mary-mondo-sings-cantatas": 14,
   "mary-occhilucentis-cataract-act": 9,
-  "mary-pours-lethe-for-both-houses": 13,
+  "mary-pours-lethe-for-both-houses": {
+    "primary": 13,
+    "parallels": {
+      "D1960": [
+        13
+      ]
+    }
+  },
   "mary-proposes-a-hoax": 2,
   "mary-remembers-volcano": 8,
   "mary-turns-the-mess-of-pottage-around": 12,
@@ -2386,12 +3413,33 @@
   "maurice-calls-joe-from-the-broom-closet": 10,
   "maurice-says-he-does-not-understand": 9,
   "maybe-jones-and-the-city-01": 3,
-  "maybe-jones-and-the-city-02": 5,
-  "maybe-jones-and-the-city-03": 4,
+  "maybe-jones-and-the-city-02": {
+    "primary": 5,
+    "parallels": {
+      "D1450": [
+        5
+      ]
+    }
+  },
+  "maybe-jones-and-the-city-03": {
+    "primary": 4,
+    "parallels": {
+      "N596.3*": [
+        4
+      ]
+    }
+  },
   "maybe-jones-and-the-city-04": 7,
   "maybe-jones-and-the-city-05": 8,
   "maybe-jones-and-the-city-06": 10,
-  "maybe-jones-and-the-city-07": 14,
+  "maybe-jones-and-the-city-07": {
+    "primary": 14,
+    "parallels": {
+      "F944.1": [
+        14
+      ]
+    }
+  },
   "maybe-jones-and-the-city-08": 16,
   "maybe-jones-and-the-city-09": 17,
   "maybe-jones-and-the-city-10": 6,
@@ -2401,11 +3449,28 @@
     "parallels": {
       "Q210": [
         6
+      ],
+      "K527": [
+        6
       ]
     }
   },
-  "mazuma-offers-to-share-his-secret": 4,
-  "mcgonigals-worm-cecilias-retort": 7,
+  "mazuma-offers-to-share-his-secret": {
+    "primary": 4,
+    "parallels": {
+      "J1510": [
+        4
+      ]
+    }
+  },
+  "mcgonigals-worm-cecilias-retort": {
+    "primary": 7,
+    "parallels": {
+      "W167": [
+        7
+      ]
+    }
+  },
   "mcgonigals-worm-conception-stops": {
     "primary": [
       1,
@@ -2456,8 +3521,22 @@
   "mcgruders-marvels-12": 22,
   "mcgruders-marvels-13": 23,
   "mcgruders-marvels-14": 25,
-  "mcskee-and-sour-john-floor-their-pursuers-on-the-beach": 9,
-  "mcskee-answers-when-john-returns-for-the-buried-bill": 11,
+  "mcskee-and-sour-john-floor-their-pursuers-on-the-beach": {
+    "primary": 9,
+    "parallels": {
+      "X937(a)": [
+        9
+      ]
+    }
+  },
+  "mcskee-answers-when-john-returns-for-the-buried-bill": {
+    "primary": 11,
+    "parallels": {
+      "E1": [
+        11
+      ]
+    }
+  },
   "mcskee-goes-from-the-meal-to-the-bottles": 4,
   "mcskee-tells-sour-john-how-he-drowned": 6,
   "mcskees-breakfast": 1,
@@ -2488,7 +3567,14 @@
   "milly-04": 20,
   "milly-05": 9,
   "milly-06": 10,
-  "milly-07": 15,
+  "milly-07": {
+    "primary": 15,
+    "parallels": {
+      "K1700": [
+        15
+      ]
+    }
+  },
   "milly-08": 19,
   "milly-09": 20,
   "mitzi-gives-marlow-a-clue-about-the-goggles": [
@@ -2516,20 +3602,62 @@
   "moysha-consults-the-talking-bird": 8,
   "mr-hamadryad-01": 1,
   "mr-hamadryad-02": 2,
-  "mr-hamadryad-03": 4,
+  "mr-hamadryad-03": {
+    "primary": 4,
+    "parallels": {
+      "D2120": [
+        4
+      ]
+    }
+  },
   "mr-hamadryad-04": 6,
   "mr-hamadryad-05": 8,
   "mr-hamadryad-06": 9,
-  "mr-hamadryad-07": 12,
+  "mr-hamadryad-07": {
+    "primary": 12,
+    "parallels": {
+      "F251.10": [
+        12
+      ]
+    }
+  },
   "mr-hamadryad-08": 13,
-  "mr-hamadryad-09": 15,
+  "mr-hamadryad-09": {
+    "primary": 15,
+    "parallels": {
+      "D1710": [
+        15
+      ]
+    }
+  },
   "mr-hamadryad-10": 16,
   "mr-hamadryad-11": 17,
-  "mr-hamadryad-12": 20,
+  "mr-hamadryad-12": {
+    "primary": 20,
+    "parallels": {
+      "A972(c)": [
+        20
+      ]
+    }
+  },
   "mr-hamadryad-13": 21,
-  "mr-hamadryad-14": 25,
+  "mr-hamadryad-14": {
+    "primary": 25,
+    "parallels": {
+      "B200": [
+        25
+      ]
+    }
+  },
   "mr-hamadryad-15": 26,
-  "mr-hamadryad-16": 27,
+  "mr-hamadryad-16": {
+    "primary": 27,
+    "parallels": {
+      "E723": [
+        27
+      ]
+    }
+  },
   "mrs-justex-opens-her-window": 3,
   "mrs-munyos-accounts-for-the-bears-decline": {
     "primary": 7,
@@ -2544,17 +3672,59 @@
     }
   },
   "mrs-munyos-describes-the-bears-trades": 6,
-  "mud-violet-barn-performance": 15,
+  "mud-violet-barn-performance": {
+    "primary": 15,
+    "parallels": {
+      "F473.5": [
+        15
+      ]
+    }
+  },
   "mud-violet-barnabys-answers": 21,
-  "mud-violet-barrys-wake": 10,
-  "mud-violet-bedroom-photographs": 11,
-  "mud-violet-coffin-rappings": 9,
+  "mud-violet-barrys-wake": {
+    "primary": 10,
+    "parallels": {
+      "E599.3": [
+        10
+      ]
+    }
+  },
+  "mud-violet-bedroom-photographs": {
+    "primary": 11,
+    "parallels": {
+      "E281": [
+        11
+      ]
+    }
+  },
+  "mud-violet-coffin-rappings": {
+    "primary": 9,
+    "parallels": {
+      "F473.5": [
+        9
+      ]
+    }
+  },
   "mud-violet-doll-body": 16,
   "mud-violet-five-wounds": 22,
   "mud-violet-hylicon": 1,
-  "mud-violet-lighter": 17,
+  "mud-violet-lighter": {
+    "primary": 17,
+    "parallels": {
+      "E363": [
+        17
+      ]
+    }
+  },
   "mud-violet-living-counterparts": 12,
-  "mud-violet-lorettas-sight": 3,
+  "mud-violet-lorettas-sight": {
+    "primary": 3,
+    "parallels": {
+      "F473": [
+        3
+      ]
+    }
+  },
   "mud-violet-otherworld-assignment": 5,
   "mud-violet-pact": 8,
   "mud-violet-putty-dwarf": 20,
@@ -2564,7 +3734,20 @@
   "mudge-stakes-his-life-on-the-third-artist": 3,
   "murder-takes-possession-of-jimmy": 9,
   "myra-learns-law-on-wednesday-evening": 7,
-  "myra-uses-bridlegooses-own-precedents": 5,
+  "myra-uses-bridlegooses-own-precedents": {
+    "primary": 5,
+    "parallels": {
+      "J1169": [
+        5
+      ],
+      "B211": [
+        5
+      ],
+      "P510": [
+        5
+      ]
+    }
+  },
   "nazworthy-keeps-changing-what-he-heard": 5,
   "new-people-01": 2,
   "new-people-02": 3,
@@ -2578,7 +3761,14 @@
   "new-people-10": 16,
   "new-people-11": 18,
   "new-people-12": 19,
-  "new-people-13": 22,
+  "new-people-13": {
+    "primary": 22,
+    "parallels": {
+      "D1300": [
+        22
+      ]
+    }
+  },
   "new-people-14": 23,
   "new-people-15": 27,
   "nine-condemned-men-send-their-last-messages": {
@@ -2592,19 +3782,54 @@
   },
   "nine-cuttings-of-clover-in-an-appalachian-year": 7,
   "noah-puts-his-passengers-to-sleep": 9,
-  "nor-limestone-islands-01": 2,
+  "nor-limestone-islands-01": {
+    "primary": 2,
+    "parallels": {
+      "J2259*": [
+        2
+      ]
+    }
+  },
   "nor-limestone-islands-02": 4,
-  "nor-limestone-islands-03": 7,
+  "nor-limestone-islands-03": {
+    "primary": 7,
+    "parallels": {
+      "A661": [
+        7
+      ]
+    }
+  },
   "nor-limestone-islands-04": 9,
   "nor-limestone-islands-05": 10,
   "nor-limestone-islands-06": 13,
   "nor-limestone-islands-07": 14,
-  "nor-limestone-islands-08": 16,
+  "nor-limestone-islands-08": {
+    "primary": 16,
+    "parallels": {
+      "D2137": [
+        16
+      ]
+    }
+  },
   "nor-limestone-islands-09": 17,
   "nor-limestone-islands-10": 18,
-  "nor-limestone-islands-11": 21,
+  "nor-limestone-islands-11": {
+    "primary": 21,
+    "parallels": {
+      "X1030": [
+        21
+      ]
+    }
+  },
   "nor-limestone-islands-12": 22,
-  "oak-in-the-argos-wheel": 5,
+  "oak-in-the-argos-wheel": {
+    "primary": 5,
+    "parallels": {
+      "D1612": [
+        5
+      ]
+    }
+  },
   "ocras-changes-after-eating-allyns-back-brains": 11,
   "octopus-ballplayers-hold-out-for-money": 9,
   "of-laughter-and-the-love-of-friends-01": 2,
@@ -2614,39 +3839,150 @@
   "of-laughter-and-the-love-of-friends-05": 11,
   "of-laughter-and-the-love-of-friends-06": 12,
   "of-laughter-and-the-love-of-friends-07": 14,
-  "of-laughter-and-the-love-of-friends-08": 15,
-  "of-laughter-and-the-love-of-friends-09": 17,
-  "of-laughter-and-the-love-of-friends-10": 18,
+  "of-laughter-and-the-love-of-friends-08": {
+    "primary": 15,
+    "parallels": {
+      "P400": [
+        15
+      ]
+    }
+  },
+  "of-laughter-and-the-love-of-friends-09": {
+    "primary": 17,
+    "parallels": {
+      "P200": [
+        17
+      ]
+    }
+  },
+  "of-laughter-and-the-love-of-friends-10": {
+    "primary": 18,
+    "parallels": {
+      "X913(c)": [
+        18
+      ]
+    }
+  },
   "offerings-before-the-last-conclave": 17,
   "ogres-orange-gives-simpson-a-taste-for-murder": [
     7,
     8
   ],
-  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-01": 2,
-  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-02": 3,
+  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-01": {
+    "primary": 2,
+    "parallels": {
+      "X916": [
+        2
+      ]
+    }
+  },
+  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-02": {
+    "primary": 3,
+    "parallels": {
+      "B211": [
+        3
+      ],
+      "B292": [
+        3
+      ]
+    }
+  },
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-03": 4,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-04": 6,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-05": 7,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-06": 8,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-07": 9,
-  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-08": 10,
+  "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-08": {
+    "primary": 10,
+    "parallels": {
+      "X938": [
+        10
+      ]
+    }
+  },
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-09": 12,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-10": 13,
   "oh-happy-double-jointed-tongues-by-maj-audifax-ohanlon-unretired-11": 16,
-  "oh-tell-me-will-it-freeze-tonight-between-its-eyes": 9,
-  "oh-tell-me-will-it-freeze-tonight-bird-from-fruit": 14,
-  "oh-tell-me-will-it-freeze-tonight-carried-mountains": 7,
+  "oh-tell-me-will-it-freeze-tonight-between-its-eyes": {
+    "primary": 9,
+    "parallels": {
+      "X1301.4*(a)": [
+        9
+      ]
+    }
+  },
+  "oh-tell-me-will-it-freeze-tonight-bird-from-fruit": {
+    "primary": 14,
+    "parallels": {
+      "B870": [
+        14
+      ]
+    }
+  },
+  "oh-tell-me-will-it-freeze-tonight-carried-mountains": {
+    "primary": 7,
+    "parallels": {
+      "D1785": [
+        7
+      ]
+    }
+  },
   "oh-tell-me-will-it-freeze-tonight-cattle-crow": 3,
   "oh-tell-me-will-it-freeze-tonight-clouded-sun": 6,
-  "oh-tell-me-will-it-freeze-tonight-forgetful-dust": 8,
+  "oh-tell-me-will-it-freeze-tonight-forgetful-dust": {
+    "primary": 8,
+    "parallels": {
+      "D950": [
+        8
+      ]
+    }
+  },
   "oh-tell-me-will-it-freeze-tonight-laughter-on-air": 12,
   "oh-tell-me-will-it-freeze-tonight-red-fruit": 3,
-  "oh-tell-me-will-it-freeze-tonight-request-to-forecaster": 11,
+  "oh-tell-me-will-it-freeze-tonight-request-to-forecaster": {
+    "primary": 11,
+    "parallels": {
+      "C480": [
+        11
+      ]
+    }
+  },
   "oh-tell-me-will-it-freeze-tonight-required-frost": 5,
-  "oh-tell-me-will-it-freeze-tonight-south-fortys-card": 15,
-  "oh-tell-me-will-it-freeze-tonight-studio-window": 17,
-  "oh-tell-me-will-it-freeze-tonight-vanishing-storms": 2,
-  "oh-tell-me-will-it-freeze-tonight-widepictures-card": 18,
+  "oh-tell-me-will-it-freeze-tonight-south-fortys-card": {
+    "primary": 15,
+    "parallels": {
+      "X1723.1(b)": [
+        15
+      ]
+    }
+  },
+  "oh-tell-me-will-it-freeze-tonight-studio-window": {
+    "primary": 17,
+    "parallels": {
+      "X1252(a)": [
+        17
+      ]
+    }
+  },
+  "oh-tell-me-will-it-freeze-tonight-vanishing-storms": {
+    "primary": 2,
+    "parallels": {
+      "X1606.2": [
+        2
+      ]
+    }
+  },
+  "oh-tell-me-will-it-freeze-tonight-widepictures-card": {
+    "primary": 18,
+    "parallels": {
+      "X1723.1(b)": [
+        18
+      ],
+      "F910": [
+        18
+      ]
+    }
+  },
   "oh-those-trepidatious-eyes-01": {
     "primary": 2,
     "parallels": {
@@ -2675,6 +4011,9 @@
     "parallels": {
       "J2412": [
         14
+      ],
+      "N320": [
+        14
       ]
     }
   },
@@ -2686,7 +4025,14 @@
       ]
     }
   },
-  "oh-whatta-you-do-when-the-well-runs-dry-01": 2,
+  "oh-whatta-you-do-when-the-well-runs-dry-01": {
+    "primary": 2,
+    "parallels": {
+      "D1300": [
+        2
+      ]
+    }
+  },
   "oh-whatta-you-do-when-the-well-runs-dry-02": 4,
   "oh-whatta-you-do-when-the-well-runs-dry-03": 7,
   "oh-whatta-you-do-when-the-well-runs-dry-04": 8,
@@ -2702,6 +4048,12 @@
     "primary": 16,
     "parallels": {
       "R100": [
+        16
+      ],
+      "D1242.1": [
+        16
+      ],
+      "D1300": [
         16
       ]
     }
@@ -2724,11 +4076,35 @@
   "old-foot-forgot-06": 11,
   "old-foot-forgot-07": 13,
   "old-foot-forgot-08": 16,
-  "old-foot-forgot-09": 21,
+  "old-foot-forgot-09": {
+    "primary": 21,
+    "parallels": {
+      "D1244": [
+        21
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-01": 1,
   "old-halloweens-on-the-guna-slopes-02": 2,
-  "old-halloweens-on-the-guna-slopes-03": 3,
-  "old-halloweens-on-the-guna-slopes-04": 4,
+  "old-halloweens-on-the-guna-slopes-03": {
+    "primary": 3,
+    "parallels": {
+      "E338(e)": [
+        3
+      ]
+    }
+  },
+  "old-halloweens-on-the-guna-slopes-04": {
+    "primary": 4,
+    "parallels": {
+      "K1810": [
+        4
+      ],
+      "F530": [
+        4
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-05": {
     "primary": 5,
     "parallels": {
@@ -2737,7 +4113,14 @@
       ]
     }
   },
-  "old-halloweens-on-the-guna-slopes-06": 6,
+  "old-halloweens-on-the-guna-slopes-06": {
+    "primary": 6,
+    "parallels": {
+      "E545.20": [
+        6
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-07": 7,
   "old-halloweens-on-the-guna-slopes-08": 8,
   "old-halloweens-on-the-guna-slopes-09": {
@@ -2749,7 +4132,14 @@
     }
   },
   "old-halloweens-on-the-guna-slopes-10": 12,
-  "old-halloweens-on-the-guna-slopes-11": 15,
+  "old-halloweens-on-the-guna-slopes-11": {
+    "primary": 15,
+    "parallels": {
+      "E402.2": [
+        15
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-12": 16,
   "old-halloweens-on-the-guna-slopes-13": 17,
   "old-halloweens-on-the-guna-slopes-14": {
@@ -2765,12 +4155,32 @@
     "parallels": {
       "B211.1.8": [
         21
+      ],
+      "M340": [
+        21
       ]
     }
   },
-  "old-halloweens-on-the-guna-slopes-16": 22,
+  "old-halloweens-on-the-guna-slopes-16": {
+    "primary": 22,
+    "parallels": {
+      "D683": [
+        22
+      ],
+      "E730": [
+        22
+      ]
+    }
+  },
   "old-halloweens-on-the-guna-slopes-17": 23,
-  "old-halloweens-on-the-guna-slopes-18": 25,
+  "old-halloweens-on-the-guna-slopes-18": {
+    "primary": 25,
+    "parallels": {
+      "K1810": [
+        25
+      ]
+    }
+  },
   "old-shep-smells-the-ghost": {
     "primary": [
       1,
@@ -2800,6 +4210,9 @@
     "parallels": {
       "R200": [
         11
+      ],
+      "D447": [
+        11
       ]
     }
   },
@@ -2819,6 +4232,12 @@
     "parallels": {
       "J1760": [
         10
+      ],
+      "B240": [
+        10
+      ],
+      "D1922": [
+        10
       ]
     }
   },
@@ -2828,15 +4247,36 @@
   "once-on-aranea-solitary-survey": 1,
   "once-on-aranea-spider-audience": 3,
   "once-on-aranea-spider-limbs": 5,
-  "once-on-aranea-warm-snow": 8,
+  "once-on-aranea-warm-snow": {
+    "primary": 8,
+    "parallels": {
+      "J1818": [
+        8
+      ]
+    }
+  },
   "one-eyed-mocking-bird-01": 2,
   "one-eyed-mocking-bird-02": 5,
   "one-eyed-mocking-bird-03": 5,
   "one-eyed-mocking-bird-04": 8,
   "one-eyed-mocking-bird-05": 11,
   "one-eyed-mocking-bird-06": 14,
-  "one-eyed-mocking-bird-07": 15,
-  "one-eyed-mocking-bird-08": 16,
+  "one-eyed-mocking-bird-07": {
+    "primary": 15,
+    "parallels": {
+      "D2137": [
+        15
+      ]
+    }
+  },
+  "one-eyed-mocking-bird-08": {
+    "primary": 16,
+    "parallels": {
+      "A2275": [
+        16
+      ]
+    }
+  },
   "one-eyed-mocking-bird-09": 19,
   "one-hobble-remains-on-earth": 14,
   "one-minute-before-01": 1,
@@ -2848,15 +4288,46 @@
   "one-minute-before-07": 13,
   "one-minute-before-08": 14,
   "one-more-coin-in-matthews-pocketbook": 4,
-  "one-seventh-of-caspars-soul": 25,
+  "one-seventh-of-caspars-soul": {
+    "primary": 25,
+    "parallels": {
+      "E720": [
+        25
+      ]
+    }
+  },
   "only-part-of-the-cimarron-hotel-can-be-seen": 14,
   "or-little-ducks-each-day-01": 1,
   "or-little-ducks-each-day-02": 2,
   "or-little-ducks-each-day-03": 3,
-  "or-little-ducks-each-day-04": 4,
-  "or-little-ducks-each-day-05": 7,
+  "or-little-ducks-each-day-04": {
+    "primary": 4,
+    "parallels": {
+      "M341.1": [
+        4
+      ]
+    }
+  },
+  "or-little-ducks-each-day-05": {
+    "primary": 7,
+    "parallels": {
+      "M340": [
+        7
+      ]
+    }
+  },
   "or-little-ducks-each-day-06": 8,
-  "or-little-ducks-each-day-07": 11,
+  "or-little-ducks-each-day-07": {
+    "primary": 11,
+    "parallels": {
+      "D1812": [
+        11
+      ],
+      "N130": [
+        23
+      ]
+    }
+  },
   "or-little-ducks-each-day-08": 13,
   "or-little-ducks-each-day-09": 14,
   "or-little-ducks-each-day-10": 16,
@@ -2864,10 +4335,24 @@
   "or-little-ducks-each-day-12": 20,
   "or-little-ducks-each-day-13": 21,
   "or-little-ducks-each-day-14": 22,
-  "or-little-ducks-each-day-15": 24,
+  "or-little-ducks-each-day-15": {
+    "primary": 24,
+    "parallels": {
+      "F970": [
+        24
+      ]
+    }
+  },
   "or-little-ducks-each-day-16": 25,
   "oread-assembles-rusty": 3,
-  "oread-makes-a-symbol-system": 19,
+  "oread-makes-a-symbol-system": {
+    "primary": 19,
+    "parallels": {
+      "F346": [
+        19
+      ]
+    }
+  },
   "oread-refuses-selims-proposal": [
     20,
     21,
@@ -2875,7 +4360,14 @@
     23
   ],
   "oreads-first-day-at-nine": 6,
-  "oreads-homework-pots": 7,
+  "oreads-homework-pots": {
+    "primary": 7,
+    "parallels": {
+      "D1273": [
+        7
+      ]
+    }
+  },
   "ori-measures-the-distance": 10,
   "other-kind-of-animal-01": 5,
   "other-kind-of-animal-02": 2,
@@ -2912,7 +4404,14 @@
   "pani-planet-01": 2,
   "pani-planet-02": 5,
   "pani-planet-03": 8,
-  "pani-planet-04": 9,
+  "pani-planet-04": {
+    "primary": 9,
+    "parallels": {
+      "E1": [
+        9
+      ]
+    }
+  },
   "pani-planet-05": 10,
   "pani-planet-06": 11,
   "pani-planet-07": 15,
@@ -2945,7 +4444,14 @@
       ]
     }
   },
-  "parthen-search-for-food": 9,
+  "parthen-search-for-food": {
+    "primary": 9,
+    "parallels": {
+      "J2130": [
+        9
+      ]
+    }
+  },
   "parthen-untouched": {
     "primary": 5,
     "parallels": {
@@ -2962,7 +4468,14 @@
   ],
   "patrick-fits-his-monkey-with-a-brass-tail": 6,
   "paul-answers-the-critics-of-the-institutional-church": 26,
-  "pauls-apple-tree-fruits-in-november": 25,
+  "pauls-apple-tree-fruits-in-november": {
+    "primary": 25,
+    "parallels": {
+      "F815.1": [
+        25
+      ]
+    }
+  },
   "pauls-head-answers-the-crowd": {
     "primary": 13,
     "parallels": {
@@ -2978,7 +4491,14 @@
     5,
     15
   ],
-  "penandrew-takes-prester-johns-gift": 5,
+  "penandrew-takes-prester-johns-gift": {
+    "primary": 5,
+    "parallels": {
+      "D1896": [
+        5
+      ]
+    }
+  },
   "penta-nine-reads-the-sellers-mind": 8,
   "people-save-the-duck-that-sings": 6,
   "people-turn-to-stone-in-the-forgotten-millennium": 6,
@@ -3001,7 +4521,14 @@
     16
   ],
   "peter-reaches-grolls-planet": 4,
-  "peter-reads-the-coppertone-eagle": 15,
+  "peter-reads-the-coppertone-eagle": {
+    "primary": 15,
+    "parallels": {
+      "M341.1": [
+        15
+      ]
+    }
+  },
   "peter-sees-with-his-death-eyes": 19,
   "peter-talks-about-the-stars-with-the-poor": 4,
   "peters-father-drains-the-tenants-psychic-reserves": {
@@ -3014,7 +4541,14 @@
   },
   "peters-noose-shaped-birthmark": 2,
   "peters-wound-reaches-the-mouse": 20,
-  "phelan-looks-back-at-his-body": 9,
+  "phelan-looks-back-at-his-body": {
+    "primary": 9,
+    "parallels": {
+      "E750.1": [
+        9
+      ]
+    }
+  },
   "phoenic-01": 2,
   "phoenic-02": 4,
   "phoenic-03": {
@@ -3031,9 +4565,23 @@
       ]
     }
   },
-  "phoenic-04": 6,
+  "phoenic-04": {
+    "primary": 6,
+    "parallels": {
+      "B81.9": [
+        6
+      ]
+    }
+  },
   "phoenic-05": 8,
-  "phoenic-06": 11,
+  "phoenic-06": {
+    "primary": 11,
+    "parallels": {
+      "D1350": [
+        11
+      ]
+    }
+  },
   "phoenic-07": 12,
   "pidgeon-stakes-the-wolf-after-it-is-shot": [
     14,
@@ -3079,23 +4627,51 @@
     }
   },
   "piggott-compares-making-an-appointment-to-building-with-quicksilver": 1,
-  "pine-castle-01": 1,
+  "pine-castle-01": {
+    "primary": 1,
+    "parallels": {
+      "F1068": [
+        1
+      ]
+    }
+  },
   "pine-castle-02": 7,
   "pine-castle-03": 10,
-  "pine-castle-04": 12,
+  "pine-castle-04": {
+    "primary": 12,
+    "parallels": {
+      "K910": [
+        12
+      ]
+    }
+  },
   "pithekos-pete-improves-the-tempest": 7,
   "pittsburgh-receives-the-free-train-by-kicking-the-trainmen": 5,
   "platorhinus-drains-the-equations": 8,
   "pleasures-and-palaces-01": 2,
   "pleasures-and-palaces-02": 6,
-  "pleasures-and-palaces-03": 7,
+  "pleasures-and-palaces-03": {
+    "primary": 7,
+    "parallels": {
+      "F540": [
+        7
+      ]
+    }
+  },
   "pleasures-and-palaces-04": 10,
   "pleasures-and-palaces-05": 12,
   "pleasures-and-palaces-06": 13,
   "pleasures-and-palaces-07": 15,
   "pleasures-and-palaces-08": 16,
   "pleasures-and-palaces-09": 17,
-  "pleasures-and-palaces-10": 19,
+  "pleasures-and-palaces-10": {
+    "primary": 19,
+    "parallels": {
+      "K1900": [
+        19
+      ]
+    }
+  },
   "pleasures-and-palaces-11": 20,
   "pleasures-and-palaces-12": 21,
   "pleasures-and-palaces-13": 22,
@@ -3108,10 +4684,31 @@
   "posterior-analytics-03": 5,
   "posterior-analytics-04": 7,
   "posterior-analytics-05": 8,
-  "posterior-analytics-06": 9,
-  "posterior-analytics-07": 11,
+  "posterior-analytics-06": {
+    "primary": 9,
+    "parallels": {
+      "D1785": [
+        9
+      ]
+    }
+  },
+  "posterior-analytics-07": {
+    "primary": 11,
+    "parallels": {
+      "E1": [
+        11
+      ]
+    }
+  },
   "posterior-analytics-08": 13,
-  "posterior-analytics-09": 15,
+  "posterior-analytics-09": {
+    "primary": 15,
+    "parallels": {
+      "E1": [
+        15
+      ]
+    }
+  },
   "posterior-analytics-10": 16,
   "posterior-analytics-11": 17,
   "prairie-dogs-pay-their-predators": {
@@ -3129,9 +4726,33 @@
     }
   },
   "prescott-can-no-longer-read-his-own-casey-journal": 11,
-  "prescott-cannot-wash-the-blood-from-his-hands": 13,
-  "prescott-fits-the-casey-machines-with-dead-mens-eyes": 5,
-  "prescott-foresees-the-loss-of-the-casey-condition": 9,
+  "prescott-cannot-wash-the-blood-from-his-hands": {
+    "primary": 13,
+    "parallels": {
+      "D1318.5": [
+        13
+      ]
+    }
+  },
+  "prescott-fits-the-casey-machines-with-dead-mens-eyes": {
+    "primary": 5,
+    "parallels": {
+      "D1323": [
+        5
+      ]
+    }
+  },
+  "prescott-foresees-the-loss-of-the-casey-condition": {
+    "primary": 9,
+    "parallels": {
+      "D1812.5": [
+        9
+      ],
+      "U60": [
+        9
+      ]
+    }
+  },
   "prescott-recovers-private-conversations-from-the-past": 3,
   "professor-eimer-accounts-for-the-sunless-sky": [
     7,
@@ -3149,6 +4770,9 @@
       "S260": [
         3,
         12
+      ],
+      "J1262": [
+        2
       ]
     }
   },
@@ -3173,7 +4797,14 @@
     }
   },
   "promontory-goats-08": 14,
-  "promontory-goats-09": 14,
+  "promontory-goats-09": {
+    "primary": 14,
+    "parallels": {
+      "D1710": [
+        14
+      ]
+    }
+  },
   "promontory-goats-10": 15,
   "promontory-goats-11": {
     "primary": 15,
@@ -3187,6 +4818,9 @@
     "primary": 17,
     "parallels": {
       "C900": [
+        17
+      ],
+      "F0": [
         17
       ]
     }
@@ -3239,9 +4873,23 @@
   "puddle-on-the-floor-06": 9,
   "puddle-on-the-floor-07": 10,
   "puddle-on-the-floor-08": 12,
-  "puddle-on-the-floor-09": 14,
+  "puddle-on-the-floor-09": {
+    "primary": 14,
+    "parallels": {
+      "D1652": [
+        14
+      ]
+    }
+  },
   "puddle-on-the-floor-10": 15,
-  "puddle-on-the-floor-11": 17,
+  "puddle-on-the-floor-11": {
+    "primary": 17,
+    "parallels": {
+      "P510": [
+        17
+      ]
+    }
+  },
   "puddle-on-the-floor-12": 18,
   "pumping-water-from-a-mirage": 10,
   "pung-calls-corn-by-name-from-mars": 2,
@@ -3258,20 +4906,62 @@
   ],
   "quiz-ship-loose-05": 6,
   "quiz-ship-loose-06": 9,
-  "quiz-ship-loose-07": 10,
+  "quiz-ship-loose-07": {
+    "primary": 10,
+    "parallels": {
+      "R200": [
+        10
+      ]
+    }
+  },
   "quiz-ship-loose-08": 13,
   "quiz-ship-loose-09": 15,
-  "quiz-ship-loose-10": 17,
+  "quiz-ship-loose-10": {
+    "primary": 17,
+    "parallels": {
+      "D100": [
+        17
+      ]
+    }
+  },
   "quiz-ship-loose-11": 18,
   "quiz-ship-loose-12": 19,
-  "quiz-ship-loose-13": 22,
-  "quiz-ship-loose-14": 23,
-  "quiz-ship-loose-15": 24,
+  "quiz-ship-loose-13": {
+    "primary": 22,
+    "parallels": {
+      "B211": [
+        22
+      ]
+    }
+  },
+  "quiz-ship-loose-14": {
+    "primary": 23,
+    "parallels": {
+      "B211": [
+        23
+      ]
+    }
+  },
+  "quiz-ship-loose-15": {
+    "primary": 24,
+    "parallels": {
+      "D2031": [
+        24
+      ]
+    }
+  },
   "quiz-ship-loose-16": 25,
   "quiz-ship-loose-17": 26,
   "raffel-prefers-minnie-jos-death-to-the-future-she-feared": 2,
   "ragley-explains-the-wounds-on-clela": 22,
-  "rain-and-the-south-wind": 19,
+  "rain-and-the-south-wind": {
+    "primary": 19,
+    "parallels": {
+      "D2142.1": [
+        19
+      ]
+    }
+  },
   "rain-falls-inside-the-dome": 4,
   "rain-mountain-atorrante-leaps": {
     "primary": 10,
@@ -3351,12 +5041,40 @@
       ]
     }
   },
-  "rainbird-02": 5,
-  "rainbird-03": 6,
+  "rainbird-02": {
+    "primary": 5,
+    "parallels": {
+      "D2120": [
+        5
+      ]
+    }
+  },
+  "rainbird-03": {
+    "primary": 6,
+    "parallels": {
+      "J21": [
+        6
+      ]
+    }
+  },
   "rainbird-04": 7,
-  "rainbird-05": 8,
+  "rainbird-05": {
+    "primary": 8,
+    "parallels": {
+      "X1753.1*": [
+        8
+      ]
+    }
+  },
   "rainbird-06": 10,
-  "rainbird-07": 12,
+  "rainbird-07": {
+    "primary": 12,
+    "parallels": {
+      "D1311": [
+        12
+      ]
+    }
+  },
   "rainbird-08": 14,
   "rainy-day-in-halicarnassus-01": [
     1,
@@ -3366,7 +5084,14 @@
   "rainy-day-in-halicarnassus-02": 4,
   "rainy-day-in-halicarnassus-03": 5,
   "rainy-day-in-halicarnassus-04": 11,
-  "rainy-day-in-halicarnassus-05": 8,
+  "rainy-day-in-halicarnassus-05": {
+    "primary": 8,
+    "parallels": {
+      "A570": [
+        8
+      ]
+    }
+  },
   "rainy-day-in-halicarnassus-06": 9,
   "rainy-day-in-halicarnassus-07": 11,
   "ramsworth-warns-against-counting-the-people": 4,
@@ -3387,6 +5112,9 @@
       ],
       "D2066": [
         3
+      ],
+      "D2064": [
+        3
       ]
     }
   },
@@ -3396,24 +5124,51 @@
     "parallels": {
       "Q551.6": [
         10
+      ],
+      "D1400": [
+        10
       ]
     }
   },
   "rang-dang-kaloof-06": 12,
   "rattigan-commits-artless-on-the-old-jewel-theft-counts": 17,
-  "rebuilding-the-city-three-times": 9,
+  "rebuilding-the-city-three-times": {
+    "primary": 9,
+    "parallels": {
+      "G303.9.1.4(a)": [
+        9
+      ]
+    }
+  },
   "red-headed-future-01": 1,
-  "red-headed-future-02": 3,
+  "red-headed-future-02": {
+    "primary": 3,
+    "parallels": {
+      "J1390": [
+        3
+      ]
+    }
+  },
   "red-headed-future-03": 4,
   "red-headed-future-04": 5,
   "red-headed-future-05": 7,
-  "red-headed-future-06": 11,
+  "red-headed-future-06": {
+    "primary": 11,
+    "parallels": {
+      "J1250": [
+        11
+      ]
+    }
+  },
   "red-headed-future-07": 13,
   "red-headed-future-08": {
     "primary": 15,
     "parallels": {
       "L160": [
         16
+      ],
+      "N400": [
+        15
       ]
     }
   },
@@ -3444,11 +5199,21 @@
     }
   },
   "riddles-third-cerebral-hemisphere": 4,
-  "ride-a-tin-can-bell-wagon": 16,
+  "ride-a-tin-can-bell-wagon": {
+    "primary": 16,
+    "parallels": {
+      "D1427.1": [
+        16
+      ]
+    }
+  },
   "ride-a-tin-can-burial-tooth": {
     "primary": 6,
     "parallels": {
       "Z39": [
+        6
+      ],
+      "E415.4": [
         6
       ]
     }
@@ -3456,7 +5221,14 @@
   "ride-a-tin-can-children-exchanged": 8,
   "ride-a-tin-can-crying-woman": 17,
   "ride-a-tin-can-flutist-reassembled": 15,
-  "ride-a-tin-can-holly-on-wagon": 19,
+  "ride-a-tin-can-holly-on-wagon": {
+    "primary": 19,
+    "parallels": {
+      "M340": [
+        19
+      ]
+    }
+  },
   "ride-a-tin-can-jug-flute-session": 5,
   "ride-a-tin-can-lost-wifes-voice": 14,
   "ride-a-tin-can-planted-child": 11,
@@ -3469,13 +5241,27 @@
       ]
     }
   },
-  "ride-a-tin-can-sheltering-tree": 9,
+  "ride-a-tin-can-sheltering-tree": {
+    "primary": 9,
+    "parallels": {
+      "A2600": [
+        9
+      ]
+    }
+  },
   "ride-a-tin-can-tine-music": 13,
   "riders-of-the-horse-fly-totem-are-executed": 3,
   "rivers-of-damascus-01": 2,
   "rivers-of-damascus-02": 3,
   "rivers-of-damascus-03": 7,
-  "rivers-of-damascus-04": 9,
+  "rivers-of-damascus-04": {
+    "primary": 9,
+    "parallels": {
+      "D1314.2.2": [
+        9
+      ]
+    }
+  },
   "rivers-of-damascus-05": 11,
   "rivers-of-damascus-06": {
     "primary": 12,
@@ -3483,6 +5269,9 @@
       "E521.2": [
         12,
         13
+      ],
+      "E531": [
+        12
       ]
     }
   },
@@ -3556,9 +5345,23 @@
   "royal-licorice-01": 2,
   "royal-licorice-02": 3,
   "royal-licorice-03": 4,
-  "royal-licorice-04": 6,
+  "royal-licorice-04": {
+    "primary": 6,
+    "parallels": {
+      "D1338": [
+        6
+      ]
+    }
+  },
   "royal-licorice-05": 9,
-  "royal-licorice-06": 10,
+  "royal-licorice-06": {
+    "primary": 10,
+    "parallels": {
+      "K1900": [
+        10
+      ]
+    }
+  },
   "royal-licorice-07": 11,
   "royal-licorice-08": {
     "primary": 12,
@@ -3569,7 +5372,14 @@
     }
   },
   "royal-licorice-09": 14,
-  "royal-licorice-10": 17,
+  "royal-licorice-10": {
+    "primary": 17,
+    "parallels": {
+      "D1300": [
+        17
+      ]
+    }
+  },
   "royal-licorice-11": {
     "primary": 18,
     "parallels": {
@@ -3581,7 +5391,14 @@
     }
   },
   "royal-licorice-12": 19,
-  "royal-licorice-13": 20,
+  "royal-licorice-13": {
+    "primary": 20,
+    "parallels": {
+      "B211.1.3": [
+        20
+      ]
+    }
+  },
   "royal-licorice-14": 21,
   "roys-confession-compulsion-machine": [
     20,
@@ -3605,15 +5422,43 @@
   },
   "sachen-sells-four-boatloads-of-fish": 9,
   "sachens-catch-tows-him-for-months": 11,
-  "saint-secaires-sword-puts-the-crew-to-sleep": 10,
+  "saint-secaires-sword-puts-the-crew-to-sleep": {
+    "primary": 10,
+    "parallels": {
+      "D1960.2.2*": [
+        10
+      ]
+    }
+  },
   "sally-sees-the-whale-eating-people": 3,
   "sally-takes-the-young-painter-for-finnegans-ghost": 16,
-  "salt-and-the-cataleptic-performer": 8,
+  "salt-and-the-cataleptic-performer": {
+    "primary": 8,
+    "parallels": {
+      "K1970": [
+        8
+      ]
+    }
+  },
   "salt-and-the-withered-hand": 7,
-  "salt-collects-the-mountain-wager": 17,
+  "salt-collects-the-mountain-wager": {
+    "primary": 17,
+    "parallels": {
+      "B300": [
+        17
+      ]
+    }
+  },
   "salt-proposes-the-mountain-test": 10,
   "salts-darts-on-the-slope": 11,
-  "sammy-spans-the-distance-between-bases": 7,
+  "sammy-spans-the-distance-between-bases": {
+    "primary": 7,
+    "parallels": {
+      "B211.1.3.1(b)": [
+        7
+      ]
+    }
+  },
   "sammy-tells-stories-on-the-banquet-circuit": 8,
   "saturday-you-die-01": {
     "primary": 1,
@@ -3660,6 +5505,9 @@
     "parallels": {
       "X938": [
         13
+      ],
+      "D1825.2": [
+        13
       ]
     }
   },
@@ -3685,7 +5533,14 @@
   "selene-kisses-the-dead-party-guest": 2,
   "selenium-ghosts-of-the-eighteen-seventies-01": 2,
   "selenium-ghosts-of-the-eighteen-seventies-02": 3,
-  "selenium-ghosts-of-the-eighteen-seventies-03": 6,
+  "selenium-ghosts-of-the-eighteen-seventies-03": {
+    "primary": 6,
+    "parallels": {
+      "N81": [
+        6
+      ]
+    }
+  },
   "selenium-ghosts-of-the-eighteen-seventies-04": 9,
   "selenium-ghosts-of-the-eighteen-seventies-05": 9,
   "selenium-ghosts-of-the-eighteen-seventies-06": {
@@ -3705,6 +5560,9 @@
     "primary": 21,
     "parallels": {
       "E380": [
+        21
+      ],
+      "D1310": [
         21
       ]
     }
@@ -3756,7 +5614,14 @@
     15,
     18
   ],
-  "sex-sorcery-10": 17,
+  "sex-sorcery-10": {
+    "primary": 17,
+    "parallels": {
+      "C262": [
+        17
+      ]
+    }
+  },
   "sex-sorcery-11": 19,
   "shackleton-calls-the-animals-by-name": 5,
   "shackleton-scolds-his-dead-wife": 15,
@@ -3770,7 +5635,14 @@
     }
   },
   "shakespeares-account-of-toms-doubles": 7,
-  "shakespeares-lesser-coffer": 6,
+  "shakespeares-lesser-coffer": {
+    "primary": 6,
+    "parallels": {
+      "N517": [
+        6
+      ]
+    }
+  },
   "sharecropper-promises-to-bury-tell": 18,
   "sharon-invites-the-ghosts-to-stay": 16,
   "sheps-tucked-tail-plows-the-ground": 9,
@@ -3797,11 +5669,25 @@
     5
   ],
   "simpson-tries-being-a-show-off-and-a-sneak": 4,
-  "sister-mary-dactyl-shows-her-feet": 11,
+  "sister-mary-dactyl-shows-her-feet": {
+    "primary": 11,
+    "parallels": {
+      "F540": [
+        11
+      ]
+    }
+  },
   "six-leagues-from-lop-01": 4,
   "six-leagues-from-lop-02": 5,
   "six-leagues-from-lop-03": 7,
-  "six-leagues-from-lop-04": 11,
+  "six-leagues-from-lop-04": {
+    "primary": 11,
+    "parallels": {
+      "D1521.1": [
+        11
+      ]
+    }
+  },
   "six-leagues-from-lop-05": 13,
   "six-warm-weeks-end-in-an-ice-age": 1,
   "sky-01": 2,
@@ -3810,11 +5696,25 @@
   "sky-04": 8,
   "sky-05": 9,
   "sky-06": 11,
-  "sky-07": 12,
+  "sky-07": {
+    "primary": 12,
+    "parallels": {
+      "F990": [
+        12
+      ]
+    }
+  },
   "sky-08": 13,
   "sky-09": 14,
   "sky-10": 18,
-  "slippery-01": 1,
+  "slippery-01": {
+    "primary": 1,
+    "parallels": {
+      "D2137": [
+        1
+      ]
+    }
+  },
   "slippery-02": {
     "primary": 3,
     "parallels": {
@@ -3854,6 +5754,9 @@
     "parallels": {
       "X1747*": [
         7
+      ],
+      "D2137": [
+        7
       ]
     }
   },
@@ -3885,6 +5788,9 @@
     "parallels": {
       "Q580": [
         13
+      ],
+      "K443": [
+        12
       ]
     }
   },
@@ -3921,10 +5827,27 @@
   "snake-in-his-bosom-02": 7,
   "snake-in-his-bosom-03": 5,
   "snake-in-his-bosom-04": 9,
-  "snake-in-his-bosom-05": 9,
+  "snake-in-his-bosom-05": {
+    "primary": 9,
+    "parallels": {
+      "K1510": [
+        9
+      ],
+      "H310": [
+        9
+      ]
+    }
+  },
   "snake-in-his-bosom-06": 10,
   "snake-in-his-bosom-07": 11,
-  "snow-buries-the-cities-in-hours": 5,
+  "snow-buries-the-cities-in-hours": {
+    "primary": 5,
+    "parallels": {
+      "X1653.3": [
+        5
+      ]
+    }
+  },
   "snow-follows-the-polar-bears-iceberg": 4,
   "snuffles-demands-praise": [
     12,
@@ -3935,7 +5858,14 @@
   "snuffles-speaks-from-a-distance": 8,
   "soapy-is-hanged-for-another-killing": 27,
   "sodom-and-gomorrah-texas-01": 3,
-  "sodom-and-gomorrah-texas-02": 5,
+  "sodom-and-gomorrah-texas-02": {
+    "primary": 5,
+    "parallels": {
+      "H50": [
+        5
+      ]
+    }
+  },
   "sodom-and-gomorrah-texas-03": 6,
   "sodom-and-gomorrah-texas-04": {
     "primary": 7,
@@ -3955,19 +5885,54 @@
     }
   },
   "sodom-and-gomorrah-texas-07": 12,
-  "sodom-and-gomorrah-texas-08": 14,
+  "sodom-and-gomorrah-texas-08": {
+    "primary": 14,
+    "parallels": {
+      "F361.4": [
+        14
+      ]
+    }
+  },
   "something-rich-and-strange-01": 1,
-  "something-rich-and-strange-02": 2,
+  "something-rich-and-strange-02": {
+    "primary": 2,
+    "parallels": {
+      "X916(c)": [
+        2
+      ]
+    }
+  },
   "something-rich-and-strange-03": 3,
-  "something-rich-and-strange-04": 4,
+  "something-rich-and-strange-04": {
+    "primary": 4,
+    "parallels": {
+      "N0": [
+        4
+      ]
+    }
+  },
   "something-rich-and-strange-05": 5,
   "something-rich-and-strange-06": 8,
   "something-rich-and-strange-07": 9,
   "something-rich-and-strange-08": 10,
   "something-rich-and-strange-09": 10,
-  "something-rich-and-strange-10": 11,
+  "something-rich-and-strange-10": {
+    "primary": 11,
+    "parallels": {
+      "X916(c)": [
+        11
+      ]
+    }
+  },
   "something-rich-and-strange-11": 12,
-  "something-rich-and-strange-12": 14,
+  "something-rich-and-strange-12": {
+    "primary": 14,
+    "parallels": {
+      "F540": [
+        14
+      ]
+    }
+  },
   "something-rich-and-strange-13": 17,
   "sorel-and-the-policeman-at-the-trough": 14,
   "sorel-watches-seven-new-houses": 6,
@@ -3976,11 +5941,25 @@
   "sour-john-waits-for-peanuts": 20,
   "sparky-brings-the-lightning": 21,
   "spectators-bet-on-anthony-and-gulo": 6,
-  "splinters-01": 2,
+  "splinters-01": {
+    "primary": 2,
+    "parallels": {
+      "E723.7.1": [
+        2
+      ]
+    }
+  },
   "splinters-02": 3,
   "splinters-03": 4,
   "splinters-04": 5,
-  "splinters-05": 7,
+  "splinters-05": {
+    "primary": 7,
+    "parallels": {
+      "F1068.2": [
+        7
+      ]
+    }
+  },
   "splinters-06": 9,
   "splinters-07": 11,
   "splinters-08": 14,
@@ -4008,7 +5987,14 @@
       ]
     }
   },
-  "square-and-above-board-03": 6,
+  "square-and-above-board-03": {
+    "primary": 6,
+    "parallels": {
+      "M201.1": [
+        6
+      ]
+    }
+  },
   "square-and-above-board-04": {
     "primary": 8,
     "parallels": {
@@ -4036,10 +6022,20 @@
     "parallels": {
       "K520": [
         12
+      ],
+      "J1510": [
+        12
       ]
     }
   },
-  "square-and-above-board-09": 13,
+  "square-and-above-board-09": {
+    "primary": 13,
+    "parallels": {
+      "J1510": [
+        13
+      ]
+    }
+  },
   "squid-brains-on-the-prophets-menu": 9,
   "squid-write-on-submerged-walls": 9,
   "ss-and-vw-receive-thoughts-through-the-network": 1,
@@ -4048,7 +6044,14 @@
     6
   ],
   "ss-says-the-sum-depends-on-how-fast-you-add": 5,
-  "st-poleanders-eve-01": 4,
+  "st-poleanders-eve-01": {
+    "primary": 4,
+    "parallels": {
+      "E421.1": [
+        4
+      ]
+    }
+  },
   "st-poleanders-eve-02": 5,
   "st-poleanders-eve-03": 6,
   "st-poleanders-eve-04": 7,
@@ -4100,13 +6103,37 @@
   "stuff-plans-to-signal-from-the-boat": 16,
   "summer-turns-to-winter-in-minutes-on-hecube": 18,
   "susie-cracks-the-willow-dancers-glasses": 10,
-  "susie-names-the-pebble-angel": 11,
+  "susie-names-the-pebble-angel": {
+    "primary": 11,
+    "parallels": {
+      "F480": [
+        11
+      ],
+      "J120": [
+        11
+      ]
+    }
+  },
   "susie-rains-fish-and-frogs-on-barnaby": 12,
   "swimmers-find-the-african-swamp": 3,
-  "sydney-flies-in-his-dream": 1,
+  "sydney-flies-in-his-dream": {
+    "primary": 1,
+    "parallels": {
+      "B15": [
+        1
+      ]
+    }
+  },
   "szild-guides-the-first-expedition": 5,
   "szild-spends-his-fortune-down-to-one-coin": 13,
-  "szilds-hand-at-the-counter": 17,
+  "szilds-hand-at-the-counter": {
+    "primary": 17,
+    "parallels": {
+      "E422.1.11.4": [
+        17
+      ]
+    }
+  },
   "szilds-next-trip-to-venenatus": 16,
   "task-force-fifty-eight-and-one-half-a-disliked-boy-hauls-the-four-ashore": 18,
   "task-force-fifty-eight-and-one-half-elias-stakes-his-soul-on-surviving-the-war": 9,
@@ -4241,10 +6268,24 @@
   "the-bead-spitter-accounts-for-the-beads": 8,
   "the-bear-explains-the-price-of-a-drink": 2,
   "the-bears-get-into-the-ship-s-stores": 3,
-  "the-bears-send-a-pierced-doll-of-dixie": 8,
+  "the-bears-send-a-pierced-doll-of-dixie": {
+    "primary": 8,
+    "parallels": {
+      "F990": [
+        8
+      ]
+    }
+  },
   "the-bears-stand-between-the-pilgrims-and-the-cats": 14,
   "the-beaver-describes-a-restored-brook": 12,
-  "the-bees-bring-wax-to-the-candle-makers": 15,
+  "the-bees-bring-wax-to-the-candle-makers": {
+    "primary": 15,
+    "parallels": {
+      "B251": [
+        15
+      ]
+    }
+  },
   "the-bells-of-the-sunken-ships": 22,
   "the-bids-for-the-greater-coffer": 20,
   "the-bird-master-leaves-his-summer-bones": {
@@ -4268,7 +6309,14 @@
       ]
     }
   },
-  "the-bird-master-negotiates-with-his-shoemakers": 5,
+  "the-bird-master-negotiates-with-his-shoemakers": {
+    "primary": 5,
+    "parallels": {
+      "B292": [
+        5
+      ]
+    }
+  },
   "the-bird-whistles-vivians-welcome": [
     3,
     8
@@ -4295,14 +6343,31 @@
     9,
     15
   ],
-  "the-blind-mans-guide-dog": 7,
+  "the-blind-mans-guide-dog": {
+    "primary": 7,
+    "parallels": {
+      "X100": [
+        7
+      ]
+    }
+  },
   "the-blood-of-martyrs-grass-returns": 38,
-  "the-boston-speaker-sets-appalachias-table-before-his-listeners": 3,
+  "the-boston-speaker-sets-appalachias-table-before-his-listeners": {
+    "primary": 3,
+    "parallels": {
+      "U60": [
+        3
+      ]
+    }
+  },
   "the-bottle-and-money-reach-gudges-windowsill": {
     "primary": 13,
     "parallels": {
       "U60": [
         12,
+        13
+      ],
+      "N0": [
         13
       ]
     }
@@ -4358,6 +6423,9 @@
     "parallels": {
       "Q500": [
         10
+      ],
+      "P510": [
+        10
       ]
     }
   },
@@ -4366,7 +6434,14 @@
   "the-cabdrivers-ghost": 2,
   "the-caliphs-ransom-token": 24,
   "the-camel-asks-charley-about-talking-camels": 6,
-  "the-captives-return-to-obi": 21,
+  "the-captives-return-to-obi": {
+    "primary": 21,
+    "parallels": {
+      "F721": [
+        21
+      ]
+    }
+  },
   "the-captives-taken-from-obi": 7,
   "the-car-searches-for-caspar": 18,
   "the-carnival-worker-smells-that-the-land-has-returned": 6,
@@ -4387,12 +6462,26 @@
   "the-child-calls-the-blocks-back-to-the-box": 14,
   "the-child-who-knows-the-crossing": 11,
   "the-children-and-dog-bring-down-the-ancient-catch": 9,
-  "the-children-find-animals-in-the-brush": 9,
+  "the-children-find-animals-in-the-brush": {
+    "primary": 9,
+    "parallels": {
+      "X1788.2*": [
+        9
+      ]
+    }
+  },
   "the-children-live-on-land-and-in-the-ocean": 12,
   "the-children-make-fortune-telling-globes": 5,
   "the-children-play-saints-in-hair-shirts": 13,
   "the-childrens-afternoon-lasts-for-centuries": 11,
-  "the-clems-place-two-stones-on-veronicas-grave": 15,
+  "the-clems-place-two-stones-on-veronicas-grave": {
+    "primary": 15,
+    "parallels": {
+      "J2470": [
+        15
+      ]
+    }
+  },
   "the-clown-devil-becomes-joans-lover": 24,
   "the-club-drinks-gudges-dark-liquor": [
     5,
@@ -4444,7 +6533,14 @@
   },
   "the-conductor-stops-the-interurban": 12,
   "the-congress-leaders-deaf-ear": 26,
-  "the-contestant-grows-a-champions-muscles": 4,
+  "the-contestant-grows-a-champions-muscles": {
+    "primary": 4,
+    "parallels": {
+      "X931(e)": [
+        4
+      ]
+    }
+  },
   "the-country-boy-forbids-digging-at-the-grave": 10,
   "the-coup-court-sentences-peter-to-a-pillar": {
     "primary": [
@@ -4475,7 +6571,14 @@
   "the-customers-lose-patience-with-matthew": 1,
   "the-dactyls-and-the-first-numbers": 14,
   "the-dead-cid-leads-his-army-on-horseback": 25,
-  "the-dead-eagle-encourages-peter": 16,
+  "the-dead-eagle-encourages-peter": {
+    "primary": 16,
+    "parallels": {
+      "B211": [
+        16
+      ]
+    }
+  },
   "the-dead-mans-rope": {
     "primary": [
       7,
@@ -4588,7 +6691,14 @@
       ]
     }
   },
-  "the-fissure-opens-over-finnegans-cave": 5,
+  "the-fissure-opens-over-finnegans-cave": {
+    "primary": 5,
+    "parallels": {
+      "D1960.1": [
+        5
+      ]
+    }
+  },
   "the-five-foot-valley": 6,
   "the-five-step-through-lunas-aura": 19,
   "the-flats-people-enter-the-river-to-escape-drowning": {
@@ -4628,6 +6738,9 @@
       ],
       "Z10": [
         1,
+        15
+      ],
+      "E730": [
         15
       ]
     }
@@ -4675,13 +6788,23 @@
     10,
     13
   ],
-  "the-girl-excuses-the-spider-that-bit-her": 1,
+  "the-girl-excuses-the-spider-that-bit-her": {
+    "primary": 1,
+    "parallels": {
+      "B200": [
+        1
+      ]
+    }
+  },
   "the-girls-order-mixed-up-engineers": 3,
   "the-globe-in-georges-hands": {
     "primary": 6,
     "parallels": {
       "F990": [
         5,
+        6
+      ],
+      "D450": [
         6
       ]
     }
@@ -4702,7 +6825,14 @@
   "the-guardian-bird-steals-the-otoole-diamond": 22,
   "the-guards-save-the-feathered-children": 6,
   "the-hand-with-one-hundred-fingers-01": 2,
-  "the-hand-with-one-hundred-fingers-02": 6,
+  "the-hand-with-one-hundred-fingers-02": {
+    "primary": 6,
+    "parallels": {
+      "J2470": [
+        6
+      ]
+    }
+  },
   "the-hand-with-one-hundred-fingers-03": 8,
   "the-hand-with-one-hundred-fingers-04": {
     "primary": 11,
@@ -4722,7 +6852,14 @@
   "the-hand-with-one-hundred-fingers-09": 19,
   "the-hand-with-one-hundred-fingers-10": 20,
   "the-hands-outwit-the-tracking-dogs": 11,
-  "the-hangman-at-the-painted-door": 11,
+  "the-hangman-at-the-painted-door": {
+    "primary": 11,
+    "parallels": {
+      "G303.5": [
+        11
+      ]
+    }
+  },
   "the-heads-of-the-scar-tissue-clan": 2,
   "the-hidden-monsignor-boards-the-argo": 25,
   "the-hill-beneath-the-houses": 10,
@@ -4731,7 +6868,14 @@
   "the-hole-in-the-swimming-place-comes-and-goes": 11,
   "the-hooded-supplier-in-paddys-shop": 14,
   "the-horn-player-selects-his-listener": 5,
-  "the-horse-that-sits-down-on-fish": 14,
+  "the-horse-that-sits-down-on-fish": {
+    "primary": 14,
+    "parallels": {
+      "K134.6": [
+        14
+      ]
+    }
+  },
   "the-horse-traders-salve-lasts-only-until-the-sale": 6,
   "the-host-describes-the-penalties-for-burglary": 6,
   "the-host-takes-back-his-only-fork": 8,
@@ -4758,6 +6902,9 @@
     "parallels": {
       "Q450": [
         17
+      ],
+      "P400": [
+        17
       ]
     }
   },
@@ -4780,6 +6927,9 @@
       "P500": [
         13,
         18,
+        22
+      ],
+      "K2150": [
         22
       ]
     }
@@ -4820,21 +6970,63 @@
     }
   },
   "the-knot-at-the-edge-of-the-turnover": 3,
-  "the-last-astronomer-01": 1,
-  "the-last-astronomer-02": 2,
-  "the-last-astronomer-03": 4,
+  "the-last-astronomer-01": {
+    "primary": 1,
+    "parallels": {
+      "D1311": [
+        1
+      ]
+    }
+  },
+  "the-last-astronomer-02": {
+    "primary": 2,
+    "parallels": {
+      "D1610": [
+        2
+      ]
+    }
+  },
+  "the-last-astronomer-03": {
+    "primary": 4,
+    "parallels": {
+      "R100": [
+        4
+      ]
+    }
+  },
   "the-last-astronomer-04": 5,
   "the-last-astronomer-05": 7,
-  "the-last-astronomer-06": 8,
+  "the-last-astronomer-06": {
+    "primary": 8,
+    "parallels": {
+      "B200": [
+        8
+      ]
+    }
+  },
   "the-last-astronomer-07": 10,
   "the-last-astronomer-08": 13,
-  "the-last-astronomer-09": 15,
+  "the-last-astronomer-09": {
+    "primary": 15,
+    "parallels": {
+      "A660": [
+        15
+      ]
+    }
+  },
   "the-last-astronomer-10": 16,
   "the-last-astronomer-11": 20,
   "the-last-astronomer-12": 21,
   "the-last-lightning-licks-marys-hands": 17,
   "the-last-stallions-soul-in-the-dirge": 4,
-  "the-leviathan-accuses-rousse": 16,
+  "the-leviathan-accuses-rousse": {
+    "primary": 16,
+    "parallels": {
+      "B61": [
+        16
+      ]
+    }
+  },
   "the-lion-requires-three-professions-of-allegiance": 23,
   "the-lions-sentence-dan-to-be-eaten": [
     14,
@@ -4879,6 +7071,9 @@
         2,
         4,
         19
+      ],
+      "D1717": [
+        2
       ]
     }
   },
@@ -4886,6 +7081,9 @@
     "primary": 3,
     "parallels": {
       "Z80": [
+        3
+      ],
+      "D2120": [
         3
       ]
     }
@@ -4897,15 +7095,36 @@
   "the-man-who-lost-his-magic-07": 21,
   "the-man-who-lost-his-magic-08": 14,
   "the-man-who-lost-his-magic-09": 16,
-  "the-man-who-lost-his-magic-10": 18,
+  "the-man-who-lost-his-magic-10": {
+    "primary": 18,
+    "parallels": {
+      "J2470": [
+        18
+      ]
+    }
+  },
   "the-man-who-lost-his-magic-11": 18,
-  "the-man-who-lost-his-magic-12": 19,
+  "the-man-who-lost-his-magic-12": {
+    "primary": 19,
+    "parallels": {
+      "D1273": [
+        19
+      ]
+    }
+  },
   "the-man-who-lost-his-magic-13": [
     7,
     21
   ],
   "the-man-who-lost-his-magic-14": 23,
-  "the-man-who-lost-his-magic-15": 24,
+  "the-man-who-lost-his-magic-15": {
+    "primary": 24,
+    "parallels": {
+      "E780": [
+        24
+      ]
+    }
+  },
   "the-man-who-made-models-01": 1,
   "the-man-who-made-models-02": 3,
   "the-man-who-made-models-03": 4,
@@ -4916,20 +7135,51 @@
   "the-man-who-made-models-08": 16,
   "the-man-who-made-models-09": 19,
   "the-man-who-made-models-10": 21,
-  "the-man-who-made-models-11": 23,
+  "the-man-who-made-models-11": {
+    "primary": 23,
+    "parallels": {
+      "K1600": [
+        23
+      ]
+    }
+  },
   "the-man-who-never-was-01": 1,
   "the-man-who-never-was-02": 3,
   "the-man-who-never-was-03": 4,
   "the-man-who-never-was-04": 5,
-  "the-man-who-never-was-05": 6,
+  "the-man-who-never-was-05": {
+    "primary": 6,
+    "parallels": {
+      "D2031": [
+        6
+      ],
+      "K130": [
+        6
+      ]
+    }
+  },
   "the-man-who-never-was-06": 7,
-  "the-man-who-never-was-07": 8,
+  "the-man-who-never-was-07": {
+    "primary": 8,
+    "parallels": {
+      "X924": [
+        8
+      ]
+    }
+  },
   "the-man-who-never-was-08": 13,
   "the-man-who-never-was-09": 11,
   "the-man-who-never-was-10": 12,
   "the-man-who-never-was-11": 15,
   "the-man-who-never-was-12": 17,
-  "the-man-who-never-was-13": 18,
+  "the-man-who-never-was-13": {
+    "primary": 18,
+    "parallels": {
+      "K1700": [
+        18
+      ]
+    }
+  },
   "the-man-who-pulls-his-grave-in-after-him": 10,
   "the-man-who-walked-through-cracks-01": {
     "primary": 4,
@@ -4942,7 +7192,14 @@
   "the-man-who-walked-through-cracks-02": 6,
   "the-man-who-walked-through-cracks-03": 8,
   "the-man-who-walked-through-cracks-04": 10,
-  "the-man-who-walked-through-cracks-05": 14,
+  "the-man-who-walked-through-cracks-05": {
+    "primary": 14,
+    "parallels": {
+      "D902.1": [
+        14
+      ]
+    }
+  },
   "the-man-who-walked-through-cracks-06": 16,
   "the-man-who-walked-through-cracks-07": {
     "primary": 17,
@@ -5004,10 +7261,17 @@
   },
   "the-man-who-walked-through-cracks-17": 31,
   "the-man-who-walked-through-cracks-18": 32,
-  "the-man-who-walked-through-cracks-19": [
-    33,
-    35
-  ],
+  "the-man-who-walked-through-cracks-19": {
+    "primary": [
+      33,
+      35
+    ],
+    "parallels": {
+      "D2050": [
+        33
+      ]
+    }
+  },
   "the-man-who-walked-through-cracks-20": {
     "primary": 34,
     "parallels": {
@@ -5034,17 +7298,59 @@
       ]
     }
   },
-  "the-man-with-the-aura-anonymous-donor": 13,
-  "the-man-with-the-aura-aura-machine": 16,
-  "the-man-with-the-aura-doctor": 20,
+  "the-man-with-the-aura-anonymous-donor": {
+    "primary": 13,
+    "parallels": {
+      "K2100": [
+        13
+      ]
+    }
+  },
+  "the-man-with-the-aura-aura-machine": {
+    "primary": 16,
+    "parallels": {
+      "D2031": [
+        16
+      ]
+    }
+  },
+  "the-man-with-the-aura-doctor": {
+    "primary": 20,
+    "parallels": {
+      "K500": [
+        20
+      ]
+    }
+  },
   "the-man-with-the-aura-filtered-camera": 17,
   "the-man-with-the-aura-first-wife": 6,
-  "the-man-with-the-aura-forged-checks": 5,
+  "the-man-with-the-aura-forged-checks": {
+    "primary": 5,
+    "parallels": {
+      "N130": [
+        5
+      ]
+    }
+  },
   "the-man-with-the-aura-government-buildings": 11,
-  "the-man-with-the-aura-investment-case": 12,
+  "the-man-with-the-aura-investment-case": {
+    "primary": 12,
+    "parallels": {
+      "P510": [
+        12
+      ]
+    }
+  },
   "the-man-with-the-aura-mirror": 9,
   "the-man-with-the-aura-national-figure": 2,
-  "the-man-with-the-aura-poisoned-brandy": 15,
+  "the-man-with-the-aura-poisoned-brandy": {
+    "primary": 15,
+    "parallels": {
+      "K910": [
+        15
+      ]
+    }
+  },
   "the-man-with-the-aura-portrait-sales": 4,
   "the-man-with-the-aura-second-wife": 10,
   "the-man-with-the-aura-warehouse-claim": 8,
@@ -5105,7 +7411,14 @@
     }
   },
   "the-masters-leave-before-rolfes-shot": 14,
-  "the-meals-at-joans-court": 17,
+  "the-meals-at-joans-court": {
+    "primary": 17,
+    "parallels": {
+      "C200": [
+        17
+      ]
+    }
+  },
   "the-medlars-in-the-mirage": 11,
   "the-meeting-gives-its-members-complete-knowledge": 4,
   "the-men-at-the-store-look-for-a-tail": 10,
@@ -5127,7 +7440,14 @@
     }
   },
   "the-minister-forbids-anyone-to-touch-chalky": 24,
-  "the-moguls-choice-of-runosake": 20,
+  "the-moguls-choice-of-runosake": {
+    "primary": 20,
+    "parallels": {
+      "N0": [
+        20
+      ]
+    }
+  },
   "the-moguls-fingers-in-the-conclave-room": {
     "primary": 40,
     "parallels": {
@@ -5153,7 +7473,14 @@
   "the-most-forgettable-story-in-the-world-01": 3,
   "the-most-forgettable-story-in-the-world-02": 4,
   "the-most-forgettable-story-in-the-world-03": 7,
-  "the-most-forgettable-story-in-the-world-04": 8,
+  "the-most-forgettable-story-in-the-world-04": {
+    "primary": 8,
+    "parallels": {
+      "D300": [
+        8
+      ]
+    }
+  },
   "the-most-forgettable-story-in-the-world-05": 10,
   "the-mother-ship-below-the-horizon": 19,
   "the-mountain-casts-itself-into-the-sea": 14,
@@ -5192,7 +7519,14 @@
   "the-new-rulers-seize-peters-drills": 13,
   "the-newsreel-camera-follows-the-fireplug": 6,
   "the-nine-casino-owners-climb-the-stairs": 8,
-  "the-nullifier-at-the-trade-fair": 8,
+  "the-nullifier-at-the-trade-fair": {
+    "primary": 8,
+    "parallels": {
+      "X1010": [
+        8
+      ]
+    }
+  },
   "the-nullifier-removes-maurices-appendix": 7,
   "the-ogantas-changing-weight": {
     "primary": 11,
@@ -5252,7 +7586,14 @@
   "the-people-at-the-end-of-outward-still-live": 16,
   "the-people-in-the-covered-valleys-wake": 8,
   "the-permit-clerk-circles-william": 2,
-  "the-phelan-snakes-play-the-pipes": 1,
+  "the-phelan-snakes-play-the-pipes": {
+    "primary": 1,
+    "parallels": {
+      "B200": [
+        1
+      ]
+    }
+  },
   "the-phone-rings-as-vivian-comes-home": {
     "primary": 4,
     "parallels": {
@@ -5269,7 +7610,14 @@
   },
   "the-pilgrim-flogs-the-children": 12,
   "the-pilgrims-see-below-the-horizon": 3,
-  "the-pipers-return-with-one-familiar-tune": 11,
+  "the-pipers-return-with-one-familiar-tune": {
+    "primary": 11,
+    "parallels": {
+      "F211.1": [
+        11
+      ]
+    }
+  },
   "the-pipers-son-at-the-reservoir": 27,
   "the-pistol-at-the-range": 5,
   "the-pocket-mouse-answers-in-harrys-voice": 1,
@@ -5281,7 +7629,14 @@
       ]
     }
   },
-  "the-polite-people-of-pudibundia-first-glance": 13,
+  "the-polite-people-of-pudibundia-first-glance": {
+    "primary": 13,
+    "parallels": {
+      "W137": [
+        13
+      ]
+    }
+  },
   "the-polite-people-of-pudibundia-hosts-name": 4,
   "the-polite-people-of-pudibundia-iris-room": 11,
   "the-polite-people-of-pudibundia-mitzi-copies-irma": {
@@ -5301,6 +7656,9 @@
         15
       ],
       "J2130": [
+        15
+      ],
+      "C920": [
         15
       ]
     }
@@ -5344,6 +7702,10 @@
       "D1323.4": [
         15,
         17
+      ],
+      "D1310": [
+        17,
+        19
       ]
     }
   },
@@ -5353,15 +7715,39 @@
     "parallels": {
       "Q221": [
         36
+      ],
+      "D1610": [
+        36
       ]
     }
   },
-  "the-quacksalvers-truck-clinics": 3,
+  "the-quacksalvers-truck-clinics": {
+    "primary": 3,
+    "parallels": {
+      "X1011": [
+        3
+      ]
+    }
+  },
   "the-radio-operator-lifts-the-ball-from-the-pitchers-hand": 2,
-  "the-rain-dancers-call-down-a-shower": 9,
+  "the-rain-dancers-call-down-a-shower": {
+    "primary": 9,
+    "parallels": {
+      "D2140": [
+        9
+      ]
+    }
+  },
   "the-rain-misses-snuffles": 5,
   "the-ramparts-come-out-flat": 13,
-  "the-raven-in-gussauds-wax-museum": 11,
+  "the-raven-in-gussauds-wax-museum": {
+    "primary": 11,
+    "parallels": {
+      "F990": [
+        11
+      ]
+    }
+  },
   "the-reach-of-chalkys-catch": 5,
   "the-reader-is-holding-the-proof": 17,
   "the-red-river-speaker-charges-the-neighbors-with-christmas-apples": 7,
@@ -5375,7 +7761,17 @@
   "the-riverboat-on-fourteenth-street": 4,
   "the-roadside-chapels-share-money-and-food": 11,
   "the-robbery-of-the-cheesemakers": 16,
-  "the-robin-answers-matthew": 8,
+  "the-robin-answers-matthew": {
+    "primary": 8,
+    "parallels": {
+      "B300": [
+        8
+      ],
+      "B530": [
+        8
+      ]
+    }
+  },
   "the-rocks-promise-fairbridge-a-partner": {
     "primary": 3,
     "parallels": {
@@ -5399,7 +7795,14 @@
   },
   "the-rod-and-the-ring-04": 6,
   "the-rod-and-the-ring-05": 7,
-  "the-rod-and-the-ring-06": 8,
+  "the-rod-and-the-ring-06": {
+    "primary": 8,
+    "parallels": {
+      "D1520": [
+        8
+      ]
+    }
+  },
   "the-rod-and-the-ring-07": 11,
   "the-rod-and-the-ring-08": 13,
   "the-rooky-dukes-writing-hand": 2,
@@ -5434,10 +7837,18 @@
   "the-sawdust-doll-comments-on-her-papa": 7,
   "the-scampos-quarrel-after-death": 16,
   "the-scientists-tour-the-inner-earth": 6,
-  "the-sea-eagles-signal": [
-    17,
-    18
-  ],
+  "the-sea-eagles-signal": {
+    "primary": [
+      17,
+      18
+    ],
+    "parallels": {
+      "B292": [
+        17,
+        18
+      ]
+    }
+  },
   "the-searchers-forget-whose-shoes-they-know": [
     10,
     13,
@@ -5453,6 +7864,9 @@
     "parallels": {
       "B15.4": [
         8,
+        15
+      ],
+      "X1396.1": [
         15
       ]
     }
@@ -5498,13 +7912,34 @@
       ]
     }
   },
-  "the-shape-were-in-05": 6,
-  "the-shape-were-in-06": 7,
+  "the-shape-were-in-05": {
+    "primary": 6,
+    "parallels": {
+      "E780": [
+        6
+      ]
+    }
+  },
+  "the-shape-were-in-06": {
+    "primary": 7,
+    "parallels": {
+      "K1600": [
+        7
+      ]
+    }
+  },
   "the-shape-were-in-07": 9,
   "the-shape-were-in-08": 10,
   "the-shape-were-in-09": 10,
   "the-shape-were-in-10": 11,
-  "the-shape-were-in-11": 13,
+  "the-shape-were-in-11": {
+    "primary": 13,
+    "parallels": {
+      "D1825.4": [
+        13
+      ]
+    }
+  },
   "the-shape-were-in-12": 15,
   "the-shape-were-in-13": {
     "primary": 17,
@@ -5512,13 +7947,23 @@
       "J50": [
         16,
         17
+      ],
+      "H1300": [
+        17
       ]
     }
   },
   "the-sheathed-sword-buries-itself-again": 10,
   "the-shining-paint": 20,
   "the-shoals-break-the-bounty-hunters-cordon": 39,
-  "the-sibyl-consults-her-python": 11,
+  "the-sibyl-consults-her-python": {
+    "primary": 11,
+    "parallels": {
+      "B211": [
+        11
+      ]
+    }
+  },
   "the-six-captains-dismiss-their-cooks": 1,
   "the-six-prisoners-dwindle-without-looking-fewer": {
     "primary": [
@@ -5540,9 +7985,23 @@
       ]
     }
   },
-  "the-skeletal-pilot-of-the-argo": 32,
+  "the-skeletal-pilot-of-the-argo": {
+    "primary": 32,
+    "parallels": {
+      "E545": [
+        32
+      ]
+    }
+  },
   "the-skeptics-of-eden-acres": 15,
-  "the-skinny-people-of-leptophlebo-street-01": 2,
+  "the-skinny-people-of-leptophlebo-street-01": {
+    "primary": 2,
+    "parallels": {
+      "B300": [
+        2
+      ]
+    }
+  },
   "the-skinny-people-of-leptophlebo-street-02": 5,
   "the-skinny-people-of-leptophlebo-street-03": 6,
   "the-skinny-people-of-leptophlebo-street-04": 10,
@@ -5554,7 +8013,14 @@
   "the-skinny-people-of-leptophlebo-street-10": 17,
   "the-skinny-people-of-leptophlebo-street-11": 16,
   "the-skinny-people-of-leptophlebo-street-12": 19,
-  "the-skinny-people-of-leptophlebo-street-13": 20,
+  "the-skinny-people-of-leptophlebo-street-13": {
+    "primary": 20,
+    "parallels": {
+      "X924": [
+        20
+      ]
+    }
+  },
   "the-skinny-people-of-leptophlebo-street-14": 21,
   "the-skull-from-the-future-names-the-glider": 12,
   "the-slate-man-returns-to-the-cave-to-give-a-performance": 23,
@@ -5604,7 +8070,14 @@
   "the-spider-council-keeps-its-emperor-looking-human": 14,
   "the-spiders-bind-millions-on-earth": 15,
   "the-spiders-prepare-their-young-for-the-change": 5,
-  "the-spy-wins-his-release-with-a-baseball-pun": 7,
+  "the-spy-wins-his-release-with-a-baseball-pun": {
+    "primary": 7,
+    "parallels": {
+      "H341": [
+        7
+      ]
+    }
+  },
   "the-state-prevents-twenty-one-people-from-becoming-paupers": 7,
   "the-stenographer-sends-her-customers-outside": 2,
   "the-stenographers-other-tongue": 8,
@@ -5627,7 +8100,14 @@
   ],
   "the-storytellers-vouch-for-one-another": 9,
   "the-string-boxes-join-the-animals": 12,
-  "the-stripped-ships-in-the-cave": 17,
+  "the-stripped-ships-in-the-cave": {
+    "primary": 17,
+    "parallels": {
+      "K300": [
+        17
+      ]
+    }
+  },
   "the-supposed-judge-accuses-the-dead-man": 11,
   "the-surname-of-the-false-witness": {
     "primary": [
@@ -5643,7 +8123,14 @@
       ]
     }
   },
-  "the-switch-at-the-counter": 12,
+  "the-switch-at-the-counter": {
+    "primary": 12,
+    "parallels": {
+      "K476": [
+        12
+      ]
+    }
+  },
   "the-taker-in-wreckville": 17,
   "the-third-eye-begins-to-open": 13,
   "the-third-muggers-eat-the-brains": 9,
@@ -5667,7 +8154,14 @@
   "the-three-ghosts-at-east-hodges": 10,
   "the-three-leaders-dwindle-and-break-apart": 20,
   "the-three-men-order-a-halt-to-the-earthquakes": 19,
-  "the-three-nephews-wear-penandrew-out": 6,
+  "the-three-nephews-wear-penandrew-out": {
+    "primary": 6,
+    "parallels": {
+      "E251.3.3(a)": [
+        6
+      ]
+    }
+  },
   "the-three-philosophers-in-iron-collars": {
     "primary": 12,
     "parallels": {
@@ -5697,6 +8191,9 @@
       "E423.2.9": [
         8,
         10
+      ],
+      "F721": [
+        8
       ]
     }
   },
@@ -5704,7 +8201,14 @@
     4,
     18
   ],
-  "the-traders-pack-sunlight-into-coffers": 6,
+  "the-traders-pack-sunlight-into-coffers": {
+    "primary": 6,
+    "parallels": {
+      "X1521(c)": [
+        6
+      ]
+    }
+  },
   "the-trades-dispute-peters-right-to-fit-wings": 1,
   "the-transcendent-tigers-bad-rhymes": {
     "primary": 14,
@@ -5731,12 +8235,43 @@
     4,
     5
   ],
-  "the-turtle-shares-a-smoke-with-miller": 4,
-  "the-twelve-nuts-on-the-bush": 21,
+  "the-turtle-shares-a-smoke-with-miller": {
+    "primary": 4,
+    "parallels": {
+      "X1322.1*": [
+        4
+      ]
+    }
+  },
+  "the-twelve-nuts-on-the-bush": {
+    "primary": 21,
+    "parallels": {
+      "D1652": [
+        21
+      ]
+    }
+  },
   "the-twelve-prophets-have-returned": 4,
   "the-two-clems-confront-each-other-over-veronica": 12,
-  "the-two-prongs-of-strafil": 27,
-  "the-two-rites-before-midnight": 19,
+  "the-two-prongs-of-strafil": {
+    "primary": 27,
+    "parallels": {
+      "X1617*": [
+        27
+      ],
+      "D1761": [
+        27
+      ]
+    }
+  },
+  "the-two-rites-before-midnight": {
+    "primary": 19,
+    "parallels": {
+      "E728.1": [
+        19
+      ]
+    }
+  },
   "the-unborn-traveler-leaves-and-returns": 4,
   "the-unborn-visitor-at-the-trefoil-lectures": 12,
   "the-under-warden-takes-karl-back-to-the-prison-band": {
@@ -5829,6 +8364,9 @@
     "parallels": {
       "W155(a)": [
         18
+      ],
+      "P510": [
+        18
       ]
     }
   },
@@ -5863,13 +8401,31 @@
       "M341.1": [
         7,
         8
+      ],
+      "B147": [
+        1,
+        7
       ]
     }
   },
   "the-whiting-on-duffeys-beard": 6,
   "the-wind-in-vincents-hair": 13,
-  "the-wind-strips-the-brass-goose": 10,
-  "the-wiper-rubs-a-cloud-and-people-forget": 10,
+  "the-wind-strips-the-brass-goose": {
+    "primary": 10,
+    "parallels": {
+      "X1611.1.7*(ba)": [
+        10
+      ]
+    }
+  },
+  "the-wiper-rubs-a-cloud-and-people-forget": {
+    "primary": 10,
+    "parallels": {
+      "X921(w)": [
+        10
+      ]
+    }
+  },
   "the-witches-are-zoes-own-wraiths": 8,
   "the-wolf-brothers-punish-the-two-who-denied-them": 23,
   "the-womans-confidence-gets-an-audience": 5,
@@ -5880,6 +8436,15 @@
     ],
     "parallels": {
       "Q521": [
+        15
+      ],
+      "F456.4.1": [
+        15
+      ],
+      "E547": [
+        15
+      ],
+      "X1082": [
         15
       ]
     }
@@ -5904,11 +8469,21 @@
     19,
     20
   ],
-  "the-wrong-guest-at-jebel-shah": 16,
+  "the-wrong-guest-at-jebel-shah": {
+    "primary": 16,
+    "parallels": {
+      "R10": [
+        16
+      ]
+    }
+  },
   "the-wrong-words-give-caleb-away": {
     "primary": 6,
     "parallels": {
       "K1910": [
+        6
+      ],
+      "F322.1": [
         6
       ]
     }
@@ -5923,7 +8498,14 @@
   "thousand-dollar-melon-02": 6,
   "thousand-dollar-melon-03": 7,
   "thousand-dollar-melon-04": 9,
-  "thousand-dollar-melon-05": 11,
+  "thousand-dollar-melon-05": {
+    "primary": 11,
+    "parallels": {
+      "F910": [
+        11
+      ]
+    }
+  },
   "thousand-dollar-melon-06": 12,
   "thousand-dollar-melon-07": [
     1,
@@ -5938,6 +8520,10 @@
     ],
     "parallels": {
       "Q200": [
+        3,
+        4
+      ],
+      "P236": [
         3,
         4
       ]
@@ -5994,7 +8580,14 @@
   ],
   "titus-shoots-the-tips-off-noses": 15,
   "toffs-test-of-the-rhymes": 4,
-  "tom-culpa-answers-gregorys-unspoken-thought": 14,
+  "tom-culpa-answers-gregorys-unspoken-thought": {
+    "primary": 14,
+    "parallels": {
+      "D1810": [
+        14
+      ]
+    }
+  },
   "tommy-describes-the-storybook-panther": {
     "primary": 3,
     "parallels": {
@@ -6009,13 +8602,23 @@
     "parallels": {
       "N512": [
         11
+      ],
+      "U66": [
+        11
       ]
     }
   },
   "tongues-of-the-matagorda-eight-jinn-promise-gifts-to-the-young-prince": 2,
   "tongues-of-the-matagorda-esteban-misses-ninety-nine-days-in-florence": 12,
   "tongues-of-the-matagorda-esteban-trades-bodies-with-his-opponent": 4,
-  "tongues-of-the-matagorda-five-men-turn-the-cloud-toward-the-bay": 18,
+  "tongues-of-the-matagorda-five-men-turn-the-cloud-toward-the-bay": {
+    "primary": 18,
+    "parallels": {
+      "D1766": [
+        18
+      ]
+    }
+  },
   "tongues-of-the-matagorda-glaukos-marries-the-devils-sister": 8,
   "tongues-of-the-matagorda-jube-rolls-a-number-glaukos-cannot-match": {
     "primary": 7,
@@ -6028,7 +8631,14 @@
   },
   "tongues-of-the-matagorda-melas-changes-between-wolf-and-mountain-lion": 13,
   "tongues-of-the-matagorda-melas-reads-the-gulls-as-good-luck": 20,
-  "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits": 15,
+  "tongues-of-the-matagorda-melas-uncovers-his-children-in-the-deer-pits": {
+    "primary": 15,
+    "parallels": {
+      "N320": [
+        15
+      ]
+    }
+  },
   "tongues-of-the-matagorda-the-armadillos-salute-the-men-who-helped-them": 21,
   "tongues-of-the-matagorda-the-captors-cut-tongues-for-speaking-spanish": {
     "primary": 1,
@@ -6061,23 +8671,66 @@
   "try-to-remember-cromwell-takes-dillers-notebook-as-his-own": 1,
   "try-to-remember-neither-pocket-identifies-the-missing-drink-counter": 5,
   "try-to-remember-the-real-diller-comes-in": 8,
-  "turkey-creek-robots-stage-their-own-destruction": 7,
-  "turkey-mountain-rises": 13,
+  "turkey-creek-robots-stage-their-own-destruction": {
+    "primary": 7,
+    "parallels": {
+      "K2310": [
+        7
+      ]
+    }
+  },
+  "turkey-mountain-rises": {
+    "primary": 13,
+    "parallels": {
+      "D2137": [
+        1
+      ]
+    }
+  },
   "turtles-answer-a-question-about-florida": [
     6,
     20
   ],
-  "twelve-children-wake-with-duck-feet": 7,
+  "twelve-children-wake-with-duck-feet": {
+    "primary": 7,
+    "parallels": {
+      "D1242": [
+        7
+      ]
+    }
+  },
   "twelve-is-nearly-fewer-than-ten": 9,
-  "twenty-four-english-paupers-are-executed-at-tyburn": 1,
-  "two-for-four-ninety-nine-01": [
-    4,
-    14
-  ],
+  "twenty-four-english-paupers-are-executed-at-tyburn": {
+    "primary": 1,
+    "parallels": {
+      "U60": [
+        1
+      ]
+    }
+  },
+  "two-for-four-ninety-nine-01": {
+    "primary": [
+      4,
+      14
+    ],
+    "parallels": {
+      "K316": [
+        4,
+        14
+      ]
+    }
+  },
   "two-for-four-ninety-nine-02": 6,
   "two-for-four-ninety-nine-03": 8,
   "two-for-four-ninety-nine-04": 10,
-  "two-for-four-ninety-nine-05": 13,
+  "two-for-four-ninety-nine-05": {
+    "primary": 13,
+    "parallels": {
+      "D1712": [
+        13
+      ]
+    }
+  },
   "two-for-four-ninety-nine-06": 14,
   "two-for-four-ninety-nine-07": 15,
   "two-for-four-ninety-nine-08": 17,
@@ -6201,7 +8854,14 @@
   "whittle-come-back-05": 10,
   "whittle-come-back-06": 11,
   "whittle-come-back-07": 12,
-  "whittle-come-back-08": 13,
+  "whittle-come-back-08": {
+    "primary": 13,
+    "parallels": {
+      "J1141": [
+        13
+      ]
+    }
+  },
   "whittle-come-back-09": 15,
   "whizzers-door-shuts-on-elroy": {
     "primary": [
@@ -6294,7 +8954,14 @@
     }
   },
   "willy-jones-takes-margaret-from-the-dutch-ship": 3,
-  "willys-tablet-names-adams-brothers": 1,
+  "willys-tablet-names-adams-brothers": {
+    "primary": 1,
+    "parallels": {
+      "A1650": [
+        1
+      ]
+    }
+  },
   "winchilsea-drives-out-the-kitchen-staff": 11,
   "wolff-looks-for-the-second-river": 8,
   "wolsey-translates-the-sales-prompt": 16,
@@ -6312,10 +8979,24 @@
   "you-cant-go-back-cave-specimens": 12,
   "you-cant-go-back-climb-to-town": 4,
   "you-cant-go-back-ghost-light-roost": 9,
-  "you-cant-go-back-giveaway": 7,
+  "you-cant-go-back-giveaway": {
+    "primary": 7,
+    "parallels": {
+      "R100": [
+        7
+      ]
+    }
+  },
   "you-cant-go-back-local-moon": 11,
   "you-cant-go-back-moon-follows": 11,
-  "you-cant-go-back-rain-clouds": 9,
+  "you-cant-go-back-rain-clouds": {
+    "primary": 9,
+    "parallels": {
+      "D2143.1": [
+        9
+      ]
+    }
+  },
   "you-cant-go-back-summoning-whistle": 3,
   "you-cant-go-back-town-in-the-sky": 5,
   "young-bears-act-out-the-stolen-comics": 5,

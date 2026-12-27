@@ -366,7 +366,7 @@ async function fetchJson(name) {
   if (!response.ok) throw new Error("Unavailable data");
   return response.json();
 }
-Promise.all([fetchJson("./coverage.json"),fetchJson("./catalog.json")]).then(([coverage,catalog])=>render(coverage,catalog)).catch(()=>{
+Promise.all([fetchJson("./coverage.json"),fetchJson("./catalog.json?v=3")]).then(([coverage,catalog])=>render(coverage,catalog)).catch(()=>{
   el("load").replaceChildren("The coverage record could not be displayed. ",link("Open the review data","./coverage.json")," or ",link("open the motif index","./"),".");
 });
 </script>
